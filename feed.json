@@ -1,6 +1,42 @@
 {
-  "checkedAt": "2026-11-28T18:30:58.835Z",
+  "checkedAt": "2026-11-28T23:55:20.218Z",
   "games": [
+    {
+      "id": 5226130,
+      "name": "Have We Gone Too Far?",
+      "description": "A solo or co-op horde survival where reckless wizards (you) blast mutated hordes with synthwave magic, upgrade between runs, and try not to kill each other...",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226130/fdeb5ac8c26f81d84f65982232a199b4b835b9b2/ss_fdeb5ac8c26f81d84f65982232a199b4b835b9b2.1920x1080.jpg?t=1795616974",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5625130,
+      "name": "Snow Yard",
+      "description": "Dig out your yard after an overnight snowstorm in this cozy first-person snow-clearing game. Push snow into piles, sweep the steps clean, and save up for a snowblower. Your missing car keys are out there somewhere. So are ten little garden gnomes.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625130/8111bd3ab66e52d6f00e56675b1c8fbec5352d00/ss_8111bd3ab66e52d6f00e56675b1c8fbec5352d00.1920x1080.jpg?t=1795621410",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5563600,
+      "name": "Mining to Riches!",
+      "description": "One strike can raise an ore's purity. The next could crack it. A first-person ore-smashing roguelite: mine with 200 tools, from pickaxes to cats and keyboards, upgrade them on an anvil that might blow them up, and pay the mine owner for 24 days.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563600/b16470abca90d328d23dd581e820270c1400524e/ss_b16470abca90d328d23dd581e820270c1400524e.1920x1080.jpg?t=1795631330",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5176100,
+      "name": "Deathfall",
+      "description": "A fast-paced pixel-art roguelike where every run gets more chaotic. Fight endless enemy waves, upgrade your build, and see how far you can survive.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5176100/b276a31828ad0171513b322f553322a68d74d1ff/ss_b276a31828ad0171513b322f553322a68d74d1ff.1920x1080.jpg?t=1795599268",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "physics",
+      "score": 8
+    },
     {
       "id": 4512440,
       "name": "Legendum",
@@ -38,19 +74,55 @@
       "score": 8
     },
     {
+      "id": 5597420,
+      "name": "HADAL: Into the Mariana Trench",
+      "description": "Pilot real research submersibles from a ship off Guam to the floor of Challenger Deep, 11 km down. No monsters and no timers: your battery, your hull and how deep you dare to go decide every dive. More than 50 real species to find, each with a scientific source.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597420/93175990899c1c13f6cd75ed29cf804e5f5eea26/ss_93175990899c1c13f6cd75ed29cf804e5f5eea26.1920x1080.jpg?t=1795767434",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5522780,
+      "name": "Pistara",
+      "description": "There's been a murder and no one left the house. Place every suspect on the floor plan using the clues and the rules, and the culprit is revealed: whoever was alone with the victim. A deduction game where you don't guess who did it; you work out where everyone was.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5522780/81f8a8a4b147ce40700a0def7aef7ec37d9144c0/ss_81f8a8a4b147ce40700a0def7aef7ec37d9144c0.1920x1080.jpg?t=1795695156",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5364630,
+      "name": "Evolanet",
+      "description": "Evolanet is a short incremental game about mining ore and evolving a planet.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364630/2f7ffce7f0ab767b1752fba2725bcd2ccc08fdee/ss_2f7ffce7f0ab767b1752fba2725bcd2ccc08fdee.1920x1080.jpg?t=1795608183",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5306570,
+      "name": "Boomerang Survivor Technoverses",
+      "description": "An exhilarating action game where you defeat enemies with a boomerang! Enjoy a variety of wondrous experiences across numerous pixel-art &quot;Technoverses&quot;!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306570/f465448d7647ffc6dec2c65f81e56165bc472c04/ss_f465448d7647ffc6dec2c65f81e56165bc472c04.1920x1080.jpg?t=1795696150",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
       "id": 4920690,
       "name": "Rigor Movers",
       "description": "By day, your clients trust you with their boxes. By night, you come back to steal their furniture. A first-person burglary game. Get the sofa out without waking anyone up. Play solo or in online co-op with up to 4 players.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920690/df338a86edb1a1899eca8bc7ff17f6ba6d35fdbc/ss_df338a86edb1a1899eca8bc7ff17f6ba6d35fdbc.1920x1080.jpg?t=1795692208",
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "incremental",
-      "score": 7
+      "score": 6
     },
     {
       "id": 4176620,
       "name": "The Recipe for Life: A Horror About (not) Saving Lives",
       "description": "Travel across a quietly dying world in your RV, helping people with suicidal thoughts. Dive into the icebergs of their trauma and decide whether each of them deserves salvation — and whether you deserve it too.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4176620/e2ca980e0e8ad6bb3c633570d9c222e89f23a1cc/ss_e2ca980e0e8ad6bb3c633570d9c222e89f23a1cc.1920x1080.jpg?t=1795609874",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4176620/31328e5fe103edbc3911950948024612ebbb88cc/ss_31328e5fe103edbc3911950948024612ebbb88cc.1920x1080.jpg?t=1795899278",
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "physics",
       "score": 6
@@ -83,6 +155,15 @@
       "score": 6
     },
     {
+      "id": 5604580,
+      "name": "The Hollow King",
+      "description": "A roguelite auto-battler about a king who walks toward you. His heralds carry the shards of his crown back to him. Hunt them down across a rotting kingdom, build a satchel of relics that fight for you, and reach the Empty Throne before he reaches you. Every step is time. Then the King wakes.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604580/86773be982d48af34e9c7255812e13ecc8c774fc/ss_86773be982d48af34e9c7255812e13ecc8c774fc.1920x1080.jpg?t=1795620384",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
       "id": 4289800,
       "name": "Tag!",
       "description": "TAG! is a fast-paced 2-8 player multiplayer parkour game of tag. Grapple, wall run, slide and outplay friends to avoid being It when the timer hits zero! Customize your look and your unique abilities for the ultimate party game experience.",
@@ -96,6 +177,15 @@
       "name": "Desktop Trickshot",
       "description": "Desktop Trickshot is a desktop companion game where you can enjoy a variety of trickshots anytime, even while working on other things. Earn gold in different ways to unlock new trickshots, new cats, and new hats!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638560/5dfe9fd78c79de61736997949519ed6383d729e6/ss_5dfe9fd78c79de61736997949519ed6383d729e6.1920x1080.jpg?t=1795590296",
+      "firstSeen": "2026-11-25T08:13:11.793Z",
+      "mechanic": "physics",
+      "score": 9
+    },
+    {
+      "id": 5575880,
+      "name": "Not The Face!",
+      "description": "Dodge, throw, and dominate in this chaotic 8-bit arcade dodgeball game! Build your dream team of quirky characters, climb five competitive leagues, and unleash ridiculous special moves. Go from playground rookie to dodgeball champion, solo or with up to 4 players in local co-op and versus!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575880/c8cb4312c40fc3a4d6e7b8a9b2944588cacf7dab/ss_c8cb4312c40fc3a4d6e7b8a9b2944588cacf7dab.1920x1080.jpg?t=1795895456",
       "firstSeen": "2026-11-25T08:13:11.793Z",
       "mechanic": "physics",
       "score": 9
@@ -117,15 +207,6 @@
       "firstSeen": "2026-11-25T08:13:11.793Z",
       "mechanic": "party",
       "score": 8
-    },
-    {
-      "id": 5575880,
-      "name": "Not The Face!",
-      "description": "A dodgeball career, from recess to the championship. Draft a team of weirdos, crush middle-schoolers for lunch money, climb five leagues and survive the bosses: Timmy's Mom, Nonna, your own coach. Every ball to the face gets a close-up. 1 to 4 players on the couch, co-op or versus.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575880/c8cb4312c40fc3a4d6e7b8a9b2944588cacf7dab/ss_c8cb4312c40fc3a4d6e7b8a9b2944588cacf7dab.1920x1080.jpg?t=1795565483",
-      "firstSeen": "2026-11-25T08:13:11.793Z",
-      "mechanic": "physics",
-      "score": 7
     },
     {
       "id": 4871300,
@@ -457,87 +538,6 @@
       "description": "Let a little fishing cat live along the bottom of your desktop. Catch and collect rare fish, build a cozy tower floor by floor, equip cannons against cute seaside monsters, dress up the tower and taskbar, and shrink the game to a tiny companion while you work.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470680/e408d86aee3e63fa61e642eed86e16f0499e4447/ss_e408d86aee3e63fa61e642eed86e16f0499e4447.1920x1080.jpg?t=1795488172",
       "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5352940,
-      "name": "DUSKCRAWLER Minesweeper RPG",
-      "description": "Your character walks across the tiles you open, and the monsters move with you — the &quot;Minesweeper × Dungeon RPG&quot; that feels long overdue! No luck, pure logic. Gold, chests and items lie hidden beneath the tiles. Defeat monsters, collect gold and power up to reach the bottom of all 150 stages!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5352940/f923d940567ad9365ddb6a8d5376e39c706731b4/ss_f923d940567ad9365ddb6a8d5376e39c706731b4.1920x1080.jpg?t=1795493232",
-      "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5057580,
-      "name": "Idle Caravan",
-      "description": "A cozy idle adventure you can play in a small desktop window. Ride your giant bison across a magical world, deliver packages, discover creatures, and let your journey continue while you do other things.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057580/02ece7414298ec1c8cd10ff66e25e77667d6d144/ss_02ece7414298ec1c8cd10ff66e25e77667d6d144.1920x1080.jpg?t=1795488192",
-      "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 4480100,
-      "name": "Dynamine",
-      "description": "Dynamine is an incremental mining game based on Minesweeper. Dig for ores while avoiding explosives, sell what you found, buy better tools to dig more efficiently, then rinse and repeat!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4480100/e075a6716a42c72e693f1105ad2e8c15552f4032/ss_e075a6716a42c72e693f1105ad2e8c15552f4032.1920x1080.jpg?t=1795521028",
-      "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 3230260,
-      "name": "Grow Wild",
-      "description": "Plant trees and wildflowers, create wildlife habitats, and discover hundreds of creatures in this cozy relaxing nature game. Transform empty landscapes into living ecosystems as you bring nature back to life.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3230260/42b3a8667f0ef33243e55e568920a18f3a205c34/ss_42b3a8667f0ef33243e55e568920a18f3a205c34.1920x1080.jpg?t=1795625743",
-      "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5563130,
-      "name": "Too Fun",
-      "description": "Too Fun is a 2–8 player party game. Compete with your friends in episodes that test your skill, your bluffing and your communication. Outplay your rivals and become the star of the show.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563130/e01d84dc1ac518a781aa8d3a51ae62be3f0dc077/ss_e01d84dc1ac518a781aa8d3a51ae62be3f0dc077.1920x1080.jpg?t=1795696590",
-      "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5633100,
-      "name": "Homicidy",
-      "description": "Somebody had a very bad night. Now it's your shift. Scrub fifty crime scenes spotless in this cozy-macabre pixel-art cleaning game: mop, foam, vacuum and luminol your way to three stars, then spend the pay on a nicer mop. You do the crime. We do the grime.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633100/74eef8d26112cd266ad82339d87a9f020dd847ba/ss_74eef8d26112cd266ad82339d87a9f020dd847ba.1920x1080.jpg?t=1795847808",
-      "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4529730,
-      "name": "XX GAME: The Evolution Merge Puzzle",
-      "description": "“XX GAME: The Evolution Merge Puzzle” is a physics-based merge puzzle game about evolution. Start as a tiny strawberry and evolve into insects, animals, humans, and beyond. Merge uniquely shaped characters and experience an evolutionary journey across 9 stages.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4529730/3ac6cded720ffa3d4b9598f03faf7b8cd5d375e3/ss_3ac6cded720ffa3d4b9598f03faf7b8cd5d375e3.1920x1080.jpg?t=1795562913",
-      "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5347630,
-      "name": "HELLFIGHTERS",
-      "description": "A physics-driven co-op game for 4 players about goose firefighters tied together by one fire hose. On the way from a burning city down to Hell, stack into a wobbly tower, fly over pits on extinguisher recoil and haul your friends back up. But if one goose slips, everyone falls...",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5347630/8cec93f9fb6b91423cee6b8627f543ebc069a58f/ss_8cec93f9fb6b91423cee6b8627f543ebc069a58f.1920x1080.jpg?t=1795463443",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "physics",
-      "score": 9
-    },
-    {
-      "id": 5629230,
-      "name": "Just One More Load",
-      "description": "Swing a magnet crane over a cartoon scrapyard, grab as much junk as your battery allows and drop it in the press for combo cash. Grow a 250-node skill tree, collect 17 magnet heads, clear five yards and tell yourself: just one more load.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629230/a4abe1d24ae592e34d9b1c53fb6ccbc24f085d20/ss_a4abe1d24ae592e34d9b1c53fb6ccbc24f085d20.1920x1080.jpg?t=1795510709",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
       "mechanic": "simulator",
       "score": 8
     }
