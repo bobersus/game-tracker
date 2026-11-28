@@ -1,6 +1,132 @@
 {
-  "checkedAt": "2026-11-28T10:49:21.523Z",
+  "checkedAt": "2026-11-28T18:30:58.835Z",
   "games": [
+    {
+      "id": 4512440,
+      "name": "Legendum",
+      "description": "Start as a nobody and become a legend before old age claims you in this incremental RPG. Fight hordes in idle combat, plan your days, and train your skills. Grow your soul and unravel a dark plot across generations. Every life reshapes the world, and one will finish what the rest began.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4512440/234117a9f111ac3978a06e5dba2d9d11386f6de8/ss_234117a9f111ac3978a06e5dba2d9d11386f6de8.1920x1080.jpg?t=1795621201",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4247170,
+      "name": "We Need More Nails",
+      "description": "1-4 friends with sticky tongues. A wobbly minecart that needs to get to the other side of the canyon. Loose wood and a limited number of nails. That’s all you get! Now only questionable engineering skills (and friendly sabotage) stand between you and ancient treasure.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4247170/a9d0e170932623eaf9a0dc0171947c868ffee1c3/ss_a9d0e170932623eaf9a0dc0171947c868ffee1c3.1920x1080.jpg?t=1795611776",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 4021090,
+      "name": "ALPENGLIDE",
+      "description": "Glide down an endless, ever-changing mountain range as a wind spirit lost in alpine peaks. Graze cliffs and dive through canyons to build up your multiplier, survive the fog and snow, and race to the top of the daily and all-time leaderboards.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021090/4e36b8400d690003be8a911f68369a8cfa68f288/ss_4e36b8400d690003be8a911f68369a8cfa68f288.1920x1080.jpg?t=1795888976",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 3845250,
+      "name": "Sector 73",
+      "description": "Top-down coop shooter. Fight down through nanite-infested research labs and uncover what the executive found in the Oram ruins. Flip on the flash light and keep firing until nothing is left standing.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845250/7f2140fd77755f53b4705e5229ddce2ebc7d4393/ss_7f2140fd77755f53b4705e5229ddce2ebc7d4393.1920x1080.jpg?t=1795647208",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4920690,
+      "name": "Rigor Movers",
+      "description": "By day, your clients trust you with their boxes. By night, you come back to steal their furniture. A first-person burglary game. Get the sofa out without waking anyone up. Play solo or in online co-op with up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920690/df338a86edb1a1899eca8bc7ff17f6ba6d35fdbc/ss_df338a86edb1a1899eca8bc7ff17f6ba6d35fdbc.1920x1080.jpg?t=1795692208",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 4176620,
+      "name": "The Recipe for Life: A Horror About (not) Saving Lives",
+      "description": "Travel across a quietly dying world in your RV, helping people with suicidal thoughts. Dive into the icebergs of their trauma and decide whether each of them deserves salvation — and whether you deserve it too.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4176620/e2ca980e0e8ad6bb3c633570d9c222e89f23a1cc/ss_e2ca980e0e8ad6bb3c633570d9c222e89f23a1cc.1920x1080.jpg?t=1795609874",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 3940850,
+      "name": "Pilot Tycoon",
+      "description": "A pilot career sim-rpg where you climb from regional first officer to mainline captain. Bid for schedules by seniority, handle emergencies through quick-time events, manage finances and stress, and build your reputation with decisions that can make or break your career.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940850/0333dc7ce8ecfd445639fe542e304454f2fd0dc6/ss_0333dc7ce8ecfd445639fe542e304454f2fd0dc6.1920x1080.jpg?t=1795629307",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 3896560,
+      "name": "BLOODSONG: ECLIPSED!",
+      "description": "Amongst all else that is you resides a gaping absence. One way or another, BLOODSONG will make you whole. A surreal, psych-horror visual novel.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3896560/de41d9907f78a2425e4b179cba7d1c5edc5a5b68/ss_de41d9907f78a2425e4b179cba7d1c5edc5a5b68.1920x1080.jpg?t=1795601343",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 2530580,
+      "name": "Tactics And Cards",
+      "description": "Feel like a hero in a classic RTS! Build your army and crush the enemy team with spells, incremental upgrades, and tactics! Battle it out in a quick match against bots or friends in a 2D battle in the best traditions of auto-battlers, Tower Defense, and Castle Fight!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2530580/b5d1531d77077f4ffe8dfacd202950ab470b7ccb/ss_b5d1531d77077f4ffe8dfacd202950ab470b7ccb.1920x1080.jpg?t=1795775337",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 4289800,
+      "name": "Tag!",
+      "description": "TAG! is a fast-paced 2-8 player multiplayer parkour game of tag. Grapple, wall run, slide and outplay friends to avoid being It when the timer hits zero! Customize your look and your unique abilities for the ultimate party game experience.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289800/3626f2ad3673d10ec71a26b04e9519fae72bbe85/ss_3626f2ad3673d10ec71a26b04e9519fae72bbe85.1920x1080.jpg?t=1795829429",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "party",
+      "score": 5
+    },
+    {
+      "id": 5638560,
+      "name": "Desktop Trickshot",
+      "description": "Desktop Trickshot is a desktop companion game where you can enjoy a variety of trickshots anytime, even while working on other things. Earn gold in different ways to unlock new trickshots, new cats, and new hats!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638560/5dfe9fd78c79de61736997949519ed6383d729e6/ss_5dfe9fd78c79de61736997949519ed6383d729e6.1920x1080.jpg?t=1795590296",
+      "firstSeen": "2026-11-25T08:13:11.793Z",
+      "mechanic": "physics",
+      "score": 9
+    },
+    {
+      "id": 5617750,
+      "name": "Fountain Finds",
+      "description": "An incremental game about a forgotten garden whose fountains are buried under coins. Push them with a scraper, gather them with a magnet and a scoop, wash and melt them down, spend the take on better tools and bring the water back.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617750/f7b810c180daef21288013e102f35a430b89cb6b/ss_f7b810c180daef21288013e102f35a430b89cb6b.1920x1080.jpg?t=1795603579",
+      "firstSeen": "2026-11-25T08:13:11.793Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5540210,
+      "name": "Buttracers",
+      "description": "Race gigantic, jiggling butts with tiny jockeys clinging on for dear life in this kart racer. Blast rivals with plunger missiles, compete in 4-player split-screen, then dress, wash and oil your champion in the Full Service Bay. It's cheek-to-cheek competition.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540210/09ffdb4c7d1fc00774ef898fcecbb8f72e2befdd/ss_09ffdb4c7d1fc00774ef898fcecbb8f72e2befdd.1920x1080.jpg?t=1795599232",
+      "firstSeen": "2026-11-25T08:13:11.793Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5575880,
+      "name": "Not The Face!",
+      "description": "A dodgeball career, from recess to the championship. Draft a team of weirdos, crush middle-schoolers for lunch money, climb five leagues and survive the bosses: Timmy's Mom, Nonna, your own coach. Every ball to the face gets a close-up. 1 to 4 players on the couch, co-op or versus.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575880/c8cb4312c40fc3a4d6e7b8a9b2944588cacf7dab/ss_c8cb4312c40fc3a4d6e7b8a9b2944588cacf7dab.1920x1080.jpg?t=1795565483",
+      "firstSeen": "2026-11-25T08:13:11.793Z",
+      "mechanic": "physics",
+      "score": 7
+    },
     {
       "id": 4871300,
       "name": "Keep Drawing: Webtoon Tycoon",
@@ -9,6 +135,33 @@
       "firstSeen": "2026-11-25T08:13:11.793Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5637550,
+      "name": "Smoking at 2 am",
+      "description": "A tiny late-night hangout by the water. Breathe out smoke, sculpt it into art, pull off 36 slow-motion smoke tricks and snap photos of the night while ambient music plays. Just don't chain-smoke - the night gets dizzy, with a cartoon rainbow ending.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5637550/e051674f0aa180a5ad12fca93b9649efca129f23/ss_e051674f0aa180a5ad12fca93b9649efca129f23.1920x1080.jpg?t=1795577843",
+      "firstSeen": "2026-11-25T08:13:11.793Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5627940,
+      "name": "Drift Isle",
+      "description": "Sail a shipful of clay heroes between drifting islands. By day they go ashore on their own to hunt and gather; at dusk they muster on the pier; by night they hold the ship against the horde. Recruit, promote, forge, refit, and face nine difficulties and world bosses a whole season shares.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627940/cce406df1d2021fd92216ad9e8d40b7ee06d3a53/ss_cce406df1d2021fd92216ad9e8d40b7ee06d3a53.1920x1080.jpg?t=1795579940",
+      "firstSeen": "2026-11-25T08:13:11.793Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5569370,
+      "name": "renal spring: Focus as a Kidney",
+      "description": "Hello. You are a dog's kidney. When you get to work, so does the dog's kidney. renal spring: Focus as a Kidney is a cozy productivity game. Keep an old man and his dog's daily life on your desktop as you work or study. Their lives unfold in real time, and your work keeps the dog healthy.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569370/b801fde4ab3751b75750e5e322d0516d9f7278a0/ss_b801fde4ab3751b75750e5e322d0516d9f7278a0.1920x1080.jpg?t=1795573840",
+      "firstSeen": "2026-11-25T08:13:11.793Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5164690,
@@ -68,7 +221,7 @@
       "id": 5605190,
       "name": "Rat Cleaning Crew",
       "description": "One of your friends is the rat. Four cleaners grab their brooms and have ten minutes to sweep it into the box, before its bites make the whole crew too sick to stand. A chaotic 5-player online party chase with voice chat.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605190/cede2789f3d318c65bfc4ffe96221114d3d2df86/ss_cede2789f3d318c65bfc4ffe96221114d3d2df86.1920x1080.jpg?t=1795630162",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605190/cede2789f3d318c65bfc4ffe96221114d3d2df86/ss_cede2789f3d318c65bfc4ffe96221114d3d2df86.1920x1080.jpg?t=1795871718",
       "firstSeen": "2026-11-24T23:57:15.527Z",
       "mechanic": "party",
       "score": 8
@@ -94,19 +247,10 @@
     {
       "id": 5127890,
       "name": "Secret Shelf: Collectible Shop Simulator",
-      "description": "Run a blind box figure shop: stock the shelves, set your prices, serve the queue. Then open a box from your own stock and cross your fingers for the secret. 290 figures, 32 series, a game hall across the street and up to 4 players in co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127890/cb4290e5a167dc2a889f97fb819b1ea1659d34d0/ss_cb4290e5a167dc2a889f97fb819b1ea1659d34d0.1920x1080.jpg?t=1795538139",
+      "description": "Open a blind box and cross your fingers. You might pull the secret figure. Reopen your great-aunt's figure shop on a little street in Japan. Set your prices, serve customers, and decorate it your way. 290 figures, 32 series, a rival shop, the Arcade across the street, and co-op for up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127890/924482a183d3d5344cc395e9149f15e09cab2e31/ss_924482a183d3d5344cc395e9149f15e09cab2e31.1920x1080.jpg?t=1795886504",
       "firstSeen": "2026-11-24T23:57:15.527Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4954780,
-      "name": "Fifth Tier",
-      "description": "Fast, readable football management. You don't just pick the XI — you own the club. Take a small side from the fourth tier of a five-tier pyramid towards the top: tactics, wages, stands, academy, shares. Then sell up and buy a bigger club. A whole season can be played in an evening.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954780/1f8924d14936ca6eebf0c175e8447029b53e37a7/ss_1f8924d14936ca6eebf0c175e8447029b53e37a7.1920x1080.jpg?t=1795539472",
-      "firstSeen": "2026-11-24T23:57:15.527Z",
-      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -128,15 +272,6 @@
       "score": 8
     },
     {
-      "id": 5636150,
-      "name": "Dart Career Manager",
-      "description": "Rise from a pub amateur to darts world champion. Train your trebles and doubles, throw every dart yourself or simulate, earn your tour card at Q-School and battle the stars on the Pro Tour. Manage money, staff, sponsors and rivals in a deep darts career manager.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636150/4c2067c8a73ceccf19018be232e0793de7fe9758/ss_4c2067c8a73ceccf19018be232e0793de7fe9758.1920x1080.jpg?t=1795563943",
-      "firstSeen": "2026-11-24T23:57:15.527Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
       "id": 5635090,
       "name": "Tiny Battleground",
       "description": "Battle against 5 other players in Tiny Battleground, a fast-paced PvP auto battler where every decision matters. Build your team, combine powerful traits, upgrade your units, and master special tiles to outsmart your opponents in intense 15–20 minute matches.",
@@ -146,19 +281,10 @@
       "score": 7
     },
     {
-      "id": 4610220,
-      "name": "Lights Out",
-      "description": "Escape through a procedurally generated dungeon full of different monsters and dangers. Work as a team to gather resources, craft tools and use your Light to fight against the hazards of this world, before you run out of coal and all will be covered in darkness.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610220/12a0eaccac4a01dd629c24e3931892ad35ef3295/ss_12a0eaccac4a01dd629c24e3931892ad35ef3295.1920x1080.jpg?t=1795558719",
-      "firstSeen": "2026-11-24T23:57:15.527Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
       "id": 5528860,
       "name": "Hello! Dango! Desktop!",
       "description": "&quot;Hello! Dango! Desktop!&quot; is an idle desktop pet game. Let your little buddies hang from your monitor, perch on windows, or swing from your mouse as you move the cursor. Add a little cuteness to your everyday work and study!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528860/70a048332db08a4ab38d29f7e13cf3f1dbe7d703/ss_70a048332db08a4ab38d29f7e13cf3f1dbe7d703.1920x1080.jpg?t=1795628039",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528860/70a048332db08a4ab38d29f7e13cf3f1dbe7d703/ss_70a048332db08a4ab38d29f7e13cf3f1dbe7d703.1920x1080.jpg?t=1795863952",
       "firstSeen": "2026-11-24T23:57:15.527Z",
       "mechanic": "incremental",
       "score": 6
@@ -275,7 +401,7 @@
       "id": 5525950,
       "name": "EYESIGHT",
       "description": "Tag party game where seeing is a skill",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525950/61f5cde8cdfd2965bbef8d20ab6ec9084dfed13c/ss_61f5cde8cdfd2965bbef8d20ab6ec9084dfed13c.1920x1080.jpg?t=1795828328",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525950/61f5cde8cdfd2965bbef8d20ab6ec9084dfed13c/ss_61f5cde8cdfd2965bbef8d20ab6ec9084dfed13c.1920x1080.jpg?t=1795889538",
       "firstSeen": "2026-11-24T15:20:24.392Z",
       "mechanic": "party",
       "score": 6
@@ -385,7 +511,7 @@
       "description": "Somebody had a very bad night. Now it's your shift. Scrub fifty crime scenes spotless in this cozy-macabre pixel-art cleaning game: mop, foam, vacuum and luminol your way to three stars, then spend the pay on a nicer mop. You do the crime. We do the grime.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633100/74eef8d26112cd266ad82339d87a9f020dd847ba/ss_74eef8d26112cd266ad82339d87a9f020dd847ba.1920x1080.jpg?t=1795847808",
       "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "incremental",
+      "mechanic": "physics",
       "score": 6
     },
     {
@@ -414,132 +540,6 @@
       "firstSeen": "2026-11-23T20:04:50.283Z",
       "mechanic": "simulator",
       "score": 8
-    },
-    {
-      "id": 5624440,
-      "name": "Space Gas Station Simulator",
-      "description": "Run a first-person orbital gas station solo or in online co-op for up to 4 players. Refuel ships, ring up travelers, and unload cargo shuttles. Reinvest your shared earnings to expand the station, then defend it when pirates land.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624440/767941b0a2d4abd9d78f11601a00458974207ea5/ss_767941b0a2d4abd9d78f11601a00458974207ea5.1920x1080.jpg?t=1795462014",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5618940,
-      "name": "Diving Club",
-      "description": "Diving Club is a pixel-art diving game. Dive from springboards, high platforms and 20 m cliffs. The judges score each dive on difficulty and execution. Win competitions, grow your club and work your way up to the World Games. Compete against other players in online tournaments.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618940/37cd1103b0791ba0075ac4a5865ccfcc85c28907/ss_37cd1103b0791ba0075ac4a5865ccfcc85c28907.1920x1080.jpg?t=1795689352",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5612780,
-      "name": "Orb Immortal",
-      "description": "Roll your god's crystal orb through 150+ hand-built stages across the heavens, into the cosmos, and beyond the halls of the divine. Tilt the world to chase medals and leaderboards and shatter the statues of your rivals. Race your friends and compete to be the first to reach the secret levels.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612780/8bcd3ae95063e40e83036863b1a83c6037f4b9f4/ss_8bcd3ae95063e40e83036863b1a83c6037f4b9f4.1920x1080.jpg?t=1795842147",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5601990,
-      "name": "RE: Rags to Royalties",
-      "description": "Build a web-novel empire in this incremental management game set in 2004. Tap, upgrade and unleash FEVER; win readers, sign contracts and run a busy studio. With AI-assisted creation, turn your own ideas into a novel you can actually read. Your cat is already on the keyboard.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5601990/0a9f7fea6af4153ac19768d7369ba9a9399e91fc/ss_0a9f7fea6af4153ac19768d7369ba9a9399e91fc.1920x1080.jpg?t=1795450829",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5580450,
-      "name": "牛马的涌现",
-      "description": "A lightweight idle management game that lives along the bottom of your desktop. Hire quirky workers, pair them up to discover new offspring, collect breeds, traits and coats, decorate the office, and expand your company while you work.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580450/47e91ce05b05c55c6e5e4b9a9b855c0422d059f0/ss_47e91ce05b05c55c6e5e4b9a9b855c0422d059f0.1920x1080.jpg?t=1795592008",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5564020,
-      "name": "Twilight Park",
-      "description": "Escape the amusement park before it's too late... You were invited to an amusement park, it was supposed to be fun. But soon, you realized you were trapped in the park. Can you escape the park? Investigate the environment, find useful items, solve puzzles, and escape the park before it's too late..",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564020/be112f8c15571d88066c42fa559c020f9cd3a2f0/ss_be112f8c15571d88066c42fa559c020f9cd3a2f0.1920x1080.jpg?t=1795833721",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5526030,
-      "name": "The Last Button",
-      "description": "Buy block-shaped buttons, fit them onto a floating board and click them for cash. Harder shapes pay bigger multipliers. Coat buttons in 40 materials, let rabbits, drones and a repair robot work for you, ride out storms and meteor showers, and grow your board until the Last Button fits.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5526030/43eecfc35a204e0ebbc6e5c9f5f0412e613fbeec/ss_43eecfc35a204e0ebbc6e5c9f5f0412e613fbeec.1920x1080.jpg?t=1795633248",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5425160,
-      "name": "Herb Z",
-      "description": "The world is ending. Business is booming! Run your own survival supply shop in a zombie-infested city. Grow herbs, craft essential supplies, stock your shelves, and serve desperate survivors in this retro-inspired survival horror shop simulator!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425160/438dcf6d9f78d003e01f96fec533612ddcf1c14a/ss_438dcf6d9f78d003e01f96fec533612ddcf1c14a.1920x1080.jpg?t=1795441806",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4740520,
-      "name": "Desktop Gugu: Cozy Idle Pet",
-      "description": "A cozy desktop idle game with two pet species: a mining duck and a leaf-topped mushroom. Sweep up crystals and timber, sell resources, feed your helpers, and combine duck talents. Adjust music and desktop settings to suit your day.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4740520/832c4b9079acf9ebdfe396f8f7e090d4d6f5300e/ss_832c4b9079acf9ebdfe396f8f7e090d4d6f5300e.1920x1080.jpg?t=1795442343",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 3254800,
-      "name": "UnepicTale",
-      "description": "The dragon stole the princess, and now your path leads through dark forests and eerie swamps, teeming with fairy-tale creatures. Flip the card and prove you can handle the choice in the card game UnepicTale!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3254800/96900d715d81640230c64cf455c0ebf4e0af6d9a/ss_96900d715d81640230c64cf455c0ebf4e0af6d9a.1920x1080.jpg?t=1795437877",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5515940,
-      "name": "Mahjong Kart",
-      "description": "Mahjong meets kart racing! Drive tiles back to your base to collect them, use items to disrupt rivals, and be first to complete a winning hand. Play online with up to four players or face off in local split-screen.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5515940/d3908c5e86095b998f36e73fc28665e31a49d47c/ss_d3908c5e86095b998f36e73fc28665e31a49d47c.1920x1080.jpg?t=1795805935",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5026550,
-      "name": "Robot Crucible",
-      "description": "Build a fighting robot in 5 minutes, or perfect it over 5 hours, then destroy your opponents! Sketch out a chassis, snap on some motors and wheels, choose a weapon, and throw it into the arena against the AI or friends in local multiplayer.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5026550/53432dbdcc2a762c7daea335e6347c0e6435477d/ss_53432dbdcc2a762c7daea335e6347c0e6435477d.1920x1080.jpg?t=1795456229",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5625880,
-      "name": "Penguin Trails Together",
-      "description": "It all starts with a line. Draw a ramp and send Pengu soaring toward the stars on a sled. Or team up with up to three friends, build a track full of loops, and see who sticks the landing.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625880/7d5fee81269b0ee364c5b0362be6be3ddf66e438/ss_7d5fee81269b0ee364c5b0362be6be3ddf66e438.1920x1080.jpg?t=1795629636",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5360490,
-      "name": "RUNEBLADE",
-      "description": "A knight against the endless dark. Three oaths, three lands, ten minutes a run — and a King at the end of each. Your weapons strike on their own: all you choose is where to stand. Fall, and the Sanctum keeps what you carried out.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5360490/96606085cd15a4bb0a9b26ca274df9f5c8985cdf/ss_96606085cd15a4bb0a9b26ca274df9f5c8985cdf.1920x1080.jpg?t=1795429670",
-      "firstSeen": "2026-11-23T20:04:50.283Z",
-      "mechanic": "physics",
-      "score": 6
     }
   ]
 }
