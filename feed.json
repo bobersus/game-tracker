@@ -1,6 +1,78 @@
 {
-  "checkedAt": "2026-11-29T07:05:36.942Z",
+  "checkedAt": "2026-11-29T16:10:41.989Z",
   "games": [
+    {
+      "id": 2268510,
+      "name": "BoosterWare",
+      "description": "A deckbuilding autobattler incremental where you cheat at your favorite card game. Crack packs, build decks, and install shady tools to automate the grind. Just when you think you’ve seen everything, something new arrives. All running on an early-2000s desktop that feels a little too real.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2268510/7b9dfd9b0f17704e32b0412ce42ace127f2ab573/ss_7b9dfd9b0f17704e32b0412ce42ace127f2ab573.1920x1080.jpg?t=1795720202",
+      "firstSeen": "2026-11-26T19:51:11.901Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 503540,
+      "name": "Fables of the Kingdom Remastered",
+      "description": "Help the brave hero Kevin restore a beautiful kingdom ruined by the evil sorcerer Balen and rescue the kidnapped princess! Clear roads, gather resources, construct buildings, and wield magic in this remastered, fast-paced time-management strategy game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503540/2c4414a837442fd3b8e3f2d4a988e20107d499cc/ss_2c4414a837442fd3b8e3f2d4a988e20107d499cc.1920x1080.jpg?t=1795693525",
+      "firstSeen": "2026-11-26T19:51:11.901Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5356650,
+      "name": "Go Long!",
+      "description": "A 1-8 player floppy physics sports game. Play catch with your friends, then ruin the friendship in four 3v3 ball sports with banana peels, a very nosy dog and a giant boss at halftime. Win fake money. Gamble it on hats.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356650/07f08ed6c1b66ac794313998f17adb2f9a582cc8/ss_07f08ed6c1b66ac794313998f17adb2f9a582cc8.1920x1080.jpg?t=1795815381",
+      "firstSeen": "2026-11-26T10:44:02.471Z",
+      "mechanic": "physics",
+      "score": 10
+    },
+    {
+      "id": 5182170,
+      "name": "Geoscape",
+      "description": "Explore Earth and beyond at full scale in this cozy retro sandbox. Every city, coast, and mountain rebuilt for you to discover by car, bike, boat, plane, foot, wingsuit &amp; more. Embark on expeditions, beat challenges, race friends, build a career, or follow the road while blasting music.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5182170/55605f6b60cf04c3706942679813f38c4073fe13/ss_55605f6b60cf04c3706942679813f38c4073fe13.1920x1080.jpg?t=1795937597",
+      "firstSeen": "2026-11-26T10:44:02.471Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4195090,
+      "name": "Sexy Chicken Girl Kisses Rotten Rabbit Man",
+      "description": "Win over a hot girl in a silly point-and-click parody game! Explore her bedroom, solve clever puzzles, survive chaotic minigames, and discover unique relationship-based endings, from wholesome romance to ~youre in control~. A unofficial silly game made for the FNAF community, it's up to you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4195090/bd6de2607e1f209af2e2b217f0872ad5738d3081/ss_bd6de2607e1f209af2e2b217f0872ad5738d3081.1920x1080.jpg?t=1795688901",
+      "firstSeen": "2026-11-26T10:44:02.471Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5062570,
+      "name": "Zombie Princess",
+      "description": "Raise a daughter infected with a zombie virus in this dark fantasy raising simulation. Over 5 years, balance your daily care in secret with dangerous expeditions. Will you cure her humanity, or help her rise as an immortal zombie queen? Discover over 60 unique endings!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062570/b9cfd18f614fdd8e1a6424322646ac0276b9c680/ss_b9cfd18f614fdd8e1a6424322646ac0276b9c680.1920x1080.jpg?t=1794795478",
+      "firstSeen": "2026-11-26T10:44:02.471Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5482910,
+      "name": "DoumyakuOnline",
+      "description": "DoumyakuOnline is a turn-based 1v1 game where you take turns flipping face-down cards and compete to survive or finish with more cash. The next card could turn the match in your favor or cost you your life.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482910/300d2fb24692c350fd183e8743a566cbf33d13b2/ss_300d2fb24692c350fd183e8743a566cbf33d13b2.1920x1080.jpg?t=1795677897",
+      "firstSeen": "2026-11-26T10:44:02.471Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5621720,
+      "name": "Stress Relief Bamboo Fighter 2 Super Bamboo Man",
+      "description": "Two players, one bamboo fighter! Pull one string each with a friend in this tabletop physics action game. Jump in sync, clear stationery obstacles, protect your balloon, and collect candy as you tackle every stage together.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5621720/1d3182cf609e92ea14a8398ffbca4a2d47624994/ss_1d3182cf609e92ea14a8398ffbca4a2d47624994.1920x1080.jpg?t=1795657645",
+      "firstSeen": "2026-11-26T01:57:48.205Z",
+      "mechanic": "physics",
+      "score": 10
+    },
     {
       "id": 5419940,
       "name": "Brick Together",
@@ -11,6 +83,15 @@
       "score": 10
     },
     {
+      "id": 5599790,
+      "name": "Chicken Origins",
+      "description": "Chicken Origins is a cozy incremental game about one very special chicken. Wash eggs for double the price, build coops and barns, hire sellers and catch Golden Eggs for big bonuses, watch every building you buy appear on your farm, and reach the stars! Multiple endings are waiting for you!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5599790/7482a8ab126f6ce6f37de006e7a6b4961eeca205/ss_7482a8ab126f6ce6f37de006e7a6b4961eeca205.1920x1080.jpg?t=1795638747",
+      "firstSeen": "2026-11-26T01:57:48.205Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
       "id": 3159690,
       "name": "Nut Clicker",
       "description": "Click a nut. Hire a squirrel. Then Bubba shows up, and nobody called Bubba. A chill, absurd idle game about a backyard that slowly stops making sense.",
@@ -18,6 +99,15 @@
       "firstSeen": "2026-11-26T01:57:48.205Z",
       "mechanic": "incremental",
       "score": 8
+    },
+    {
+      "id": 5606120,
+      "name": "Rock Racer GOLD",
+      "description": "Rock Racer GOLD, Is A (1 To 4 Player), Old-school Battle Racer Game. challenge your friends to the ultimate race circuit, and see who is the best racer. Then verify you are still the best whenever the challenge arises with infinite replay ability. ",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606120/f7cf9d11834e3219a4d0a32e319aec0a11ffd3e9/ss_f7cf9d11834e3219a4d0a32e319aec0a11ffd3e9.1920x1080.jpg?t=1795709308",
+      "firstSeen": "2026-11-26T01:57:48.205Z",
+      "mechanic": "party",
+      "score": 7
     },
     {
       "id": 4608710,
@@ -59,7 +149,7 @@
       "id": 5226130,
       "name": "Have We Gone Too Far?",
       "description": "A solo or co-op horde survival where reckless wizards (you) blast mutated hordes with synthwave magic, upgrade between runs, and try not to kill each other...",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226130/fdeb5ac8c26f81d84f65982232a199b4b835b9b2/ss_fdeb5ac8c26f81d84f65982232a199b4b835b9b2.1920x1080.jpg?t=1795616974",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226130/593bfb25427bbc288b60f649e3138224c282c289/ss_593bfb25427bbc288b60f649e3138224c282c289.1920x1080.jpg?t=1795941571",
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "party",
       "score": 10
@@ -68,7 +158,7 @@
       "id": 5642520,
       "name": "Chicken Trophy: Cozy Coop",
       "description": "A cozy idle coop for your desktop. Dock a flock of happy hens along any screen edge to lay, preen and potter about while you work. Collect eggs, hatch over 400 breeds and dress them in tiny hats, or open up the whole farm for mini-games and friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642520/5fee9dad7e526c81bb9ad3ba43b78514e7c486bd/ss_5fee9dad7e526c81bb9ad3ba43b78514e7c486bd.1920x1080.jpg?t=1795651158",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642520/5fee9dad7e526c81bb9ad3ba43b78514e7c486bd/ss_5fee9dad7e526c81bb9ad3ba43b78514e7c486bd.1920x1080.jpg?t=1795944148",
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "physics",
       "score": 8
@@ -83,19 +173,10 @@
       "score": 8
     },
     {
-      "id": 5638790,
-      "name": "Minicar Grand Prix",
-      "description": "A cozy idle racing game played out in your room. Lay down track and your minicars race lap after lap, earning cash even while you relax. Spend it on new motors and rollers, then take the minicar you built to the cups and watch it evolve.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638790/3515820aa0584751f24d89627465d92fafbff145/ss_3515820aa0584751f24d89627465d92fafbff145.1920x1080.jpg?t=1795623416",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5638770,
       "name": "Fluffy Coworkers",
       "description": "Relaxing nature sounds and a cozy little world at the bottom of your screen. Fluffy coworkers farm, cook and sell while you work, through changing seasons and weather.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638770/50033a0694b57fe2aa852331a9e641a30a3067a7/ss_50033a0694b57fe2aa852331a9e641a30a3067a7.1920x1080.jpg?t=1795619500",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638770/0c7064f1eaf8276e1287e5843744d001f18804bd/ss_0c7064f1eaf8276e1287e5843744d001f18804bd.1920x1080.jpg?t=1795938907",
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "simulator",
       "score": 8
@@ -122,7 +203,7 @@
       "id": 5563600,
       "name": "Mining to Riches!",
       "description": "One strike can raise an ore's purity. The next could crack it. A first-person ore-smashing roguelite: mine with 200 tools, from pickaxes to cats and keyboards, upgrade them on an anvil that might blow them up, and pay the mine owner for 24 days.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563600/b16470abca90d328d23dd581e820270c1400524e/ss_b16470abca90d328d23dd581e820270c1400524e.1920x1080.jpg?t=1795631330",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563600/b16470abca90d328d23dd581e820270c1400524e/ss_b16470abca90d328d23dd581e820270c1400524e.1920x1080.jpg?t=1795941066",
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "simulator",
       "score": 8
@@ -164,15 +245,6 @@
       "score": 8
     },
     {
-      "id": 3845250,
-      "name": "Sector 73",
-      "description": "Top-down coop shooter. Fight down through nanite-infested research labs and uncover what the executive found in the Oram ruins. Flip on the flash light and keep firing until nothing is left standing.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845250/7f2140fd77755f53b4705e5229ddce2ebc7d4393/ss_7f2140fd77755f53b4705e5229ddce2ebc7d4393.1920x1080.jpg?t=1795647208",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
       "id": 4920690,
       "name": "Rigor Movers",
       "description": "By day, your clients trust you with their boxes. By night, you come back to steal their furniture. A first-person burglary game. Get the sofa out without waking anyone up. Play solo or in online co-op with up to 4 players.",
@@ -180,15 +252,6 @@
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "incremental",
       "score": 7
-    },
-    {
-      "id": 5639130,
-      "name": "Dungekon Online",
-      "description": "An idle action RPG that lives at the bottom of your screen. Your hero fights, loots and levels up while you work or play something else. Six classes, over 250 skills, 57 pets and loot you can trade on the Steam Market.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639130/45b18ddf0c8b629ee8dd7afd5f307c0730f10bc5/ss_45b18ddf0c8b629ee8dd7afd5f307c0730f10bc5.1920x1080.jpg?t=1795626436",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "physics",
-      "score": 6
     },
     {
       "id": 5635510,
@@ -203,7 +266,7 @@
       "id": 5597420,
       "name": "HADAL: Into the Mariana Trench",
       "description": "Pilot real research submersibles from a ship off Guam to the floor of Challenger Deep, 11 km down. No monsters and no timers: your battery, your hull and how deep you dare to go decide every dive. More than 50 real species to find, each with a scientific source.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597420/93175990899c1c13f6cd75ed29cf804e5f5eea26/ss_93175990899c1c13f6cd75ed29cf804e5f5eea26.1920x1080.jpg?t=1795767434",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597420/93175990899c1c13f6cd75ed29cf804e5f5eea26/ss_93175990899c1c13f6cd75ed29cf804e5f5eea26.1920x1080.jpg?t=1795949711",
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "physics",
       "score": 6
@@ -232,7 +295,7 @@
       "description": "An exhilarating action game where you defeat enemies with a boomerang! Enjoy a variety of wondrous experiences across numerous pixel-art &quot;Technoverses&quot;!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306570/f465448d7647ffc6dec2c65f81e56165bc472c04/ss_f465448d7647ffc6dec2c65f81e56165bc472c04.1920x1080.jpg?t=1795696150",
       "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "physics",
+      "mechanic": "party",
       "score": 6
     },
     {
@@ -302,9 +365,9 @@
       "id": 5638560,
       "name": "Desktop Trickshot",
       "description": "Desktop Trickshot is a desktop companion game where you can enjoy a variety of trickshots anytime, even while working on other things. Earn gold in different ways to unlock new trickshots, new cats, and new hats!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638560/5dfe9fd78c79de61736997949519ed6383d729e6/ss_5dfe9fd78c79de61736997949519ed6383d729e6.1920x1080.jpg?t=1795590296",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638560/5dfe9fd78c79de61736997949519ed6383d729e6/ss_5dfe9fd78c79de61736997949519ed6383d729e6.1920x1080.jpg?t=1795950368",
       "firstSeen": "2026-11-25T08:13:11.793Z",
-      "mechanic": "simulator",
+      "mechanic": "physics",
       "score": 9
     },
     {
@@ -383,7 +446,7 @@
       "id": 5589660,
       "name": "Wrapocalypse",
       "description": "1,000,000 boxes! You start with bare hands: scan, wrap and upgrade your factory until it runs itself! Team up in co-op crews of up to 5, online or split screen, and become the kings of warehouse automation! Slapping sleeping coworkers is allowed!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589660/414f86060754b9dfe03ba1721faf4e5e3f3b92d8/ss_414f86060754b9dfe03ba1721faf4e5e3f3b92d8.1920x1080.jpg?t=1795766658",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589660/50a735cc79e56d5a08818770342c866d8a4222d5/ss_50a735cc79e56d5a08818770342c866d8a4222d5.1920x1080.jpg?t=1795966674",
       "firstSeen": "2026-11-24T23:57:15.527Z",
       "mechanic": "incremental",
       "score": 10
@@ -437,7 +500,7 @@
       "id": 5604770,
       "name": "검 강화하기",
       "description": "Hammer a rusty dagger into a legendary blade. Every press of the forge can succeed, fail or break your sword. Evolve 151 swords across ten lines, sell high and reinvest, then take your blade into real-time 1v1 duels and race tournaments against other players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604770/8b0352ae34f2f145c40911ef40ab5609847b8081/ss_8b0352ae34f2f145c40911ef40ab5609847b8081.1920x1080.jpg?t=1795578879",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604770/8b0352ae34f2f145c40911ef40ab5609847b8081/ss_8b0352ae34f2f145c40911ef40ab5609847b8081.1920x1080.jpg?t=1795963840",
       "firstSeen": "2026-11-24T23:57:15.527Z",
       "mechanic": "physics",
       "score": 8
@@ -476,69 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4060580/68633f67f97265bf0907454ff9f11e218a1c780a/ss_68633f67f97265bf0907454ff9f11e218a1c780a.1920x1080.jpg?t=1795534266",
       "firstSeen": "2026-11-24T23:57:15.527Z",
       "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5635090,
-      "name": "Tiny Battleground",
-      "description": "Battle against 5 other players in Tiny Battleground, a fast-paced PvP auto battler where every decision matters. Build your team, combine powerful traits, upgrade your units, and master special tiles to outsmart your opponents in intense 15–20 minute matches.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635090/57af80b5b641b79e3e52344092604718b07c57b1/ss_57af80b5b641b79e3e52344092604718b07c57b1.1920x1080.jpg?t=1795551960",
-      "firstSeen": "2026-11-24T23:57:15.527Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5528860,
-      "name": "Hello! Dango! Desktop!",
-      "description": "&quot;Hello! Dango! Desktop!&quot; is an idle desktop pet game. Let your little buddies hang from your monitor, perch on windows, or swing from your mouse as you move the cursor. Add a little cuteness to your everyday work and study!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528860/70a048332db08a4ab38d29f7e13cf3f1dbe7d703/ss_70a048332db08a4ab38d29f7e13cf3f1dbe7d703.1920x1080.jpg?t=1795863952",
-      "firstSeen": "2026-11-24T23:57:15.527Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 4958930,
-      "name": "Nonogram Classics",
-      "description": "Classical nonogram puzzles: 1000+ puzzles, 50+ distinct themes. Solve puzzles and unlock unique images. Newcomer in nonograms? Start with tutorial and small puzzles. Expert? Challenge large and complex nonograms. Complete 'em all!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4958930/677aecdcb851d4aee7b26478970369ad3236c1c9/ss_677aecdcb851d4aee7b26478970369ad3236c1c9.1920x1080.jpg?t=1795560882",
-      "firstSeen": "2026-11-24T23:57:15.527Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 3248700,
-      "name": "Fox Arcana",
-      "description": "FOX ARCANA is a pixel art roguelike survivor. You play a fox against hordes of monsters, backed by the creatures you free, in a world that shifts to a new season with every boss you defeat.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3248700/421dfc6aa343652332fe4d62014c05a363edcb07/ss_421dfc6aa343652332fe4d62014c05a363edcb07.1920x1080.jpg?t=1795547418",
-      "firstSeen": "2026-11-24T23:57:15.527Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5597690,
-      "name": "Arcane Reckoning",
-      "description": "Skill-shot wizard battles for up to 12 players. Aim every spell by hand, knock rivals into lava and the void, and survive arenas guarded by ancient bosses. Free-for-all or 2–4 teams, a spell shop between rounds, and bots that fill every empty slot.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597690/8cc3702f68e1b31f4431598599e95ba2e12cc4f1/ss_8cc3702f68e1b31f4431598599e95ba2e12cc4f1.1920x1080.jpg?t=1795694537",
-      "firstSeen": "2026-11-24T23:57:15.527Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 1837730,
-      "name": "Loot List: Thief Sim",
-      "description": "Rise from pauper to master thief - grab the loot list and get to work, whether it’s a roadside diner or a federal vault: slip past security and make fools of everyone, or unleash chaos and blow the place apart. Fence the haul to upgrade the hideout, gear up, and build your criminal empire.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1837730/4de3553e07f64749089767b90c9cbbbb89f2936f/ss_4de3553e07f64749089767b90c9cbbbb89f2936f.1920x1080.jpg?t=1795525049",
-      "firstSeen": "2026-11-24T15:20:24.392Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5629890,
-      "name": "Othria",
-      "description": "Othria is a dark pixel-art action RPG with survivors-like autocast combat. Fight endless hordes, watch them burst into loot, craft gear with orbs and grow your passive tree. Beat each island's boss to open the next. One permanent hero, nothing resets: every level, item and point you earn stays.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629890/aa46133b0e0c0833ff0eee2d2bd0d645f1aea946/ss_aa46133b0e0c0833ff0eee2d2bd0d645f1aea946.1920x1080.jpg?t=1795505292",
-      "firstSeen": "2026-11-24T15:20:24.392Z",
-      "mechanic": "physics",
       "score": 8
     }
   ]
