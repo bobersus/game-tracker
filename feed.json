@@ -1,6 +1,60 @@
 {
-  "checkedAt": "2026-11-28T23:55:20.218Z",
+  "checkedAt": "2026-11-29T07:05:36.942Z",
   "games": [
+    {
+      "id": 5419940,
+      "name": "Brick Together",
+      "description": "A co-op building game for up to 5 players. Shrink to toy size and turn a messy bedroom into the best playroom ever, one giant model at a time. From an arcade machine to a go-kart and a helicopter, bring them all to life, then play, drive and fly everything you built.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419940/49a3ae3d183f7f7e31056df7909f1dcc32a6d085/ss_49a3ae3d183f7f7e31056df7909f1dcc32a6d085.1920x1080.jpg?t=1795712913",
+      "firstSeen": "2026-11-26T01:57:48.205Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 3159690,
+      "name": "Nut Clicker",
+      "description": "Click a nut. Hire a squirrel. Then Bubba shows up, and nobody called Bubba. A chill, absurd idle game about a backyard that slowly stops making sense.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159690/412d510a1b3080e629fd345e9da3646a86a7b08a/ss_412d510a1b3080e629fd345e9da3646a86a7b08a.1920x1080.jpg?t=1795651141",
+      "firstSeen": "2026-11-26T01:57:48.205Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4608710,
+      "name": "Minigame Collection: KUN",
+      "description": "This is a relaxing yet hilariously addictive endless runner starring Kunkun! Take control of Kunkun, who is desperately trying to get home for dinner, and dash through the human world with wild movement, ridiculous dodges, and nonstop chaos.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4608710/fce7744bfa3a8a74a8c1babba486677ef9536851/ss_fce7744bfa3a8a74a8c1babba486677ef9536851.1920x1080.jpg?t=1795637878",
+      "firstSeen": "2026-11-26T01:57:48.205Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 4712830,
+      "name": "Texas Oil Baron",
+      "description": "Build a Texas oil empire, from a single well to a field of pumpjacks. Steer your drill underground into hidden deposits, run the fleet and the books as prices swing, or grab the wheel and haul the oil yourself. Launches February 3, 2027.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4712830/122977f71ed2fde150fce7e61a22eca2528a7f90/ss_122977f71ed2fde150fce7e61a22eca2528a7f90.1920x1080.jpg?t=1795634500",
+      "firstSeen": "2026-11-26T01:57:48.205Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 4513510,
+      "name": "Beefy Boi",
+      "description": "Beefy Boi is a job-sim horror. Clock in. Take orders. Survive your BOSS who is a giant meat monster and we intentionally broke him. Reach the highest quota and become employee of the month.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513510/543bbbf4a88e49791555534344b3e236a04b6b6e/ss_543bbbf4a88e49791555534344b3e236a04b6b6e.1920x1080.jpg?t=1795917867",
+      "firstSeen": "2026-11-26T01:57:48.205Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 5636110,
+      "name": "Elf Ops",
+      "description": "Aliens abducted Santa! Online co-op for 1–6 players, or play solo. Sneak into a house at night to deliver presents, then hold off alien thieves with snowballs until dawn, free your friends from cocoons and earn candy to refuel Santa's sleigh.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636110/4006a1ab6a09815d5f439eaca684ab49e74de5a8/ss_4006a1ab6a09815d5f439eaca684ab49e74de5a8.1920x1080.jpg?t=1795714120",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "physics",
+      "score": 10
+    },
     {
       "id": 5226130,
       "name": "Have We Gone Too Far?",
@@ -9,6 +63,51 @@
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5642520,
+      "name": "Chicken Trophy: Cozy Coop",
+      "description": "A cozy idle coop for your desktop. Dock a flock of happy hens along any screen edge to lay, preen and potter about while you work. Collect eggs, hatch over 400 breeds and dress them in tiny hats, or open up the whole farm for mini-games and friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642520/5fee9dad7e526c81bb9ad3ba43b78514e7c486bd/ss_5fee9dad7e526c81bb9ad3ba43b78514e7c486bd.1920x1080.jpg?t=1795651158",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5639190,
+      "name": "Dead Freight",
+      "description": "The cargo roguelike. Pack your holds with 88 cargo types that combo, multiply and devour each other, pick the port that pays the most, and watch the coins stack up. A loan shark owns your ship and wants ten cuts, each bigger than the last. Miss one and he takes it back.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639190/19ad7318bda1a92d162fe96c8305d6b10cfaefaf/ss_19ad7318bda1a92d162fe96c8305d6b10cfaefaf.1920x1080.jpg?t=1795806468",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5638790,
+      "name": "Minicar Grand Prix",
+      "description": "A cozy idle racing game played out in your room. Lay down track and your minicars race lap after lap, earning cash even while you relax. Spend it on new motors and rollers, then take the minicar you built to the cups and watch it evolve.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638790/3515820aa0584751f24d89627465d92fafbff145/ss_3515820aa0584751f24d89627465d92fafbff145.1920x1080.jpg?t=1795623416",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5638770,
+      "name": "Fluffy Coworkers",
+      "description": "Relaxing nature sounds and a cozy little world at the bottom of your screen. Fluffy coworkers farm, cook and sell while you work, through changing seasons and weather.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638770/50033a0694b57fe2aa852331a9e641a30a3067a7/ss_50033a0694b57fe2aa852331a9e641a30a3067a7.1920x1080.jpg?t=1795619500",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5636480,
+      "name": "Architraps",
+      "description": "Build the track, then race it. In ARCHITRAPS 2 to 8 friends take turns placing platforms and traps on a shared course, then sprint for the finish. Every piece you place helps you and hurts everyone else. Sabotage, laugh, rebuild.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636480/b9252e9c487f6c533e667f5e6130aa4de630f9e7/ss_b9252e9c487f6c533e667f5e6130aa4de630f9e7.1920x1080.jpg?t=1795625130",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "party",
+      "score": 8
     },
     {
       "id": 5625130,
@@ -59,7 +158,7 @@
       "id": 4021090,
       "name": "ALPENGLIDE",
       "description": "Glide down an endless, ever-changing mountain range as a wind spirit lost in alpine peaks. Graze cliffs and dive through canyons to build up your multiplier, survive the fog and snow, and race to the top of the daily and all-time leaderboards.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021090/4e36b8400d690003be8a911f68369a8cfa68f288/ss_4e36b8400d690003be8a911f68369a8cfa68f288.1920x1080.jpg?t=1795888976",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4021090/4e36b8400d690003be8a911f68369a8cfa68f288/ss_4e36b8400d690003be8a911f68369a8cfa68f288.1920x1080.jpg?t=1795924353",
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "simulator",
       "score": 8
@@ -72,6 +171,33 @@
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "physics",
       "score": 8
+    },
+    {
+      "id": 4920690,
+      "name": "Rigor Movers",
+      "description": "By day, your clients trust you with their boxes. By night, you come back to steal their furniture. A first-person burglary game. Get the sofa out without waking anyone up. Play solo or in online co-op with up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920690/df338a86edb1a1899eca8bc7ff17f6ba6d35fdbc/ss_df338a86edb1a1899eca8bc7ff17f6ba6d35fdbc.1920x1080.jpg?t=1795692208",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5639130,
+      "name": "Dungekon Online",
+      "description": "An idle action RPG that lives at the bottom of your screen. Your hero fights, loots and levels up while you work or play something else. Six classes, over 250 skills, 57 pets and loot you can trade on the Steam Market.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639130/45b18ddf0c8b629ee8dd7afd5f307c0730f10bc5/ss_45b18ddf0c8b629ee8dd7afd5f307c0730f10bc5.1920x1080.jpg?t=1795626436",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5635510,
+      "name": "Get Off My Slope!",
+      "description": "A cartoon god game where you ARE the volcano. Mayor Bubbleton drilled into the wrong mountain — now Grandpa Magma is awake, grumpy, and chasing him from resort to resort with earthquakes, fireballs, and rivers of lava.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635510/db7f6d7b040394b33d7f922ec65727fae933174d/ss_db7f6d7b040394b33d7f922ec65727fae933174d.1920x1080.jpg?t=1795595938",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "incremental",
+      "score": 6
     },
     {
       "id": 5597420,
@@ -106,16 +232,7 @@
       "description": "An exhilarating action game where you defeat enemies with a boomerang! Enjoy a variety of wondrous experiences across numerous pixel-art &quot;Technoverses&quot;!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306570/f465448d7647ffc6dec2c65f81e56165bc472c04/ss_f465448d7647ffc6dec2c65f81e56165bc472c04.1920x1080.jpg?t=1795696150",
       "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 4920690,
-      "name": "Rigor Movers",
-      "description": "By day, your clients trust you with their boxes. By night, you come back to steal their furniture. A first-person burglary game. Get the sofa out without waking anyone up. Play solo or in online co-op with up to 4 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920690/df338a86edb1a1899eca8bc7ff17f6ba6d35fdbc/ss_df338a86edb1a1899eca8bc7ff17f6ba6d35fdbc.1920x1080.jpg?t=1795692208",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "incremental",
+      "mechanic": "physics",
       "score": 6
     },
     {
@@ -155,6 +272,15 @@
       "score": 6
     },
     {
+      "id": 5644330,
+      "name": "Due a Refund",
+      "description": "You're a tax clerk with connections, a boss who loves synergies and an AI that makes up numbers and never admits it. File returns, follow the law… or don't. Dark-comedy satire of Spanish bureaucracy. C.O.B.R.A. sees everything, eventually.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644330/109d5cc6877d3652433540a12d94d5c1669b5583/ss_109d5cc6877d3652433540a12d94d5c1669b5583.1920x1080.jpg?t=1795594682",
+      "firstSeen": "2026-11-25T18:40:26.006Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
       "id": 5604580,
       "name": "The Hollow King",
       "description": "A roguelite auto-battler about a king who walks toward you. His heralds carry the shards of his crown back to him. Hunt them down across a rotting kingdom, build a satchel of relics that fight for you, and reach the Empty Throne before he reaches you. Every step is time. Then the King wakes.",
@@ -178,7 +304,7 @@
       "description": "Desktop Trickshot is a desktop companion game where you can enjoy a variety of trickshots anytime, even while working on other things. Earn gold in different ways to unlock new trickshots, new cats, and new hats!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638560/5dfe9fd78c79de61736997949519ed6383d729e6/ss_5dfe9fd78c79de61736997949519ed6383d729e6.1920x1080.jpg?t=1795590296",
       "firstSeen": "2026-11-25T08:13:11.793Z",
-      "mechanic": "physics",
+      "mechanic": "simulator",
       "score": 9
     },
     {
@@ -413,132 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629890/aa46133b0e0c0833ff0eee2d2bd0d645f1aea946/ss_aa46133b0e0c0833ff0eee2d2bd0d645f1aea946.1920x1080.jpg?t=1795505292",
       "firstSeen": "2026-11-24T15:20:24.392Z",
       "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5623820,
-      "name": "Pinata",
-      "description": "Hit a giant piñata with up to 7 friends in first-person co-op. Coins fall out, roll down a spiral funnel into your vault and buy you bigger weapons: a bow, a machine gun, a hwacha, archers. When it bursts, a bigger one comes down from the clouds.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623820/c7d532be0fd53e01ba3bcb90224c07c8e3e12733/ss_c7d532be0fd53e01ba3bcb90224c07c8e3e12733.1920x1080.jpg?t=1795786753",
-      "firstSeen": "2026-11-24T15:20:24.392Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5563910,
-      "name": "Pirate Ship Tidy Up",
-      "description": "A storm has filled your pirate ship with fish and ridiculous clutter. Pick up, sort and tidy 3,500 objects across three decks, earn upgrades and uncover the captain's secret. Your chatty parrot has opinions. None of them involve doing all the work.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563910/39a633d35815ceca9a9b6fde66967439f60829e9/ss_39a633d35815ceca9a9b6fde66967439f60829e9.1920x1080.jpg?t=1795531857",
-      "firstSeen": "2026-11-24T15:20:24.392Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5482810,
-      "name": "Starcrumb",
-      "description": "A star fell into the forest. Tap it, and tiny mushroom folk carry its crumbs to the Lantern. Kindle the star, magnitude by magnitude, until it is whole again. A cozy incremental game where you can see every part work, with a real ending.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482810/eefcd37dbad17c757b1a6a8798509dc79ab26452/ss_eefcd37dbad17c757b1a6a8798509dc79ab26452.1920x1080.jpg?t=1795513511",
-      "firstSeen": "2026-11-24T15:20:24.392Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5426960,
-      "name": "Don't Splat",
-      "description": "Four blobs. One wall. Someone’s in the wrong place. Stretch, squish and shape-shift with your friends to squeeze through the gaps in Don't Splat!, a co-op game for 1–4 players, online or on one screen. You had a plan. The wall had other ideas.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5426960/fa1469bb517639305552b975ae71cd7a00f29926/ss_fa1469bb517639305552b975ae71cd7a00f29926.1920x1080.jpg?t=1795740807",
-      "firstSeen": "2026-11-24T15:20:24.392Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 4652050,
-      "name": "Gunshot Arcade",
-      "description": "Gunshot Arcade combines the action of a classic arcade shoot 'em up with the meta-progression of a roguelike. Buy some weapons, upgrade your gear and survive as long as you can. Unlock much stronger guns from wave to wave and reach a new record, good luck.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4652050/17f8f6f69fc800b1b8d2f4abf3d71073a70805fb/ss_17f8f6f69fc800b1b8d2f4abf3d71073a70805fb.1920x1080.jpg?t=1795511384",
-      "firstSeen": "2026-11-24T15:20:24.392Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 3694930,
-      "name": "KEGGER",
-      "description": "Race to deliver kegs. Shove your friends into trouble. KEGGER is a competitive party game for 1–4 local players: dodge traffic, catch moving boats, and recover your keg before time runs out. Fight for the most deliveries across 16 boards. Play solo or bring the crew.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3694930/e6493e0806514b8343f8e31433169272c1ff259c/ss_e6493e0806514b8343f8e31433169272c1ff259c.1920x1080.jpg?t=1795634178",
-      "firstSeen": "2026-11-24T15:20:24.392Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5610360,
-      "name": "Sidepeak",
-      "description": "A tiny climber lives on the edge of your screen. Every key you press, in any app, carries them from Montmartre to Everest, real peaks at their real altitude. Take a break and they pitch camp, which you decorate with their finds. And when the mountains run out? That's for you to find out.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610360/f0a7edf1ab12330b56889df0278b9394ec931abf/ss_f0a7edf1ab12330b56889df0278b9394ec931abf.1920x1080.jpg?t=1795509654",
-      "firstSeen": "2026-11-24T15:20:24.392Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5525950,
-      "name": "EYESIGHT",
-      "description": "Tag party game where seeing is a skill",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525950/61f5cde8cdfd2965bbef8d20ab6ec9084dfed13c/ss_61f5cde8cdfd2965bbef8d20ab6ec9084dfed13c.1920x1080.jpg?t=1795889538",
-      "firstSeen": "2026-11-24T15:20:24.392Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5523020,
-      "name": "One More Chest!",
-      "description": "One More Chest! is an active incremental game about smashing chests that walk, bite and explode. Hover and your hammer swings for you: chain lightning across the desk, set off bombs, spread lava, unlock six hammers and prestige until one swing sets off the whole table.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5523020/92f7810286e6e797e7a88d6e412f2c231c9e513e/ss_92f7810286e6e797e7a88d6e412f2c231c9e513e.1920x1080.jpg?t=1795515544",
-      "firstSeen": "2026-11-24T15:20:24.392Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5628870,
-      "name": "fogpost",
-      "description": "Guide a courier and a delayed echo through 250 turn-based puzzles. Collect the letter, plan around tides, bridges and shifting routes, and light both beacons on the same turn. Undo, use hints, then refine your route to earn gold stamps.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628870/4d2ff2f87132135ceb2e5cb4b62b52ee0897fe8f/ss_4d2ff2f87132135ceb2e5cb4b62b52ee0897fe8f.1920x1080.jpg?t=1795579410",
-      "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5625940,
-      "name": "Cat-Eye: Nail Salon Simulator",
-      "description": "Soak off old polish, file and shape real 3D nails, then pull a glowing cat-eye band to life with a magnet. A cozy nail salon sim with fair scoring, regulars with stories, disaster rescues and influencer ready one-click vertical clips to share every set.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625940/341e2d2a5c61e5248bf0534a65c727fa26f82f7e/ss_341e2d2a5c61e5248bf0534a65c727fa26f82f7e.1920x1080.jpg?t=1795733627",
-      "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5623600,
-      "name": "Tidy Up the Cars Together",
-      "description": "Sort through 2,100+ loose car parts and put a garage full of classics back together. Hammer bent frames into shape, wash dirty parts and listen for the engine when the last piece clicks in. Play solo or invite friends to join you online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623600/bd26d86c207ca48e2f1cb4a32cd55a16c6568ae2/ss_bd26d86c207ca48e2f1cb4a32cd55a16c6568ae2.1920x1080.jpg?t=1795809691",
-      "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5498510,
-      "name": "Lost City of Kane",
-      "description": "Start with a stick in an empty field and dig up to 300 metres down to a buried city. Sell the dirt, hire a crew of goblins, put up cranes, rails and goblin-powered machines, and find your way home, alone or with up to seven friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5498510/6f6165050da3773f695ba3e1d2a1541cd8129ac7/ss_6f6165050da3773f695ba3e1d2a1541cd8129ac7.1920x1080.jpg?t=1795532217",
-      "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5470680,
-      "name": "Let the cat fish!",
-      "description": "Let a little fishing cat live along the bottom of your desktop. Catch and collect rare fish, build a cozy tower floor by floor, equip cannons against cute seaside monsters, dress up the tower and taskbar, and shrink the game to a tiny companion while you work.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470680/e408d86aee3e63fa61e642eed86e16f0499e4447/ss_e408d86aee3e63fa61e642eed86e16f0499e4447.1920x1080.jpg?t=1795488172",
-      "firstSeen": "2026-11-24T04:42:38.157Z",
-      "mechanic": "simulator",
       "score": 8
     }
   ]
