@@ -1,6 +1,114 @@
 {
-  "checkedAt": "2026-11-29T22:42:37.843Z",
+  "checkedAt": "2026-11-30T03:45:05.312Z",
   "games": [
+    {
+      "id": 5587660,
+      "name": "Cinema Together",
+      "description": "Run a small neighborhood cinema with your friends. Sell tickets, pop the popcorn, keep the 3D and 4D halls running. Then rewrite a script next door, shoot your own movie, and screen it in your own theater. A first-person cinema sim for up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587660/45f3cd77726eef8f61116e4aa2128c9b0735522a/ss_45f3cd77726eef8f61116e4aa2128c9b0735522a.1920x1080.jpg?t=1795855213",
+      "firstSeen": "2026-11-27T11:19:49.625Z",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5519820,
+      "name": "BUBBA PEG SURVIVORS",
+      "description": "A hard 3D survivors-like where a few bites can put you down. Your weapons fire themselves, so run, slide, and roll for your life, hunt bounties for big drops, and send every level-up down a peg board. Die, upgrade your farm, go again. 1-4 players, online or split screen.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519820/bb732f3d8fb23bb39c5791d9b2a4ccb7ed429e20/ss_bb732f3d8fb23bb39c5791d9b2a4ccb7ed429e20.1920x1080.jpg?t=1795943734",
+      "firstSeen": "2026-11-27T11:19:49.625Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5465210,
+      "name": "Flak Happy",
+      "description": "Crew one B-17 with up to four mates. Fly it, bomb it, shoot it, and fix it while everything's on fire. A co-op WW2 bomber roguelite where you walk the fuselage, man the guns, and try to get everyone home alive.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465210/69f18645ed6418c96181de85305c759ea83de1e4/ss_69f18645ed6418c96181de85305c759ea83de1e4.1920x1080.jpg?t=1795775169",
+      "firstSeen": "2026-11-27T11:19:49.625Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5614790,
+      "name": "One Million Pounds of Snow",
+      "description": "A cozy Christmas incremental game. Scoop one million pounds of snow, sell it and upgrade from a tiny shovel to sleighs and flamethrowers. Hire penguins in knit sweaters, light AFK fire pits and melt the whole pit before Christmas!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614790/c5cc0ce8fc455a330ad2bafbe23635ce31d574b8/ss_c5cc0ce8fc455a330ad2bafbe23635ce31d574b8.1920x1080.jpg?t=1795762530",
+      "firstSeen": "2026-11-27T11:19:49.625Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5380540,
+      "name": "BOSSA BURGER",
+      "description": "A burger-building roguelite where every ingredient plays a part in the song. Toast, squeeze, stack and foil-wrap to a bossa nova groove. The better you know your recipes, the stronger you get: beat 16 days of sales targets and HQ inspections.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380540/38a2baa3f35315420bf1349f87ec4f39edb2eed6/ss_38a2baa3f35315420bf1349f87ec4f39edb2eed6.1920x1080.jpg?t=1795758782",
+      "firstSeen": "2026-11-27T11:19:49.625Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 3888530,
+      "name": "Crystal Adventures: The Ascent",
+      "description": "Crystal Adventures: The Ascent - an isometric 2D puzzle-adventure. Chain commands based on real programming to build routes, dodge traps, fight bosses, and collect crystals. Learn to code through play.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3888530/2079aa021c88acf5df86cb58f40a78bae99267b7/ss_2079aa021c88acf5df86cb58f40a78bae99267b7.1920x1080.jpg?t=1795776749",
+      "firstSeen": "2026-11-27T11:19:49.625Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5466790,
+      "name": "HappyBirthdayOnline",
+      "description": "Say “congrats” with a slap! Get together as wobbly characters and celebrate the guest of honor with a slap. A simple online party game anyone can jump into for birthdays, anniversaries, and streaming milestones.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466790/e57c5183d191cb1fc37009c29568dcc288044f85/ss_e57c5183d191cb1fc37009c29568dcc288044f85.1920x1080.jpg?t=1795763401",
+      "firstSeen": "2026-11-27T11:19:49.625Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5383900,
+      "name": "Curvelicious 2",
+      "description": "A multiplayer snake game in 3D. Your Curve never stops and leaves a trail that kills anyone who touches it, you included. Box your friends in, slip through the gaps, blast new ones and be the last one alive. Up to 8 players on one screen or online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383900/2ac6b14a1b8143e14a80f4d43b72a4249a9a50e8/ss_2ac6b14a1b8143e14a80f4d43b72a4249a9a50e8.1920x1080.jpg?t=1795924319",
+      "firstSeen": "2026-11-27T11:19:49.625Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5469830,
+      "name": "Diamond District: Jewelry Shop Simulator",
+      "description": "Buy gold, catch the fakes and flip the real pieces in your own jewelry shop in New York’s Diamond District. Start with $1,000 and one dusty room, stock your cases, haggle at the counter, craft custom pieces and film celebrities for views. Solo or online co-op for 1 to 4.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469830/7f9b6fc198c545e07f4608fa7306aa74939e2762/ss_7f9b6fc198c545e07f4608fa7306aa74939e2762.1920x1080.jpg?t=1795727636",
+      "firstSeen": "2026-11-27T02:27:32.383Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5571680,
+      "name": "Ball of Goof",
+      "description": "A game you've never played before! Explore this world with up to 4 peeps (that's slang for people) in this comedically-driven open world sandbox by platforming through challenging challenges, unlock new abilities &amp; uncover the delicious lore behind the ultimate question... What is a Ball of Goof?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5571680/a0bcb5e230a3f008a2477519d3d5a865a579c9b6/ss_a0bcb5e230a3f008a2477519d3d5a865a579c9b6.1920x1080.jpg?t=1794610088",
+      "firstSeen": "2026-11-27T02:27:32.383Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5596800,
+      "name": "It's Not Funny",
+      "description": "Blind, deaf, mute, armless, legless: five friends, one escape! Every player sees only part of the puzzle, so talk fast, trust each other and don't panic. One mistake and the whole team starts over. Can you reach the elevator together?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596800/b977fac59d52460f4dae50847159701b85219298/ss_b977fac59d52460f4dae50847159701b85219298.1920x1080.jpg?t=1795728840",
+      "firstSeen": "2026-11-27T02:27:32.383Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 3660160,
+      "name": "To Shake, or Not to Shake",
+      "description": "Not &quot;to be or not to be&quot;—tonight's question is whether to drink. Sober, the voices in your head drown out the orders. Drunk, your hands shake and the bar starts to spin. Mix cocktails, listen to the regulars and find out what happened to your grandfather. A dark bartending mystery.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660160/a9f8901a4f76bcdf66121444e5b9a0a452fc065a/ss_a9f8901a4f76bcdf66121444e5b9a0a452fc065a.1920x1080.jpg?t=1795551002",
+      "firstSeen": "2026-11-27T02:27:32.383Z",
+      "mechanic": "physics",
+      "score": 6
+    },
     {
       "id": 5494430,
       "name": "Ink Watch",
@@ -9,6 +117,15 @@
       "firstSeen": "2026-11-26T19:51:11.901Z",
       "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5641660,
+      "name": "Digging Deeper Digger",
+      "description": "Swipe your mouse and the ground gives way. Dig as deep as you can before your oxygen runs out, spend the ore on a stronger pickaxe, and dive again. A 3D low-poly digging incremental that starts on a grassy hill and goes through lava, ice and the Earth's core, all the way out into space.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641660/a404127d996650b5b186202efe8c56a6df5dd350/ss_a404127d996650b5b186202efe8c56a6df5dd350.1920x1080.jpg?t=1795656940",
+      "firstSeen": "2026-11-26T19:51:11.901Z",
+      "mechanic": "incremental",
+      "score": 8
     },
     {
       "id": 5605300,
@@ -83,6 +200,15 @@
       "score": 8
     },
     {
+      "id": 5641480,
+      "name": "Total Biology",
+      "description": "A biology study app for the MCAT, AP Biology and college biology, with over 5,700 practice items, a lesson for every topic, flashcards and mock exams. It also includes The Fly Room, a game where you breed and count fruit flies in a 1910 genetics laboratory.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641480/0832e3cf5398430b0feed44eda899680698ff221/ss_0832e3cf5398430b0feed44eda899680698ff221.1920x1080.jpg?t=1795718106",
+      "firstSeen": "2026-11-26T19:51:11.901Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
       "id": 5624700,
       "name": "Ragtown",
       "description": "A slapstick 2D physics sandbox built from voxels and full of ragdolls. Pick them up, fling them, drop an anvil on them or tell them who to fight. Everyone has a name, and they remember who threw them. At Ragtown Studios you set the dynamite to just miss your star and cut the film for three judges.",
@@ -96,15 +222,6 @@
       "name": "Total Physiology",
       "description": "A physiology study app for the MCAT and college physiology, with over 6,000 practice items, a lesson for every topic, flashcards, mock exams and finals. It also includes The Expedition, a game where you are the doctor on Everest, up the North Side in the 1920s and the South Side in the 1950s.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614580/39c041fdc9296bf75159f10de7f96510b480b884/ss_39c041fdc9296bf75159f10de7f96510b480b884.1920x1080.jpg?t=1795718089",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5446790,
-      "name": "ACCEPTED: Deposit Return Inspector",
-      "description": "Congratulations, citizen. You have been appointed Deposit Return Inspector. Report to your assigned workstation. Inspect all containers, enforce the latest regulations, and keep the system running. Rules are subject to change without notice. The system is always right. Even when it's wrong.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446790/03fca2cd9253a2c10afcb6dbdee1882dad1ab845/ss_03fca2cd9253a2c10afcb6dbdee1882dad1ab845.1920x1080.jpg?t=1795690427",
       "firstSeen": "2026-11-26T19:51:11.901Z",
       "mechanic": "incremental",
       "score": 6
@@ -209,15 +326,6 @@
       "score": 6
     },
     {
-      "id": 5621720,
-      "name": "Stress Relief Bamboo Fighter 2 Super Bamboo Man",
-      "description": "Two players, one bamboo fighter! Pull one string each with a friend in this tabletop physics action game. Jump in sync, clear stationery obstacles, protect your balloon, and collect candy as you tackle every stage together.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5621720/1d3182cf609e92ea14a8398ffbca4a2d47624994/ss_1d3182cf609e92ea14a8398ffbca4a2d47624994.1920x1080.jpg?t=1795657645",
-      "firstSeen": "2026-11-26T01:57:48.205Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
       "id": 5419940,
       "name": "Brick Together",
       "description": "A co-op building game for up to 5 players. Shrink to toy size and turn a messy bedroom into the best playroom ever, one giant model at a time. From an arcade machine to a go-kart and a helicopter, bring them all to life, then play, drive and fly everything you built.",
@@ -225,6 +333,15 @@
       "firstSeen": "2026-11-26T01:57:48.205Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5621720,
+      "name": "Stress Relief Bamboo Fighter 2 Super Bamboo Man",
+      "description": "Two players, one bamboo fighter! Pull one string each with a friend in this tabletop physics action game. Jump in sync, clear stationery obstacles, protect your balloon, and collect candy as you tackle every stage together.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5621720/1d3182cf609e92ea14a8398ffbca4a2d47624994/ss_1d3182cf609e92ea14a8398ffbca4a2d47624994.1920x1080.jpg?t=1795657645",
+      "firstSeen": "2026-11-26T01:57:48.205Z",
+      "mechanic": "physics",
+      "score": 8
     },
     {
       "id": 5599790,
@@ -266,7 +383,7 @@
       "id": 4712830,
       "name": "Texas Oil Baron",
       "description": "Build a Texas oil empire, from a single well to a field of pumpjacks. Steer your drill underground into hidden deposits, run the fleet and the books as prices swing, or grab the wheel and haul the oil yourself. Launches February 3, 2027.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4712830/122977f71ed2fde150fce7e61a22eca2528a7f90/ss_122977f71ed2fde150fce7e61a22eca2528a7f90.1920x1080.jpg?t=1795990679",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4712830/122977f71ed2fde150fce7e61a22eca2528a7f90/ss_122977f71ed2fde150fce7e61a22eca2528a7f90.1920x1080.jpg?t=1795993509",
       "firstSeen": "2026-11-26T01:57:48.205Z",
       "mechanic": "incremental",
       "score": 5
@@ -320,7 +437,7 @@
       "id": 5638770,
       "name": "Fluffy Coworkers",
       "description": "Relaxing nature sounds and a cozy little world at the bottom of your screen. Fluffy coworkers farm, cook and sell while you work, through changing seasons and weather.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638770/0c7064f1eaf8276e1287e5843744d001f18804bd/ss_0c7064f1eaf8276e1287e5843744d001f18804bd.1920x1080.jpg?t=1795938907",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638770/0c7064f1eaf8276e1287e5843744d001f18804bd/ss_0c7064f1eaf8276e1287e5843744d001f18804bd.1920x1080.jpg?t=1796003762",
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "simulator",
       "score": 8
@@ -423,123 +540,6 @@
       "firstSeen": "2026-11-25T18:40:26.006Z",
       "mechanic": "physics",
       "score": 6
-    },
-    {
-      "id": 5364630,
-      "name": "Evolanet",
-      "description": "Evolanet is a short incremental game about mining ore and evolving a planet.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364630/2f7ffce7f0ab767b1752fba2725bcd2ccc08fdee/ss_2f7ffce7f0ab767b1752fba2725bcd2ccc08fdee.1920x1080.jpg?t=1795608183",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5306570,
-      "name": "Boomerang Survivor Technoverses",
-      "description": "An exhilarating action game where you defeat enemies with a boomerang! Enjoy a variety of wondrous experiences across numerous pixel-art &quot;Technoverses&quot;!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306570/f465448d7647ffc6dec2c65f81e56165bc472c04/ss_f465448d7647ffc6dec2c65f81e56165bc472c04.1920x1080.jpg?t=1795696150",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4176620,
-      "name": "The Recipe for Life: A Horror About (not) Saving Lives",
-      "description": "Travel across a quietly dying world in your RV, helping people with suicidal thoughts. Dive into the icebergs of their trauma and decide whether each of them deserves salvation — and whether you deserve it too.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4176620/31328e5fe103edbc3911950948024612ebbb88cc/ss_31328e5fe103edbc3911950948024612ebbb88cc.1920x1080.jpg?t=1795899278",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 3940850,
-      "name": "Pilot Tycoon",
-      "description": "A pilot career sim-rpg where you climb from regional first officer to mainline captain. Bid for schedules by seniority, handle emergencies through quick-time events, manage finances and stress, and build your reputation with decisions that can make or break your career.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940850/0333dc7ce8ecfd445639fe542e304454f2fd0dc6/ss_0333dc7ce8ecfd445639fe542e304454f2fd0dc6.1920x1080.jpg?t=1795629307",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 3896560,
-      "name": "BLOODSONG: ECLIPSED!",
-      "description": "Amongst all else that is you resides a gaping absence. One way or another, BLOODSONG will make you whole. A surreal, psych-horror visual novel.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3896560/de41d9907f78a2425e4b179cba7d1c5edc5a5b68/ss_de41d9907f78a2425e4b179cba7d1c5edc5a5b68.1920x1080.jpg?t=1795601343",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 2530580,
-      "name": "Tactics And Cards",
-      "description": "Feel like a hero in a classic RTS! Build your army and crush the enemy team with spells, incremental upgrades, and tactics! Battle it out in a quick match against bots or friends in a 2D battle in the best traditions of auto-battlers, Tower Defense, and Castle Fight!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2530580/b5d1531d77077f4ffe8dfacd202950ab470b7ccb/ss_b5d1531d77077f4ffe8dfacd202950ab470b7ccb.1920x1080.jpg?t=1795775337",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5644330,
-      "name": "Due a Refund",
-      "description": "You're a tax clerk with connections, a boss who loves synergies and an AI that makes up numbers and never admits it. File returns, follow the law… or don't. Dark-comedy satire of Spanish bureaucracy. C.O.B.R.A. sees everything, eventually.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644330/109d5cc6877d3652433540a12d94d5c1669b5583/ss_109d5cc6877d3652433540a12d94d5c1669b5583.1920x1080.jpg?t=1795594682",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5604580,
-      "name": "The Hollow King",
-      "description": "A roguelite auto-battler about a king who walks toward you. His heralds carry the shards of his crown back to him. Hunt them down across a rotting kingdom, build a satchel of relics that fight for you, and reach the Empty Throne before he reaches you. Every step is time. Then the King wakes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604580/86773be982d48af34e9c7255812e13ecc8c774fc/ss_86773be982d48af34e9c7255812e13ecc8c774fc.1920x1080.jpg?t=1795620384",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 4289800,
-      "name": "Tag!",
-      "description": "TAG! is a fast-paced 2-8 player multiplayer parkour game of tag. Grapple, wall run, slide and outplay friends to avoid being It when the timer hits zero! Customize your look and your unique abilities for the ultimate party game experience.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289800/3626f2ad3673d10ec71a26b04e9519fae72bbe85/ss_3626f2ad3673d10ec71a26b04e9519fae72bbe85.1920x1080.jpg?t=1795829429",
-      "firstSeen": "2026-11-25T18:40:26.006Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 5638560,
-      "name": "Desktop Trickshot",
-      "description": "Desktop Trickshot is a desktop companion game where you can enjoy a variety of trickshots anytime, even while working on other things. Earn gold in different ways to unlock new trickshots, new cats, and new hats!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638560/5dfe9fd78c79de61736997949519ed6383d729e6/ss_5dfe9fd78c79de61736997949519ed6383d729e6.1920x1080.jpg?t=1795950368",
-      "firstSeen": "2026-11-25T08:13:11.793Z",
-      "mechanic": "physics",
-      "score": 9
-    },
-    {
-      "id": 5575880,
-      "name": "Not The Face!",
-      "description": "Dodge, throw, and dominate in this chaotic 8-bit arcade dodgeball game! Build your dream team of quirky characters, climb five competitive leagues, and unleash ridiculous special moves. Go from playground rookie to dodgeball champion, solo or with up to 4 players in local co-op and versus!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575880/c8cb4312c40fc3a4d6e7b8a9b2944588cacf7dab/ss_c8cb4312c40fc3a4d6e7b8a9b2944588cacf7dab.1920x1080.jpg?t=1795895456",
-      "firstSeen": "2026-11-25T08:13:11.793Z",
-      "mechanic": "physics",
-      "score": 9
-    },
-    {
-      "id": 5617750,
-      "name": "Fountain Finds",
-      "description": "An incremental game about a forgotten garden whose fountains are buried under coins. Push them with a scraper, gather them with a magnet and a scoop, wash and melt them down, spend the take on better tools and bring the water back.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617750/f7b810c180daef21288013e102f35a430b89cb6b/ss_f7b810c180daef21288013e102f35a430b89cb6b.1920x1080.jpg?t=1795603579",
-      "firstSeen": "2026-11-25T08:13:11.793Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5540210,
-      "name": "Buttracers",
-      "description": "Race gigantic, jiggling butts with tiny jockeys clinging on for dear life in this kart racer. Blast rivals with plunger missiles, compete in 4-player split-screen, then dress, wash and oil your champion in the Full Service Bay. It's cheek-to-cheek competition.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540210/09ffdb4c7d1fc00774ef898fcecbb8f72e2befdd/ss_09ffdb4c7d1fc00774ef898fcecbb8f72e2befdd.1920x1080.jpg?t=1795599232",
-      "firstSeen": "2026-11-25T08:13:11.793Z",
-      "mechanic": "party",
-      "score": 8
     }
   ]
 }
