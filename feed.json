@@ -1,6 +1,51 @@
 {
-  "checkedAt": "2026-11-30T14:33:46.869Z",
+  "checkedAt": "2026-12-01T04:57:23.962Z",
   "games": [
+    {
+      "id": 5570220,
+      "name": "Demuck: Mud Cleanup Simulator",
+      "description": "You work the wash bay at an iron-ore mine in Australia's Pilbara, blasting caked red mud off haul trucks, excavators and dozers. The mud is simulated, so it comes off in slabs and runs down the drains.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570220/2000b94f6f9bbed2dd5f5bd221c6458a7236e1a1/ss_2000b94f6f9bbed2dd5f5bd221c6458a7236e1a1.1920x1080.jpg?t=1796056070",
+      "firstSeen": "2026-11-28T10:49:21.523Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5410640,
+      "name": "My Secret Lake",
+      "description": "Catch drifting seeds, click to watch them bloom, and grow a secret lake garden right on your desktop. My Secret Lake is a cozy idle game whose plants keep growing while you work, study, or unwind, floating over your own wallpaper or under a sky of its own.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410640/29a65b8cb14ec86230a394aa849fa403ccde575a/ss_29a65b8cb14ec86230a394aa849fa403ccde575a.1920x1080.jpg?t=1795836370",
+      "firstSeen": "2026-11-28T10:49:21.523Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5137660,
+      "name": "Let's Play Catch!",
+      "description": "A laid-back game of catch with friends. Up to 4 players online via room list, room ID or Steam invite. Play 7 minigames like darts, horse racing and balloon fight, or play catch with the CPU on 6 stages. Collect 200+ balls that each fly differently, from a gacha paid with in-game points.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137660/59af2a3271178000816b4cedd21ef67e2b43aafc/ss_59af2a3271178000816b4cedd21ef67e2b43aafc.1920x1080.jpg?t=1796028912",
+      "firstSeen": "2026-11-28T10:49:21.523Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 3352980,
+      "name": "IMBRIUM",
+      "description": "You and a group of friends are the only survivors of a total extermination event in a top-secret government facility located on the moon’s surface. You must coordinate to complete tasks around the facility to ensure it continues running properly, while avoiding or containing anomalies stored there.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352980/b4644cbe75f3d12b78d3a93b66c7b5d72e33b38e/ss_b4644cbe75f3d12b78d3a93b66c7b5d72e33b38e.1920x1080.jpg?t=1795833913",
+      "firstSeen": "2026-11-28T10:49:21.523Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5641190,
+      "name": "Fumble Peak",
+      "description": "One body. Four limbs. Every limb controlled by a different friend. Climb a cartoon mountain in chaotic online co-op while goats headbutt you, monkeys throw banana peels and your arms burn out. If one friend lets go too early... everyone falls.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641190/900a8e9d5278bf80a11bbdd8ab56c6716d62f1ca/ss_900a8e9d5278bf80a11bbdd8ab56c6716d62f1ca.1920x1080.jpg?t=1796029462",
+      "firstSeen": "2026-11-28T02:36:11.025Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 5454350,
       "name": "Mallet Knights: The Puck of Destiny.",
@@ -9,6 +54,33 @@
       "firstSeen": "2026-11-28T02:36:11.025Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5641250,
+      "name": "My Desk Is a Zoo",
+      "description": "A tiny critter moves onto your desktop and grows as you type, click and play. Hatch 400 critters from 20 realms, fill a cozy zoo, send them on trips and quests, and battle in teams of three. It counts your clicks and keys, never which ones.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641250/c694f1b787024daecdee74de24d379a1c68811bb/ss_c694f1b787024daecdee74de24d379a1c68811bb.1920x1080.jpg?t=1795827308",
+      "firstSeen": "2026-11-28T02:36:11.025Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5635360,
+      "name": "Digger",
+      "description": "Tap to dig, upgrade your tools, and let auto-digging do its thing while you’re away. Uncover fossils, UFOs, side tunnels, and other surprises as you dig deeper—and maybe meet a cat along the way.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635360/8f8b887c2c60b8eb06c4850803e8e8edfef38dd6/ss_8f8b887c2c60b8eb06c4850803e8e8edfef38dd6.1920x1080.jpg?t=1795810211",
+      "firstSeen": "2026-11-28T02:36:11.025Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5626580,
+      "name": "Delivery Claus: Santa Saves Christmas",
+      "description": "Greed and on-demand shipping have taken the joy out of Christmas, and Santa's powers along with it. Now he's doing things the old-fashioned way: on foot, door to door. Help Santa deliver presents to everyone in town, win back his magic and save Christmas.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626580/af2184304088b6ccd1dd02594a166b5ebaa71f51/ss_af2184304088b6ccd1dd02594a166b5ebaa71f51.1920x1080.jpg?t=1796100899",
+      "firstSeen": "2026-11-28T02:36:11.025Z",
+      "mechanic": "incremental",
+      "score": 8
     },
     {
       "id": 5499640,
@@ -164,15 +236,6 @@
       "score": 10
     },
     {
-      "id": 5587660,
-      "name": "Cinema Together",
-      "description": "Run a small neighborhood cinema with your friends. Sell tickets, pop the popcorn, keep the 3D and 4D halls running. Then rewrite a script next door, shoot your own movie, and screen it in your own theater. A first-person cinema sim for up to 4 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587660/45f3cd77726eef8f61116e4aa2128c9b0735522a/ss_45f3cd77726eef8f61116e4aa2128c9b0735522a.1920x1080.jpg?t=1796016203",
-      "firstSeen": "2026-11-27T11:19:49.625Z",
-      "mechanic": "incremental",
-      "score": 9
-    },
-    {
       "id": 5519820,
       "name": "BUBBA PEG SURVIVORS",
       "description": "A hard 3D survivors-like where a few bites can put you down. Your weapons fire themselves, so run, slide, and roll for your life, hunt bounties for big drops, and send every level-up down a peg board. Die, upgrade your farm, go again. 1-4 players, online or split screen.",
@@ -212,10 +275,19 @@
       "id": 3888530,
       "name": "Crystal Adventures: The Ascent",
       "description": "Crystal Adventures: The Ascent - an isometric 2D puzzle-adventure. Chain commands based on real programming to build routes, dodge traps, outsmart bosses, and collect crystals. Learn to code through play.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3888530/2079aa021c88acf5df86cb58f40a78bae99267b7/ss_2079aa021c88acf5df86cb58f40a78bae99267b7.1920x1080.jpg?t=1796023071",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3888530/2079aa021c88acf5df86cb58f40a78bae99267b7/ss_2079aa021c88acf5df86cb58f40a78bae99267b7.1920x1080.jpg?t=1796072177",
       "firstSeen": "2026-11-27T11:19:49.625Z",
       "mechanic": "physics",
       "score": 8
+    },
+    {
+      "id": 5587660,
+      "name": "Cinema Together",
+      "description": "Run a small neighborhood cinema with your friends. Sell tickets, pop the popcorn, keep the 3D and 4D halls running. Then rewrite a script next door, shoot your own movie, and screen it in your own theater. A first-person cinema sim for up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587660/45f3cd77726eef8f61116e4aa2128c9b0735522a/ss_45f3cd77726eef8f61116e4aa2128c9b0735522a.1920x1080.jpg?t=1796016203",
+      "firstSeen": "2026-11-27T11:19:49.625Z",
+      "mechanic": "incremental",
+      "score": 7
     },
     {
       "id": 5466790,
@@ -224,7 +296,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466790/e57c5183d191cb1fc37009c29568dcc288044f85/ss_e57c5183d191cb1fc37009c29568dcc288044f85.1920x1080.jpg?t=1795763401",
       "firstSeen": "2026-11-27T11:19:49.625Z",
       "mechanic": "party",
-      "score": 6
+      "score": 7
     },
     {
       "id": 5383900,
@@ -239,7 +311,7 @@
       "id": 5469830,
       "name": "Diamond District: Jewelry Shop Simulator",
       "description": "Buy gold, catch the fakes and flip the real pieces in your own jewelry shop in New York’s Diamond District. Start with $1,000 and one dusty room, stock your cases, haggle at the counter, craft custom pieces and film celebrities for views. Solo or online co-op for 1 to 4.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469830/7f9b6fc198c545e07f4608fa7306aa74939e2762/ss_7f9b6fc198c545e07f4608fa7306aa74939e2762.1920x1080.jpg?t=1796049122",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469830/a8fb01fb522377e5932ba72000275c87ec9ea077/ss_a8fb01fb522377e5932ba72000275c87ec9ea077.1920x1080.jpg?t=1796062754",
       "firstSeen": "2026-11-27T02:27:32.383Z",
       "mechanic": "party",
       "score": 10
@@ -284,7 +356,7 @@
       "id": 5641660,
       "name": "Digging Deeper Digger",
       "description": "Swipe your mouse and the ground gives way. Dig as deep as you can before your oxygen runs out, spend the ore on a stronger pickaxe, and dive again. A 3D low-poly digging incremental that starts on a grassy hill and goes through lava, ice and the Earth's core, all the way out into space.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641660/a404127d996650b5b186202efe8c56a6df5dd350/ss_a404127d996650b5b186202efe8c56a6df5dd350.1920x1080.jpg?t=1796019925",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641660/a404127d996650b5b186202efe8c56a6df5dd350/ss_a404127d996650b5b186202efe8c56a6df5dd350.1920x1080.jpg?t=1796088001",
       "firstSeen": "2026-11-26T19:51:11.901Z",
       "mechanic": "incremental",
       "score": 8
@@ -299,19 +371,10 @@
       "score": 8
     },
     {
-      "id": 5601960,
-      "name": "All Ducks Must Go",
-      "description": "Your shift starts with 20,000 rubber ducks. Grab, sweep, and launch them into the recycling chute to earn coins and upgrade your gear. Run out of time and the floor rises to the ceiling. Clear the pit, open the hatch, and… wait. More ducks downstairs?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5601960/55728d23b9e4fb19fb3c335125459037e2eec366/ss_55728d23b9e4fb19fb3c335125459037e2eec366.1920x1080.jpg?t=1795769064",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
       "id": 5587680,
       "name": "Send More Squires",
       "description": "The King has been captured by another kingdom, and every letter ends the same way: &quot;Send more squires.&quot; Train your squires, conquer region after region in an endless march, gather loot to grow your kingdom, and rescue His Majesty!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587680/59190a7934515d0a8d79581609e29e6edb54e9bc/ss_59190a7934515d0a8d79581609e29e6edb54e9bc.1920x1080.jpg?t=1795700352",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587680/59190a7934515d0a8d79581609e29e6edb54e9bc/ss_59190a7934515d0a8d79581609e29e6edb54e9bc.1920x1080.jpg?t=1796089970",
       "firstSeen": "2026-11-26T19:51:11.901Z",
       "mechanic": "physics",
       "score": 8
@@ -344,15 +407,6 @@
       "score": 8
     },
     {
-      "id": 4960250,
-      "name": "Game Developer Tycoon",
-      "description": "In Game Developer Tycoon, start from a garage, recruit talent, build engines, create games, and grow into an industry legend. Featuring deep business sim, employee management, stock market, console R&amp;D, and cross-media IP — experience the full life of a game developer.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960250/1fbb4b135be4c6029ffc41ecc958a8029069d359/ss_1fbb4b135be4c6029ffc41ecc958a8029069d359.1920x1080.jpg?t=1795904834",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
       "id": 4579790,
       "name": "Orbital Maintenance Technician",
       "description": "The stations in orbit need maintenance! A handful of specialized tools and zero gravity. Drift, dismantle, clean, restore. Just you, your tools, and a job well done. Suit up and get to work!",
@@ -373,8 +427,8 @@
     {
       "id": 5624700,
       "name": "Ragtown",
-      "description": "A slapstick 2D physics sandbox built from voxels and full of ragdolls. Pick them up, fling them, drop an anvil on them or tell them who to fight. Everyone has a name, and they remember who threw them. At Ragtown Studios you set the dynamite to just miss your star and cut the film for three judges.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624700/02a833f021a029e9d166cce32f1ae6892335bc43/ss_02a833f021a029e9d166cce32f1ae6892335bc43.1920x1080.jpg?t=1796047971",
+      "description": "Everyone in Ragtown has a name, and they remember who threw them. Fling them, drop an anvil on them, send a wave through the fête or hand out dynamite and pick sides. A slapstick physics sandbox built from voxels, where everything breaks bit by bit.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624700/ff802764f3dd2d509a06df115c7d255f9812d530/ss_ff802764f3dd2d509a06df115c7d255f9812d530.1920x1080.jpg?t=1796057850",
       "firstSeen": "2026-11-26T19:51:11.901Z",
       "mechanic": "physics",
       "score": 6
@@ -395,15 +449,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834260/3ec101698525ad449799749f808b1f5e05bd040e/ss_3ec101698525ad449799749f808b1f5e05bd040e.1920x1080.jpg?t=1795715734",
       "firstSeen": "2026-11-26T19:51:11.901Z",
       "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 4741810,
-      "name": "Pool Freak Out",
-      "description": "Puzzling with a whole pool full of inflatables? Delightful, but not that easy!. Making it all fit is quite a challenge. But once the pool is full of colorfull inflatables—wow!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741810/4df129d2a6419aaf751d8019632eac7430017c4b/ss_4df129d2a6419aaf751d8019632eac7430017c4b.1920x1080.jpg?t=1795693751",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "party",
       "score": 6
     },
     {
@@ -428,7 +473,7 @@
       "id": 5534380,
       "name": "Chaotic Toongeon",
       "description": "The Fantabulous Kingdom seeks its greatest hero: the one who can defeat the villain of the Chaotic Dungeon. Team up to survive monsters, traps and a deadly villain... but only one hero will walk out with the glory. Explore, fight, betray and steal the win. Survive together. Win alone.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534380/2dabb7c49bb12da0167ea8269e14615ecb1181b6/ss_2dabb7c49bb12da0167ea8269e14615ecb1181b6.1920x1080.jpg?t=1795721411",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534380/2dabb7c49bb12da0167ea8269e14615ecb1181b6/ss_2dabb7c49bb12da0167ea8269e14615ecb1181b6.1920x1080.jpg?t=1796059768",
       "firstSeen": "2026-11-26T19:51:11.901Z",
       "mechanic": "party",
       "score": 5
@@ -495,51 +540,6 @@
       "firstSeen": "2026-11-26T01:57:48.205Z",
       "mechanic": "party",
       "score": 10
-    },
-    {
-      "id": 5599790,
-      "name": "Chicken Origins",
-      "description": "Chicken Origins is a cozy incremental game about one very special chicken. Wash eggs for double the price, build coops and barns, hire sellers and catch Golden Eggs for big bonuses, watch every building you buy appear on your farm, and reach the stars! Multiple endings are waiting for you!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5599790/7482a8ab126f6ce6f37de006e7a6b4961eeca205/ss_7482a8ab126f6ce6f37de006e7a6b4961eeca205.1920x1080.jpg?t=1795638747",
-      "firstSeen": "2026-11-26T01:57:48.205Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4513510,
-      "name": "Beefy Boi",
-      "description": "Beefy Boi is a job-simulator horror. Survive the graveyard shift, prepare orders, and appease unhinged customers. Upgrade your apartment, and work stations.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513510/543bbbf4a88e49791555534344b3e236a04b6b6e/ss_543bbbf4a88e49791555534344b3e236a04b6b6e.1920x1080.jpg?t=1796042706",
-      "firstSeen": "2026-11-26T01:57:48.205Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 3159690,
-      "name": "Nut Clicker",
-      "description": "Click a nut. Hire a squirrel. Then Bubba shows up, and nobody called Bubba. A chill, absurd idle game about a backyard that slowly stops making sense.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159690/412d510a1b3080e629fd345e9da3646a86a7b08a/ss_412d510a1b3080e629fd345e9da3646a86a7b08a.1920x1080.jpg?t=1795651141",
-      "firstSeen": "2026-11-26T01:57:48.205Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5606120,
-      "name": "Rock Racer GOLD",
-      "description": "Rock Racer GOLD, Is A (1 To 4 Player), Old-school Battle Racer Game. challenge your friends to the ultimate race circuit, and see who is the best racer. Then verify you are still the best whenever the challenge arises with infinite replay ability. ",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606120/f7cf9d11834e3219a4d0a32e319aec0a11ffd3e9/ss_f7cf9d11834e3219a4d0a32e319aec0a11ffd3e9.1920x1080.jpg?t=1795709308",
-      "firstSeen": "2026-11-26T01:57:48.205Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 4608710,
-      "name": "Minigame Collection: KUN",
-      "description": "This is a relaxing yet hilariously addictive endless runner starring Kunkun! Take control of Kunkun, who is desperately trying to get home for dinner, and dash through the human world with wild movement, ridiculous dodges, and nonstop chaos.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4608710/fce7744bfa3a8a74a8c1babba486677ef9536851/ss_fce7744bfa3a8a74a8c1babba486677ef9536851.1920x1080.jpg?t=1795637878",
-      "firstSeen": "2026-11-26T01:57:48.205Z",
-      "mechanic": "party",
-      "score": 7
     }
   ]
 }
