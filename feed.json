@@ -1,6 +1,141 @@
 {
-  "checkedAt": "2026-12-01T04:57:23.962Z",
+  "checkedAt": "2026-12-01T23:41:51.901Z",
   "games": [
+    {
+      "id": 5645950,
+      "name": "Slotline: Slot Car Incremental",
+      "description": "Remember the slot car set on the bedroom carpet? Squeeze the throttle, lift for the corners and race from your bedroom to the World Championship in an incremental racing career of garage upgrades, track rebuilds, auto-clickers and spectacular deslots.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645950/215cde709bb957f67fe5548ce339e45c1d0d7052/ss_215cde709bb957f67fe5548ce339e45c1d0d7052.1920x1080.jpg?t=1795801077",
+      "firstSeen": "2026-11-28T23:55:20.218Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5608140,
+      "name": "Seaside Treasures",
+      "description": "Dig, clean, collect and sell the treasures hidden on your own stretch of coast. Upgrade your tools and cottage, enlist animal helpers, and discover new finds and rare events across seasons in this first-person beachcombing game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608140/370b5422f30539e7f54763a3ae7b6af068d707c5/ss_370b5422f30539e7f54763a3ae7b6af068d707c5.1920x1080.jpg?t=1795901835",
+      "firstSeen": "2026-11-28T23:55:20.218Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5557340,
+      "name": "Pressing Matters - Hydraulic Press Idler",
+      "description": "Pressing Matters is an incremental game about crushing things with a hydraulic press. Buy objects, smash them for views, and spend those views on upgrades and even stranger things to crush.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557340/2c14f5fc777b0a45deb5d5ab98e325f3c4b06632/ss_2c14f5fc777b0a45deb5d5ab98e325f3c4b06632.1920x1080.jpg?t=1795903507",
+      "firstSeen": "2026-11-28T23:55:20.218Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5387330,
+      "name": "Smash & Stash",
+      "description": "Slam the table. Flip the caps. See what you got. A retro 90s collect-'em-all idle game where every pack is a small thrill, every dollar makes your slam hit harder, and a stranger in a long coat keeps leaving new catalogs on your desk.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387330/461e6ce0347cb6f172490f73ff05fe6456eec0db/ss_461e6ce0347cb6f172490f73ff05fe6456eec0db.1920x1080.jpg?t=1795909133",
+      "firstSeen": "2026-11-28T23:55:20.218Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4814650,
+      "name": "Not Quite Trash",
+      "description": "Team up with your friends in this chaotic co-op shop simulator! Dig through one giant pile of junk, organize your finds, and run your own shop together. Meet quirky customers, discover ridiculous items, upgrade your business, and turn trash into profit!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814650/295ef814ea27c8d358aed40190b6e802d7b58021/ss_295ef814ea27c8d358aed40190b6e802d7b58021.1920x1080.jpg?t=1796129734",
+      "firstSeen": "2026-11-28T23:55:20.218Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5553880,
+      "name": "Dead On Arrival",
+      "description": "Dead on Arrival is a high-stakes race between daredevil ghosts to deliver the most grub and make the most cash! Up to four players speed through the undead city of Necropolis on souped-up scooters, Phase Boost through walls and slam into rivals to steal their deliveries for themselves!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553880/5519bf49288984fa67c0a46710d7c7f34b7b43e7/ss_5519bf49288984fa67c0a46710d7c7f34b7b43e7.1920x1080.jpg?t=1795893965",
+      "firstSeen": "2026-11-28T23:55:20.218Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5489740,
+      "name": "PETTY CASH",
+      "description": "Pet cats and dogs with your cursor and coins burst out of their fur. Sweep every coin into the jar, because rent is due every two nights. Short on rent? The Dealer offers double or nothing. Lose, and the save is gone.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489740/00229c1c138b3ad81b84a2c79291fa5c84a1aee5/ss_00229c1c138b3ad81b84a2c79291fa5c84a1aee5.1920x1080.jpg?t=1795903838",
+      "firstSeen": "2026-11-28T23:55:20.218Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 3350570,
+      "name": "Kingsbane",
+      "description": "Raid gothic fortresses in a 2D action-platformer RPG. Choose from heroes with distinct fighting styles, hunt for rare gear, and defeat the infernal kings. Replay stages to try new routes and builds. Play solo or team up with up to three friends in local or online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3350570/6aa2bf33e34e459529fc2808c9ce1d33b6b0a2db/ss_6aa2bf33e34e459529fc2808c9ce1d33b6b0a2db.1920x1080.jpg?t=1796066517",
+      "firstSeen": "2026-11-28T23:55:20.218Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5590640,
+      "name": "BREAK MOUNTAIN",
+      "description": "One mountain in the middle of an island. Your contract: clear all one million blocks. Start with a hammer, demolish the mountain with drills, bombs, and wrecking balls, and connect machines with railways and transport pipes to process and sell resources.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590640/79a71c68b95ab5623a322c8adac950fa11f47546/ss_79a71c68b95ab5623a322c8adac950fa11f47546.1920x1080.jpg?t=1795963760",
+      "firstSeen": "2026-11-28T18:30:58.835Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 5619430,
+      "name": "Coreward",
+      "description": "Coreward is an idle mining game where your ship does the flying and you make the calls. Crack asteroids, refine the haul, and spend it on a skill tree of over 200 upgrades as you push through eight belts, each richer and more dangerous than the last.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619430/d71e3b49a555e9a8d11ee1d7c475e078b409767d/ss_d71e3b49a555e9a8d11ee1d7c475e078b409767d.1920x1080.jpg?t=1795978289",
+      "firstSeen": "2026-11-28T18:30:58.835Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4284820,
+      "name": "Little Dutch Market",
+      "description": "Build and decorate your own dream Dutch market! Make your customers smile while you use your proceeds to add more stalls, select what to sell and experience the meaning of the mythical word 'Gezellig!'",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4284820/d8c862c7f9158d410423af49d9164e3096d836d0/ss_d8c862c7f9158d410423af49d9164e3096d836d0.1920x1080.jpg?t=1795882853",
+      "firstSeen": "2026-11-28T18:30:58.835Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5636640,
+      "name": "Forge Frenzy",
+      "description": "A blacksmith roguelite about pushing your luck. Every hammer strike adds a modifier of your choice and raises the chance the weapon shatters. Keep it or strike again, then watch the hero take your creation into an auto-battle across 20 fights and four bosses.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636640/36b27678b0ab489dba7368f3217e5ae28f205679/ss_36b27678b0ab489dba7368f3217e5ae28f205679.1920x1080.jpg?t=1795704164",
+      "firstSeen": "2026-11-28T18:30:58.835Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5375750,
+      "name": "Terradune: Reclamation",
+      "description": "Terradune burned. As the Knight, cross marsh, forest, mine and frozen shore alone, send timber, food and people home, and see the village rise again. A top-down pixel-art action RPG with sword combat, a new Ability Tree and reforged Character Mastery.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375750/745778e697ec5f3bd2f14f192e70c7f837e9b030/ss_745778e697ec5f3bd2f14f192e70c7f837e9b030.1920x1080.jpg?t=1795886274",
+      "firstSeen": "2026-11-28T18:30:58.835Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4900960,
+      "name": "Wonderful Wizard Reverie",
+      "description": "A cozy farming life and a spell-slinging physics adventure in one storybook world. Farm, fish, decorate, raise a magical pet, befriend a whole town, and arc wand magic through 200 hand-crafted levels — solo or in local split-screen co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900960/614d5847402fab86d78e2581e40df9d529356f83/ss_614d5847402fab86d78e2581e40df9d529356f83.1920x1080.jpg?t=1795888311",
+      "firstSeen": "2026-11-28T18:30:58.835Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4272690,
+      "name": "LAN Buddies for Life",
+      "description": "You fell asleep mid-game with your friends and woke up in a world broken by the Eclipse. Each friend fell into a different game. Find them at Gunda's Tavern: a spell arena, an endless march, a hunt, a crypt and a tavern defense, with one character and one stash for all of them.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4272690/341a86ed3847e4a5d8ce871835c919a75d92d43f/ss_341a86ed3847e4a5d8ce871835c919a75d92d43f.1920x1080.jpg?t=1795882787",
+      "firstSeen": "2026-11-28T18:30:58.835Z",
+      "mechanic": "party",
+      "score": 5
+    },
     {
       "id": 5570220,
       "name": "Demuck: Mud Cleanup Simulator",
@@ -41,7 +176,7 @@
       "id": 5641190,
       "name": "Fumble Peak",
       "description": "One body. Four limbs. Every limb controlled by a different friend. Climb a cartoon mountain in chaotic online co-op while goats headbutt you, monkeys throw banana peels and your arms burn out. If one friend lets go too early... everyone falls.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641190/900a8e9d5278bf80a11bbdd8ab56c6716d62f1ca/ss_900a8e9d5278bf80a11bbdd8ab56c6716d62f1ca.1920x1080.jpg?t=1796029462",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641190/900a8e9d5278bf80a11bbdd8ab56c6716d62f1ca/ss_900a8e9d5278bf80a11bbdd8ab56c6716d62f1ca.1920x1080.jpg?t=1796162719",
       "firstSeen": "2026-11-28T02:36:11.025Z",
       "mechanic": "party",
       "score": 10
@@ -94,8 +229,8 @@
     {
       "id": 5414570,
       "name": "NanoVac",
-      "description": "NanoVac is an incremental game about a tiny nanobot with a vacuum. Suck up cells, pour them into a huge skill tree, and grow from a feeble little nozzle into the thing infections have nightmares about.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414570/71e0e56f99b74c3f6ce3a821e859130d55e979d8/ss_71e0e56f99b74c3f6ce3a821e859130d55e979d8.1920x1080.jpg?t=1795833257",
+      "description": "A short incremental game about a tiny nanobot with a vacuum and a patient full of trouble. Dive into the body, suck up clusters of cells, and spend everything you collect on a sprawling skill tree.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414570/71e0e56f99b74c3f6ce3a821e859130d55e979d8/ss_71e0e56f99b74c3f6ce3a821e859130d55e979d8.1920x1080.jpg?t=1796147342",
       "firstSeen": "2026-11-28T02:36:11.025Z",
       "mechanic": "incremental",
       "score": 8
@@ -173,15 +308,6 @@
       "score": 8
     },
     {
-      "id": 5614280,
-      "name": "Joga Bonito: Football Roguelike",
-      "description": "A football roguelike deckbuilder. You pick the plays, then step in when it counts: take the penalties and free kicks, settle the duels, call a time-out and fire three powers on Q, W and E. Before every kickoff a roulette draws one rule for the whole match, from giants to a bowling ball.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614280/2829ee067d137ce255f8dc0ce99487719038fe51/ss_2829ee067d137ce255f8dc0ce99487719038fe51.1920x1080.jpg?t=1795808366",
-      "firstSeen": "2026-11-27T20:03:26.869Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
       "id": 5544440,
       "name": "Pool Club",
       "description": "Online pool with realistic physics: 8-ball and 9-ball in 1v1 and 2v2 matches, casual and ranked play, daily tournaments, clubs and much more. Free to play.",
@@ -236,6 +362,15 @@
       "score": 10
     },
     {
+      "id": 5587660,
+      "name": "Cinema Together",
+      "description": "Run a small neighborhood cinema with your friends. Sell tickets, pop the popcorn, keep the 3D and 4D halls running. Then rewrite a script next door, shoot your own movie, and screen it in your own theater. A first-person cinema sim for up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587660/45f3cd77726eef8f61116e4aa2128c9b0735522a/ss_45f3cd77726eef8f61116e4aa2128c9b0735522a.1920x1080.jpg?t=1796016203",
+      "firstSeen": "2026-11-27T11:19:49.625Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
       "id": 5519820,
       "name": "BUBBA PEG SURVIVORS",
       "description": "A hard 3D survivors-like where a few bites can put you down. Your weapons fire themselves, so run, slide, and roll for your life, hunt bounties for big drops, and send every level-up down a peg board. Die, upgrade your farm, go again. 1-4 players, online or split screen.",
@@ -281,15 +416,6 @@
       "score": 8
     },
     {
-      "id": 5587660,
-      "name": "Cinema Together",
-      "description": "Run a small neighborhood cinema with your friends. Sell tickets, pop the popcorn, keep the 3D and 4D halls running. Then rewrite a script next door, shoot your own movie, and screen it in your own theater. A first-person cinema sim for up to 4 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587660/45f3cd77726eef8f61116e4aa2128c9b0735522a/ss_45f3cd77726eef8f61116e4aa2128c9b0735522a.1920x1080.jpg?t=1796016203",
-      "firstSeen": "2026-11-27T11:19:49.625Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
       "id": 5466790,
       "name": "HappyBirthdayOnline",
       "description": "Say “congrats” with a slap! Get together as wobbly characters and celebrate the guest of honor with a slap. A simple online party game anyone can jump into for birthdays, anniversaries, and streaming milestones.",
@@ -302,7 +428,7 @@
       "id": 5383900,
       "name": "Curvelicious 2",
       "description": "A multiplayer snake game in 3D. Your Curve never stops and leaves a trail that kills anyone who touches it, you included. Box your friends in, slip through the gaps, blast new ones and be the last one alive. Up to 8 players on one screen or online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383900/2ac6b14a1b8143e14a80f4d43b72a4249a9a50e8/ss_2ac6b14a1b8143e14a80f4d43b72a4249a9a50e8.1920x1080.jpg?t=1795924319",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383900/2ac6b14a1b8143e14a80f4d43b72a4249a9a50e8/ss_2ac6b14a1b8143e14a80f4d43b72a4249a9a50e8.1920x1080.jpg?t=1796145587",
       "firstSeen": "2026-11-27T11:19:49.625Z",
       "mechanic": "party",
       "score": 6
@@ -317,15 +443,6 @@
       "score": 10
     },
     {
-      "id": 5571680,
-      "name": "Ball of Goof",
-      "description": "A game you've never played before! Explore this world with up to 4 peeps (that's slang for people) in this comedically-driven open world sandbox by platforming through challenging challenges, unlock new abilities &amp; uncover the delicious lore behind the ultimate question... What is a Ball of Goof?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5571680/a0bcb5e230a3f008a2477519d3d5a865a579c9b6/ss_a0bcb5e230a3f008a2477519d3d5a865a579c9b6.1920x1080.jpg?t=1794610088",
-      "firstSeen": "2026-11-27T02:27:32.383Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
       "id": 5596800,
       "name": "It's Not Funny",
       "description": "Blind, deaf, mute, armless, legless: five friends, one escape! Every player sees only part of the puzzle, so talk fast, trust each other and don't panic. One mistake and the whole team starts over. Can you reach the elevator together?",
@@ -336,9 +453,9 @@
     },
     {
       "id": 3660160,
-      "name": "To Shake, or Not to Shake",
+      "name": "To Shake, or Not to Shake: A Bartender Mystery",
       "description": "Not &quot;to be or not to be&quot;—tonight's question is whether to drink. Sober, the voices in your head drown out the orders. Drunk, your hands shake and the bar starts to spin. Mix cocktails, listen to the regulars and find out what happened to your grandfather. A dark bartending mystery.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660160/a9f8901a4f76bcdf66121444e5b9a0a452fc065a/ss_a9f8901a4f76bcdf66121444e5b9a0a452fc065a.1920x1080.jpg?t=1795551002",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660160/a9f8901a4f76bcdf66121444e5b9a0a452fc065a/ss_a9f8901a4f76bcdf66121444e5b9a0a452fc065a.1920x1080.jpg?t=1796168220",
       "firstSeen": "2026-11-27T02:27:32.383Z",
       "mechanic": "physics",
       "score": 6
@@ -423,123 +540,6 @@
       "firstSeen": "2026-11-26T19:51:11.901Z",
       "mechanic": "incremental",
       "score": 6
-    },
-    {
-      "id": 5624700,
-      "name": "Ragtown",
-      "description": "Everyone in Ragtown has a name, and they remember who threw them. Fling them, drop an anvil on them, send a wave through the fête or hand out dynamite and pick sides. A slapstick physics sandbox built from voxels, where everything breaks bit by bit.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624700/ff802764f3dd2d509a06df115c7d255f9812d530/ss_ff802764f3dd2d509a06df115c7d255f9812d530.1920x1080.jpg?t=1796057850",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5216650,
-      "name": "AIONOIA",
-      "description": "AIONOIA is a minimalist incremental idler about an ancient machine built to spark existence itself. Generate Potential and experiment with powerful modifiers to transform simple circuits into increasingly absurd chain reactions.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5216650/e7cdd711cd4e2a29049af34c44d23e417775371b/ss_e7cdd711cd4e2a29049af34c44d23e417775371b.1920x1080.jpg?t=1795723815",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 4834260,
-      "name": "Neuronz",
-      "description": "An incremental game where you train a real neural network to read handwritten digits. Buy upgrades, then recompile into a bigger, better network you design yourself. At the end, test it on an unseen dataset and compete against others to create the best model.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834260/3ec101698525ad449799749f808b1f5e05bd040e/ss_3ec101698525ad449799749f808b1f5e05bd040e.1920x1080.jpg?t=1795715734",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 2268510,
-      "name": "BoosterWare",
-      "description": "A deckbuilding autobattler incremental where you cheat at your favorite card game. Crack packs, build decks, and install shady tools to automate the grind. Just when you think you’ve seen everything, something new arrives. All running on an early-2000s desktop that feels a little too real.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2268510/7b9dfd9b0f17704e32b0412ce42ace127f2ab573/ss_7b9dfd9b0f17704e32b0412ce42ace127f2ab573.1920x1080.jpg?t=1795720202",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 503540,
-      "name": "Fables of the Kingdom Remastered",
-      "description": "Help the brave hero Kevin restore a beautiful kingdom ruined by the evil sorcerer Balen and rescue the kidnapped princess! Clear roads, gather resources, construct buildings, and wield magic in this remastered, fast-paced time-management strategy game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503540/2c4414a837442fd3b8e3f2d4a988e20107d499cc/ss_2c4414a837442fd3b8e3f2d4a988e20107d499cc.1920x1080.jpg?t=1795693525",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5534380,
-      "name": "Chaotic Toongeon",
-      "description": "The Fantabulous Kingdom seeks its greatest hero: the one who can defeat the villain of the Chaotic Dungeon. Team up to survive monsters, traps and a deadly villain... but only one hero will walk out with the glory. Explore, fight, betray and steal the win. Survive together. Win alone.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534380/2dabb7c49bb12da0167ea8269e14615ecb1181b6/ss_2dabb7c49bb12da0167ea8269e14615ecb1181b6.1920x1080.jpg?t=1796059768",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 5356650,
-      "name": "Go Long!",
-      "description": "A 1-8 player floppy physics sports game. Play catch with your friends, then ruin the friendship in four 3v3 ball sports with banana peels, a very nosy dog and a giant boss at halftime. Win fake money. Gamble it on hats.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356650/07f08ed6c1b66ac794313998f17adb2f9a582cc8/ss_07f08ed6c1b66ac794313998f17adb2f9a582cc8.1920x1080.jpg?t=1795815381",
-      "firstSeen": "2026-11-26T10:44:02.471Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
-      "id": 5182170,
-      "name": "Geoscape",
-      "description": "Explore Earth and beyond at full scale in this cozy retro sandbox. Every city, coast, and mountain rebuilt for you to discover by car, bike, boat, plane, foot, wingsuit &amp; more. Embark on expeditions, beat challenges, race friends, build a career, or follow the road while blasting music.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5182170/55605f6b60cf04c3706942679813f38c4073fe13/ss_55605f6b60cf04c3706942679813f38c4073fe13.1920x1080.jpg?t=1795937597",
-      "firstSeen": "2026-11-26T10:44:02.471Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 4195090,
-      "name": "Sexy Chicken Girl Kisses Rotten Rabbit Man",
-      "description": "Win over a hot girl in a silly point-and-click parody game! Explore her bedroom, solve clever puzzles, survive chaotic minigames, and discover unique relationship-based endings, from wholesome romance to ~youre in control~. A unofficial silly game made for the FNAF community, it's up to you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4195090/bd6de2607e1f209af2e2b217f0872ad5738d3081/ss_bd6de2607e1f209af2e2b217f0872ad5738d3081.1920x1080.jpg?t=1795688901",
-      "firstSeen": "2026-11-26T10:44:02.471Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5062570,
-      "name": "Zombie Princess",
-      "description": "Raise a daughter infected with a zombie virus in this dark fantasy raising simulation. Over 5 years, balance your daily care in secret with dangerous expeditions. Will you cure her humanity, or help her rise as an immortal zombie queen? Discover over 60 unique endings!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5062570/b9cfd18f614fdd8e1a6424322646ac0276b9c680/ss_b9cfd18f614fdd8e1a6424322646ac0276b9c680.1920x1080.jpg?t=1794795478",
-      "firstSeen": "2026-11-26T10:44:02.471Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5482910,
-      "name": "DoumyakuOnline",
-      "description": "DoumyakuOnline is a turn-based 1v1 game where you take turns flipping face-down cards and compete to survive or finish with more cash. The next card could turn the match in your favor or cost you your life.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482910/300d2fb24692c350fd183e8743a566cbf33d13b2/ss_300d2fb24692c350fd183e8743a566cbf33d13b2.1920x1080.jpg?t=1795677897",
-      "firstSeen": "2026-11-26T10:44:02.471Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5621720,
-      "name": "Stress Relief Bamboo Fighter 2 Super Bamboo Man",
-      "description": "Two players, one bamboo fighter! Pull one string each with a friend in this tabletop physics action game. Jump in sync, clear stationery obstacles, protect your balloon, and collect candy as you tackle every stage together.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5621720/1d3182cf609e92ea14a8398ffbca4a2d47624994/ss_1d3182cf609e92ea14a8398ffbca4a2d47624994.1920x1080.jpg?t=1795657645",
-      "firstSeen": "2026-11-26T01:57:48.205Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
-      "id": 5419940,
-      "name": "Brick Together",
-      "description": "A co-op building game for up to 5 players. Shrink to toy size and turn a messy bedroom into the best playroom ever, one giant model at a time. From an arcade machine to a go-kart and a helicopter, bring them all to life, then play, drive and fly everything you built.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419940/49a3ae3d183f7f7e31056df7909f1dcc32a6d085/ss_49a3ae3d183f7f7e31056df7909f1dcc32a6d085.1920x1080.jpg?t=1795712913",
-      "firstSeen": "2026-11-26T01:57:48.205Z",
-      "mechanic": "party",
-      "score": 10
     }
   ]
 }
