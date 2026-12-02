@@ -1,11 +1,119 @@
 {
-  "checkedAt": "2026-12-01T23:41:51.901Z",
+  "checkedAt": "2026-12-02T18:33:53.368Z",
   "games": [
+    {
+      "id": 2934750,
+      "name": "Brew Almighty",
+      "description": "Turn a bucket in a garden shed into the only brewery in town. Brew, bottle and sell door to door, sabotage the lager monopoly, rob the competition and outrun the consequences, alone or with mates who are, legally speaking, &quot;volunteers&quot;. Nice garage.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2934750/2c13b8773cd640f28b4cdcfddd29f98c463c0d4a/ss_2c13b8773cd640f28b4cdcfddd29f98c463c0d4a.1920x1080.jpg?t=1795982339",
+      "firstSeen": "2026-11-29T22:42:37.843Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 3887210,
+      "name": "Just Hanging Around",
+      "description": "A Hangman inspired co-op game for 1-4 players. Work together to guess words and keep your body intact, or challenge your friends to duels in a medieval town.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3887210/97ea5c2367804cb4f564a20287a0779accdb74cc/ss_97ea5c2367804cb4f564a20287a0779accdb74cc.1920x1080.jpg?t=1795970683",
+      "firstSeen": "2026-11-29T22:42:37.843Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 2075260,
+      "name": "Cities Restored",
+      "description": "Cities Restored is a minimalist strategy game about accumulating points by rejuvenating toxic landscapes and building beautiful cities within a time limit.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2075260/dc3bade491fc5eae923f8569f7bfe95e240d1b0d/ss_dc3bade491fc5eae923f8569f7bfe95e240d1b0d.1920x1080.jpg?t=1796003188",
+      "firstSeen": "2026-11-29T22:42:37.843Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5646250,
+      "name": "Little Meadow",
+      "description": "Rest your mouse on an apple tree, a crate or a beehive: your tiny farmers pick, carry and sell everything at the market. A cozy idle farming game with no clicking. Sell the farm, grow your talent tree and unlock 15 products.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646250/a30d5681875cc44cf84e4097b8fc4304e4dd62f2/ss_a30d5681875cc44cf84e4097b8fc4304e4dd62f2.1920x1080.jpg?t=1795963659",
+      "firstSeen": "2026-11-29T16:10:41.989Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5574790,
+      "name": "TANK 2007",
+      "description": "Blast through walls, shoot down incoming shells, and defend your HQ in a top-down tank arcade. Play solo or bring a friend for online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5574790/28fbd4316bbd211e8a24b73962fa015657406596/ss_28fbd4316bbd211e8a24b73962fa015657406596.1920x1080.jpg?t=1796200656",
+      "firstSeen": "2026-11-29T16:10:41.989Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 4934720,
+      "name": "Trials Of The Void",
+      "description": "Trials of the Void is a co-op survival crafting and base defense game for up to four players. Explore, gather, craft, and upgrade your castle by day. When night falls, the Void awakens. Defend what you've built, survive the relentless siege, and prepare to face another day.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934720/0c575bd029c788ea7ac7566708bcdf8225630982/ss_0c575bd029c788ea7ac7566708bcdf8225630982.1920x1080.jpg?t=1795943582",
+      "firstSeen": "2026-11-29T16:10:41.989Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5562050,
+      "name": "Pixel Inc.",
+      "description": "Every pixel on this planet has to go. You have balls. Protect the doomies, they have to reach The Core",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562050/4ba9ca51e3b295c5c7790ccd8c5019f3451f675f/ss_4ba9ca51e3b295c5c7790ccd8c5019f3451f675f.1920x1080.jpg?t=1796213705",
+      "firstSeen": "2026-11-29T16:10:41.989Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5453220,
+      "name": "Terrible Children",
+      "description": "Ready to cause some trouble? Terrible Children is a chaotic first-person party game for up to 4 players. Dash around in shopping carts, steal points from your rivals with tomatoes and crazy abilities, and fight for the top spot. Survive the chaos!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453220/1a101d3f538dd93f41d29fe07d96825007c1db6e/ss_1a101d3f538dd93f41d29fe07d96825007c1db6e.1920x1080.jpg?t=1795965674",
+      "firstSeen": "2026-11-29T16:10:41.989Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5650640,
+      "name": "Two Billion Chimneys",
+      "description": "It's Christmas Eve, and two billion children are waiting. Build Santa's workshop, launch sleighs as midnight sweeps west around a pixel globe, and click glowing chimneys to deliver by hand. Didn't make it? Rewind the night and try again, stronger.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650640/f0fedf13d53ae200390316ecd86bdf61a6a83b6f/ss_f0fedf13d53ae200390316ecd86bdf61a6a83b6f.1920x1080.jpg?t=1796223892",
+      "firstSeen": "2026-11-29T07:05:36.942Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5566580,
+      "name": "The Lickening",
+      "description": "Lick your way through a jawbreaker the size of a building. Team up with up to 3 friends, scoop the Sugar you knock loose, sell it, and buy bigger tongues, faster licks and candy helpers. Clear a layer, beat its mini-game, and find out what's hiding at the center.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566580/f240fd4287cbed0cce87b0aed9c51fca8479af5c/ss_f240fd4287cbed0cce87b0aed9c51fca8479af5c.1920x1080.jpg?t=1795927899",
+      "firstSeen": "2026-11-29T07:05:36.942Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5561040,
+      "name": "My Little Dino Den",
+      "description": "A cozy pixel-art desktop companion. Hatch eggs, name your baby dinos and raise them in a little den on your screen while you work. Feed, pet and tuck them in, then send them into turn-based battles, solo or as a pack of three, to unlock new species and face the dragons.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561040/240737131e5e7a91ba5d12cacd27b6944c8d4ee1/ss_240737131e5e7a91ba5d12cacd27b6944c8d4ee1.1920x1080.jpg?t=1795941228",
+      "firstSeen": "2026-11-29T07:05:36.942Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5560830,
+      "name": "Quick Art Magicians",
+      "description": "QuickArt Magicians is a multiplayer spell-drawing game. Draw a spell, then cast it. Bigger, better drawings make stronger spells. Sloppy ones can backfire. Duel players online or team up with friends. Your power comes from your drawing skill.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5560830/01ffe55be18d93617327eabcfe2be9ee59098e23/ss_01ffe55be18d93617327eabcfe2be9ee59098e23.1920x1080.jpg?t=1795956826",
+      "firstSeen": "2026-11-29T07:05:36.942Z",
+      "mechanic": "party",
+      "score": 8
+    },
     {
       "id": 5645950,
       "name": "Slotline: Slot Car Incremental",
       "description": "Remember the slot car set on the bedroom carpet? Squeeze the throttle, lift for the corners and race from your bedroom to the World Championship in an incremental racing career of garage upgrades, track rebuilds, auto-clickers and spectacular deslots.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645950/215cde709bb957f67fe5548ce339e45c1d0d7052/ss_215cde709bb957f67fe5548ce339e45c1d0d7052.1920x1080.jpg?t=1795801077",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645950/215cde709bb957f67fe5548ce339e45c1d0d7052/ss_215cde709bb957f67fe5548ce339e45c1d0d7052.1920x1080.jpg?t=1796199254",
       "firstSeen": "2026-11-28T23:55:20.218Z",
       "mechanic": "incremental",
       "score": 8
@@ -45,6 +153,15 @@
       "firstSeen": "2026-11-28T23:55:20.218Z",
       "mechanic": "simulator",
       "score": 8
+    },
+    {
+      "id": 5650960,
+      "name": "Live On TV!",
+      "description": "The party game that is a live TV show. Up to 6 players on one couch or online, solo or in teams, 100+ minigames, one trap door. Your TikTok, Twitch, YouTube or Kick chat sits in the audience, votes, throws tomatoes and sends breaking news, and the venue grows from a tiny studio to a full stadium.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650960/4e11dd5b4c5b37ef0fca060f5eff3187fb5d370a/ss_4e11dd5b4c5b37ef0fca060f5eff3187fb5d370a.1920x1080.jpg?t=1796163085",
+      "firstSeen": "2026-11-28T23:55:20.218Z",
+      "mechanic": "party",
+      "score": 7
     },
     {
       "id": 5553880,
@@ -178,14 +295,14 @@
       "description": "One body. Four limbs. Every limb controlled by a different friend. Climb a cartoon mountain in chaotic online co-op while goats headbutt you, monkeys throw banana peels and your arms burn out. If one friend lets go too early... everyone falls.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641190/900a8e9d5278bf80a11bbdd8ab56c6716d62f1ca/ss_900a8e9d5278bf80a11bbdd8ab56c6716d62f1ca.1920x1080.jpg?t=1796162719",
       "firstSeen": "2026-11-28T02:36:11.025Z",
-      "mechanic": "party",
+      "mechanic": "incremental",
       "score": 10
     },
     {
       "id": 5454350,
       "name": "Mallet Knights: The Puck of Destiny.",
       "description": "Air hockey for 1–4 knights on one couch or online with friends! Smash the puck past a dragon who just wants a rematch, survive a storm at sea, outrun an avalanche, go ice fishing, or throw a party night with 15+ mini-games. Tilt a DualSense or Steam Deck to steer, or use any stick.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454350/6e4473c71797c4ede8018d99e210b49ca56b31ab/ss_6e4473c71797c4ede8018d99e210b49ca56b31ab.1920x1080.jpg?t=1795824175",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454350/6e4473c71797c4ede8018d99e210b49ca56b31ab/ss_6e4473c71797c4ede8018d99e210b49ca56b31ab.1920x1080.jpg?t=1796213722",
       "firstSeen": "2026-11-28T02:36:11.025Z",
       "mechanic": "party",
       "score": 10
@@ -203,7 +320,7 @@
       "id": 5635360,
       "name": "Digger",
       "description": "Tap to dig, upgrade your tools, and let auto-digging do its thing while you’re away. Uncover fossils, UFOs, side tunnels, and other surprises as you dig deeper—and maybe meet a cat along the way.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635360/8f8b887c2c60b8eb06c4850803e8e8edfef38dd6/ss_8f8b887c2c60b8eb06c4850803e8e8edfef38dd6.1920x1080.jpg?t=1795810211",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635360/8f8b887c2c60b8eb06c4850803e8e8edfef38dd6/ss_8f8b887c2c60b8eb06c4850803e8e8edfef38dd6.1920x1080.jpg?t=1796189616",
       "firstSeen": "2026-11-28T02:36:11.025Z",
       "mechanic": "physics",
       "score": 8
@@ -290,19 +407,10 @@
       "score": 8
     },
     {
-      "id": 4880590,
-      "name": "Just One Bottle",
-      "description": "Protect your island against those who say &quot;Just One Bottle&quot; in this cozy, chaotic island-cleaning game. Collect the garbage, sell it for profit, and use your earnings to upgrade your cleaning operation. Keep your island sparkling, deal with increasingly messy tourists, and turn trash into treasure!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4880590/9c5e1c386c4e2a96241edd6924d7038c8930ec00/ss_9c5e1c386c4e2a96241edd6924d7038c8930ec00.1920x1080.jpg?t=1795794777",
-      "firstSeen": "2026-11-27T20:03:26.869Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 4694630,
       "name": "Some Watermelon Simulator",
       "description": "A mountain of 1,000,000 watermelons just appeared in your backyard. Crush it by hand, sell the juice, build robots and rails, and fight off melon monsters every night. Good luck, farmer!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694630/56809a301868b25c6e5d911991999dcbaf83e0bd/ss_56809a301868b25c6e5d911991999dcbaf83e0bd.1920x1080.jpg?t=1795797240",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694630/56809a301868b25c6e5d911991999dcbaf83e0bd/ss_56809a301868b25c6e5d911991999dcbaf83e0bd.1920x1080.jpg?t=1796203535",
       "firstSeen": "2026-11-27T20:03:26.869Z",
       "mechanic": "physics",
       "score": 8
@@ -327,9 +435,9 @@
     },
     {
       "id": 4461430,
-      "name": "Totally NOT a Game",
+      "name": "Backdated",
       "description": "An incremental office game played on your work computer. Climb from Intern to CEO by delegating, automating and restructuring every job but yours.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461430/0b9d0b0a11a1380b6044826131bc3b27911502dd/ss_0b9d0b0a11a1380b6044826131bc3b27911502dd.1920x1080.jpg?t=1796036071",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461430/0b9d0b0a11a1380b6044826131bc3b27911502dd/ss_0b9d0b0a11a1380b6044826131bc3b27911502dd.1920x1080.jpg?t=1796217873",
       "firstSeen": "2026-11-27T20:03:26.869Z",
       "mechanic": "incremental",
       "score": 6
@@ -383,7 +491,7 @@
       "id": 5465210,
       "name": "Flak Happy",
       "description": "Crew one B-17 with up to four mates. Fly it, bomb it, shoot it, and fix it while everything's on fire. A co-op WW2 bomber roguelite where you walk the fuselage, man the guns, and try to get everyone home alive.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465210/69f18645ed6418c96181de85305c759ea83de1e4/ss_69f18645ed6418c96181de85305c759ea83de1e4.1920x1080.jpg?t=1795775169",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465210/69f18645ed6418c96181de85305c759ea83de1e4/ss_69f18645ed6418c96181de85305c759ea83de1e4.1920x1080.jpg?t=1796233451",
       "firstSeen": "2026-11-27T11:19:49.625Z",
       "mechanic": "party",
       "score": 9
@@ -403,7 +511,7 @@
       "description": "A burger-building roguelite where every ingredient plays a part in the song. Toast, squeeze, stack and foil-wrap to a bossa nova groove. The better you know your recipes, the stronger you get: beat 16 days of sales targets and HQ inspections.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380540/38a2baa3f35315420bf1349f87ec4f39edb2eed6/ss_38a2baa3f35315420bf1349f87ec4f39edb2eed6.1920x1080.jpg?t=1795758782",
       "firstSeen": "2026-11-27T11:19:49.625Z",
-      "mechanic": "incremental",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -431,114 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383900/2ac6b14a1b8143e14a80f4d43b72a4249a9a50e8/ss_2ac6b14a1b8143e14a80f4d43b72a4249a9a50e8.1920x1080.jpg?t=1796145587",
       "firstSeen": "2026-11-27T11:19:49.625Z",
       "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5469830,
-      "name": "Diamond District: Jewelry Shop Simulator",
-      "description": "Buy gold, catch the fakes and flip the real pieces in your own jewelry shop in New York’s Diamond District. Start with $1,000 and one dusty room, stock your cases, haggle at the counter, craft custom pieces and film celebrities for views. Solo or online co-op for 1 to 4.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469830/a8fb01fb522377e5932ba72000275c87ec9ea077/ss_a8fb01fb522377e5932ba72000275c87ec9ea077.1920x1080.jpg?t=1796062754",
-      "firstSeen": "2026-11-27T02:27:32.383Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5596800,
-      "name": "It's Not Funny",
-      "description": "Blind, deaf, mute, armless, legless: five friends, one escape! Every player sees only part of the puzzle, so talk fast, trust each other and don't panic. One mistake and the whole team starts over. Can you reach the elevator together?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596800/b977fac59d52460f4dae50847159701b85219298/ss_b977fac59d52460f4dae50847159701b85219298.1920x1080.jpg?t=1795728840",
-      "firstSeen": "2026-11-27T02:27:32.383Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 3660160,
-      "name": "To Shake, or Not to Shake: A Bartender Mystery",
-      "description": "Not &quot;to be or not to be&quot;—tonight's question is whether to drink. Sober, the voices in your head drown out the orders. Drunk, your hands shake and the bar starts to spin. Mix cocktails, listen to the regulars and find out what happened to your grandfather. A dark bartending mystery.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660160/a9f8901a4f76bcdf66121444e5b9a0a452fc065a/ss_a9f8901a4f76bcdf66121444e5b9a0a452fc065a.1920x1080.jpg?t=1796168220",
-      "firstSeen": "2026-11-27T02:27:32.383Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5494430,
-      "name": "Ink Watch",
-      "description": "A hide-and-seek party game for up to 24 players. Most of you are octos loose in an aquarium after closing, blending into the walls and squeezing through vents. A few of you work the night shift as janitors, chefs, and more, and have until the clock runs out to catch everyone.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494430/fe189a0531719f57f6d4521e29d89abb65d7c332/ss_fe189a0531719f57f6d4521e29d89abb65d7c332.1920x1080.jpg?t=1795715897",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5641660,
-      "name": "Digging Deeper Digger",
-      "description": "Swipe your mouse and the ground gives way. Dig as deep as you can before your oxygen runs out, spend the ore on a stronger pickaxe, and dive again. A 3D low-poly digging incremental that starts on a grassy hill and goes through lava, ice and the Earth's core, all the way out into space.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641660/a404127d996650b5b186202efe8c56a6df5dd350/ss_a404127d996650b5b186202efe8c56a6df5dd350.1920x1080.jpg?t=1796088001",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5605300,
-      "name": "The Hole Wants More",
-      "description": "Swallow candy, grow your hole, and upgrade it to reach even more. Clues from the depths reveal a mysterious story: is the thing you're feeding a friend or a foe?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605300/850a411276a40b8d480473eb6a34c901121f2073/ss_850a411276a40b8d480473eb6a34c901121f2073.1920x1080.jpg?t=1795693643",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5587680,
-      "name": "Send More Squires",
-      "description": "The King has been captured by another kingdom, and every letter ends the same way: &quot;Send more squires.&quot; Train your squires, conquer region after region in an endless march, gather loot to grow your kingdom, and rescue His Majesty!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587680/59190a7934515d0a8d79581609e29e6edb54e9bc/ss_59190a7934515d0a8d79581609e29e6edb54e9bc.1920x1080.jpg?t=1796089970",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5503230,
-      "name": "We need more boiler",
-      "description": "Intercept meteors, gather resources, and keep the boilers running in a polluted Antarctica. Upgrade your base and grow a penguin civilization in this desktop idle game that runs while you do other things.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503230/3abe7eecc69f1e0b2fa694e304772785c03594e7/ss_3abe7eecc69f1e0b2fa694e304772785c03594e7.1920x1080.jpg?t=1795709272",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5497770,
-      "name": "Slimetopia",
-      "description": "Click, build, craft, and defend! Lead a colony of cute slimes in this cozy city-builder clicker. Arm your slimes with munitions to stop the Overlord's thief goblins from plundering your vaults!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497770/5c02cf3d6d0afceb8ec89033f7a851231b2e328b/ss_5c02cf3d6d0afceb8ec89033f7a851231b2e328b.1920x1080.jpg?t=1795776673",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5491160,
-      "name": "Tidy Up the Dwarven Blacksmith Shop",
-      "description": "A cozy tidying game set in a dwarven fantasy shop. Rival orcs ransacked your store and smashed your stock. Shelve every piece, then repair the broken armor, blades and spellbooks by hand at the forge, anvil and workbenches in hands-on mini-games. Show those orcs who runs the best shop in town!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5491160/ed8f14b5c692cb48aa0d192f571820ccf2aa4e8b/ss_ed8f14b5c692cb48aa0d192f571820ccf2aa4e8b.1920x1080.jpg?t=1796042937",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 4579790,
-      "name": "Orbital Maintenance Technician",
-      "description": "The stations in orbit need maintenance! A handful of specialized tools and zero gravity. Drift, dismantle, clean, restore. Just you, your tools, and a job well done. Suit up and get to work!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579790/2a07f607827ef6a36a852ca473f04ed5a2dbf68e/ss_2a07f607827ef6a36a852ca473f04ed5a2dbf68e.1920x1080.jpg?t=1795698737",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5641480,
-      "name": "Total Biology",
-      "description": "A biology study app for the MCAT, AP Biology and college biology, with over 5,700 practice items, a lesson for every topic, flashcards and mock exams. It also includes The Fly Room, a game where you breed and count fruit flies in a 1910 genetics laboratory.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641480/0832e3cf5398430b0feed44eda899680698ff221/ss_0832e3cf5398430b0feed44eda899680698ff221.1920x1080.jpg?t=1795718106",
-      "firstSeen": "2026-11-26T19:51:11.901Z",
-      "mechanic": "incremental",
       "score": 6
     }
   ]
