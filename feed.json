@@ -1,6 +1,87 @@
 {
-  "checkedAt": "2026-12-02T18:33:53.368Z",
+  "checkedAt": "2026-12-03T19:55:20.342Z",
   "games": [
+    {
+      "id": 5407500,
+      "name": "Click the Red Button!",
+      "description": "Click the button, spawn incredible chests, and smash them open for amazing rewards! Upgrade your clicks, unlock powerful abilities, and build your way to bigger and better rewards.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407500/3d20e10fca2469b46c5c827512584d5d0e50303b/ss_3d20e10fca2469b46c5c827512584d5d0e50303b.1920x1080.jpg?t=1796226587",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5296130,
+      "name": "Shooting Range",
+      "description": "Step into the shooting range and unleash over a dozen weapons! Shoot targets, destroy boxes, blow up explosive barrels, and feel the impact of every shot, explosion, and hit.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296130/13ff540d6a4facd33b7a0ab27e78f3129e10b96b/ss_13ff540d6a4facd33b7a0ab27e78f3129e10b96b.1920x1080.jpg?t=1796042298",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5213770,
+      "name": "Grocery Store",
+      "description": "Build your own supermarket from the ground up! Stock the shelves, set your prices, serve your customers, and feel the satisfaction of running a store that is truly yours.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213770/6e9d8da55c635aead5431d00c42058425711100e/ss_6e9d8da55c635aead5431d00c42058425711100e.1920x1080.jpg?t=1796058723",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5208080,
+      "name": "Gold Digging Simulator",
+      "description": "Grab your shovel and dig into a world of hidden riches. Destroy the terrain, uncover gold, upgrade your gear, blast through the earth with dynamite, and see how deep you can go.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208080/37647298d679999ee6408cdc7a8566daf2f9ad97/ss_37647298d679999ee6408cdc7a8566daf2f9ad97.1920x1080.jpg?t=1796058563",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5110990,
+      "name": "Streaming Simulator",
+      "description": "Build your streaming career from a cramped basement to the top of the charts. Play games, entertain your chat, grow your audience, earn money, upgrade your setup, and compete against rival creators on your journey to becoming the #1 streamer.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110990/f4f342c8ba29962519af5eeb78f0399194ccd64e/ss_f4f342c8ba29962519af5eeb78f0399194ccd64e.1920x1080.jpg?t=1795988380",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5209450,
+      "name": "Farmer Life",
+      "description": "Become your own farmer. Plant your crops, work the land, gather resources, and watch your little farm come to life as you build a peaceful life from the ground up.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209450/3902208afbbf742ee180e264f1f0769a7a874add/ss_3902208afbbf742ee180e264f1f0769a7a874add.1920x1080.jpg?t=1796058668",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5650730,
+      "name": "Mind My Mines",
+      "description": "Think you know your friends? One player marks 2 of 6 choices as mines: the ones they can't stand. Everyone else picks 1 and hopes it's safe. A party game for 2–8 players. Only the host needs the Windows Steam game. Friends join free in a browser.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650730/ec0600237338616e0792c0e648e41c7827b66107/ss_ec0600237338616e0792c0e648e41c7827b66107.1920x1080.jpg?t=1796130462",
+      "firstSeen": "2026-11-30T03:45:05.312Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5619210,
+      "name": "Blast Guilds: Bomb Buddies",
+      "description": "Blast Guilds is a fast-paced grid-based action party game. Drop bombs and outlast your friends on the same couch or through online play. The party bomber genre has never been easier to get into and more customizable!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619210/596de9e1ae011fc78abe13deb47703b5bef5164d/ss_596de9e1ae011fc78abe13deb47703b5bef5164d.1920x1080.jpg?t=1796007193",
+      "firstSeen": "2026-11-30T03:45:05.312Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5613730,
+      "name": "Are You Sure?",
+      "description": "Someone at the fire is lying. Find out who. An online game for 3 to 10 people: expose the Bluffers who don't know the secret word, or survive the werewolf nights as a village. Join with a room code, an open room or a Steam invite. Voice chat is built in.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5613730/57dd02085c3c192973d002f6807b5633b2ce08d1/ss_57dd02085c3c192973d002f6807b5633b2ce08d1.1920x1080.jpg?t=1796277028",
+      "firstSeen": "2026-11-30T03:45:05.312Z",
+      "mechanic": "party",
+      "score": 6
+    },
     {
       "id": 2934750,
       "name": "Brew Almighty",
@@ -9,6 +90,33 @@
       "firstSeen": "2026-11-29T22:42:37.843Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5638900,
+      "name": "TCG Grading Simulator",
+      "description": "Run your own trading card grading lab. Cut open parcels, study every card under the loupe and UV light, call the grade, design your label and slab it. Hire staff, stream to a live chat, climb the Grading Index past rival labs and grow from a $250 desk to a company of your own.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638900/7925cd503dce97945d5f75c4dc5d42e88581cbd3/ss_7925cd503dce97945d5f75c4dc5d42e88581cbd3.1920x1080.jpg?t=1795995006",
+      "firstSeen": "2026-11-29T22:42:37.843Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5624110,
+      "name": "Grill Shift",
+      "description": "Take over a small burger joint and make it big: grill patties, stack burgers by the recipe, fry up crispy fries and serve your guests. Order supplies, hire staff and expand day by day – all the way to your own drive-through. All in first person. And get ready for the rush.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624110/c87037f8e079b994f2beb91a41fe59e9c826376d/ss_c87037f8e079b994f2beb91a41fe59e9c826376d.1920x1080.jpg?t=1796316272",
+      "firstSeen": "2026-11-29T22:42:37.843Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5430380,
+      "name": "Banker Milo: Tidy Up the Bank",
+      "description": "Banker Milo: Sort Them Bank is a relaxing organization simulator where you sort nearly 12,000 banknotes and gold bars into the right vaults. Master 16 currencies, earn money via real USD exchange rates, unlock skills, and turn chaos into spotless wealth!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430380/79e77f40bedab637535693364d5239dec600c5fa/ss_79e77f40bedab637535693364d5239dec600c5fa.1920x1080.jpg?t=1795980612",
+      "firstSeen": "2026-11-29T22:42:37.843Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 3887210,
@@ -23,7 +131,7 @@
       "id": 2075260,
       "name": "Cities Restored",
       "description": "Cities Restored is a minimalist strategy game about accumulating points by rejuvenating toxic landscapes and building beautiful cities within a time limit.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2075260/dc3bade491fc5eae923f8569f7bfe95e240d1b0d/ss_dc3bade491fc5eae923f8569f7bfe95e240d1b0d.1920x1080.jpg?t=1796003188",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2075260/dc3bade491fc5eae923f8569f7bfe95e240d1b0d/ss_dc3bade491fc5eae923f8569f7bfe95e240d1b0d.1920x1080.jpg?t=1796309782",
       "firstSeen": "2026-11-29T22:42:37.843Z",
       "mechanic": "incremental",
       "score": 6
@@ -77,7 +185,7 @@
       "id": 5650640,
       "name": "Two Billion Chimneys",
       "description": "It's Christmas Eve, and two billion children are waiting. Build Santa's workshop, launch sleighs as midnight sweeps west around a pixel globe, and click glowing chimneys to deliver by hand. Didn't make it? Rewind the night and try again, stronger.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650640/f0fedf13d53ae200390316ecd86bdf61a6a83b6f/ss_f0fedf13d53ae200390316ecd86bdf61a6a83b6f.1920x1080.jpg?t=1796223892",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650640/9f965d9cff529d33fe1703b2b6981f01f1e8fd95/ss_9f965d9cff529d33fe1703b2b6981f01f1e8fd95.1920x1080.jpg?t=1796255162",
       "firstSeen": "2026-11-29T07:05:36.942Z",
       "mechanic": "physics",
       "score": 8
@@ -122,7 +230,7 @@
       "id": 5608140,
       "name": "Seaside Treasures",
       "description": "Dig, clean, collect and sell the treasures hidden on your own stretch of coast. Upgrade your tools and cottage, enlist animal helpers, and discover new finds and rare events across seasons in this first-person beachcombing game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608140/370b5422f30539e7f54763a3ae7b6af068d707c5/ss_370b5422f30539e7f54763a3ae7b6af068d707c5.1920x1080.jpg?t=1795901835",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608140/370b5422f30539e7f54763a3ae7b6af068d707c5/ss_370b5422f30539e7f54763a3ae7b6af068d707c5.1920x1080.jpg?t=1796321771",
       "firstSeen": "2026-11-28T23:55:20.218Z",
       "mechanic": "simulator",
       "score": 8
@@ -149,7 +257,7 @@
       "id": 4814650,
       "name": "Not Quite Trash",
       "description": "Team up with your friends in this chaotic co-op shop simulator! Dig through one giant pile of junk, organize your finds, and run your own shop together. Meet quirky customers, discover ridiculous items, upgrade your business, and turn trash into profit!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814650/295ef814ea27c8d358aed40190b6e802d7b58021/ss_295ef814ea27c8d358aed40190b6e802d7b58021.1920x1080.jpg?t=1796129734",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814650/b4b06cfaf27ea55b9667a51f4ee2dac9730fd007/ss_b4b06cfaf27ea55b9667a51f4ee2dac9730fd007.1920x1080.jpg?t=1796318237",
       "firstSeen": "2026-11-28T23:55:20.218Z",
       "mechanic": "simulator",
       "score": 8
@@ -158,7 +266,7 @@
       "id": 5650960,
       "name": "Live On TV!",
       "description": "The party game that is a live TV show. Up to 6 players on one couch or online, solo or in teams, 100+ minigames, one trap door. Your TikTok, Twitch, YouTube or Kick chat sits in the audience, votes, throws tomatoes and sends breaking news, and the venue grows from a tiny studio to a full stadium.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650960/4e11dd5b4c5b37ef0fca060f5eff3187fb5d370a/ss_4e11dd5b4c5b37ef0fca060f5eff3187fb5d370a.1920x1080.jpg?t=1796163085",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650960/4e11dd5b4c5b37ef0fca060f5eff3187fb5d370a/ss_4e11dd5b4c5b37ef0fca060f5eff3187fb5d370a.1920x1080.jpg?t=1796310195",
       "firstSeen": "2026-11-28T23:55:20.218Z",
       "mechanic": "party",
       "score": 7
@@ -194,7 +302,7 @@
       "id": 5590640,
       "name": "BREAK MOUNTAIN",
       "description": "One mountain in the middle of an island. Your contract: clear all one million blocks. Start with a hammer, demolish the mountain with drills, bombs, and wrecking balls, and connect machines with railways and transport pipes to process and sell resources.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590640/79a71c68b95ab5623a322c8adac950fa11f47546/ss_79a71c68b95ab5623a322c8adac950fa11f47546.1920x1080.jpg?t=1795963760",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590640/79a71c68b95ab5623a322c8adac950fa11f47546/ss_79a71c68b95ab5623a322c8adac950fa11f47546.1920x1080.jpg?t=1796278037",
       "firstSeen": "2026-11-28T18:30:58.835Z",
       "mechanic": "simulator",
       "score": 9
@@ -221,7 +329,7 @@
       "id": 5636640,
       "name": "Forge Frenzy",
       "description": "A blacksmith roguelite about pushing your luck. Every hammer strike adds a modifier of your choice and raises the chance the weapon shatters. Keep it or strike again, then watch the hero take your creation into an auto-battle across 20 fights and four bosses.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636640/36b27678b0ab489dba7368f3217e5ae28f205679/ss_36b27678b0ab489dba7368f3217e5ae28f205679.1920x1080.jpg?t=1795704164",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636640/36b27678b0ab489dba7368f3217e5ae28f205679/ss_36b27678b0ab489dba7368f3217e5ae28f205679.1920x1080.jpg?t=1796291290",
       "firstSeen": "2026-11-28T18:30:58.835Z",
       "mechanic": "physics",
       "score": 6
@@ -302,7 +410,7 @@
       "id": 5454350,
       "name": "Mallet Knights: The Puck of Destiny.",
       "description": "Air hockey for 1–4 knights on one couch or online with friends! Smash the puck past a dragon who just wants a rematch, survive a storm at sea, outrun an avalanche, go ice fishing, or throw a party night with 15+ mini-games. Tilt a DualSense or Steam Deck to steer, or use any stick.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454350/6e4473c71797c4ede8018d99e210b49ca56b31ab/ss_6e4473c71797c4ede8018d99e210b49ca56b31ab.1920x1080.jpg?t=1796213722",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454350/6e4473c71797c4ede8018d99e210b49ca56b31ab/ss_6e4473c71797c4ede8018d99e210b49ca56b31ab.1920x1080.jpg?t=1796247638",
       "firstSeen": "2026-11-28T02:36:11.025Z",
       "mechanic": "party",
       "score": 10
@@ -314,15 +422,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641250/c694f1b787024daecdee74de24d379a1c68811bb/ss_c694f1b787024daecdee74de24d379a1c68811bb.1920x1080.jpg?t=1795827308",
       "firstSeen": "2026-11-28T02:36:11.025Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5635360,
-      "name": "Digger",
-      "description": "Tap to dig, upgrade your tools, and let auto-digging do its thing while you’re away. Uncover fossils, UFOs, side tunnels, and other surprises as you dig deeper—and maybe meet a cat along the way.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635360/8f8b887c2c60b8eb06c4850803e8e8edfef38dd6/ss_8f8b887c2c60b8eb06c4850803e8e8edfef38dd6.1920x1080.jpg?t=1796189616",
-      "firstSeen": "2026-11-28T02:36:11.025Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -392,7 +491,7 @@
       "id": 5594000,
       "name": "My Pet Planet",
       "description": "A small planet sits in the corner of your screen while strange wisps do rituals on it and turn themselves into grass. Spin it, zoom way in to pet the locals or find a pinball table in the woods, and collect living worlds. Uses about 1% of one CPU core.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594000/6a516936d851244ada298b49083fd2cf91ef4d71/ss_6a516936d851244ada298b49083fd2cf91ef4d71.1920x1080.jpg?t=1795987303",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594000/6a516936d851244ada298b49083fd2cf91ef4d71/ss_6a516936d851244ada298b49083fd2cf91ef4d71.1920x1080.jpg?t=1796249673",
       "firstSeen": "2026-11-27T20:03:26.869Z",
       "mechanic": "simulator",
       "score": 8
@@ -410,7 +509,7 @@
       "id": 4694630,
       "name": "Some Watermelon Simulator",
       "description": "A mountain of 1,000,000 watermelons just appeared in your backyard. Crush it by hand, sell the juice, build robots and rails, and fight off melon monsters every night. Good luck, farmer!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694630/56809a301868b25c6e5d911991999dcbaf83e0bd/ss_56809a301868b25c6e5d911991999dcbaf83e0bd.1920x1080.jpg?t=1796203535",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694630/56809a301868b25c6e5d911991999dcbaf83e0bd/ss_56809a301868b25c6e5d911991999dcbaf83e0bd.1920x1080.jpg?t=1796302647",
       "firstSeen": "2026-11-27T20:03:26.869Z",
       "mechanic": "physics",
       "score": 8
@@ -419,7 +518,7 @@
       "id": 5544440,
       "name": "Pool Club",
       "description": "Online pool with realistic physics: 8-ball and 9-ball in 1v1 and 2v2 matches, casual and ranked play, daily tournaments, clubs and much more. Free to play.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544440/43ce08b895f4c86e66c42c66c5819a0304e572d8/ss_43ce08b895f4c86e66c42c66c5819a0304e572d8.1920x1080.jpg?t=1795806746",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544440/43ce08b895f4c86e66c42c66c5819a0304e572d8/ss_43ce08b895f4c86e66c42c66c5819a0304e572d8.1920x1080.jpg?t=1796318596",
       "firstSeen": "2026-11-27T20:03:26.869Z",
       "mechanic": "physics",
       "score": 6
@@ -437,108 +536,9 @@
       "id": 4461430,
       "name": "Backdated",
       "description": "An incremental office game played on your work computer. Climb from Intern to CEO by delegating, automating and restructuring every job but yours.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461430/0b9d0b0a11a1380b6044826131bc3b27911502dd/ss_0b9d0b0a11a1380b6044826131bc3b27911502dd.1920x1080.jpg?t=1796217873",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461430/0b9d0b0a11a1380b6044826131bc3b27911502dd/ss_0b9d0b0a11a1380b6044826131bc3b27911502dd.1920x1080.jpg?t=1796308043",
       "firstSeen": "2026-11-27T20:03:26.869Z",
       "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 3193700,
-      "name": "1985",
-      "description": "Two rival factions. Traitors on both sides. 1985 is a multiplayer social deduction game for 2–12 players. Complete missions, sabotage ATMs, deceive your friends, and expose hidden Rats in a dystopian city under constant surveillance. Who can you really trust?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3193700/8010c47d56625b09d48bd3457245cb84172159e2/ss_8010c47d56625b09d48bd3457245cb84172159e2.1920x1080.jpg?t=1795791300",
-      "firstSeen": "2026-11-27T20:03:26.869Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5249070,
-      "name": "SWEET DELIVERY CO",
-      "description": "Co-op chaos in a candy factory for 1 to 4 players: get cakes, lollipops and candy bags from the belt into the right truck before the clock runs out. With slaps, ragdoll falls, a hamster for a boss and one goal: 20,000 € to buy the factory.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5249070/28d60a1b937e5a8a3136fdbc2d754553d3b4d046/ss_28d60a1b937e5a8a3136fdbc2d754553d3b4d046.1920x1080.jpg?t=1795970783",
-      "firstSeen": "2026-11-27T20:03:26.869Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5648780,
-      "name": "Huerto en Apuros: Garden in Trouble",
-      "description": "Defend your clay garden with up to 4 friends! Catch greedy rabbits by day and survive the Red Moon: endless rounds, 7 huge bosses, wild traps and garden weapons. Co-op in split-screen, LAN and online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5648780/998b1e4c9b834290bbcd453e6b97f4d32a4aa7ec/ss_998b1e4c9b834290bbcd453e6b97f4d32a4aa7ec.1920x1080.jpg?t=1795768827",
-      "firstSeen": "2026-11-27T11:19:49.625Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5587660,
-      "name": "Cinema Together",
-      "description": "Run a small neighborhood cinema with your friends. Sell tickets, pop the popcorn, keep the 3D and 4D halls running. Then rewrite a script next door, shoot your own movie, and screen it in your own theater. A first-person cinema sim for up to 4 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587660/45f3cd77726eef8f61116e4aa2128c9b0735522a/ss_45f3cd77726eef8f61116e4aa2128c9b0735522a.1920x1080.jpg?t=1796016203",
-      "firstSeen": "2026-11-27T11:19:49.625Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5519820,
-      "name": "BUBBA PEG SURVIVORS",
-      "description": "A hard 3D survivors-like where a few bites can put you down. Your weapons fire themselves, so run, slide, and roll for your life, hunt bounties for big drops, and send every level-up down a peg board. Die, upgrade your farm, go again. 1-4 players, online or split screen.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519820/bb732f3d8fb23bb39c5791d9b2a4ccb7ed429e20/ss_bb732f3d8fb23bb39c5791d9b2a4ccb7ed429e20.1920x1080.jpg?t=1795943734",
-      "firstSeen": "2026-11-27T11:19:49.625Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5465210,
-      "name": "Flak Happy",
-      "description": "Crew one B-17 with up to four mates. Fly it, bomb it, shoot it, and fix it while everything's on fire. A co-op WW2 bomber roguelite where you walk the fuselage, man the guns, and try to get everyone home alive.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465210/69f18645ed6418c96181de85305c759ea83de1e4/ss_69f18645ed6418c96181de85305c759ea83de1e4.1920x1080.jpg?t=1796233451",
-      "firstSeen": "2026-11-27T11:19:49.625Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5614790,
-      "name": "One Million Pounds of Snow",
-      "description": "A cozy Christmas incremental game. Scoop one million pounds of snow, sell it and upgrade from a tiny shovel to sleighs and flamethrowers. Hire penguins in knit sweaters, light AFK fire pits and melt the whole pit before Christmas!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614790/c5cc0ce8fc455a330ad2bafbe23635ce31d574b8/ss_c5cc0ce8fc455a330ad2bafbe23635ce31d574b8.1920x1080.jpg?t=1795762530",
-      "firstSeen": "2026-11-27T11:19:49.625Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5380540,
-      "name": "BOSSA BURGER",
-      "description": "A burger-building roguelite where every ingredient plays a part in the song. Toast, squeeze, stack and foil-wrap to a bossa nova groove. The better you know your recipes, the stronger you get: beat 16 days of sales targets and HQ inspections.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5380540/38a2baa3f35315420bf1349f87ec4f39edb2eed6/ss_38a2baa3f35315420bf1349f87ec4f39edb2eed6.1920x1080.jpg?t=1795758782",
-      "firstSeen": "2026-11-27T11:19:49.625Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 3888530,
-      "name": "Crystal Adventures: The Ascent",
-      "description": "Crystal Adventures: The Ascent - an isometric 2D puzzle-adventure. Chain commands based on real programming to build routes, dodge traps, outsmart bosses, and collect crystals. Learn to code through play.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3888530/2079aa021c88acf5df86cb58f40a78bae99267b7/ss_2079aa021c88acf5df86cb58f40a78bae99267b7.1920x1080.jpg?t=1796072177",
-      "firstSeen": "2026-11-27T11:19:49.625Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5466790,
-      "name": "HappyBirthdayOnline",
-      "description": "Say “congrats” with a slap! Get together as wobbly characters and celebrate the guest of honor with a slap. A simple online party game anyone can jump into for birthdays, anniversaries, and streaming milestones.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466790/e57c5183d191cb1fc37009c29568dcc288044f85/ss_e57c5183d191cb1fc37009c29568dcc288044f85.1920x1080.jpg?t=1795763401",
-      "firstSeen": "2026-11-27T11:19:49.625Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5383900,
-      "name": "Curvelicious 2",
-      "description": "A multiplayer snake game in 3D. Your Curve never stops and leaves a trail that kills anyone who touches it, you included. Box your friends in, slip through the gaps, blast new ones and be the last one alive. Up to 8 players on one screen or online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383900/2ac6b14a1b8143e14a80f4d43b72a4249a9a50e8/ss_2ac6b14a1b8143e14a80f4d43b72a4249a9a50e8.1920x1080.jpg?t=1796145587",
-      "firstSeen": "2026-11-27T11:19:49.625Z",
-      "mechanic": "party",
       "score": 6
     }
   ]
