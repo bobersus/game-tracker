@@ -1,6 +1,78 @@
 {
-  "checkedAt": "2026-12-03T19:55:20.342Z",
+  "checkedAt": "2026-12-04T10:12:04.870Z",
   "games": [
+    {
+      "id": 5491580,
+      "name": "Oink & Coin",
+      "description": "Smash a mountain of a million piggy banks with up to 3 friends. Pick locks, crack safes and drill bolts to open every piggy, haul them by wheelbarrow, build a piggy factory, then break your way down a seven-floor pit to the gold floor.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5491580/15b23f58ee9a6ebb8fe51169b2257424b560ae26/ss_15b23f58ee9a6ebb8fe51169b2257424b560ae26.1920x1080.jpg?t=1796047128",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 5608760,
+      "name": "Pixel Pushers",
+      "description": "A cozy pixel-art incremental game about a tiny crew with a big job. Hire Pixlings to haul, conjure and stomp pixels out of the creator, unlock 77 upgrades across a sprawling shop map, and turn every pixel you deliver into a painting worth hanging.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608760/43a54533c9168972805eb26a824532ddf2530a6b/ss_43a54533c9168972805eb26a824532ddf2530a6b.1920x1080.jpg?t=1796061345",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5603580,
+      "name": "Landlord Empire",
+      "description": "Build a pixel-art property empire, one lot at a time. Buy land, raise homes, shops and towers, set rents and keep tenants happy. Ride booming markets, survive crashes, storms and blackouts, outbid rival landlords and grow a sleepy town into a glittering isometric skyline.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603580/cc60e4df5e8e27c9c632351861e76eaebecb3d57/ss_cc60e4df5e8e27c9c632351861e76eaebecb3d57.1920x1080.jpg?t=1796037214",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5594230,
+      "name": "80亿个愿望",
+      "description": "Eight Billion Wishes drops you inside a living American comic book. Wander impossible buildings, drive the city's racing streets, watch a cheese volcano erupt — a world shaped by wishes and imagination.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594230/658a526736249f227bd69d06ad4ec92e064bdd80/ss_658a526736249f227bd69d06ad4ec92e064bdd80.1920x1080.jpg?t=1796027637",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5579480,
+      "name": "Super Slidey Penguins",
+      "description": "Slide, plan and puzzle your way through 120 levels of retro inspired fun! Navigate the tricky obstacles, outwit the pesky enemies and collect the treasures across four frosty worlds.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579480/c41773cb5f4d077b355a8709d9ac7cc46433a5f5/ss_c41773cb5f4d077b355a8709d9ac7cc46433a5f5.1920x1080.jpg?t=1796040921",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5544780,
+      "name": "My Cozy Village",
+      "description": "Build your dream life in a cozy village! Farm, fish, catch bugs, collect treasures, decorate your home, and enjoy a peaceful world that changes with the seasons.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544780/ad1d16e42281664a788cf38d81023f514d9f34a8/ss_ad1d16e42281664a788cf38d81023f514d9f34a8.1920x1080.jpg?t=1796042900",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5530000,
+      "name": "Ice Cream Maker",
+      "description": "Create adorable ice cream masterpieces! Make cones and cups, stack up to 3 scoops, and decorate them with fruits, candies, cookies, and tons of cute stickers. Scoop, bake, freeze, and enjoy!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530000/a8b40b9bf4078e9c567f4ebdc10618e506b1ae4a/ss_a8b40b9bf4078e9c567f4ebdc10618e506b1ae4a.1920x1080.jpg?t=1796042748",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5510770,
+      "name": "Deep Pool",
+      "description": "Drain your backyard pool, haul up strange finds and upgrade your gear. A hatch at the bottom leads far deeper than 2.5 metres. Explore forgotten rooms, follow a song beneath the water, and bring your discoveries back to Whiskey the husky.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5510770/3758b4302e999a3e2f3a046779458bc9c2780715/ss_3758b4302e999a3e2f3a046779458bc9c2780715.1920x1080.jpg?t=1796036868",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
     {
       "id": 5407500,
       "name": "Click the Red Button!",
@@ -41,10 +113,46 @@
       "id": 5110990,
       "name": "Streaming Simulator",
       "description": "Build your streaming career from a cramped basement to the top of the charts. Play games, entertain your chat, grow your audience, earn money, upgrade your setup, and compete against rival creators on your journey to becoming the #1 streamer.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110990/f4f342c8ba29962519af5eeb78f0399194ccd64e/ss_f4f342c8ba29962519af5eeb78f0399194ccd64e.1920x1080.jpg?t=1795988380",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110990/f4f342c8ba29962519af5eeb78f0399194ccd64e/ss_f4f342c8ba29962519af5eeb78f0399194ccd64e.1920x1080.jpg?t=1796329112",
       "firstSeen": "2026-11-30T14:33:46.869Z",
       "mechanic": "simulator",
       "score": 8
+    },
+    {
+      "id": 5634890,
+      "name": "YomiChoice",
+      "description": "Would you rather pick A or B? Make your choice, then guess whether you're in the majority or predict what one friend picked. Play online with 3–8 players, practice solo against the CPU, or discover what your answers say about you in a 30-question personality quiz.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634890/581b31db1198c04bbe352351441a74e458cc6b6b/ss_581b31db1198c04bbe352351441a74e458cc6b6b.1920x1080.jpg?t=1796194931",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5650750,
+      "name": "Frontier Command",
+      "description": "Five lanes. Six armies. One very bad day for the other HQ. Command tanks, knights, crystal titans, bug swarms, skeleton dragons and scrap-built war rigs in fast pixel-art lane battles. Campaign, roguelike Operations, skirmish and online 1v1.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650750/d546606810b6cb0e18faf94e6e20ec8ba83554be/ss_d546606810b6cb0e18faf94e6e20ec8ba83554be.1920x1080.jpg?t=1796183946",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5587690,
+      "name": "Chainsaw Lumber Jackpot",
+      "description": "You chop trees with a chainsaw… so why does a jackpot go off? Chainsaw Lumber Jackpot is an incremental logging roguelite with simple controls and addictive gameplay. Parachute onto the Fruitful Isles chasing one big score: save fuel, tear up the forest, and hit the jackpot with your fruit!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587690/9edb926537770c44a64aee5a765577c19fae7c57/ss_9edb926537770c44a64aee5a765577c19fae7c57.1920x1080.jpg?t=1796271551",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5421620,
+      "name": "Feramek Protocols",
+      "description": "Build and program a squad of up to six Ferameks in this single-player auto-battler. Hunt wild machines for blueprints and Feramek Orbs, create combat Protocols, issue live commands, and outsmart rival Engineers on your path to becoming the Archengineer.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5421620/8a0542d765429bbd16fd399fc087eefe7b526c83/ss_8a0542d765429bbd16fd399fc087eefe7b526c83.1920x1080.jpg?t=1796023020",
+      "firstSeen": "2026-11-30T14:33:46.869Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5209450,
@@ -182,6 +290,15 @@
       "score": 6
     },
     {
+      "id": 5566580,
+      "name": "The Lickening",
+      "description": "Lick your way through a jawbreaker the size of a building with up to 3 friends and proximity voice chat. Scoop the Sugar you knock loose, sell it, and buy bigger tongues, faster licks and candy helpers. Clear a layer, beat its mini-game, and find out what's hiding at the center.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566580/f240fd4287cbed0cce87b0aed9c51fca8479af5c/ss_f240fd4287cbed0cce87b0aed9c51fca8479af5c.1920x1080.jpg?t=1796368945",
+      "firstSeen": "2026-11-29T07:05:36.942Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
       "id": 5650640,
       "name": "Two Billion Chimneys",
       "description": "It's Christmas Eve, and two billion children are waiting. Build Santa's workshop, launch sleighs as midnight sweeps west around a pixel globe, and click glowing chimneys to deliver by hand. Didn't make it? Rewind the night and try again, stronger.",
@@ -191,19 +308,10 @@
       "score": 8
     },
     {
-      "id": 5566580,
-      "name": "The Lickening",
-      "description": "Lick your way through a jawbreaker the size of a building. Team up with up to 3 friends, scoop the Sugar you knock loose, sell it, and buy bigger tongues, faster licks and candy helpers. Clear a layer, beat its mini-game, and find out what's hiding at the center.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566580/f240fd4287cbed0cce87b0aed9c51fca8479af5c/ss_f240fd4287cbed0cce87b0aed9c51fca8479af5c.1920x1080.jpg?t=1795927899",
-      "firstSeen": "2026-11-29T07:05:36.942Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
       "id": 5561040,
       "name": "My Little Dino Den",
       "description": "A cozy pixel-art desktop companion. Hatch eggs, name your baby dinos and raise them in a little den on your screen while you work. Feed, pet and tuck them in, then send them into turn-based battles, solo or as a pack of three, to unlock new species and face the dragons.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561040/240737131e5e7a91ba5d12cacd27b6944c8d4ee1/ss_240737131e5e7a91ba5d12cacd27b6944c8d4ee1.1920x1080.jpg?t=1795941228",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561040/240737131e5e7a91ba5d12cacd27b6944c8d4ee1/ss_240737131e5e7a91ba5d12cacd27b6944c8d4ee1.1920x1080.jpg?t=1796357849",
       "firstSeen": "2026-11-29T07:05:36.942Z",
       "mechanic": "physics",
       "score": 8
@@ -322,7 +430,7 @@
       "description": "Build and decorate your own dream Dutch market! Make your customers smile while you use your proceeds to add more stalls, select what to sell and experience the meaning of the mythical word 'Gezellig!'",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4284820/d8c862c7f9158d410423af49d9164e3096d836d0/ss_d8c862c7f9158d410423af49d9164e3096d836d0.1920x1080.jpg?t=1795882853",
       "firstSeen": "2026-11-28T18:30:58.835Z",
-      "mechanic": "physics",
+      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -351,15 +459,6 @@
       "firstSeen": "2026-11-28T18:30:58.835Z",
       "mechanic": "physics",
       "score": 6
-    },
-    {
-      "id": 4272690,
-      "name": "LAN Buddies for Life",
-      "description": "You fell asleep mid-game with your friends and woke up in a world broken by the Eclipse. Each friend fell into a different game. Find them at Gunda's Tavern: a spell arena, an endless march, a hunt, a crypt and a tavern defense, with one character and one stash for all of them.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4272690/341a86ed3847e4a5d8ce871835c919a75d92d43f/ss_341a86ed3847e4a5d8ce871835c919a75d92d43f.1920x1080.jpg?t=1795882787",
-      "firstSeen": "2026-11-28T18:30:58.835Z",
-      "mechanic": "party",
-      "score": 5
     },
     {
       "id": 5570220,
@@ -409,8 +508,8 @@
     {
       "id": 5454350,
       "name": "Mallet Knights: The Puck of Destiny.",
-      "description": "Air hockey for 1–4 knights on one couch or online with friends! Smash the puck past a dragon who just wants a rematch, survive a storm at sea, outrun an avalanche, go ice fishing, or throw a party night with 15+ mini-games. Tilt a DualSense or Steam Deck to steer, or use any stick.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454350/6e4473c71797c4ede8018d99e210b49ca56b31ab/ss_6e4473c71797c4ede8018d99e210b49ca56b31ab.1920x1080.jpg?t=1796247638",
+      "description": "Air hockey on ice for 1–4 players on one couch or online. Tilt a DualSense, Switch controller or Steam Deck (or use a stick, keyboard and mouse) to steer a tiny knight on a mallet, smash the puck, and win the princess back from a dragon who just wants a rematch.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454350/db2b5f8435b2c29bb115c3f80f11fdfe9a9eb205/ss_db2b5f8435b2c29bb115c3f80f11fdfe9a9eb205.1920x1080.jpg?t=1796365159",
       "firstSeen": "2026-11-28T02:36:11.025Z",
       "mechanic": "party",
       "score": 10
@@ -437,109 +536,10 @@
       "id": 5499640,
       "name": "Tidy KunKun Store",
       "description": "An organizing game made exclusively for IKUNs! After a chaotic &quot;Sing, Dance, Rap&quot; incident, 3400 KunKun figures are scattered everywhere. Sort all 30 types back onto their shelves, earn rewards, and unlock new skills. No timers, no quotas—pure relaxing fun!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499640/675147ae1a838c47cb897dbf068286d6257abb4d/ss_675147ae1a838c47cb897dbf068286d6257abb4d.1920x1080.jpg?t=1795829111",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499640/675147ae1a838c47cb897dbf068286d6257abb4d/ss_675147ae1a838c47cb897dbf068286d6257abb4d.1920x1080.jpg?t=1796366897",
       "firstSeen": "2026-11-28T02:36:11.025Z",
       "mechanic": "simulator",
       "score": 8
-    },
-    {
-      "id": 5414570,
-      "name": "NanoVac",
-      "description": "A short incremental game about a tiny nanobot with a vacuum and a patient full of trouble. Dive into the body, suck up clusters of cells, and spend everything you collect on a sprawling skill tree.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5414570/71e0e56f99b74c3f6ce3a821e859130d55e979d8/ss_71e0e56f99b74c3f6ce3a821e859130d55e979d8.1920x1080.jpg?t=1796147342",
-      "firstSeen": "2026-11-28T02:36:11.025Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4268970,
-      "name": "Drill Deep",
-      "description": "A coalpunk idle clicker about digging the world's deepest hole. You start with a cozy incremental loop, descend into the madness of a haunted mine and end somewhere you shouldn't have gone",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4268970/0ddb7732708b7299033083c73298b5c69b271811/ss_0ddb7732708b7299033083c73298b5c69b271811.1920x1080.jpg?t=1795785356",
-      "firstSeen": "2026-11-28T02:36:11.025Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5317160,
-      "name": "Silverglow Academy Magical Tales",
-      "description": "An anime life-sim JRPG where you play as a &quot;magicless&quot; underdog with a sword. Schedule classes, train, date classmates, and fight tactical battles in a magic-dominated academy. Uncover dark secrets and climb to the top.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5317160/be37602bac3d12533f9c30f0060f89b403d9b30a/ss_be37602bac3d12533f9c30f0060f89b403d9b30a.1920x1080.jpg?t=1796008085",
-      "firstSeen": "2026-11-28T02:36:11.025Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5641720,
-      "name": "Burger Game With No Name",
-      "description": "A silly CO-OP cooking game! Try your best to work together and not get in each others way while trying to make delicious (or disgusting) burgers and sodas. Slip, fall, and shoot your way to the next day!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641720/42e24c9de64eef95758e95fa7606570b60d63fea/ss_42e24c9de64eef95758e95fa7606570b60d63fea.1920x1080.jpg?t=1795797334",
-      "firstSeen": "2026-11-27T20:03:26.869Z",
-      "mechanic": "incremental",
-      "score": 10
-    },
-    {
-      "id": 5623020,
-      "name": "Penguin Inc.",
-      "description": "Will you take the job? With humanity gone, penguins hold the mineral rights to the solar system and they need a manager! Liquidate planetary assets, research new tech, harvest solar power, and satisfy the shareholders. All of that on planets that won't go down without a fight. Mine. Profit. Repeat.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623020/7867b9239ce34412cffbadef2e934d2aacc1be20/ss_7867b9239ce34412cffbadef2e934d2aacc1be20.1920x1080.jpg?t=1795806253",
-      "firstSeen": "2026-11-27T20:03:26.869Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5594000,
-      "name": "My Pet Planet",
-      "description": "A small planet sits in the corner of your screen while strange wisps do rituals on it and turn themselves into grass. Spin it, zoom way in to pet the locals or find a pinball table in the woods, and collect living worlds. Uses about 1% of one CPU core.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594000/6a516936d851244ada298b49083fd2cf91ef4d71/ss_6a516936d851244ada298b49083fd2cf91ef4d71.1920x1080.jpg?t=1796249673",
-      "firstSeen": "2026-11-27T20:03:26.869Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5278000,
-      "name": "Sort The Cats",
-      "description": "Sort The Cats: 7,500 toy cats, 250 kinds and one very messy toy store. Put every cat on its shelf and bring the store into perfect order.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278000/e51b3fe631c4b172ec333c0b12506cb6c9d50622/ss_e51b3fe631c4b172ec333c0b12506cb6c9d50622.1920x1080.jpg?t=1795800602",
-      "firstSeen": "2026-11-27T20:03:26.869Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 4694630,
-      "name": "Some Watermelon Simulator",
-      "description": "A mountain of 1,000,000 watermelons just appeared in your backyard. Crush it by hand, sell the juice, build robots and rails, and fight off melon monsters every night. Good luck, farmer!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4694630/56809a301868b25c6e5d911991999dcbaf83e0bd/ss_56809a301868b25c6e5d911991999dcbaf83e0bd.1920x1080.jpg?t=1796302647",
-      "firstSeen": "2026-11-27T20:03:26.869Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5544440,
-      "name": "Pool Club",
-      "description": "Online pool with realistic physics: 8-ball and 9-ball in 1v1 and 2v2 matches, casual and ranked play, daily tournaments, clubs and much more. Free to play.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544440/43ce08b895f4c86e66c42c66c5819a0304e572d8/ss_43ce08b895f4c86e66c42c66c5819a0304e572d8.1920x1080.jpg?t=1796318596",
-      "firstSeen": "2026-11-27T20:03:26.869Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4898690,
-      "name": "HordeFall",
-      "description": "A bulletheaven x incremental game that runs as a desktop companion in the corner of your screen! While you work, your hero automatically fights thousands of enemies. Unlock upgrades and manage your economy, attributes, and spells. Your screen is your battlefield - minimal space, maximum progress!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4898690/9e3c2642ee0d809ba0209b97f09922caa3401faa/ss_9e3c2642ee0d809ba0209b97f09922caa3401faa.1920x1080.jpg?t=1795803204",
-      "firstSeen": "2026-11-27T20:03:26.869Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 4461430,
-      "name": "Backdated",
-      "description": "An incremental office game played on your work computer. Climb from Intern to CEO by delegating, automating and restructuring every job but yours.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4461430/0b9d0b0a11a1380b6044826131bc3b27911502dd/ss_0b9d0b0a11a1380b6044826131bc3b27911502dd.1920x1080.jpg?t=1796308043",
-      "firstSeen": "2026-11-27T20:03:26.869Z",
-      "mechanic": "incremental",
-      "score": 6
     }
   ]
 }
