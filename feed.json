@@ -1,11 +1,128 @@
 {
-  "checkedAt": "2026-12-04T10:12:04.870Z",
+  "checkedAt": "2026-12-04T19:11:28.245Z",
   "games": [
+    {
+      "id": 5527810,
+      "name": "Frenzy Paws",
+      "description": "A chaotic online party game for 2–16 players. Charge your shove, dodge at the last second and knock your friends off the edge across 80+ deadly minigames, from trapdoor blackjack to a one-on-one knock-out Cup. The last critter standing wins. Friendships won't.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527810/bd18ea47dc9de808b4e5ebc1ce25c2fcf1bf33b9/ss_bd18ea47dc9de808b4e5ebc1ce25c2fcf1bf33b9.1920x1080.jpg?t=1796302396",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 4707240,
+      "name": "Alien Resource Manager",
+      "description": "Job simulation can be a lot of fun if you hire aliens for the Galactic Huge IT Company! Build your career through corporate chaos and remember - keep the balance in the green at all times!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4707240/88c9479733dc22a557e0aa40e691db00e49e28f6/ss_88c9479733dc22a557e0aa40e691db00e49e28f6.1920x1080.jpg?t=1796175874",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5394690,
+      "name": "Seaways",
+      "description": "Start a shipping line and dock every ship yourself. Take cargo contracts in 82 real harbors, buy and name your ships, hire captains and grow from one old coaster in Istanbul to routes around the world. Ships have no brakes, so every berth is yours to get right",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394690/b5db58eefd8bf99465cec19f274844c07a591d89/ss_b5db58eefd8bf99465cec19f274844c07a591d89.1920x1080.jpg?t=1796094586",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5374710,
+      "name": "Purrfect Together: Two Cozy Cats",
+      "description": "Two cats in love and a button just for hugs. Gugu and Mimi take on dozens of adventures in a cozy co-op game: lending a paw with everyday life, caring for each other on bad days and getting silly whenever they can. Share a screen, team up online or go solo. Nobody loses when you play together.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374710/6dc3f2c012986acbefb7deb2faf6a20de1af2b8a/ss_6dc3f2c012986acbefb7deb2faf6a20de1af2b8a.1920x1080.jpg?t=1796067614",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5125720,
+      "name": "Tearable Choices",
+      "description": "A pack-opening roguelite deckbuilder. Rip booster packs at your local card shop, chase the Gem Mint 10, and build a Binder that breaks the box. Every pull is a choice: sell it for cash, keep it to power every pack after it, or send it off for grading.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125720/55fc8e7bcb6d70b9f6f252c8679318890c8f6404/ss_55fc8e7bcb6d70b9f6f252c8679318890c8f6404.1920x1080.jpg?t=1796087528",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5093900,
+      "name": " Cultivation: Alchemy Simulator",
+      "description": "**Cultivation: Alchemy Simulator** blends Chinese fantasy, incremental growth, management, and light roguelite elements. Grow spiritual herbs, refine pills, recover lost formulas, cultivate techniques, befriend fellow cultivators, and ascend toward immortality.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093900/4698a34b4ee7692d0da07b7a7bfb41e3ea61f007/ss_4698a34b4ee7692d0da07b7a7bfb41e3ea61f007.1920x1080.jpg?t=1796118908",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4886010,
+      "name": "Destroy Buildings With Missiles",
+      "description": "An incremental physics-based destruction game. Destroy buildings to earn money. Spend money to upgrade your arsenal. Destroy some more buildings.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4886010/b6e6b8b3405369c86690040968c5e07ddc9daa75/ss_b6e6b8b3405369c86690040968c5e07ddc9daa75.1920x1080.jpg?t=1796126752",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4548510,
+      "name": "Shiki Tea House",
+      "description": "Grow tea, brew drinks, bake desserts, and serve customers in your very own cozy tea house. Decorate and grow your shop, explore a charming semi open world, meet the locals, and discover fun side activities and hidden surprises along the way.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4548510/d260ee08803d691c2f3008e145d6c1a0ddc217ba/ss_d260ee08803d691c2f3008e145d6c1a0ddc217ba.1920x1080.jpg?t=1796185167",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4303170,
+      "name": "El Gato Que Corre",
+      "description": "A pixel cat lives on your desktop: it roams across your monitors, gets dragged around and talks to itself. Collect cats and hats from timed drops, wash and trade up your duplicates, and open a lobby so your friends' cats walk on your screen too.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303170/ef026fac431881f66e77901c6b7cc0b30a37ff7f/ss_ef026fac431881f66e77901c6b7cc0b30a37ff7f.1920x1080.jpg?t=1796124698",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4014820,
+      "name": "Qvack",
+      "description": "Fight endless hordes in Qvack, a 2D roguelike shooter where every run brings unique builds. Cast spells, eat bread, die, earn rewards &amp; repeat. Upgrade your duck and experiment with unique spells and power dynamics to survive as long as possible",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014820/26589a642d92d7a714decbe47285b36509ecdec7/ss_26589a642d92d7a714decbe47285b36509ecdec7.1920x1080.jpg?t=1796052628",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5456680,
+      "name": "Break Shot",
+      "description": "Grab your cue... no, grab a gun. Break Shot is a first-person pool party game for 2-4 players. One Striker lines up the shot while everyone else tries to ruin it with ridiculous items, sabotage, and their own ragdolling bodies. Sink the balls, survive the chaos, win the table.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456680/bbe0460e85886ac29b07e7c14a910b8a6b874804/ss_bbe0460e85886ac29b07e7c14a910b8a6b874804.1920x1080.jpg?t=1796363619",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5465530,
+      "name": "Death By Robot",
+      "description": "A party board game where nobody controls the killer robot. Everybody does. Roll the dice, play your cards and steer it into your rivals, or team up with friends against the AI. Last one standing wins. 2-6 players on one PC, LAN or online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465530/9d0077e31fd108d86505e076f104bf06f33ecc3a/ss_9d0077e31fd108d86505e076f104bf06f33ecc3a.1920x1080.jpg?t=1796240734",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 4517050,
+      "name": "Bubble Hero: The Five Elements",
+      "description": "A cozy survivors-like where enemies become neighbors. Trap the corrupted in bubbles, purify them and bring them home to BubbleHome, a village that grows with every soul you save. Then give them hats, gifts and a reason to fight beside you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4517050/f3a7a04e75e5ec6948ef9c200462104cfde9cdde/ss_f3a7a04e75e5ec6948ef9c200462104cfde9cdde.1920x1080.jpg?t=1796151676",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "physics",
+      "score": 6
+    },
     {
       "id": 5491580,
       "name": "Oink & Coin",
       "description": "Smash a mountain of a million piggy banks with up to 3 friends. Pick locks, crack safes and drill bolts to open every piggy, haul them by wheelbarrow, build a piggy factory, then break your way down a seven-floor pit to the gold floor.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5491580/15b23f58ee9a6ebb8fe51169b2257424b560ae26/ss_15b23f58ee9a6ebb8fe51169b2257424b560ae26.1920x1080.jpg?t=1796047128",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5491580/15b23f58ee9a6ebb8fe51169b2257424b560ae26/ss_15b23f58ee9a6ebb8fe51169b2257424b560ae26.1920x1080.jpg?t=1796384646",
       "firstSeen": "2026-11-30T14:33:46.869Z",
       "mechanic": "simulator",
       "score": 9
@@ -122,7 +239,7 @@
       "id": 5634890,
       "name": "YomiChoice",
       "description": "Would you rather pick A or B? Make your choice, then guess whether you're in the majority or predict what one friend picked. Play online with 3–8 players, practice solo against the CPU, or discover what your answers say about you in a 30-question personality quiz.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634890/581b31db1198c04bbe352351441a74e458cc6b6b/ss_581b31db1198c04bbe352351441a74e458cc6b6b.1920x1080.jpg?t=1796194931",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634890/581b31db1198c04bbe352351441a74e458cc6b6b/ss_581b31db1198c04bbe352351441a74e458cc6b6b.1920x1080.jpg?t=1796385872",
       "firstSeen": "2026-11-30T14:33:46.869Z",
       "mechanic": "party",
       "score": 7
@@ -212,7 +329,7 @@
       "id": 5624110,
       "name": "Grill Shift",
       "description": "Take over a small burger joint and make it big: grill patties, stack burgers by the recipe, fry up crispy fries and serve your guests. Order supplies, hire staff and expand day by day – all the way to your own drive-through. All in first person. And get ready for the rush.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624110/c87037f8e079b994f2beb91a41fe59e9c826376d/ss_c87037f8e079b994f2beb91a41fe59e9c826376d.1920x1080.jpg?t=1796316272",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624110/c87037f8e079b994f2beb91a41fe59e9c826376d/ss_c87037f8e079b994f2beb91a41fe59e9c826376d.1920x1080.jpg?t=1796392092",
       "firstSeen": "2026-11-29T22:42:37.843Z",
       "mechanic": "simulator",
       "score": 8
@@ -313,7 +430,7 @@
       "description": "A cozy pixel-art desktop companion. Hatch eggs, name your baby dinos and raise them in a little den on your screen while you work. Feed, pet and tuck them in, then send them into turn-based battles, solo or as a pack of three, to unlock new species and face the dragons.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561040/240737131e5e7a91ba5d12cacd27b6944c8d4ee1/ss_240737131e5e7a91ba5d12cacd27b6944c8d4ee1.1920x1080.jpg?t=1796357849",
       "firstSeen": "2026-11-29T07:05:36.942Z",
-      "mechanic": "physics",
+      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -365,7 +482,7 @@
       "id": 4814650,
       "name": "Not Quite Trash",
       "description": "Team up with your friends in this chaotic co-op shop simulator! Dig through one giant pile of junk, organize your finds, and run your own shop together. Meet quirky customers, discover ridiculous items, upgrade your business, and turn trash into profit!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814650/b4b06cfaf27ea55b9667a51f4ee2dac9730fd007/ss_b4b06cfaf27ea55b9667a51f4ee2dac9730fd007.1920x1080.jpg?t=1796318237",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814650/b4b06cfaf27ea55b9667a51f4ee2dac9730fd007/ss_b4b06cfaf27ea55b9667a51f4ee2dac9730fd007.1920x1080.jpg?t=1796380137",
       "firstSeen": "2026-11-28T23:55:20.218Z",
       "mechanic": "simulator",
       "score": 8
@@ -421,123 +538,6 @@
       "description": "Coreward is an idle mining game where your ship does the flying and you make the calls. Crack asteroids, refine the haul, and spend it on a skill tree of over 200 upgrades as you push through eight belts, each richer and more dangerous than the last.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619430/d71e3b49a555e9a8d11ee1d7c475e078b409767d/ss_d71e3b49a555e9a8d11ee1d7c475e078b409767d.1920x1080.jpg?t=1795978289",
       "firstSeen": "2026-11-28T18:30:58.835Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 4284820,
-      "name": "Little Dutch Market",
-      "description": "Build and decorate your own dream Dutch market! Make your customers smile while you use your proceeds to add more stalls, select what to sell and experience the meaning of the mythical word 'Gezellig!'",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4284820/d8c862c7f9158d410423af49d9164e3096d836d0/ss_d8c862c7f9158d410423af49d9164e3096d836d0.1920x1080.jpg?t=1795882853",
-      "firstSeen": "2026-11-28T18:30:58.835Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5636640,
-      "name": "Forge Frenzy",
-      "description": "A blacksmith roguelite about pushing your luck. Every hammer strike adds a modifier of your choice and raises the chance the weapon shatters. Keep it or strike again, then watch the hero take your creation into an auto-battle across 20 fights and four bosses.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636640/36b27678b0ab489dba7368f3217e5ae28f205679/ss_36b27678b0ab489dba7368f3217e5ae28f205679.1920x1080.jpg?t=1796291290",
-      "firstSeen": "2026-11-28T18:30:58.835Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5375750,
-      "name": "Terradune: Reclamation",
-      "description": "Terradune burned. As the Knight, cross marsh, forest, mine and frozen shore alone, send timber, food and people home, and see the village rise again. A top-down pixel-art action RPG with sword combat, a new Ability Tree and reforged Character Mastery.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375750/745778e697ec5f3bd2f14f192e70c7f837e9b030/ss_745778e697ec5f3bd2f14f192e70c7f837e9b030.1920x1080.jpg?t=1795886274",
-      "firstSeen": "2026-11-28T18:30:58.835Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4900960,
-      "name": "Wonderful Wizard Reverie",
-      "description": "A cozy farming life and a spell-slinging physics adventure in one storybook world. Farm, fish, decorate, raise a magical pet, befriend a whole town, and arc wand magic through 200 hand-crafted levels — solo or in local split-screen co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900960/614d5847402fab86d78e2581e40df9d529356f83/ss_614d5847402fab86d78e2581e40df9d529356f83.1920x1080.jpg?t=1795888311",
-      "firstSeen": "2026-11-28T18:30:58.835Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5570220,
-      "name": "Demuck: Mud Cleanup Simulator",
-      "description": "You work the wash bay at an iron-ore mine in Australia's Pilbara, blasting caked red mud off haul trucks, excavators and dozers. The mud is simulated, so it comes off in slabs and runs down the drains.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570220/2000b94f6f9bbed2dd5f5bd221c6458a7236e1a1/ss_2000b94f6f9bbed2dd5f5bd221c6458a7236e1a1.1920x1080.jpg?t=1796056070",
-      "firstSeen": "2026-11-28T10:49:21.523Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5410640,
-      "name": "My Secret Lake",
-      "description": "Catch drifting seeds, click to watch them bloom, and grow a secret lake garden right on your desktop. My Secret Lake is a cozy idle game whose plants keep growing while you work, study, or unwind, floating over your own wallpaper or under a sky of its own.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410640/29a65b8cb14ec86230a394aa849fa403ccde575a/ss_29a65b8cb14ec86230a394aa849fa403ccde575a.1920x1080.jpg?t=1795836370",
-      "firstSeen": "2026-11-28T10:49:21.523Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5137660,
-      "name": "Let's Play Catch!",
-      "description": "A laid-back game of catch with friends. Up to 4 players online via room list, room ID or Steam invite. Play 7 minigames like darts, horse racing and balloon fight, or play catch with the CPU on 6 stages. Collect 200+ balls that each fly differently, from a gacha paid with in-game points.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137660/59af2a3271178000816b4cedd21ef67e2b43aafc/ss_59af2a3271178000816b4cedd21ef67e2b43aafc.1920x1080.jpg?t=1796028912",
-      "firstSeen": "2026-11-28T10:49:21.523Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 3352980,
-      "name": "IMBRIUM",
-      "description": "You and a group of friends are the only survivors of a total extermination event in a top-secret government facility located on the moon’s surface. You must coordinate to complete tasks around the facility to ensure it continues running properly, while avoiding or containing anomalies stored there.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352980/b4644cbe75f3d12b78d3a93b66c7b5d72e33b38e/ss_b4644cbe75f3d12b78d3a93b66c7b5d72e33b38e.1920x1080.jpg?t=1795833913",
-      "firstSeen": "2026-11-28T10:49:21.523Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5641190,
-      "name": "Fumble Peak",
-      "description": "One body. Four limbs. Every limb controlled by a different friend. Climb a cartoon mountain in chaotic online co-op while goats headbutt you, monkeys throw banana peels and your arms burn out. If one friend lets go too early... everyone falls.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641190/900a8e9d5278bf80a11bbdd8ab56c6716d62f1ca/ss_900a8e9d5278bf80a11bbdd8ab56c6716d62f1ca.1920x1080.jpg?t=1796162719",
-      "firstSeen": "2026-11-28T02:36:11.025Z",
-      "mechanic": "incremental",
-      "score": 10
-    },
-    {
-      "id": 5454350,
-      "name": "Mallet Knights: The Puck of Destiny.",
-      "description": "Air hockey on ice for 1–4 players on one couch or online. Tilt a DualSense, Switch controller or Steam Deck (or use a stick, keyboard and mouse) to steer a tiny knight on a mallet, smash the puck, and win the princess back from a dragon who just wants a rematch.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454350/db2b5f8435b2c29bb115c3f80f11fdfe9a9eb205/ss_db2b5f8435b2c29bb115c3f80f11fdfe9a9eb205.1920x1080.jpg?t=1796365159",
-      "firstSeen": "2026-11-28T02:36:11.025Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5641250,
-      "name": "My Desk Is a Zoo",
-      "description": "A tiny critter moves onto your desktop and grows as you type, click and play. Hatch 400 critters from 20 realms, fill a cozy zoo, send them on trips and quests, and battle in teams of three. It counts your clicks and keys, never which ones.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641250/c694f1b787024daecdee74de24d379a1c68811bb/ss_c694f1b787024daecdee74de24d379a1c68811bb.1920x1080.jpg?t=1795827308",
-      "firstSeen": "2026-11-28T02:36:11.025Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5626580,
-      "name": "Delivery Claus: Santa Saves Christmas",
-      "description": "Greed and on-demand shipping have taken the joy out of Christmas, and Santa's powers along with it. Now he's doing things the old-fashioned way: on foot, door to door. Help Santa deliver presents to everyone in town, win back his magic and save Christmas.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626580/af2184304088b6ccd1dd02594a166b5ebaa71f51/ss_af2184304088b6ccd1dd02594a166b5ebaa71f51.1920x1080.jpg?t=1796100899",
-      "firstSeen": "2026-11-28T02:36:11.025Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5499640,
-      "name": "Tidy KunKun Store",
-      "description": "An organizing game made exclusively for IKUNs! After a chaotic &quot;Sing, Dance, Rap&quot; incident, 3400 KunKun figures are scattered everywhere. Sort all 30 types back onto their shelves, earn rewards, and unlock new skills. No timers, no quotas—pure relaxing fun!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499640/675147ae1a838c47cb897dbf068286d6257abb4d/ss_675147ae1a838c47cb897dbf068286d6257abb4d.1920x1080.jpg?t=1796366897",
-      "firstSeen": "2026-11-28T02:36:11.025Z",
       "mechanic": "simulator",
       "score": 8
     }
