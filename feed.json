@@ -1,6 +1,87 @@
 {
-  "checkedAt": "2026-12-05T01:53:13.576Z",
+  "checkedAt": "2026-12-05T10:29:29.490Z",
   "games": [
+    {
+      "id": 4870640,
+      "name": "Steal Banana",
+      "description": "Grow your banana empire in a multiplayer farming simulator where nothing is safe. Plant rare trees and collect your bananas, then raid other players farms to steal their crops and take their best trees",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4870640/e02d5556a02e859e2023accd036abe13ab54f53c/ss_e02d5556a02e859e2023accd036abe13ab54f53c.1920x1080.jpg?t=1796342342",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 3796880,
+      "name": "Foxi's Day & Night Kitchen",
+      "description": "Chaotic 1-4 player co-op cooking! By day, boss around your little pangolin helper and team up with friends; after dark, every dish earns bonus points. But your pangolin must sleep, you get drowsy, and wolves steal your food and your pangolin. Grab a frying pan and push on, or find your own strategy?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3796880/59d1b6edec4bbf365bd83175640edddbe546e56f/ss_59d1b6edec4bbf365bd83175640edddbe546e56f.1920x1080.jpg?t=1796128092",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5152130,
+      "name": "Fight for Glory",
+      "description": "A nostalgic feeling action-adventure RPG. The court mage Zaron shattered the Aurora Crown and stole the princess. As Sam, a young ranger, master sword, parry and perfect dodge, explore a living kingdom, brave nine monster-guarded labyrinths, and storm the Black Fortress to bring the light home.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152130/66137902684505911fb1093a567f38c3e474e759/ss_66137902684505911fb1093a567f38c3e474e759.1920x1080.jpg?t=1796076317",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5136710,
+      "name": "Goblin Smasher",
+      "description": "Goblin Smasher is an incremental game where you hover to smash. Wave the hammer over the horde, scoop up the gold, buy 500+ upgrades, forge 10 hammers and free 8 lands. One goblin becomes thousands. No clicking. Just smashing.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5136710/387246518ed86f5e1174e05ecbc982d34cae1786/ss_387246518ed86f5e1174e05ecbc982d34cae1786.1920x1080.jpg?t=1796156804",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5120780,
+      "name": "WheelMate",
+      "description": "Two players, one RC vehicle! One controls the front wheels, the other controls the rear. One mistake costs you both! Overcome obstacles, make your way through the construction site, and team up to shut down a runaway crane. You simply can't drive this thing alone.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120780/e15b11400c100b4de6ce43417c39cf2cc59f8140/ss_e15b11400c100b4de6ce43417c39cf2cc59f8140.1920x1080.jpg?t=1796162604",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5014660,
+      "name": "Waveling Island",
+      "description": "Waveling Island is a Creature-Collecting RPG with Autobattling, that takes place on a beautiful, hand-drawn pixelart island full of creatures called Wavelings. Catch, train and battle these creatures in order to complete quests, gather materials, and make a stake in this new tropical home of yours.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014660/5ac9f0ca6d6bb526e775bee6fa5924f50155a04b/ss_5ac9f0ca6d6bb526e775bee6fa5924f50155a04b.1920x1080.jpg?t=1796145092",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4634150,
+      "name": "Grape Stomper",
+      "description": "Stomp grapes barefoot! A first-person incremental game inspired by traditional winemaking. Crush grapes, sell wine, and buy upgrades to automate your winery. Go from barefoot stomping to rows of busy machines, earning more each day. Secrets await deep in the cellar.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4634150/a8965e959e60aa4251749a74373ebbf3cdcba727/ss_a8965e959e60aa4251749a74373ebbf3cdcba727.1920x1080.jpg?t=1796264915",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4449480,
+      "name": "Rapid Miner",
+      "description": "Turn your workday into a mine. A tiny pixel miner lives in the corner of your screen and swings with every key you type and every click, piling up gold and gems while you work. On a break, open the full game to explore caves, beat bosses and grow a village.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4449480/0915ebfd295457d8b0a96a609ed12d405de26795/ss_0915ebfd295457d8b0a96a609ed12d405de26795.1920x1080.jpg?t=1796126538",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4132690,
+      "name": "HiPet!",
+      "description": "A small game about keeping a pet and getting on with everyday life. Raise a shape-shifting cat, a zen cow or a lazy human. Grow vegetables, cook, build furniture, and send your pet through a door to see the world. Time keeps moving, and your pet grows old. No daily quests.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4132690/829a12a4ffb01d14114b7d10eae9148079eb2eb0/ss_829a12a4ffb01d14114b7d10eae9148079eb2eb0.1920x1080.jpg?t=1796336140",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
     {
       "id": 3347360,
       "name": "\"Dr.\" Rob Grave's Bodybuilding Bash: The Video Game",
@@ -8,15 +89,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347360/6af6cb0a1811fb674dcff739a22d9baadc38df9e/ss_6af6cb0a1811fb674dcff739a22d9baadc38df9e.1920x1080.jpg?t=1796153012",
       "firstSeen": "2026-12-01T23:41:51.901Z",
       "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 2631640,
-      "name": "Rollercoaster Survivors",
-      "description": "Build a haunted theme park, design your own rollercoasters and keep your guests happy, then defend it all when the monsters pour out of the fog. A theme park tycoon with tower defense and roguelike runs: 14 cursed levels, 70+ monsters and a boss.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2631640/bfd4da3a3bc8fa9dbf9790b9d671f2b9a8218877/ss_bfd4da3a3bc8fa9dbf9790b9d671f2b9a8218877.1920x1080.jpg?t=1796135761",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -29,13 +101,67 @@
       "score": 7
     },
     {
-      "id": 2988610,
-      "name": "Boop n Burn",
-      "description": "A party brawler for up to 16 players where the lava never stops rising. Run, climb and shove your mates into it before they do the same to you. Play online or split-screen with four on one PC. Last one standing wins.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988610/6ccbbbac685890cd25f44552e8e6f1a46e8fa0d2/ss_6ccbbbac685890cd25f44552e8e6f1a46e8fa0d2.1920x1080.jpg?t=1796148189",
+      "id": 5187830,
+      "name": "Con-Man",
+      "description": "The imposter word game, finally online: everyone knows the secret word except one player. Take turns writing clues and work out who's bluffing, even when your friends aren't in the same room. A free social deduction party game for 3 to 12 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187830/bbdb9d3e29fd15fdf09417d3a0dbef1c6093298b/ss_bbdb9d3e29fd15fdf09417d3a0dbef1c6093298b.1920x1080.jpg?t=1796256082",
       "firstSeen": "2026-12-01T23:41:51.901Z",
       "mechanic": "party",
       "score": 6
+    },
+    {
+      "id": 5161380,
+      "name": "Draw My Home",
+      "description": "Turn a bare house into your dream home with your own brush. Draw furniture, appliances, toys, and pets by hand, then watch them come alive together in about 7 seconds like magic brushes. 15 rooms, family pets, cute pixel art - completely free.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5161380/8c90aba89e5208adaf52f8deff1697da4117c9b6/ss_8c90aba89e5208adaf52f8deff1697da4117c9b6.1920x1080.jpg?t=1796113702",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4966820,
+      "name": "Tactical Task Bar",
+      "description": "A pixel-art idle squad shooter that lives above your Windows taskbar. Build guns from over 1,100 parts, gear up to three operators and send them into a fought-over city, where they fight, reload and haul back loot on their own while you work.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966820/fd8d5658f6cf6ccaa314766f4ef3df869af416b9/ss_fd8d5658f6cf6ccaa314766f4ef3df869af416b9.1920x1080.jpg?t=1796383930",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4591530,
+      "name": "Star Colony",
+      "description": "StarColony is a resource management &amp; incremental space colony building game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4591530/e9c93e04b365290070688127fb9e19ab006a6e23/ss_e9c93e04b365290070688127fb9e19ab006a6e23.1920x1080.jpg?t=1796140026",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 4557330,
+      "name": "Board Of The Future",
+      "description": "Is it a board? Is it a plane? Is it the coolest, fastest piece of alien technology from the future that you and your friends have ever been riding?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4557330/538db7c1a9f9f88dd27ab25900696d348abb01b9/ss_538db7c1a9f9f88dd27ab25900696d348abb01b9.1920x1080.jpg?t=1796108362",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 2988610,
+      "name": "Boop n Burn",
+      "description": "A party brawler for up to 16 players where the lava never stops rising. Run, climb and shove your mates into it before they do the same to you. Play online or split-screen with four on one PC. Last one standing wins.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988610/6ccbbbac685890cd25f44552e8e6f1a46e8fa0d2/ss_6ccbbbac685890cd25f44552e8e6f1a46e8fa0d2.1920x1080.jpg?t=1796464219",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5155190,
+      "name": "Momentum Core Trials",
+      "description": "A Third Person level-based physics action puzzle game built on the Momentum Core movement and ability toolkit. Players solve traversal puzzles using force, mass, momentum, and time manipulation.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5155190/0c5f29e1d734920eefb79ae7dd12ee89112cb8b6/ss_0c5f29e1d734920eefb79ae7dd12ee89112cb8b6.1920x1080.jpg?t=1796354603",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "incremental",
+      "score": 5
     },
     {
       "id": 5527810,
@@ -52,7 +178,7 @@
       "description": "Job simulation can be a lot of fun if you hire aliens for the Galactic Huge IT Company! Build your career through corporate chaos and remember - keep the balance in the green at all times!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4707240/88c9479733dc22a557e0aa40e691db00e49e28f6/ss_88c9479733dc22a557e0aa40e691db00e49e28f6.1920x1080.jpg?t=1796175874",
       "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "incremental",
+      "mechanic": "simulator",
       "score": 9
     },
     {
@@ -152,15 +278,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4886010/b6e6b8b3405369c86690040968c5e07ddc9daa75/ss_b6e6b8b3405369c86690040968c5e07ddc9daa75.1920x1080.jpg?t=1796126752",
       "firstSeen": "2026-12-01T04:57:23.962Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4303170,
-      "name": "El Gato Que Corre",
-      "description": "A pixel cat lives on your desktop: it roams across your monitors, gets dragged around and talks to itself. Collect cats and hats from timed drops, wash and trade up your duplicates, and open a lobby so your friends' cats walk on your screen too.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303170/ef026fac431881f66e77901c6b7cc0b30a37ff7f/ss_ef026fac431881f66e77901c6b7cc0b30a37ff7f.1920x1080.jpg?t=1796124698",
-      "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -383,7 +500,7 @@
       "id": 5634890,
       "name": "YomiChoice",
       "description": "Would you rather pick A or B? Make your choice, then guess whether you're in the majority or predict what one friend picked. Play online with 3–8 players, practice solo against the CPU, or discover what your answers say about you in a 30-question personality quiz.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634890/581b31db1198c04bbe352351441a74e458cc6b6b/ss_581b31db1198c04bbe352351441a74e458cc6b6b.1920x1080.jpg?t=1796385872",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634890/581b31db1198c04bbe352351441a74e458cc6b6b/ss_581b31db1198c04bbe352351441a74e458cc6b6b.1920x1080.jpg?t=1796443967",
       "firstSeen": "2026-11-30T14:33:46.869Z",
       "mechanic": "party",
       "score": 7
@@ -422,123 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209450/3902208afbbf742ee180e264f1f0769a7a874add/ss_3902208afbbf742ee180e264f1f0769a7a874add.1920x1080.jpg?t=1796058668",
       "firstSeen": "2026-11-30T14:33:46.869Z",
       "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5650730,
-      "name": "Mind My Mines",
-      "description": "Think you know your friends? One player marks 2 of 6 choices as mines: the ones they can't stand. Everyone else picks 1 and hopes it's safe. A party game for 2–8 players. Only the host needs the Windows Steam game. Friends join free in a browser.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650730/ec0600237338616e0792c0e648e41c7827b66107/ss_ec0600237338616e0792c0e648e41c7827b66107.1920x1080.jpg?t=1796130462",
-      "firstSeen": "2026-11-30T03:45:05.312Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5619210,
-      "name": "Blast Guilds: Bomb Buddies",
-      "description": "Blast Guilds is a fast-paced grid-based action party game. Drop bombs and outlast your friends on the same couch or through online play. The party bomber genre has never been easier to get into and more customizable!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619210/596de9e1ae011fc78abe13deb47703b5bef5164d/ss_596de9e1ae011fc78abe13deb47703b5bef5164d.1920x1080.jpg?t=1796007193",
-      "firstSeen": "2026-11-30T03:45:05.312Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5613730,
-      "name": "Are You Sure?",
-      "description": "Someone at the fire is lying. Find out who. An online game for 3 to 10 people: expose the Bluffers who don't know the secret word, or survive the werewolf nights as a village. Join with a room code, an open room or a Steam invite. Voice chat is built in.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5613730/57dd02085c3c192973d002f6807b5633b2ce08d1/ss_57dd02085c3c192973d002f6807b5633b2ce08d1.1920x1080.jpg?t=1796277028",
-      "firstSeen": "2026-11-30T03:45:05.312Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 2934750,
-      "name": "Brew Almighty",
-      "description": "Turn a bucket in a garden shed into the only brewery in town. Brew, bottle and sell door to door, sabotage the lager monopoly, rob the competition and outrun the consequences, alone or with mates who are, legally speaking, &quot;volunteers&quot;. Nice garage.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2934750/2c13b8773cd640f28b4cdcfddd29f98c463c0d4a/ss_2c13b8773cd640f28b4cdcfddd29f98c463c0d4a.1920x1080.jpg?t=1795982339",
-      "firstSeen": "2026-11-29T22:42:37.843Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5638900,
-      "name": "TCG Grading Simulator",
-      "description": "Run your own trading card grading lab. Cut open parcels, study every card under the loupe and UV light, call the grade, design your label and slab it. Hire staff, stream to a live chat, climb the Grading Index past rival labs and grow from a $250 desk to a company of your own.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638900/7925cd503dce97945d5f75c4dc5d42e88581cbd3/ss_7925cd503dce97945d5f75c4dc5d42e88581cbd3.1920x1080.jpg?t=1795995006",
-      "firstSeen": "2026-11-29T22:42:37.843Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5624110,
-      "name": "Grill Shift",
-      "description": "Take over a small burger joint and make it big: grill patties, stack burgers by the recipe, fry up crispy fries and serve your guests. Order supplies, hire staff and expand day by day – all the way to your own drive-through. All in first person. And get ready for the rush.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624110/c87037f8e079b994f2beb91a41fe59e9c826376d/ss_c87037f8e079b994f2beb91a41fe59e9c826376d.1920x1080.jpg?t=1796392092",
-      "firstSeen": "2026-11-29T22:42:37.843Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5430380,
-      "name": "Banker Milo: Tidy Up the Bank",
-      "description": "Banker Milo: Sort Them Bank is a relaxing organization simulator where you sort nearly 12,000 banknotes and gold bars into the right vaults. Master 16 currencies, earn money via real USD exchange rates, unlock skills, and turn chaos into spotless wealth!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430380/79e77f40bedab637535693364d5239dec600c5fa/ss_79e77f40bedab637535693364d5239dec600c5fa.1920x1080.jpg?t=1795980612",
-      "firstSeen": "2026-11-29T22:42:37.843Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 3887210,
-      "name": "Just Hanging Around",
-      "description": "A Hangman inspired co-op game for 1-4 players. Work together to guess words and keep your body intact, or challenge your friends to duels in a medieval town.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3887210/97ea5c2367804cb4f564a20287a0779accdb74cc/ss_97ea5c2367804cb4f564a20287a0779accdb74cc.1920x1080.jpg?t=1795970683",
-      "firstSeen": "2026-11-29T22:42:37.843Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 2075260,
-      "name": "Cities Restored",
-      "description": "Cities Restored is a minimalist strategy game about accumulating points by rejuvenating toxic landscapes and building beautiful cities within a time limit.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2075260/dc3bade491fc5eae923f8569f7bfe95e240d1b0d/ss_dc3bade491fc5eae923f8569f7bfe95e240d1b0d.1920x1080.jpg?t=1796309782",
-      "firstSeen": "2026-11-29T22:42:37.843Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5646250,
-      "name": "Little Meadow",
-      "description": "Rest your mouse on an apple tree, a crate or a beehive: your tiny farmers pick, carry and sell everything at the market. A cozy idle farming game with no clicking. Sell the farm, grow your talent tree and unlock 15 products.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646250/a30d5681875cc44cf84e4097b8fc4304e4dd62f2/ss_a30d5681875cc44cf84e4097b8fc4304e4dd62f2.1920x1080.jpg?t=1795963659",
-      "firstSeen": "2026-11-29T16:10:41.989Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5574790,
-      "name": "TANK 2007",
-      "description": "Blast through walls, shoot down incoming shells, and defend your HQ in a top-down tank arcade. Play solo or bring a friend for online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5574790/28fbd4316bbd211e8a24b73962fa015657406596/ss_28fbd4316bbd211e8a24b73962fa015657406596.1920x1080.jpg?t=1796200656",
-      "firstSeen": "2026-11-29T16:10:41.989Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 4934720,
-      "name": "Trials Of The Void",
-      "description": "Trials of the Void is a co-op survival crafting and base defense game for up to four players. Explore, gather, craft, and upgrade your castle by day. When night falls, the Void awakens. Defend what you've built, survive the relentless siege, and prepare to face another day.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934720/0c575bd029c788ea7ac7566708bcdf8225630982/ss_0c575bd029c788ea7ac7566708bcdf8225630982.1920x1080.jpg?t=1795943582",
-      "firstSeen": "2026-11-29T16:10:41.989Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5562050,
-      "name": "Pixel Inc.",
-      "description": "Every pixel on this planet has to go. You have balls. Protect the doomies, they have to reach The Core",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562050/4ba9ca51e3b295c5c7790ccd8c5019f3451f675f/ss_4ba9ca51e3b295c5c7790ccd8c5019f3451f675f.1920x1080.jpg?t=1796213705",
-      "firstSeen": "2026-11-29T16:10:41.989Z",
-      "mechanic": "physics",
       "score": 6
     }
   ]
