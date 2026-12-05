@@ -1,6 +1,42 @@
 {
-  "checkedAt": "2026-12-04T19:11:28.245Z",
+  "checkedAt": "2026-12-05T01:53:13.576Z",
   "games": [
+    {
+      "id": 3347360,
+      "name": "\"Dr.\" Rob Grave's Bodybuilding Bash: The Video Game",
+      "description": "Dig up body parts, stitch together a monster, and sabotage your friends in “Dr.” Rob Grave’s Bodybuilding Bash! A comic party game with private phone controls and a shared-screen race to shout “IT’S ALIVE!” first.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347360/6af6cb0a1811fb674dcff739a22d9baadc38df9e/ss_6af6cb0a1811fb674dcff739a22d9baadc38df9e.1920x1080.jpg?t=1796153012",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 2631640,
+      "name": "Rollercoaster Survivors",
+      "description": "Build a haunted theme park, design your own rollercoasters and keep your guests happy, then defend it all when the monsters pour out of the fog. A theme park tycoon with tower defense and roguelike runs: 14 cursed levels, 70+ monsters and a boss.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2631640/bfd4da3a3bc8fa9dbf9790b9d671f2b9a8218877/ss_bfd4da3a3bc8fa9dbf9790b9d671f2b9a8218877.1920x1080.jpg?t=1796135761",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 2847680,
+      "name": "Channel 21",
+      "description": "Win the hand. Pick who faces the gun. A deadly TV game show played with cards: get closest to 21 without going over and use trump cards to wreck your rivals’ hands. One bullet. Six chambers. Every empty click makes the next trigger pull riskier. Play solo against bots or online with up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847680/ca8337db6b22decf81b9a41bf69da6081351c97f/ss_ca8337db6b22decf81b9a41bf69da6081351c97f.1920x1080.jpg?t=1796156161",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 2988610,
+      "name": "Boop n Burn",
+      "description": "A party brawler for up to 16 players where the lava never stops rising. Run, climb and shove your mates into it before they do the same to you. Play online or split-screen with four on one PC. Last one standing wins.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988610/6ccbbbac685890cd25f44552e8e6f1a46e8fa0d2/ss_6ccbbbac685890cd25f44552e8e6f1a46e8fa0d2.1920x1080.jpg?t=1796148189",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "party",
+      "score": 6
+    },
     {
       "id": 5527810,
       "name": "Frenzy Paws",
@@ -18,6 +54,60 @@
       "firstSeen": "2026-12-01T04:57:23.962Z",
       "mechanic": "incremental",
       "score": 9
+    },
+    {
+      "id": 5651710,
+      "name": "Decillionaire",
+      "description": "An incremental game that begins with a single 1-yen coin on the sidewalk. Pick up loose change and trash, sell it, gather tools and helpers, and keep growing your money-making machine. No game over. Just the pure joy of watching your numbers climb to absurd heights.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651710/cd4c546cb41a6bf5e20573be226598229fb7e6ea/ss_cd4c546cb41a6bf5e20573be226598229fb7e6ea.1920x1080.jpg?t=1796164152",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5651530,
+      "name": "LAN Rally",
+      "description": "Arcade demolition racing made for couch split-screen fun and LAN parties. Smash, jump and wreck each other on 25 tracks. Outrun a dragon and rob a bank with up to 6 friends on one screen, 16 on a LAN, or just challenge the CPU cars. No controllers? Use your phones.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651530/0c7ef9ab800f94d6cfc6e7e67ee7796141c6c2dd/ss_0c7ef9ab800f94d6cfc6e7e67ee7796141c6c2dd.1920x1080.jpg?t=1796289663",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5605240,
+      "name": "Woolly & Coal",
+      "description": "Guide Woolly and Coal, two best-friend sheep, out of the Butcher's farm in a cute 3D puzzle adventure. Lure them with carrots and cabbages, outwit crows, bulls, ghosts and aliens, and play online co-op across four worlds.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605240/db0c6463dd97ffdc5051f5f2bc703be5559151db/ss_db0c6463dd97ffdc5051f5f2bc703be5559151db.1920x1080.jpg?t=1796058693",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5584180,
+      "name": "Christmas Castle Tidy Up Together",
+      "description": "Tidy the kingdom’s scattered treasure in a castle at Christmas. Fill coin baskets, sort goblets and jewels, and unlock abilities as you put things away. Play at your own pace, solo or with up to three friends in online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584180/b204451ced1f74417b13aecb7141746c66a74143/ss_b204451ced1f74417b13aecb7141746c66a74143.1920x1080.jpg?t=1796062846",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5576520,
+      "name": "Pocket Post.",
+      "description": "Deliver the mail. Pocket Post is a minimal strategy game about managing post routes.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5576520/bd9bd64bb4df1abafd7e7866bd08ebfc87f04f74/ss_bd9bd64bb4df1abafd7e7866bd08ebfc87f04f74.1920x1080.jpg?t=1796325731",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5538030,
+      "name": "No Friendship in Shhhhpace",
+      "description": "A 1–4 player last-man-standing survival party game. You play as aliens who got thrown from a crashed spaceship: grab every resource, sabotage your friends, then stay silent to outlast the monster that hunts only by sound. Only one can reach the sun. All models self-made. No game engine used.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538030/7abcd8f86484efa63b5d0ce0ecf969b35ad66144/ss_7abcd8f86484efa63b5d0ce0ecf969b35ad66144.1920x1080.jpg?t=1796065139",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "party",
+      "score": 8
     },
     {
       "id": 5394690,
@@ -65,15 +155,6 @@
       "score": 8
     },
     {
-      "id": 4548510,
-      "name": "Shiki Tea House",
-      "description": "Grow tea, brew drinks, bake desserts, and serve customers in your very own cozy tea house. Decorate and grow your shop, explore a charming semi open world, meet the locals, and discover fun side activities and hidden surprises along the way.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4548510/d260ee08803d691c2f3008e145d6c1a0ddc217ba/ss_d260ee08803d691c2f3008e145d6c1a0ddc217ba.1920x1080.jpg?t=1796185167",
-      "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 4303170,
       "name": "El Gato Que Corre",
       "description": "A pixel cat lives on your desktop: it roams across your monitors, gets dragged around and talks to itself. Collect cats and hats from timed drops, wash and trade up your duplicates, and open a lobby so your friends' cats walk on your screen too.",
@@ -92,6 +173,15 @@
       "score": 8
     },
     {
+      "id": 5538620,
+      "name": "Pigeon Agents",
+      "description": "Online multiplayer game where you blend in, peck, shoot and win.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538620/c02a8cc4217289f672449e3fad70be7b383f8224/ss_c02a8cc4217289f672449e3fad70be7b383f8224.1920x1080.jpg?t=1796056744",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
       "id": 5456680,
       "name": "Break Shot",
       "description": "Grab your cue... no, grab a gun. Break Shot is a first-person pool party game for 2-4 players. One Striker lines up the shot while everyone else tries to ruin it with ridiculous items, sabotage, and their own ragdolling bodies. Sink the balls, survive the chaos, win the table.",
@@ -99,6 +189,51 @@
       "firstSeen": "2026-12-01T04:57:23.962Z",
       "mechanic": "party",
       "score": 7
+    },
+    {
+      "id": 5651460,
+      "name": "Paper Tigers",
+      "description": "Welcome to the jungle. Become the onslaught, and take on a dangerous enemy hidden amongst the trees. Face down deadly defenses with an array of infantry, armor, and support assets. Build your deck right, and power through a slew of threats, or fall to the overwhelming force arrayed against you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651460/e2e0d3ae50e233428496762f9b09a38d04528189/ss_e2e0d3ae50e233428496762f9b09a38d04528189.1920x1080.jpg?t=1796093780",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5637690,
+      "name": "Hullabaloo",
+      "description": "The battle royale your chat plays. Viewers type !play to drop in as fighters, then steer, sponsor and sabotage as the arena erupts. Up to 1,000 players, matches in minutes, last one standing wins.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5637690/b2611a02050ad06b7433a38dc2eab47da8a613c9/ss_b2611a02050ad06b7433a38dc2eab47da8a613c9.1920x1080.jpg?t=1796072900",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5606280,
+      "name": "SPLAT",
+      "description": "Splat is a top-down arcade pest-control game. Swat swarms, beat the clock, and turn your earnings into stronger gear. Tackle increasingly wild service calls with household weapons—from a fly swatter to a throwable chancla.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606280/77cf7d7885f0120469f70b80badb2dd26f35d1d5/ss_77cf7d7885f0120469f70b80badb2dd26f35d1d5.1920x1080.jpg?t=1796051268",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5586890,
+      "name": "Dough Casino",
+      "description": "Dough Casino is a solo/multiplayer (up to 9 players) casino/gambling simulator. No objectives, no hassle, just gambling. Play some of your favorite casino slot and table games without the stress of losing real money. Featuring global &amp; in-session leaderboards! Absolutely NO in-game purchases!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586890/88087b7fcd2f3396f77337eb7151f318daaaf143/ss_88087b7fcd2f3396f77337eb7151f318daaaf143.1920x1080.jpg?t=1796172742",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5577080,
+      "name": "Addicted To Holes",
+      "description": "Drop bombs, go deeper and move onto the next hole while creating explosive chain reactions in this incremental digging game! ",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577080/71ad0658135e415c937b1eea906d32ccd89afff2/ss_71ad0658135e415c937b1eea906d32ccd89afff2.1920x1080.jpg?t=1796372152",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "incremental",
+      "score": 6
     },
     {
       "id": 5465530,
@@ -117,6 +252,15 @@
       "firstSeen": "2026-12-01T04:57:23.962Z",
       "mechanic": "physics",
       "score": 6
+    },
+    {
+      "id": 5640990,
+      "name": "Lowlifes",
+      "description": "One building. One vault. A crew of rival thieves who all want it. Pick your lowlife, slip past the guards, and sabotage everyone else on your way out. A noir heist battle royale where the best plan is ruining someone else's.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640990/b427ab9ae69cc1093d3d03307978e05344e19df2/ss_b427ab9ae69cc1093d3d03307978e05344e19df2.1920x1080.jpg?t=1796158690",
+      "firstSeen": "2026-12-01T04:57:23.962Z",
+      "mechanic": "party",
+      "score": 5
     },
     {
       "id": 5491580,
@@ -396,150 +540,6 @@
       "firstSeen": "2026-11-29T16:10:41.989Z",
       "mechanic": "physics",
       "score": 6
-    },
-    {
-      "id": 5453220,
-      "name": "Terrible Children",
-      "description": "Ready to cause some trouble? Terrible Children is a chaotic first-person party game for up to 4 players. Dash around in shopping carts, steal points from your rivals with tomatoes and crazy abilities, and fight for the top spot. Survive the chaos!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453220/1a101d3f538dd93f41d29fe07d96825007c1db6e/ss_1a101d3f538dd93f41d29fe07d96825007c1db6e.1920x1080.jpg?t=1795965674",
-      "firstSeen": "2026-11-29T16:10:41.989Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5566580,
-      "name": "The Lickening",
-      "description": "Lick your way through a jawbreaker the size of a building with up to 3 friends and proximity voice chat. Scoop the Sugar you knock loose, sell it, and buy bigger tongues, faster licks and candy helpers. Clear a layer, beat its mini-game, and find out what's hiding at the center.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566580/f240fd4287cbed0cce87b0aed9c51fca8479af5c/ss_f240fd4287cbed0cce87b0aed9c51fca8479af5c.1920x1080.jpg?t=1796368945",
-      "firstSeen": "2026-11-29T07:05:36.942Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5650640,
-      "name": "Two Billion Chimneys",
-      "description": "It's Christmas Eve, and two billion children are waiting. Build Santa's workshop, launch sleighs as midnight sweeps west around a pixel globe, and click glowing chimneys to deliver by hand. Didn't make it? Rewind the night and try again, stronger.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650640/9f965d9cff529d33fe1703b2b6981f01f1e8fd95/ss_9f965d9cff529d33fe1703b2b6981f01f1e8fd95.1920x1080.jpg?t=1796255162",
-      "firstSeen": "2026-11-29T07:05:36.942Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5561040,
-      "name": "My Little Dino Den",
-      "description": "A cozy pixel-art desktop companion. Hatch eggs, name your baby dinos and raise them in a little den on your screen while you work. Feed, pet and tuck them in, then send them into turn-based battles, solo or as a pack of three, to unlock new species and face the dragons.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561040/240737131e5e7a91ba5d12cacd27b6944c8d4ee1/ss_240737131e5e7a91ba5d12cacd27b6944c8d4ee1.1920x1080.jpg?t=1796357849",
-      "firstSeen": "2026-11-29T07:05:36.942Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5560830,
-      "name": "Quick Art Magicians",
-      "description": "QuickArt Magicians is a multiplayer spell-drawing game. Draw a spell, then cast it. Bigger, better drawings make stronger spells. Sloppy ones can backfire. Duel players online or team up with friends. Your power comes from your drawing skill.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5560830/01ffe55be18d93617327eabcfe2be9ee59098e23/ss_01ffe55be18d93617327eabcfe2be9ee59098e23.1920x1080.jpg?t=1795956826",
-      "firstSeen": "2026-11-29T07:05:36.942Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5645950,
-      "name": "Slotline: Slot Car Incremental",
-      "description": "Remember the slot car set on the bedroom carpet? Squeeze the throttle, lift for the corners and race from your bedroom to the World Championship in an incremental racing career of garage upgrades, track rebuilds, auto-clickers and spectacular deslots.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645950/215cde709bb957f67fe5548ce339e45c1d0d7052/ss_215cde709bb957f67fe5548ce339e45c1d0d7052.1920x1080.jpg?t=1796199254",
-      "firstSeen": "2026-11-28T23:55:20.218Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5608140,
-      "name": "Seaside Treasures",
-      "description": "Dig, clean, collect and sell the treasures hidden on your own stretch of coast. Upgrade your tools and cottage, enlist animal helpers, and discover new finds and rare events across seasons in this first-person beachcombing game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608140/370b5422f30539e7f54763a3ae7b6af068d707c5/ss_370b5422f30539e7f54763a3ae7b6af068d707c5.1920x1080.jpg?t=1796321771",
-      "firstSeen": "2026-11-28T23:55:20.218Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5557340,
-      "name": "Pressing Matters - Hydraulic Press Idler",
-      "description": "Pressing Matters is an incremental game about crushing things with a hydraulic press. Buy objects, smash them for views, and spend those views on upgrades and even stranger things to crush.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557340/2c14f5fc777b0a45deb5d5ab98e325f3c4b06632/ss_2c14f5fc777b0a45deb5d5ab98e325f3c4b06632.1920x1080.jpg?t=1795903507",
-      "firstSeen": "2026-11-28T23:55:20.218Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5387330,
-      "name": "Smash & Stash",
-      "description": "Slam the table. Flip the caps. See what you got. A retro 90s collect-'em-all idle game where every pack is a small thrill, every dollar makes your slam hit harder, and a stranger in a long coat keeps leaving new catalogs on your desk.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387330/461e6ce0347cb6f172490f73ff05fe6456eec0db/ss_461e6ce0347cb6f172490f73ff05fe6456eec0db.1920x1080.jpg?t=1795909133",
-      "firstSeen": "2026-11-28T23:55:20.218Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4814650,
-      "name": "Not Quite Trash",
-      "description": "Team up with your friends in this chaotic co-op shop simulator! Dig through one giant pile of junk, organize your finds, and run your own shop together. Meet quirky customers, discover ridiculous items, upgrade your business, and turn trash into profit!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814650/b4b06cfaf27ea55b9667a51f4ee2dac9730fd007/ss_b4b06cfaf27ea55b9667a51f4ee2dac9730fd007.1920x1080.jpg?t=1796380137",
-      "firstSeen": "2026-11-28T23:55:20.218Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5650960,
-      "name": "Live On TV!",
-      "description": "The party game that is a live TV show. Up to 6 players on one couch or online, solo or in teams, 100+ minigames, one trap door. Your TikTok, Twitch, YouTube or Kick chat sits in the audience, votes, throws tomatoes and sends breaking news, and the venue grows from a tiny studio to a full stadium.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650960/4e11dd5b4c5b37ef0fca060f5eff3187fb5d370a/ss_4e11dd5b4c5b37ef0fca060f5eff3187fb5d370a.1920x1080.jpg?t=1796310195",
-      "firstSeen": "2026-11-28T23:55:20.218Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5553880,
-      "name": "Dead On Arrival",
-      "description": "Dead on Arrival is a high-stakes race between daredevil ghosts to deliver the most grub and make the most cash! Up to four players speed through the undead city of Necropolis on souped-up scooters, Phase Boost through walls and slam into rivals to steal their deliveries for themselves!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553880/5519bf49288984fa67c0a46710d7c7f34b7b43e7/ss_5519bf49288984fa67c0a46710d7c7f34b7b43e7.1920x1080.jpg?t=1795893965",
-      "firstSeen": "2026-11-28T23:55:20.218Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5489740,
-      "name": "PETTY CASH",
-      "description": "Pet cats and dogs with your cursor and coins burst out of their fur. Sweep every coin into the jar, because rent is due every two nights. Short on rent? The Dealer offers double or nothing. Lose, and the save is gone.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489740/00229c1c138b3ad81b84a2c79291fa5c84a1aee5/ss_00229c1c138b3ad81b84a2c79291fa5c84a1aee5.1920x1080.jpg?t=1795903838",
-      "firstSeen": "2026-11-28T23:55:20.218Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 3350570,
-      "name": "Kingsbane",
-      "description": "Raid gothic fortresses in a 2D action-platformer RPG. Choose from heroes with distinct fighting styles, hunt for rare gear, and defeat the infernal kings. Replay stages to try new routes and builds. Play solo or team up with up to three friends in local or online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3350570/6aa2bf33e34e459529fc2808c9ce1d33b6b0a2db/ss_6aa2bf33e34e459529fc2808c9ce1d33b6b0a2db.1920x1080.jpg?t=1796066517",
-      "firstSeen": "2026-11-28T23:55:20.218Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5590640,
-      "name": "BREAK MOUNTAIN",
-      "description": "One mountain in the middle of an island. Your contract: clear all one million blocks. Start with a hammer, demolish the mountain with drills, bombs, and wrecking balls, and connect machines with railways and transport pipes to process and sell resources.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590640/79a71c68b95ab5623a322c8adac950fa11f47546/ss_79a71c68b95ab5623a322c8adac950fa11f47546.1920x1080.jpg?t=1796278037",
-      "firstSeen": "2026-11-28T18:30:58.835Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
-      "id": 5619430,
-      "name": "Coreward",
-      "description": "Coreward is an idle mining game where your ship does the flying and you make the calls. Crack asteroids, refine the haul, and spend it on a skill tree of over 200 upgrades as you push through eight belts, each richer and more dangerous than the last.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619430/d71e3b49a555e9a8d11ee1d7c475e078b409767d/ss_d71e3b49a555e9a8d11ee1d7c475e078b409767d.1920x1080.jpg?t=1795978289",
-      "firstSeen": "2026-11-28T18:30:58.835Z",
-      "mechanic": "simulator",
-      "score": 8
     }
   ]
 }
