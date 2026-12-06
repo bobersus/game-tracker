@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2026-12-06T08:18:44.358Z",
+  "checkedAt": "2026-12-06T17:15:14.364Z",
   "games": [
+    {
+      "id": 5602510,
+      "name": "Roadworthy",
+      "description": "Run a vehicle inspection station with up to three friends and decide who drives and who cries. Check the papers, crawl under the car, test-drive it and stamp the verdict. Try not to put it through the office.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602510/53cc4664f1372b66bd92df07fad586b0d581d664/ss_53cc4664f1372b66bd92df07fad586b0d581d664.1920x1080.jpg?t=1796215758",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 4102600,
       "name": "Chicken Frontier",
@@ -11,6 +20,15 @@
       "score": 10
     },
     {
+      "id": 5628190,
+      "name": "Hanger University: School of Explosive Arts",
+      "description": "Easy to play. Surprisingly hard to master! Connect, swing, and smash hangers in a playful physics sandbox. Relax during a quick break, experiment with endless combinations, or chase your best score. Discover your own way to play!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628190/c469ee546b574c9c4ed247f89de6d23d737142ca/ss_c469ee546b574c9c4ed247f89de6d23d737142ca.1920x1080.jpg?t=1796220524",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "physics",
+      "score": 9
+    },
+    {
       "id": 4912100,
       "name": "The Fixers Below",
       "description": "Keep a failing underground train alive in this unique co-op horror game. Repair critical systems, scavenge abandoned stations, manage limited equipment, and survive whatever follows you through the tunnels. The train must keep moving at all costs.",
@@ -18,6 +36,96 @@
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5655430,
+      "name": "Borad's Distillery",
+      "description": "A first-person distillery sim. Brew beer, vodka and whisky, spike them with strange effects like laser eyes, haggle with buyers on the street, dodge the police and grow a backyard still into the town's biggest booze empire - solo or with up to 4 friends in online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655430/6a630c30e91721c1f4c21879cf1cbdb6181793cf/ss_6a630c30e91721c1f4c21879cf1cbdb6181793cf.1920x1080.jpg?t=1796217564",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5646010,
+      "name": "Egg Picker: A Cozy Incremental Game",
+      "description": "Collect thousands of dragon eggs, sell them, and upgrade from your bare hands to powerful vacuum, vortex gun, helpful pets and cosmic ball. Clear five elemental areas, discover ancient relics in this cozy first-person incremental game!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646010/588b2ed3207c1fc2711afde5dd58fb4353247ebd/ss_588b2ed3207c1fc2711afde5dd58fb4353247ebd.1920x1080.jpg?t=1796264802",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5645120,
+      "name": "Small Town Racing: Idle",
+      "description": "An idle car-workshop and drag-racing game that lives in a strip along the bottom of your screen. Your crew fixes cars while you work. Spend the cash on cars, upgrade and tune them and climb each town’s ladder of rivals, beat its boss, and move on to new towns and faster cars.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645120/975984d5450b76b4a186af27063f93156dd45541/ss_975984d5450b76b4a186af27063f93156dd45541.1920x1080.jpg?t=1796494734",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5641500,
+      "name": "Dock Skipper",
+      "description": "Fly a gunship through 80 sectors of space. Every few sectors you reach a station. Dock to repair and shop, or fly past and keep going. Each one you skip makes the run hotter, with better rewards and tougher enemies. How long can you keep it up?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641500/75d417134aaf0d809574b9701d7dc2b8c435933a/ss_75d417134aaf0d809574b9701d7dc2b8c435933a.1920x1080.jpg?t=1796180318",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5638190,
+      "name": "Aurebay Tavern",
+      "description": "Build and run a cozy fantasy tavern in the bay town of Aurebay. Design every wall, floor and roof, hire cooks and servers, collect recipes and serve hungry adventurers, all while handling thieves, rowdy thugs and picky food critics.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638190/7b637a08f97825e6b28ce63444cb2299300fceab/ss_7b637a08f97825e6b28ce63444cb2299300fceab.1920x1080.jpg?t=1796175483",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5636190,
+      "name": "Post Bird",
+      "description": "In a world without signals, every letter matters. Run a cozy pigeon post office among the ruins: prepare mail by hand, care for your birds, discover new routes, and meet the people who depend on you. Deliver more than letters—help a broken world stay connected.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636190/f5d6f72877aceb50ac3853d4e6a769c56d01e4e7/ss_f5d6f72877aceb50ac3853d4e6a769c56d01e4e7.1920x1080.jpg?t=1796238134",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5627960,
+      "name": "Next Big Thing",
+      "description": "Run the toy shop by a Tokyo school gate in 1999. Every few days a new craze sweeps the playground, and every order takes two days. Listen to the kids in the park and phone the wholesaler before the rush, or watch last week's craze gather dust in your stock room. A first-person shop simulator.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627960/776c056cfe513e3dd1fbb620808104c9e04ad8d8/ss_776c056cfe513e3dd1fbb620808104c9e04ad8d8.1920x1080.jpg?t=1796222382",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5583580,
+      "name": "Drug Factory Simulator",
+      "description": "Grow, process and synthesize the strongest drug the world has ever seen in Drug Factory Simulator. From a warehouse full of weed plants to an industrial synthesis plant, rise to the top by growing shrooms, making C4 and firing missiles at your competition.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5583580/37c9ee31d1465f032db3408c7fc12e6d60c33854/ss_37c9ee31d1465f032db3408c7fc12e6d60c33854.1920x1080.jpg?t=1796291813",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5564390,
+      "name": "Dice Ledger",
+      "description": "A dice roguelike where chance is your best ally… and your worst enemy. Keep, reroll and manipulate your dice to create unlikely combos. Collect jokers, discover unique dice and watch your scores explode round after round!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564390/70fbb4089d91e92681e46a10e9805f1126e4cebb/ss_70fbb4089d91e92681e46a10e9805f1126e4cebb.1920x1080.jpg?t=1796215713",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5545220,
+      "name": "Deep Beep",
+      "description": "Follow the beep, dig up treasure and sell it at Sandy's beach shack. Then build a robot crew: crab-bots fetch, rovers comb the sand, drones scan, sifters rake. Kick back and watch the beach dig itself while the money rolls in.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545220/23f7daa6cdf912d7c4d689e2e072ed17530cff35/ss_23f7daa6cdf912d7c4d689e2e072ed17530cff35.1920x1080.jpg?t=1796194311",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5521900,
@@ -77,7 +185,7 @@
       "id": 5356550,
       "name": "Dice of Babel",
       "description": "A dice roguelike in an endless Library. Roll, play poker-style figures, stack over 200 items and outlast obsessed bosses who bend the rules, climbing the Tower hexagon by hexagon. Solo or co-op for up to 4. Each hexagon asks. Each throw answers.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356550/c3c64ea89256ccf6cb9b2eaccf3b8909f3248efb/ss_c3c64ea89256ccf6cb9b2eaccf3b8909f3248efb.1920x1080.jpg?t=1796298188",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356550/c3c64ea89256ccf6cb9b2eaccf3b8909f3248efb/ss_c3c64ea89256ccf6cb9b2eaccf3b8909f3248efb.1920x1080.jpg?t=1796562203",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "physics",
       "score": 8
@@ -92,15 +200,6 @@
       "score": 8
     },
     {
-      "id": 5060960,
-      "name": "Abarya",
-      "description": "Defend your core, gather resources, and build a deadly domain in Abarya. Use cards to construct defenses, power your economy, and unleash devastating abilities as relentless enemy waves push your strategy to its limit.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060960/0bac3d547a39d1de2499f724d0f358085dd63dfd/ss_0bac3d547a39d1de2499f724d0f358085dd63dfd.1920x1080.jpg?t=1796223105",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 3686020,
       "name": "Cozy Trails",
       "description": "Draw trails around your very own nature park, line them with trees, services and sights to see! Watch hikers and their pets wander, admire the views and grumble about the loos. A cozy park-builder where every star is earned by making a cozy trail.",
@@ -108,6 +207,42 @@
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "simulator",
       "score": 8
+    },
+    {
+      "id": 5609690,
+      "name": "Back to Scrap",
+      "description": "A chaotic 2D arena shooter for 2-6 players. Lose a round, draft an upgrade card - Drill Bullets, Time Stop, Teleport - and stack them into absurd builds. Every robot that dies falls apart into parts that stay on the arena. Online with friends or bots.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609690/0aeffdd7135172321ead79bdcedda9c6f1eb00bb/ss_0aeffdd7135172321ead79bdcedda9c6f1eb00bb.1920x1080.jpg?t=1796231026",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5589640,
+      "name": "Frontier Tavern: Prologue",
+      "description": "Run a tavern in the Old West in this free first-person prologue. Pour drinks, serve customers, buy supplies from the train merchant and reinvest your earnings to turn an old saloon into a thriving business.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589640/d524c52aa95ede129beda3ab90f2dbafa5216ec0/ss_d524c52aa95ede129beda3ab90f2dbafa5216ec0.1920x1080.jpg?t=1796404817",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5584420,
+      "name": "Neon Quarry",
+      "description": "The Department of Necessary Clearance has blocks ready for your removal. It has requested you don't ask why the credits earned for doing the job can only be spent on upgrades to do the work faster... A 3D block-breaker incremental game narrated by the dry-humoured foreman voiced by Dave Jones.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584420/58940012cbbf75ad917f93e8916d6833b9d03984/ss_58940012cbbf75ad917f93e8916d6833b9d03984.1920x1080.jpg?t=1796187022",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5572850,
+      "name": "Thieves Next Door",
+      "description": "Every tenant of Building No. 8 is a collector, and every night the lights go out. Steal the piece that completes your set, hide it, and be back in your chair before FREEZE. Then talk your way past the X-ray. A social deduction party game for up to 8 players online, or solo with bots.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572850/d926e777e0aa9774969fe3fd881e3d7a94c3e3cf/ss_d926e777e0aa9774969fe3fd881e3d7a94c3e3cf.1920x1080.jpg?t=1796197596",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "party",
+      "score": 7
     },
     {
       "id": 4920860,
@@ -126,6 +261,33 @@
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5644920,
+      "name": "Le Traître du Roi",
+      "description": "A traitor has slipped into the king's court. From 3 to 8 knights roam the castle, carry out their tasks and gather in council to unmask the felon… who sabotages, plunges the castle into pitch darkness and strikes from the shadows.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644920/020873ef81a350eb0478df3e684f4a3634433b83/ss_020873ef81a350eb0478df3e684f4a3634433b83.1920x1080.jpg?t=1796267376",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5628850,
+      "name": "The Misprint: One in a Million Words",
+      "description": "A cozy idle and incremental game about ONE typo. Somewhere in a book of ten million “meow”s, one word is misprinted. Strike words with your quill, unlock skills that turn pages and eat whole chapters for you, and hunt the one word that doesn’t belong.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628850/00df462418a9a2952959903a226b7d5671409d52/ss_00df462418a9a2952959903a226b7d5671409d52.1920x1080.jpg?t=1796208955",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5563690,
+      "name": "Jelly Heads",
+      "description": "A tiny island of jelly heads lives in the corner of your desktop, farming Jelly while you work or study. Complete families, spin the roulette to open boxes and send your Epics through the idle Campaign.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563690/7d89695b6039686bcadc7d91ae180f5639340da6/ss_7d89695b6039686bcadc7d91ae180f5639340da6.1920x1080.jpg?t=1796227788",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 4821800,
@@ -182,15 +344,6 @@
       "score": 10
     },
     {
-      "id": 5646350,
-      "name": "Over The Moon",
-      "description": "Catapult MrCow, a very determined purple cow, into the sky and give it the beans! Skim, bounce, flip and parp your way 384,400 km to prove the aliens wrong and jump over the moon. A silly, addictive pixel-art launcher from Forehead Studio.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646350/8b900b38ba7662c138eacd444f830ece9d3f18d8/ss_8b900b38ba7662c138eacd444f830ece9d3f18d8.1920x1080.jpg?t=1796300105",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
-      "score": 9
-    },
-    {
       "id": 3796880,
       "name": "Foxi's Day & Night Kitchen",
       "description": "Chaotic 1-4 player co-op cooking! By day, boss around your little pangolin helper and team up with friends; after dark, every dish earns bonus points. But your pangolin must sleep, you get drowsy, and wolves steal your food and your pangolin. Grab a frying pan and push on, or find your own strategy?",
@@ -229,8 +382,8 @@
     {
       "id": 5653680,
       "name": "Dig Until Quiet",
-      "description": "An ASCII incremental game about digging. Dig against the clock, break the seal, and follow the ringing stairs down into the dark. Buy upgrades, wear strange rings, face what waits below. The pay is good. The paper says so.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653680/7f30017a1f5170898d1d6da13411b04c2c85a337/ss_7f30017a1f5170898d1d6da13411b04c2c85a337.1920x1080.jpg?t=1796137099",
+      "description": "An ASCII incremental game about digging. Dig against the clock, break the seal, and follow the ringing stairs down into the dark. Buy upgrades, wear strange rings, face what waits below. The pay is good. The contract says so.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653680/7f30017a1f5170898d1d6da13411b04c2c85a337/ss_7f30017a1f5170898d1d6da13411b04c2c85a337.1920x1080.jpg?t=1796565773",
       "firstSeen": "2026-12-01T23:41:51.901Z",
       "mechanic": "incremental",
       "score": 8
@@ -284,7 +437,7 @@
       "id": 5593700,
       "name": "Soda Pop!",
       "description": "Hewwooo! Shake soda cans until they explode, earn coins, upgrade your skills, and discover 10 flavors and their adorable waifus! Try your luck at the gachapon, collect plush keychains, and enjoy this little incremental indie game!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593700/bacbd1a237c4c2df910e461e2b262e6f93da94e5/ss_bacbd1a237c4c2df910e461e2b262e6f93da94e5.1920x1080.jpg?t=1796119226",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593700/bacbd1a237c4c2df910e461e2b262e6f93da94e5/ss_bacbd1a237c4c2df910e461e2b262e6f93da94e5.1920x1080.jpg?t=1796572619",
       "firstSeen": "2026-12-01T23:41:51.901Z",
       "mechanic": "incremental",
       "score": 8
@@ -330,15 +483,6 @@
       "name": "Peel Factory Simulator",
       "description": "A first-person simulator with satisfying fruit-peeling mechanics. Peel fruit by hand, guiding the knife in real time, then slice, pack, and sell it. Automate your work with machines, fulfill orders, and grow your own fruit processing factory.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412310/d820370ad7beb7bf1dc3b428f241f3f5caffcbb1/ss_d820370ad7beb7bf1dc3b428f241f3f5caffcbb1.1920x1080.jpg?t=1796075150",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5353020,
-      "name": "3D Printing Store Simulator",
-      "description": "Run your own 3D printing store. Print every product layer by layer, stock the shelves, set prices and serve customers. Hire staff, build race tracks where customers paint and race their cars, and assemble giant multi-part statues as you grow from one printer into a print empire.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353020/6451964506fd0fb7d49c87c8d6bfb62c6902a829/ss_6451964506fd0fb7d49c87c8d6bfb62c6902a829.1920x1080.jpg?t=1796465620",
       "firstSeen": "2026-12-01T23:41:51.901Z",
       "mechanic": "simulator",
       "score": 8
@@ -396,150 +540,6 @@
       "firstSeen": "2026-12-01T23:41:51.901Z",
       "mechanic": "simulator",
       "score": 8
-    },
-    {
-      "id": 3347360,
-      "name": "\"Dr.\" Rob Grave's Bodybuilding Bash: The Video Game",
-      "description": "Dig up body parts, stitch together a monster, and sabotage your friends in “Dr.” Rob Grave’s Bodybuilding Bash! A comic party game with private phone controls and a shared-screen race to shout “IT’S ALIVE!” first.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3347360/6af6cb0a1811fb674dcff739a22d9baadc38df9e/ss_6af6cb0a1811fb674dcff739a22d9baadc38df9e.1920x1080.jpg?t=1796153012",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5504710,
-      "name": "Open the Trunk!",
-      "description": "Run a border checkpoint with up to 4 players online or in couch co-op. Check papers, search cars and decide who gets through. Meet the quota together, or take a bribe while your friends aren't looking.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5504710/325a344fbb936abbbd6031090e67a9f261217d16/ss_325a344fbb936abbbd6031090e67a9f261217d16.1920x1080.jpg?t=1796224334",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 2847680,
-      "name": "Channel 21",
-      "description": "Win the hand. Pick who faces the gun. A deadly TV game show played with cards: get closest to 21 without going over and use trump cards to wreck your rivals’ hands. One bullet. Six chambers. Every empty click makes the next trigger pull riskier. Play solo against bots or online with up to 4 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2847680/ca8337db6b22decf81b9a41bf69da6081351c97f/ss_ca8337db6b22decf81b9a41bf69da6081351c97f.1920x1080.jpg?t=1796156161",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5653360,
-      "name": "Whity Falls",
-      "description": "Avoid the obstacles so that Whity keeps falling for as long as possible.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653360/a6b79fb1f585d7c0f22a6ae3e96834327efe15e4/ss_a6b79fb1f585d7c0f22a6ae3e96834327efe15e4.1920x1080.jpg?t=1796145723",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5649460,
-      "name": "Voxel Zoo Tycoon",
-      "description": "Turn a run-down little zoo into the best in town. Drag out exhibits, raise baby animals, hire and care for your staff, set fair prices and keep every visitor smiling — through four seasons in a cosy, hand-built voxel world.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649460/6da6586e53be62727bdc582b4ffaec2878f10a8d/ss_6da6586e53be62727bdc582b4ffaec2878f10a8d.1920x1080.jpg?t=1796138336",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5645840,
-      "name": "TrapMates",
-      "description": "Build the course. Set the traps. Survive your friends. In this 2D party platformer for 2–6 players, everyone adds a piece before racing to the flag. Put a saw on someone’s landing, glue it to a moving platform, or build a map of your own.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645840/08a2e7a529c5c9eb67b0edb71eb4a4c9ccce7d09/ss_08a2e7a529c5c9eb67b0edb71eb4a4c9ccce7d09.1920x1080.jpg?t=1796304905",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5615960,
-      "name": "IncreDragon",
-      "description": "IncreDragon is an action incremental game about a hatchling dragon taking on all of human history. Torch the hordes, spend their souls on a sprawling research tree, evolve, and fight 25 bosses from Stone Age tribes to modern tank columns.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615960/72f5a7c2cdb1380314855a821a594a8382ea8390/ss_72f5a7c2cdb1380314855a821a594a8382ea8390.1920x1080.jpg?t=1796131386",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5576400,
-      "name": "Desktop Dungeon Village",
-      "description": "A pixel-art fantasy village that lives in a strip along the bottom of your screen. Every key you type while you work is a hammer blow: stalls rise, heroes come to shop, then head out to hunt monsters and bosses on their own. It counts your keystrokes, never which keys.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5576400/f16c9164a59ebb578c6a3fa06d0f2dc6241faf16/ss_f16c9164a59ebb578c6a3fa06d0f2dc6241faf16.1920x1080.jpg?t=1796142902",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5266250,
-      "name": "Sixshooters: A 6 Player Split-Screen FPS",
-      "description": "Six players, one couch, one screen or jump online with a server browser. Check out this highly customizable split-screen arena shooter with bright colorful graphics. Complete with ten game modes, bots with personalities, face importing tool, and all you need to make share and download arenas online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266250/2236d742add79041b1196340a27f6086b37a2fbc/ss_2236d742add79041b1196340a27f6086b37a2fbc.1920x1080.jpg?t=1796390351",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5187830,
-      "name": "Con-Man",
-      "description": "The imposter word game, finally online: everyone knows the secret word except one player. Take turns writing clues and work out who's bluffing, even when your friends aren't in the same room. A free social deduction party game for 3 to 12 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187830/bbdb9d3e29fd15fdf09417d3a0dbef1c6093298b/ss_bbdb9d3e29fd15fdf09417d3a0dbef1c6093298b.1920x1080.jpg?t=1796256082",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5161380,
-      "name": "Draw My Home",
-      "description": "Turn a bare house into your dream home with your own brush. Draw furniture, appliances, toys, and pets by hand, then watch them come alive together in about 7 seconds like magic brushes. 15 rooms, family pets, cute pixel art - completely free.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5161380/8c90aba89e5208adaf52f8deff1697da4117c9b6/ss_8c90aba89e5208adaf52f8deff1697da4117c9b6.1920x1080.jpg?t=1796113702",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4966820,
-      "name": "Tactical Task Bar",
-      "description": "A pixel-art idle squad shooter that lives above your Windows taskbar. Build guns from over 1,100 parts, gear up to three operators and send them into a fought-over city, where they fight, reload and haul back loot on their own while you work.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4966820/fd8d5658f6cf6ccaa314766f4ef3df869af416b9/ss_fd8d5658f6cf6ccaa314766f4ef3df869af416b9.1920x1080.jpg?t=1796383930",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4591530,
-      "name": "Star Colony",
-      "description": "StarColony is a resource management &amp; incremental space colony building game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4591530/e9c93e04b365290070688127fb9e19ab006a6e23/ss_e9c93e04b365290070688127fb9e19ab006a6e23.1920x1080.jpg?t=1796140026",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 4557330,
-      "name": "Board Of The Future",
-      "description": "Is it a board? Is it a plane? Is it the coolest, fastest piece of alien technology from the future that you and your friends have ever been riding?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4557330/538db7c1a9f9f88dd27ab25900696d348abb01b9/ss_538db7c1a9f9f88dd27ab25900696d348abb01b9.1920x1080.jpg?t=1796108362",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 2988610,
-      "name": "Boop n Burn",
-      "description": "A party brawler for up to 16 players where the lava never stops rising. Run, climb and shove your mates into it before they do the same to you. Play online or split-screen with four on one PC. Last one standing wins.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988610/6ccbbbac685890cd25f44552e8e6f1a46e8fa0d2/ss_6ccbbbac685890cd25f44552e8e6f1a46e8fa0d2.1920x1080.jpg?t=1796464219",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5628100,
-      "name": "Sorcerer Battle Club",
-      "description": "Sorcerer Battle Club is a fast first-person arena spellcaster. Build a loadout from 40+ spells and ultimates, then outplay other sorcerers in 1v1 duels, free-for-all brawls and team objective modes. Freeze, burn, shove, cloak, turn into a duck, and become the Ultimate Sorcerer.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628100/9ca3876da5c21aeba2f780d0123026a7613a78a7/ss_9ca3876da5c21aeba2f780d0123026a7613a78a7.1920x1080.jpg?t=1796155728",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "party",
-      "score": 5
     }
   ]
 }
