@@ -1,6 +1,87 @@
 {
-  "checkedAt": "2026-12-06T17:15:14.364Z",
+  "checkedAt": "2026-12-06T23:24:58.872Z",
   "games": [
+    {
+      "id": 4785420,
+      "name": "StellarMythos:TheJourney",
+      "description": "《StellarMythos》blends auto-chess synergies with lane pushing. Explore hex maps, expand territory, deploy producers, and activate race/element buffs. Your army advances automatically. Defeat bosses to unlock planets and commanders.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4785420/910efebe22851b03ab53344f344e2e2fbe6a0104/ss_910efebe22851b03ab53344f344e2e2fbe6a0104.1920x1080.jpg?t=1796273754",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4558570,
+      "name": "The Membrane",
+      "description": "Shoot, slash and slay the enemy hordes erupting from the jungle’s Membrane in this action survival roguelite. Hold the encircling trenches, fortify them, choose your build and rise from loinclothed-servant to unstoppable Amazon king.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4558570/b1567f02ed876979ee5601c6bbb161c88368801e/ss_b1567f02ed876979ee5601c6bbb161c88368801e.1920x1080.jpg?t=1796331051",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4274830,
+      "name": "Dreamera: Figment of Dreams",
+      "description": "A charming point-and-click puzzle adventure. You're the new Dream Janitor, cleaning up the dreams of sleeping fairies and their very opinionated locals. Free demo available.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4274830/fc782f69c43c020de9457de93cb92c3f551fff28/ss_fc782f69c43c020de9457de93cb92c3f551fff28.1920x1080.jpg?t=1796311687",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 3273150,
+      "name": "The Margot Collapse",
+      "description": "Congratulations on your first corporate job. At TOPTECH Industries, you'll culture microbes, upgrade your lab, and work toward your first promotion. Please disregard any emails from the basement. HR has confirmed there is no basement.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3273150/5e8156a7086cb336d30213ff51e9ccfb9f51d586/ss_5e8156a7086cb336d30213ff51e9ccfb9f51d586.1920x1080.jpg?t=1796387781",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 2744160,
+      "name": "Construction Simulator: Evolution",
+      "description": "Dig into the next exciting evolution of the Construction Simulator series and experience the biggest construction playground ever. Control numerous licensed machines, take on manual labor, and master both construction and demolition.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2744160/0e660cbb4d2dec932b207911b813d3f26afe7c26/ss_0e660cbb4d2dec932b207911b813d3f26afe7c26.1920x1080.jpg?t=1796310134",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4562750,
+      "name": "Dungeon Sweeper Plus",
+      "description": "Expand the world map by uncovering surrounding tiles, aiming to complete your in-game Encyclopedia. Just be careful not to step on dungeon tiles (landmines)!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4562750/eff293c550e5bfb8ed1482d56c2af442182a4b14/ss_eff293c550e5bfb8ed1482d56c2af442182a4b14.1920x1080.jpg?t=1796306205",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4154290,
+      "name": "REC in Peace",
+      "description": "REC in Peace is a co-op game for 2-6 players, controlled through your camera and microphone. Complete challenges using your voice and gestures. Each round introduces a new mini-game – and leaves fewer players standing. Eliminate your opponents to survive and escape the Maniac’s grasp.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4154290/087a1b0c1c212ef106b9be518710d285eaa280d8/ss_087a1b0c1c212ef106b9be518710d285eaa280d8.1920x1080.jpg?t=1796304149",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 4071860,
+      "name": "Ruba Guba",
+      "description": "A calm physics puzzle about building small Rube Goldberg machines. Place ramps, turns and springboards across a cozy room, then press Start and watch one of the animals roll through your contraption. No timers, no failing — just the quiet joy of a route that works.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071860/1f64fdb732b5c685f53d85bc7b5b6a0a1b0379de/ss_1f64fdb732b5c685f53d85bc7b5b6a0a1b0379de.1920x1080.jpg?t=1796575963",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 3883060,
+      "name": "Dōkyūsei 2: Winter Heat",
+      "description": "Dōkyūsei 2 is a 1995 classic visual novel. This updated remake adds HD art, optional modern features, and for the first time ever, a global release.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883060/ded17ad5398c82c3d1a7f7da7c97fbe557b25bd9/ss_ded17ad5398c82c3d1a7f7da7c97fbe557b25bd9.1920x1080.jpg?t=1796259523",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
     {
       "id": 5602510,
       "name": "Roadworthy",
@@ -14,10 +95,19 @@
       "id": 4102600,
       "name": "Chicken Frontier",
       "description": "You and up to three friends are eggs now. Sorry. Catch wild chickens, build them a coop, and sell the eggs to vultures (nobody talks about this). Foxes and hawks want your hens? There's a shotgun. Tired of walking? Ride on somebody's head.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4102600/7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c/ss_7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c.1920x1080.jpg?t=1796248027",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4102600/7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c/ss_7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c.1920x1080.jpg?t=1796582931",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5709890,
+      "name": "Gamble Taker",
+      "description": "Gamble Taker is an incremental game with one massive goal: collect one billion casino chips! Upgrade your tools, automate with drones, unlock new casino rooms and gain permanent upgrades through Prestige. Play solo or with up to 8 players!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/e1210282829e1b810d4f3c3839d580e06ae7a104/ss_e1210282829e1b810d4f3c3839d580e06ae7a104.1920x1080.jpg?t=1796479289",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "incremental",
+      "score": 9
     },
     {
       "id": 5628190,
@@ -36,6 +126,42 @@
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5663120,
+      "name": "Desktop Bonsai",
+      "description": "A small bonsai that lives on your desktop while you work or relax. Water it, prune it, wire it, and watch it grow season after season, through sun, rain and storms. No two trees grow alike, and how yours turns out is up to you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663120/81155ba8ecfff6fea5913d32e8a4edeca2edee31/ss_81155ba8ecfff6fea5913d32e8a4edeca2edee31.1920x1080.jpg?t=1796468938",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5657520,
+      "name": "Poop Cleaning Simulator",
+      "description": "Poopoo Cleaning Simulator is an epic strategy game about cleaning a prison where all the toilets are stopped up. You must eat HUNDREDS of THOUSANDS of poops. Abuse the inmates by throwing poop at them. Gain EPIC poop super-powers. Clean the prison from top to bottom. ",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657520/9dfb80f29fc5a4e180d28f134326ad9bbfee0e6d/ss_9dfb80f29fc5a4e180d28f134326ad9bbfee0e6d.1920x1080.jpg?t=1796232255",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5657000,
+      "name": "Sort Them Monkeys",
+      "description": "Sort 4,608 plush monkeys in a cozy first-person toy market. Dig through piles, match each toy to its shelf, unlock handy tools, and bring six shops back to life at your own pace.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657000/a86083885746ac0850c276ac5145a27d6144e11c/ss_a86083885746ac0850c276ac5145a27d6144e11c.1920x1080.jpg?t=1796239426",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5656960,
+      "name": "Sort Them Bears",
+      "description": "Dig through piles of plush bears and give every astronaut, chef, and gardener a place on the shelf. Discover 192 designs across 24 professions and build six miniature workshops in this cozy first-person sorting game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/dafc8248ec289ce8b96380624240d02b502da27d/ss_dafc8248ec289ce8b96380624240d02b502da27d.1920x1080.jpg?t=1796239303",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5655430,
@@ -65,15 +191,6 @@
       "score": 8
     },
     {
-      "id": 5641500,
-      "name": "Dock Skipper",
-      "description": "Fly a gunship through 80 sectors of space. Every few sectors you reach a station. Dock to repair and shop, or fly past and keep going. Each one you skip makes the run hotter, with better rewards and tougher enemies. How long can you keep it up?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641500/75d417134aaf0d809574b9701d7dc2b8c435933a/ss_75d417134aaf0d809574b9701d7dc2b8c435933a.1920x1080.jpg?t=1796180318",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
       "id": 5638190,
       "name": "Aurebay Tavern",
       "description": "Build and run a cozy fantasy tavern in the bay town of Aurebay. Design every wall, floor and roof, hire cooks and servers, collect recipes and serve hungry adventurers, all while handling thieves, rowdy thugs and picky food critics.",
@@ -98,24 +215,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627960/776c056cfe513e3dd1fbb620808104c9e04ad8d8/ss_776c056cfe513e3dd1fbb620808104c9e04ad8d8.1920x1080.jpg?t=1796222382",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5583580,
-      "name": "Drug Factory Simulator",
-      "description": "Grow, process and synthesize the strongest drug the world has ever seen in Drug Factory Simulator. From a warehouse full of weed plants to an industrial synthesis plant, rise to the top by growing shrooms, making C4 and firing missiles at your competition.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5583580/37c9ee31d1465f032db3408c7fc12e6d60c33854/ss_37c9ee31d1465f032db3408c7fc12e6d60c33854.1920x1080.jpg?t=1796291813",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5564390,
-      "name": "Dice Ledger",
-      "description": "A dice roguelike where chance is your best ally… and your worst enemy. Keep, reroll and manipulate your dice to create unlikely combos. Collect jokers, discover unique dice and watch your scores explode round after round!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564390/70fbb4089d91e92681e46a10e9805f1126e4cebb/ss_70fbb4089d91e92681e46a10e9805f1126e4cebb.1920x1080.jpg?t=1796215713",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -185,7 +284,7 @@
       "id": 5356550,
       "name": "Dice of Babel",
       "description": "A dice roguelike in an endless Library. Roll, play poker-style figures, stack over 200 items and outlast obsessed bosses who bend the rules, climbing the Tower hexagon by hexagon. Solo or co-op for up to 4. Each hexagon asks. Each throw answers.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356550/c3c64ea89256ccf6cb9b2eaccf3b8909f3248efb/ss_c3c64ea89256ccf6cb9b2eaccf3b8909f3248efb.1920x1080.jpg?t=1796562203",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356550/c3c64ea89256ccf6cb9b2eaccf3b8909f3248efb/ss_c3c64ea89256ccf6cb9b2eaccf3b8909f3248efb.1920x1080.jpg?t=1796594253",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "physics",
       "score": 8
@@ -222,15 +321,6 @@
       "name": "Frontier Tavern: Prologue",
       "description": "Run a tavern in the Old West in this free first-person prologue. Pour drinks, serve customers, buy supplies from the train merchant and reinvest your earnings to turn an old saloon into a thriving business.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589640/d524c52aa95ede129beda3ab90f2dbafa5216ec0/ss_d524c52aa95ede129beda3ab90f2dbafa5216ec0.1920x1080.jpg?t=1796404817",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5584420,
-      "name": "Neon Quarry",
-      "description": "The Department of Necessary Clearance has blocks ready for your removal. It has requested you don't ask why the credits earned for doing the job can only be spent on upgrades to do the work faster... A 3D block-breaker incremental game narrated by the dry-humoured foreman voiced by Dave Jones.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584420/58940012cbbf75ad917f93e8916d6833b9d03984/ss_58940012cbbf75ad917f93e8916d6833b9d03984.1920x1080.jpg?t=1796187022",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "incremental",
       "score": 7
@@ -276,6 +366,15 @@
       "name": "The Misprint: One in a Million Words",
       "description": "A cozy idle and incremental game about ONE typo. Somewhere in a book of ten million “meow”s, one word is misprinted. Strike words with your quill, unlock skills that turn pages and eat whole chapters for you, and hunt the one word that doesn’t belong.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628850/00df462418a9a2952959903a226b7d5671409d52/ss_00df462418a9a2952959903a226b7d5671409d52.1920x1080.jpg?t=1796208955",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5584420,
+      "name": "Neon Quarry",
+      "description": "The Department of Necessary Clearance has blocks ready for your removal. It has requested you don't ask why the credits earned for doing the job can only be spent on upgrades to do the work faster... A 3D block-breaker incremental game narrated by the dry-humoured foreman voiced by Dave Jones.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584420/58940012cbbf75ad917f93e8916d6833b9d03984/ss_58940012cbbf75ad917f93e8916d6833b9d03984.1920x1080.jpg?t=1796187022",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "incremental",
       "score": 6
@@ -440,105 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593700/bacbd1a237c4c2df910e461e2b262e6f93da94e5/ss_bacbd1a237c4c2df910e461e2b262e6f93da94e5.1920x1080.jpg?t=1796572619",
       "firstSeen": "2026-12-01T23:41:51.901Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5572590,
-      "name": "Hearth Rail",
-      "description": "A cozy first-person train game. Drive a little steam train, punch tickets, brew tea and look after a carriage of chatty Pips bound for snowy towns, the stars and even the afterlife. Keep them warm and happy, collect their stories, and get everyone where they're going.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572590/609e9453f2e45597c2ee981d8e924f86a7818273/ss_609e9453f2e45597c2ee981d8e924f86a7818273.1920x1080.jpg?t=1796159663",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5544800,
-      "name": "Baguette Simulator",
-      "description": "Run a bakery in Marseille, solo or with up to 4 players online. The bread is made by hand, the customers won't wait, and it all goes off the rails fast.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544800/3801e42cd9ae15fd7a131e42d3250d9b154bdab3/ss_3801e42cd9ae15fd7a131e42d3250d9b154bdab3.1920x1080.jpg?t=1796395978",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5500600,
-      "name": "Flesh Mill",
-      "description": "ENTER THE CAMP. FEED THE MACHINE. BECOME SOMETHING WORSE. Flesh Mill is an incremental horror RPG where prisoners are nothing but fuel for your ascent. Grow stronger, unlock grotesque upgrades, and face increasingly horrific bosses in brutal turn-based combat.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500600/f70714207654e7160b6284cf9c9e4b700ddb9d77/ss_f70714207654e7160b6284cf9c9e4b700ddb9d77.1920x1080.jpg?t=1796129107",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5487120,
-      "name": "Coffee Display",
-      "description": "Build your dream cafe from scratch! Brew aromatic coffee, serve tea, and delicious pastries. Level up, unlock new recipes, upgrade your equipment, and open mystery chests to collect the legendary Golden Set. Will you become the best barista in town?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487120/ddc369443fceb446678e69f2cc14021502f3956d/ss_ddc369443fceb446678e69f2cc14021502f3956d.1920x1080.jpg?t=1796157629",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5412310,
-      "name": "Peel Factory Simulator",
-      "description": "A first-person simulator with satisfying fruit-peeling mechanics. Peel fruit by hand, guiding the knife in real time, then slice, pack, and sell it. Automate your work with machines, fulfill orders, and grow your own fruit processing factory.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412310/d820370ad7beb7bf1dc3b428f241f3f5caffcbb1/ss_d820370ad7beb7bf1dc3b428f241f3f5caffcbb1.1920x1080.jpg?t=1796075150",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5136710,
-      "name": "Goblin Smasher",
-      "description": "Goblin Smasher is an incremental game where you hover to smash. Wave the hammer over the horde, scoop up the gold, buy 500+ upgrades, forge 10 hammers and free 8 lands. One goblin becomes thousands. No clicking. Just smashing.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5136710/387246518ed86f5e1174e05ecbc982d34cae1786/ss_387246518ed86f5e1174e05ecbc982d34cae1786.1920x1080.jpg?t=1796156804",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5120780,
-      "name": "WheelMate",
-      "description": "Two players, one RC vehicle! One controls the front wheels, the other controls the rear. One mistake costs you both! Overcome obstacles, make your way through the construction site, and team up to shut down a runaway crane. You simply can't drive this thing alone.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120780/e15b11400c100b4de6ce43417c39cf2cc59f8140/ss_e15b11400c100b4de6ce43417c39cf2cc59f8140.1920x1080.jpg?t=1796162604",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5014660,
-      "name": "Waveling Island",
-      "description": "Waveling Island is a Creature-Collecting RPG with Autobattling, that takes place on a beautiful, hand-drawn pixelart island full of creatures called Wavelings. Catch, train and battle these creatures in order to complete quests, gather materials, and make a stake in this new tropical home of yours.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5014660/5ac9f0ca6d6bb526e775bee6fa5924f50155a04b/ss_5ac9f0ca6d6bb526e775bee6fa5924f50155a04b.1920x1080.jpg?t=1796145092",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4634150,
-      "name": "Grape Stomper",
-      "description": "Stomp grapes barefoot! A first-person incremental game inspired by traditional winemaking. Crush grapes, sell wine, and buy upgrades to automate your winery. Go from barefoot stomping to rows of busy machines, earning more each day. Secrets await deep in the cellar.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4634150/a8965e959e60aa4251749a74373ebbf3cdcba727/ss_a8965e959e60aa4251749a74373ebbf3cdcba727.1920x1080.jpg?t=1796264915",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4449480,
-      "name": "Rapid Miner",
-      "description": "Turn your workday into a mine. A tiny pixel miner lives in the corner of your screen and swings with every key you type and every click, piling up gold and gems while you work. On a break, open the full game to explore caves, beat bosses and grow a village.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4449480/0915ebfd295457d8b0a96a609ed12d405de26795/ss_0915ebfd295457d8b0a96a609ed12d405de26795.1920x1080.jpg?t=1796126538",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4132690,
-      "name": "HiPet!",
-      "description": "A small game about keeping a pet and getting on with everyday life. Raise a shape-shifting cat, a zen cow or a lazy human. Grow vegetables, cook, build furniture, and send your pet through a door to see the world. Time keeps moving, and your pet grows old. No daily quests.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4132690/829a12a4ffb01d14114b7d10eae9148079eb2eb0/ss_829a12a4ffb01d14114b7d10eae9148079eb2eb0.1920x1080.jpg?t=1796336140",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "simulator",
       "score": 8
     }
   ]
