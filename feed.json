@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T00:52:16.658Z",
+  "checkedAt": "2026-12-06T08:18:44.358Z",
   "games": [
     {
       "id": 4102600,
@@ -11,6 +11,96 @@
       "score": 10
     },
     {
+      "id": 4912100,
+      "name": "The Fixers Below",
+      "description": "Keep a failing underground train alive in this unique co-op horror game. Repair critical systems, scavenge abandoned stations, manage limited equipment, and survive whatever follows you through the tunnels. The train must keep moving at all costs.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912100/bb9f8ad92e054adec212fbe524d4a72f99fc74f9/ss_bb9f8ad92e054adec212fbe524d4a72f99fc74f9.1920x1080.jpg?t=1796238330",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5521900,
+      "name": "TAKARABAKO ～宝箱クラッシャー～",
+      "description": "Punch open treasure chests, stock the loot on your shelves, and sell it to passing adventurers. Reinvest in better chests, chain combos and boxes-within-boxes, and grow a back-alley stall into a Royal Purveyor — all the way to the fabled Chest of the Gods.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521900/30b0d65632185d1988196fddbeb1346e1a2bebb7/ss_30b0d65632185d1988196fddbeb1346e1a2bebb7.1920x1080.jpg?t=1796225228",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5499560,
+      "name": "Slapult",
+      "description": "An incremental physics destruction game where up to 10,000 blocks crumble at once. Fire slimes from your cannon, multiply them through chained magic circles to harvest resources, and upgrade your skill tree to obliterate towering structures!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499560/9e4ac760004c8b17a7e92908f893ba0cb5397315/ss_9e4ac760004c8b17a7e92908f893ba0cb5397315.1920x1080.jpg?t=1796205970",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5496730,
+      "name": "Streets Ahead: City Builder",
+      "description": "A relaxing, grid-based city builder where you play at your own pace. Grow your city block by block and win the space race! Continue building in endless mode to become too big to fail.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496730/4555500665e522f1d0b27cb0187f65838af86807/ss_4555500665e522f1d0b27cb0187f65838af86807.1920x1080.jpg?t=1796484876",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5452600,
+      "name": "Dome Bonkers",
+      "description": "We built a world inside a dome. Now we're letting the internet decide what happens next. Submit crazy ideas, vote for your favourites, and watch us turn them into a REAL video game. Every Sunday, YOU change the game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5452600/9e0de5e7e2c8e0ffbea8b12da18185bbdd8f4b9e/ss_9e0de5e7e2c8e0ffbea8b12da18185bbdd8f4b9e.1920x1080.jpg?t=1796218337",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5446220,
+      "name": "Parking Empire Simulator",
+      "description": "Be the valet. Take the keys at your booth, drive every car to a bay and park it perfectly, then have it back the moment its owner returns. Wash, charge, fuel and service the cars, hire valets and grow a three-bay lot into a parking empire - alone or with up to 3 friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446220/6381aada48981f821185c6d8b7c508a3d397a686/ss_6381aada48981f821185c6d8b7c508a3d397a686.1920x1080.jpg?t=1796201634",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5360930,
+      "name": "A Game About Breaking a Wall",
+      "description": "What’s waiting behind the next wall? Swing and find out. You’re sealed in and every wall you smash takes you closer to the way out. Uncover strange rooms and hidden items, sell your loot, upgrade your tools and gear and level up to hit harder every time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5360930/f6377539b99e36ced46bd82d985260658e93a6b1/ss_f6377539b99e36ced46bd82d985260658e93a6b1.1920x1080.jpg?t=1796231413",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5356550,
+      "name": "Dice of Babel",
+      "description": "A dice roguelike in an endless Library. Roll, play poker-style figures, stack over 200 items and outlast obsessed bosses who bend the rules, climbing the Tower hexagon by hexagon. Solo or co-op for up to 4. Each hexagon asks. Each throw answers.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356550/c3c64ea89256ccf6cb9b2eaccf3b8909f3248efb/ss_c3c64ea89256ccf6cb9b2eaccf3b8909f3248efb.1920x1080.jpg?t=1796298188",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5346940,
+      "name": "My Little Anthill",
+      "description": "An idle colony-management game that lives at the bottom of your desktop. Mark where to dig, decide what each chamber is for and choose whether each new ant becomes a worker, nurse, scout or soldier. Then get on with your day while your ants forage, raise their young and prepare for winter.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346940/f8782db68f0701249047e7a7d0d694bd3855c7d0/ss_f8782db68f0701249047e7a7d0d694bd3855c7d0.1920x1080.jpg?t=1796468554",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5060960,
+      "name": "Abarya",
+      "description": "Defend your core, gather resources, and build a deadly domain in Abarya. Use cards to construct defenses, power your economy, and unleash devastating abilities as relentless enemy waves push your strategy to its limit.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060960/0bac3d547a39d1de2499f724d0f358085dd63dfd/ss_0bac3d547a39d1de2499f724d0f358085dd63dfd.1920x1080.jpg?t=1796223105",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
       "id": 3686020,
       "name": "Cozy Trails",
       "description": "Draw trails around your very own nature park, line them with trees, services and sights to see! Watch hikers and their pets wander, admire the views and grumble about the loos. A cozy park-builder where every star is earned by making a cozy trail.",
@@ -20,6 +110,15 @@
       "score": 8
     },
     {
+      "id": 4920860,
+      "name": "Treasure Goblins",
+      "description": "Grab treasure and be quiet! Treasure Goblins is a chaotic 2-8 player party heist game where Goblins try to score as much treasure as they can while hunted by blind Croks. They may be blind...but they can DEFINITELY hear you. Make plays for the valuable noisy loot, or go super slow and play it safe.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920860/e74f42af910611af094777401a6b55ae29264e02/ss_e74f42af910611af094777401a6b55ae29264e02.1920x1080.jpg?t=1796309909",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
       "id": 3693100,
       "name": "牧宗图",
       "description": "Be the sect master, not a lone cultivator. Recruit disciples, raise halls and fields, set their training and duties, and send them into secret realms. Grow a small sect into a lineage.",
@@ -27,6 +126,15 @@
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 4821800,
+      "name": "HR.SOS",
+      "description": "The company is falling apart, and you're both the HR cleaning up the mess and the CEO profiting from it. Optimize people, rebuild workflows, automate production, and watch the numbers go up.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4821800/3bd9dfc7bcbe93c542991b2a3ef7f0474de70b11/ss_3bd9dfc7bcbe93c542991b2a3ef7f0474de70b11.1920x1080.jpg?t=1796184129",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "incremental",
+      "score": 6
     },
     {
       "id": 4332800,
@@ -191,6 +299,15 @@
       "score": 8
     },
     {
+      "id": 5544800,
+      "name": "Baguette Simulator",
+      "description": "Run a bakery in Marseille, solo or with up to 4 players online. The bread is made by hand, the customers won't wait, and it all goes off the rails fast.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544800/3801e42cd9ae15fd7a131e42d3250d9b154bdab3/ss_3801e42cd9ae15fd7a131e42d3250d9b154bdab3.1920x1080.jpg?t=1796395978",
+      "firstSeen": "2026-12-01T23:41:51.901Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
       "id": 5500600,
       "name": "Flesh Mill",
       "description": "ENTER THE CAMP. FEED THE MACHINE. BECOME SOMETHING WORSE. Flesh Mill is an incremental horror RPG where prisoners are nothing but fuel for your ascent. Grow stronger, unlock grotesque upgrades, and face increasingly horrific bosses in brutal turn-based combat.",
@@ -290,15 +407,6 @@
       "score": 8
     },
     {
-      "id": 5544800,
-      "name": "Baguette Simulator",
-      "description": "Run a bakery in Marseille, solo or with up to 4 players online. The bread is made by hand, the customers won't wait, and it all goes off the rails fast.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544800/3801e42cd9ae15fd7a131e42d3250d9b154bdab3/ss_3801e42cd9ae15fd7a131e42d3250d9b154bdab3.1920x1080.jpg?t=1796395978",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
       "id": 5504710,
       "name": "Open the Trunk!",
       "description": "Run a border checkpoint with up to 4 players online or in couch co-op. Check papers, search cars and decide who gets through. Meet the quota together, or take a bribe while your friends aren't looking.",
@@ -357,15 +465,6 @@
       "name": "Desktop Dungeon Village",
       "description": "A pixel-art fantasy village that lives in a strip along the bottom of your screen. Every key you type while you work is a hammer blow: stalls rise, heroes come to shop, then head out to hunt monsters and bosses on their own. It counts your keystrokes, never which keys.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5576400/f16c9164a59ebb578c6a3fa06d0f2dc6241faf16/ss_f16c9164a59ebb578c6a3fa06d0f2dc6241faf16.1920x1080.jpg?t=1796142902",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5495210,
-      "name": "Mick and Mira",
-      "description": "Mick and Mira is a game about moving in opposite directions.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495210/1d62d7f9e7c3ebe4de097c8cc0b064afb2bc3b5c/ss_1d62d7f9e7c3ebe4de097c8cc0b064afb2bc3b5c.1920x1080.jpg?t=1796078728",
       "firstSeen": "2026-12-01T23:41:51.901Z",
       "mechanic": "physics",
       "score": 6
@@ -441,105 +540,6 @@
       "firstSeen": "2026-12-01T23:41:51.901Z",
       "mechanic": "party",
       "score": 5
-    },
-    {
-      "id": 5155190,
-      "name": "Momentum Core Trials",
-      "description": "A Third Person level-based physics action puzzle game built on the Momentum Core movement and ability toolkit. Players solve traversal puzzles using force, mass, momentum, and time manipulation.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5155190/0c5f29e1d734920eefb79ae7dd12ee89112cb8b6/ss_0c5f29e1d734920eefb79ae7dd12ee89112cb8b6.1920x1080.jpg?t=1796354603",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5527810,
-      "name": "Frenzy Paws",
-      "description": "A chaotic online party game for 2–16 players. Charge your shove, dodge at the last second and knock your friends off the edge across 80+ deadly minigames, from trapdoor blackjack to a one-on-one knock-out Cup. The last critter standing wins. Friendships won't.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527810/bd18ea47dc9de808b4e5ebc1ce25c2fcf1bf33b9/ss_bd18ea47dc9de808b4e5ebc1ce25c2fcf1bf33b9.1920x1080.jpg?t=1796302396",
-      "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5651710,
-      "name": "Decillionaire",
-      "description": "An incremental game that begins with a single 1-yen coin on the sidewalk. Pick up loose change and trash, sell it, gather tools and helpers, and keep growing your money-making machine. No game over. Just the pure joy of watching your numbers climb to absurd heights.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651710/cd4c546cb41a6bf5e20573be226598229fb7e6ea/ss_cd4c546cb41a6bf5e20573be226598229fb7e6ea.1920x1080.jpg?t=1796471096",
-      "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5651530,
-      "name": "LAN Rally",
-      "description": "Arcade demolition racing made for couch split-screen fun and LAN parties. Smash, jump and wreck each other on 25 tracks, or team up as cops hunting CPU robbers. Up to 6 friends on one screen, 16 on a LAN. No controllers? Use your phones.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651530/0c7ef9ab800f94d6cfc6e7e67ee7796141c6c2dd/ss_0c7ef9ab800f94d6cfc6e7e67ee7796141c6c2dd.1920x1080.jpg?t=1796502247",
-      "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5605240,
-      "name": "Woolly & Coal",
-      "description": "Guide Woolly and Coal, two best-friend sheep, out of the Butcher's farm in a cute 3D puzzle adventure. Lure them with carrots and cabbages, outwit crows, bulls, ghosts and aliens, and play online co-op across four worlds.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605240/db0c6463dd97ffdc5051f5f2bc703be5559151db/ss_db0c6463dd97ffdc5051f5f2bc703be5559151db.1920x1080.jpg?t=1796058693",
-      "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5584180,
-      "name": "Christmas Castle Tidy Up Together",
-      "description": "Tidy the kingdom’s scattered treasure in a castle at Christmas. Fill coin baskets, sort goblets and jewels, and unlock abilities as you put things away. Play at your own pace, solo or with up to three friends in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584180/b204451ced1f74417b13aecb7141746c66a74143/ss_b204451ced1f74417b13aecb7141746c66a74143.1920x1080.jpg?t=1796062846",
-      "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5576520,
-      "name": "Pocket Post.",
-      "description": "Deliver the mail. Pocket Post is a minimal strategy game about managing post routes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5576520/bd9bd64bb4df1abafd7e7866bd08ebfc87f04f74/ss_bd9bd64bb4df1abafd7e7866bd08ebfc87f04f74.1920x1080.jpg?t=1796325731",
-      "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5538030,
-      "name": "No Friendship in Shhhhpace",
-      "description": "A 1–4 player last-man-standing survival party game. You play as aliens who got thrown from a crashed spaceship: grab every resource, sabotage your friends, then stay silent to outlast the monster that hunts only by sound. Only one can reach the sun. All models self-made. No game engine used.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538030/7abcd8f86484efa63b5d0ce0ecf969b35ad66144/ss_7abcd8f86484efa63b5d0ce0ecf969b35ad66144.1920x1080.jpg?t=1796065139",
-      "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5394690,
-      "name": "Seaways",
-      "description": "Start a shipping line and dock every ship yourself. Take cargo contracts in 82 real harbors, buy and name your ships, hire captains and grow from one old coaster in Istanbul to routes around the world. Ships have no brakes, so every berth is yours to get right",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394690/b5db58eefd8bf99465cec19f274844c07a591d89/ss_b5db58eefd8bf99465cec19f274844c07a591d89.1920x1080.jpg?t=1796094586",
-      "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5374710,
-      "name": "Purrfect Together: Two Cozy Cats",
-      "description": "Two cats in love and a button just for hugs. Gugu and Mimi take on dozens of adventures in a cozy co-op game: lending a paw with everyday life, caring for each other on bad days and getting silly whenever they can. Share a screen, team up online or go solo. Nobody loses when you play together.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374710/6dc3f2c012986acbefb7deb2faf6a20de1af2b8a/ss_6dc3f2c012986acbefb7deb2faf6a20de1af2b8a.1920x1080.jpg?t=1796067614",
-      "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5125720,
-      "name": "Tearable Choices",
-      "description": "A pack-opening roguelite deckbuilder. Rip booster packs at your local card shop, chase the Gem Mint 10, and build a Binder that breaks the box. Every pull is a choice: sell it for cash, keep it to power every pack after it, or send it off for grading.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125720/55fc8e7bcb6d70b9f6f252c8679318890c8f6404/ss_55fc8e7bcb6d70b9f6f252c8679318890c8f6404.1920x1080.jpg?t=1796087528",
-      "firstSeen": "2026-12-01T04:57:23.962Z",
-      "mechanic": "simulator",
-      "score": 8
     }
   ]
 }
