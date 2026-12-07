@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T04:30:39.889Z",
+  "checkedAt": "2026-12-07T16:03:35.642Z",
   "games": [
     {
       "id": 5210030,
@@ -11,12 +11,102 @@
       "score": 10
     },
     {
-      "id": 5600010,
-      "name": "Happy Dumplings",
-      "description": "A cozy office incremental where you smash adorable dumplings with your fist and tools to collect their souls. Upgrade your desk, discover new materials, summon gods with ridiculous powers and meet the weekly quota... even if this job feels a little less normal every day.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600010/96d60ca52b5eb1dd37334586828fba5e58151f35/ss_96d60ca52b5eb1dd37334586828fba5e58151f35.1920x1080.jpg?t=1796585939",
+      "id": 5651580,
+      "name": "Budget Assassins",
+      "description": "The Assassins' Guild won the contract on a cartoon baron's castle by being the lowest bidder. The contract covers everyone inside. The budget covers one wooden spoon. Bonk a whole castle of goons, collect their hats and work your way up from the spoon.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651580/e872eb5be26a405618310cdf48a2afd85f1bdcd8/ss_e872eb5be26a405618310cdf48a2afd85f1bdcd8.1920x1080.jpg?t=1796237910",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 5641890,
+      "name": "Pharm Fun",
+      "description": "Run your own cozy, chaotic pharmacy solo or with up to three friends! Fill prescriptions, count pills, mix compounds, and give vaccines while keeping customers happy. Unlock new medicines, upgrade your equipment, and grow a tiny neighborhood pharmacy into a thriving business.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641890/001f06388d0a737964f705d854c40c72a4df22ac/ss_001f06388d0a737964f705d854c40c72a4df22ac.1920x1080.jpg?t=1796401478",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5633830,
+      "name": "Cook Up a Fight",
+      "description": "Outcook your friend—and stir up trouble! Cook Up a Fight is a casual cooking game for two-player local and online battles. Race to serve orders while throwing eggs, chillies and stinky fish at your rival. Watch out: a well-timed spatula can send your prank flying back!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633830/b177cddd7912bee0143ba2c172981021eb9bf0f8/ss_b177cddd7912bee0143ba2c172981021eb9bf0f8.1920x1080.jpg?t=1796306969",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5643560,
+      "name": "CubiCrops",
+      "description": "Turn a patch of grass into a farm that runs itself. Plant, water and harvest by hand, then automate it with bots, combines and production lines. Build barns, gardens and paths block by block and paint them your way, alone or with up to eight friends in Steam co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643560/c6cd570e2a321ccd2ae4c1daf9be07e3454a6976/ss_c6cd570e2a321ccd2ae4c1daf9be07e3454a6976.1920x1080.jpg?t=1796508078",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5638870,
+      "name": "Tinsel Gang: Spruce It Up!",
+      "description": "A cozy first-person Christmas decorating game. Help your neighbours get their homes ready for Christmas by hanging up lights, decorating trees and making snowmen. With Twinkle Trashpaw the raccoon by your side, of course. Earn stars, unlock tools and get every house ready for Christmas Eve.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638870/09bcd8a01f7019292f3440ec8fc75046fcee1f04/ss_09bcd8a01f7019292f3440ec8fc75046fcee1f04.1920x1080.jpg?t=1796598491",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5634540,
+      "name": "Crossword Rivals",
+      "description": "Haul letter tiles across 15 bright maps and fill giant crossword shelves with friends. Every real English word scores, and whoever places the last letter gets the points. Buy accents, chain big combos and race for the top score in co-op for 1 to 8 players, online or split screen.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634540/9c6165101e55386c2eb9d18038399382217a6c9d/ss_9c6165101e55386c2eb9d18038399382217a6c9d.1920x1080.jpg?t=1796559976",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5627170,
+      "name": "Lamb Chop",
+      "description": "Shear wool. Upgrade your cult. Sacrifice the sheep! A dark incremental clicker game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627170/a56c671ac850aca691cce433e48dc5838681af37/ss_a56c671ac850aca691cce433e48dc5838681af37.1920x1080.jpg?t=1796258119",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5622280,
+      "name": "The Hole Is Hungry",
+      "description": "You are a black hole, and you are hungry. Pull in dust and rocks, then moons, planets, stars and whole galaxies. Grow, evolve, automate your feeding and swallow the universe - then collapse it and start again, stronger.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622280/6f16746044f8e0d93c15e9b0be6e6b3215111220/ss_6f16746044f8e0d93c15e9b0be6e6b3215111220.1920x1080.jpg?t=1796328110",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5611750,
+      "name": "Royal Pawn Chess",
+      "description": "The Royal Pawn adds a new level of depth to the classic game of chess. Enjoy a quirky story with over 50 strange hats to collect. Unlock a total of 5 chess variants, explore the Position Editor, our unique &quot;Ghost Mode&quot; (+engine analysis!) and we've added 8 different ways to master Blindfold Chess.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5611750/5ab1fc0d2964631925b55675a62e60793a8a560a/ss_5ab1fc0d2964631925b55675a62e60793a8a560a.1920x1080.jpg?t=1796608458",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5608670,
+      "name": "Bow Before the Horde",
+      "description": "Grow your horde, eradicate humanity! Bow Before the Horde is an incremental game where your sole goal is to build a massive horde and wipe out your foes. Upgrade your abilities, level up your troops, and collect gems. Face increasingly chaotic, large-scale battles.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608670/7a1992553a354bcf4f409dbd18fea5788c8f4de8/ss_7a1992553a354bcf4f409dbd18fea5788c8f4de8.1920x1080.jpg?t=1796321503",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5608030,
+      "name": "Golden Hour: Lofi NYC",
+      "description": "Collect music to create lofi tracks on the streets of New York in this perfectly chill idle taskbar game! Your normal mouse and keyboard activity controls your walk through NYC, creating an entirely new lofi soundtrack every time you play. Perfect for focus, chilling, work and zen.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608030/fa7cc58f79b24acf68e336eb37258465f1d035d5/ss_fa7cc58f79b24acf68e336eb37258465f1d035d5.1920x1080.jpg?t=1796320503",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -53,15 +143,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402780/e5ac6e5627da5f50f10847832449856044972322/ss_e5ac6e5627da5f50f10847832449856044972322.1920x1080.jpg?t=1796254143",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5271090,
-      "name": "DEEP BLUE CONTACT",
-      "description": "Turn your focus time into a deep-sea expedition. Set a timer, settle into a quiet research vessel, and collect marine-life records as you work or study. Discover real underwater footage, revisit your creature archive, and take a peaceful crew rest before your next dive.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5271090/4085f7f7182089c2b8516889dd9ba204378bd8ce/ss_4085f7f7182089c2b8516889dd9ba204378bd8ce.1920x1080.jpg?t=1796266200",
-      "firstSeen": "2026-12-03T19:55:20.342Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -119,19 +200,37 @@
       "score": 8
     },
     {
-      "id": 5265560,
-      "name": "PC SHOP SIMULATOR",
-      "description": "Work in computer repair shop: build, fix, and benchmark PCs for demanding customers. Hustle your way out of debt and protect your storefront from theft.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265560/7f1da401d1663c8bd831ba8807918247932de3f4/ss_7f1da401d1663c8bd831ba8807918247932de3f4.1920x1080.jpg?t=1796543973",
+      "id": 5600010,
+      "name": "Happy Dumplings",
+      "description": "A cozy office incremental where you smash adorable dumplings with your fist and tools to collect their souls. Upgrade your desk, discover new materials, summon gods with ridiculous powers and meet the weekly quota... even if this job feels a little less normal every day.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600010/96d60ca52b5eb1dd37334586828fba5e58151f35/ss_96d60ca52b5eb1dd37334586828fba5e58151f35.1920x1080.jpg?t=1796585939",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "incremental",
       "score": 7
     },
     {
+      "id": 5649330,
+      "name": "One More Reel",
+      "description": "Build a deck. Spin a reel. Feed the algorithm. A pixel-art roguelite where absurd cards create powerful combos, views pay your deadlines, and every run reveals more of the feed that outlived the world.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649330/22feae87e3df7e56d25c2acbb5660fa1f0b049f4/ss_22feae87e3df7e56d25c2acbb5660fa1f0b049f4.1920x1080.jpg?t=1796354286",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5632040,
+      "name": "Ponkoro: A crowd game about climbing",
+      "description": "A simple jumping game made for the community: climb to the goal with your friends, team up with strangers or play with your stream's viewers. ⚒️ Create, share and connect community levels.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632040/f1351a008cfd491bbf3f367a49ec70b936c58a6c/ss_f1351a008cfd491bbf3f367a49ec70b936c58a6c.1920x1080.jpg?t=1796289152",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
       "id": 5572880,
       "name": "Feed All to a Black Hole",
       "description": "Break asteroids and feed a black hole before time runs out. Build an orbital colony to mine for you, then evacuate before the hole collapses. Pick your next stop on a branching star map in this incremental strategy game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572880/bf9f2c42090faefae87941b9c99a67040a10aaf7/ss_bf9f2c42090faefae87941b9c99a67040a10aaf7.1920x1080.jpg?t=1796330318",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572880/bf9f2c42090faefae87941b9c99a67040a10aaf7/ss_bf9f2c42090faefae87941b9c99a67040a10aaf7.1920x1080.jpg?t=1796638536",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "incremental",
       "score": 6
@@ -167,7 +266,7 @@
       "id": 5038660,
       "name": "PLACER-1",
       "description": "PLACER-1 is a mining incremental where your build matters. Unlocking upgrades is just the beginning: choose which mining tools to activate and equip ability cartridges - from orbital lasers to resource-pulling magnets. Mix and match them to build a machine that fits your playstyle.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038660/30887d4e72283017a8aa35aab8099957091c725e/ss_30887d4e72283017a8aa35aab8099957091c725e.1920x1080.jpg?t=1796306143",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038660/30887d4e72283017a8aa35aab8099957091c725e/ss_30887d4e72283017a8aa35aab8099957091c725e.1920x1080.jpg?t=1796652152",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "incremental",
       "score": 6
@@ -221,7 +320,7 @@
       "id": 4102600,
       "name": "Chicken Frontier",
       "description": "You and up to three friends are eggs now. Sorry. Catch wild chickens, build them a coop, and sell the eggs to vultures (nobody talks about this). Foxes and hawks want your hens? There's a shotgun. Tired of walking? Ride on somebody's head.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4102600/7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c/ss_7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c.1920x1080.jpg?t=1796582931",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4102600/7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c/ss_7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c.1920x1080.jpg?t=1796659156",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "party",
       "score": 10
@@ -284,7 +383,7 @@
       "id": 5655430,
       "name": "Borad's Distillery",
       "description": "A first-person distillery sim. Brew beer, vodka and whisky, spike them with strange effects like laser eyes, haggle with buyers on the street, dodge the police and grow a backyard still into the town's biggest booze empire - solo or with up to 4 friends in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655430/6a630c30e91721c1f4c21879cf1cbdb6181793cf/ss_6a630c30e91721c1f4c21879cf1cbdb6181793cf.1920x1080.jpg?t=1796217564",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655430/6a630c30e91721c1f4c21879cf1cbdb6181793cf/ss_6a630c30e91721c1f4c21879cf1cbdb6181793cf.1920x1080.jpg?t=1796631479",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "incremental",
       "score": 8
@@ -338,7 +437,7 @@
       "id": 5545220,
       "name": "Deep Beep",
       "description": "Follow the beep, dig up treasure and sell it at Sandy's beach shack. Then build a robot crew: crab-bots fetch, rovers comb the sand, drones scan, sifters rake. Kick back and watch the beach dig itself while the money rolls in.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545220/23f7daa6cdf912d7c4d689e2e072ed17530cff35/ss_23f7daa6cdf912d7c4d689e2e072ed17530cff35.1920x1080.jpg?t=1796194311",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545220/23f7daa6cdf912d7c4d689e2e072ed17530cff35/ss_23f7daa6cdf912d7c4d689e2e072ed17530cff35.1920x1080.jpg?t=1796641689",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "simulator",
       "score": 8
@@ -441,105 +540,6 @@
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "incremental",
       "score": 7
-    },
-    {
-      "id": 5584420,
-      "name": "Neon Quarry",
-      "description": "The Department of Necessary Clearance has blocks ready for your removal. It has requested you don't ask why the credits earned for doing the job can only be spent on upgrades to do the work faster... A 3D block-breaker incremental game narrated by the dry-humoured foreman voiced by Dave Jones.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584420/58940012cbbf75ad917f93e8916d6833b9d03984/ss_58940012cbbf75ad917f93e8916d6833b9d03984.1920x1080.jpg?t=1796187022",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5572850,
-      "name": "Thieves Next Door",
-      "description": "Every tenant of Building No. 8 is a collector, and every night the lights go out. Steal the piece that completes your set, hide it, and be back in your chair before FREEZE. Then talk your way past the X-ray. A social deduction party game for up to 8 players online, or solo with bots.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572850/d926e777e0aa9774969fe3fd881e3d7a94c3e3cf/ss_d926e777e0aa9774969fe3fd881e3d7a94c3e3cf.1920x1080.jpg?t=1796197596",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 4920860,
-      "name": "Treasure Goblins",
-      "description": "Grab treasure and be quiet! Treasure Goblins is a chaotic 2-8 player party heist game where Goblins try to score as much treasure as they can while hunted by blind Croks. They may be blind...but they can DEFINITELY hear you. Make plays for the valuable noisy loot, or go super slow and play it safe.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4920860/e74f42af910611af094777401a6b55ae29264e02/ss_e74f42af910611af094777401a6b55ae29264e02.1920x1080.jpg?t=1796309909",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 3693100,
-      "name": "牧宗图",
-      "description": "Be the sect master, not a lone cultivator. Recruit disciples, raise halls and fields, set their training and duties, and send them into secret realms. Grow a small sect into a lineage.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3693100/242af901f945d66f77bd520b29c60fdf898921b7/ss_242af901f945d66f77bd520b29c60fdf898921b7.1920x1080.jpg?t=1796225557",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5644920,
-      "name": "Le Traître du Roi",
-      "description": "A traitor has slipped into the king's court. From 3 to 8 knights roam the castle, carry out their tasks and gather in council to unmask the felon… who sabotages, plunges the castle into pitch darkness and strikes from the shadows.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644920/020873ef81a350eb0478df3e684f4a3634433b83/ss_020873ef81a350eb0478df3e684f4a3634433b83.1920x1080.jpg?t=1796267376",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5628850,
-      "name": "The Misprint: One in a Million Words",
-      "description": "A cozy idle and incremental game about ONE typo. Somewhere in a book of ten million “meow”s, one word is misprinted. Strike words with your quill, unlock skills that turn pages and eat whole chapters for you, and hunt the one word that doesn’t belong.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628850/00df462418a9a2952959903a226b7d5671409d52/ss_00df462418a9a2952959903a226b7d5671409d52.1920x1080.jpg?t=1796208955",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5563690,
-      "name": "Jelly Heads",
-      "description": "A tiny island of jelly heads lives in the corner of your desktop, farming Jelly while you work or study. Complete families, spin the roulette to open boxes and send your Epics through the idle Campaign.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563690/7d89695b6039686bcadc7d91ae180f5639340da6/ss_7d89695b6039686bcadc7d91ae180f5639340da6.1920x1080.jpg?t=1796227788",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4821800,
-      "name": "HR.SOS",
-      "description": "The company is falling apart, and you're both the HR cleaning up the mess and the CEO profiting from it. Optimize people, rebuild workflows, automate production, and watch the numbers go up.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4821800/3bd9dfc7bcbe93c542991b2a3ef7f0474de70b11/ss_3bd9dfc7bcbe93c542991b2a3ef7f0474de70b11.1920x1080.jpg?t=1796184129",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 4332800,
-      "name": "Before the Snow",
-      "description": "Build a village around a sacred fire, explore what hides in the fog and keep every home warm when the snow comes. A cozy but tense survival city builder about one small village and the long winters ahead.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4332800/81159aafb8c58e30ffda16d00ab7f0197848aa32/ss_81159aafb8c58e30ffda16d00ab7f0197848aa32.1920x1080.jpg?t=1796414271",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 3553070,
-      "name": "AFRA Survivor: Adventure",
-      "description": "A post-apocalyptic game set in a world overtaken by a machine and artificial intelligence revolution, driven by the goal of exterminating humanity. Featuring multiple game modes, including classic beat 'em up / hack and slash combat and arena-style survival.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3553070/765ddebc89c7a930620a63cd1875823a642a4e1e/ss_765ddebc89c7a930620a63cd1875823a642a4e1e.1920x1080.jpg?t=1796173897",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5602280,
-      "name": "Songstride",
-      "description": "Run the song. Every note is a tile on a three-lane road: step on it as it plays and your instrument plays too. Miss, and it goes muffled. Pick one of five instruments and play in a band with up to five friends, or race them on a road in the sky. 67 songs, each split into its instruments.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602280/1c63716ebc53a4e5c405c44297a1d4332eca1142/ss_1c63716ebc53a4e5c405c44297a1d4332eca1142.1920x1080.jpg?t=1796284604",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "party",
-      "score": 10
     }
   ]
 }
