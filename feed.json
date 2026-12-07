@@ -1,20 +1,92 @@
 {
-  "checkedAt": "2026-12-06T23:24:58.872Z",
+  "checkedAt": "2026-12-07T04:30:39.889Z",
   "games": [
     {
-      "id": 4785420,
-      "name": "StellarMythos:TheJourney",
-      "description": "《StellarMythos》blends auto-chess synergies with lane pushing. Explore hex maps, expand territory, deploy producers, and activate race/element buffs. Your army advances automatically. Defeat bosses to unlock planets and commanders.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4785420/910efebe22851b03ab53344f344e2e2fbe6a0104/ss_910efebe22851b03ab53344f344e2e2fbe6a0104.1920x1080.jpg?t=1796273754",
+      "id": 5210030,
+      "name": "Towa Powa",
+      "description": "Stack towers, make your own rules, and bring everyone into the same game — local and online. Take on a co-op campaign, create new modes, exploit unbalanced mechanics, share your creations through the Workshop, and relive your most epic matches.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5210030/61f7d10f846166453c36b166f37a0b8c6e8f0887/ss_61f7d10f846166453c36b166f37a0b8c6e8f0887.1920x1080.jpg?t=1794268801",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5600010,
+      "name": "Happy Dumplings",
+      "description": "A cozy office incremental where you smash adorable dumplings with your fist and tools to collect their souls. Upgrade your desk, discover new materials, summon gods with ridiculous powers and meet the weekly quota... even if this job feels a little less normal every day.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600010/96d60ca52b5eb1dd37334586828fba5e58151f35/ss_96d60ca52b5eb1dd37334586828fba5e58151f35.1920x1080.jpg?t=1796585939",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5556520,
+      "name": "Just One More Leaf",
+      "description": "Rake leaves, collect resources, and upgrade your tools in this incremental game. Manage your time, discover new ways to gather leaves, and unlock upgrades to make every run more efficient.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556520/17810887bfdf6dc3a95d1a33dffa60db421ffec3/ss_17810887bfdf6dc3a95d1a33dffa60db421ffec3.1920x1080.jpg?t=1796581867",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5519180,
+      "name": "The Magical Lending Library",
+      "description": "In The Magical Lending Library you run a traveling library where every reader has different magical interests. Build and organize your collection, serve customers, complete quests, and transform the library with new bookcases and skins.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519180/a53d608267a7a953b08566ccff9362c9c8fa6b96/ss_a53d608267a7a953b08566ccff9362c9c8fa6b96.1920x1080.jpg?t=1796326718",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5430060,
+      "name": "Frank's Game",
+      "description": "A chaotic board game for up to 8 players. Build a lemonade empire, battle through pirate minigames, and spend your profits screwing over your friends. Underreport your income, dodge the auditor, and chase the stars. Play online with friends or take on bots solo.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430060/b899778bed53cd87681cee7895f16d5d2330bcd9/ss_b899778bed53cd87681cee7895f16d5d2330bcd9.1920x1080.jpg?t=1796410485",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "physics",
       "score": 8
     },
     {
-      "id": 4558570,
-      "name": "The Membrane",
-      "description": "Shoot, slash and slay the enemy hordes erupting from the jungle’s Membrane in this action survival roguelite. Hold the encircling trenches, fortify them, choose your build and rise from loinclothed-servant to unstoppable Amazon king.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4558570/b1567f02ed876979ee5601c6bbb161c88368801e/ss_b1567f02ed876979ee5601c6bbb161c88368801e.1920x1080.jpg?t=1796331051",
+      "id": 5402780,
+      "name": "DUCK DUCK NUKE",
+      "description": "My comrades, our reactor was sabotaged. You and the boys need to fix the reactor before everything blows up. Glory to the motherland!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402780/e5ac6e5627da5f50f10847832449856044972322/ss_e5ac6e5627da5f50f10847832449856044972322.1920x1080.jpg?t=1796254143",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5271090,
+      "name": "DEEP BLUE CONTACT",
+      "description": "Turn your focus time into a deep-sea expedition. Set a timer, settle into a quiet research vessel, and collect marine-life records as you work or study. Discover real underwater footage, revisit your creature archive, and take a peaceful crew rest before your next dive.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5271090/4085f7f7182089c2b8516889dd9ba204378bd8ce/ss_4085f7f7182089c2b8516889dd9ba204378bd8ce.1920x1080.jpg?t=1796266200",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5209580,
+      "name": "Raftcraft",
+      "description": "A 4-player co-op adventure where goblins build a fragile makeshift vessel, hunt for loot across dangerous lands, and use their Mage Hands to grab, swing, pull, and thoroughly inconvenience each other.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209580/bbbab122bc951c1d8d329cadeb716ad0a6cc5dce/ss_bbbab122bc951c1d8d329cadeb716ad0a6cc5dce.1920x1080.jpg?t=1796056961",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5069690,
+      "name": "Chop chop! JUICE SHOP",
+      "description": "Chop fruit, earn money, unlock powerful upgrades, and create the Ultimate Juice in this colorful incremental action game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5069690/a8e0eae5bdf40b62871336bd03fe250c0080f0f4/ss_a8e0eae5bdf40b62871336bd03fe250c0080f0f4.1920x1080.jpg?t=1796377588",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4785420,
+      "name": "StellarMythos:TheJourney",
+      "description": "《StellarMythos》blends auto-chess synergies with lane pushing. Explore hex maps, expand territory, deploy producers, and activate race/element buffs. Your army advances automatically. Defeat bosses to unlock planets and commanders.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4785420/910efebe22851b03ab53344f344e2e2fbe6a0104/ss_910efebe22851b03ab53344f344e2e2fbe6a0104.1920x1080.jpg?t=1796273754",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "physics",
       "score": 8
@@ -47,10 +119,64 @@
       "score": 8
     },
     {
-      "id": 4562750,
-      "name": "Dungeon Sweeper Plus",
-      "description": "Expand the world map by uncovering surrounding tiles, aiming to complete your in-game Encyclopedia. Just be careful not to step on dungeon tiles (landmines)!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4562750/eff293c550e5bfb8ed1482d56c2af442182a4b14/ss_eff293c550e5bfb8ed1482d56c2af442182a4b14.1920x1080.jpg?t=1796306205",
+      "id": 5265560,
+      "name": "PC SHOP SIMULATOR",
+      "description": "Work in computer repair shop: build, fix, and benchmark PCs for demanding customers. Hustle your way out of debt and protect your storefront from theft.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265560/7f1da401d1663c8bd831ba8807918247932de3f4/ss_7f1da401d1663c8bd831ba8807918247932de3f4.1920x1080.jpg?t=1796543973",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5572880,
+      "name": "Feed All to a Black Hole",
+      "description": "Break asteroids and feed a black hole before time runs out. Build an orbital colony to mine for you, then evacuate before the hole collapses. Pick your next stop on a branching star map in this incremental strategy game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572880/bf9f2c42090faefae87941b9c99a67040a10aaf7/ss_bf9f2c42090faefae87941b9c99a67040a10aaf7.1920x1080.jpg?t=1796330318",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5472150,
+      "name": "Super Tank Rumble: Unlimited",
+      "description": "A 2D physics building game where you build your own tank from a single block and send it into battle. Put your design to the test in tons of missions and real-time 1v1 battles.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472150/b1b53a9af4560d297af155ec7f925f70d2123f8a/ss_b1b53a9af4560d297af155ec7f925f70d2123f8a.1920x1080.jpg?t=1796305198",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5395820,
+      "name": "Deadhand",
+      "description": "You can't steer. Write your whole plan, press run, and watch it play out. Then the level changes after you commit, so a plan with no slack fails. 81 puzzles, a new daily puzzle with a leaderboard, and every winning plan can be replayed.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5395820/2b84077d3d3304eb818f3c62013a3946ba81ae5f/ss_2b84077d3d3304eb818f3c62013a3946ba81ae5f.1920x1080.jpg?t=1796499366",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5108010,
+      "name": "Mira's Whisper",
+      "description": "A top-down psychological horror built on trust. You wake in the House that won't let you leave. Beside you sits Mira—a ghost who remembers the past you shared. You don't. Solve what you've forgotten and decide whether to trust her. Your trust shapes what you see, and how it ends",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5108010/4069e8d2d5a044f9564fb26576429cf9438f6cf2/ss_4069e8d2d5a044f9564fb26576429cf9438f6cf2.1920x1080.jpg?t=1796244579",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5038660,
+      "name": "PLACER-1",
+      "description": "PLACER-1 is a mining incremental where your build matters. Unlocking upgrades is just the beginning: choose which mining tools to activate and equip ability cartridges - from orbital lasers to resource-pulling magnets. Mix and match them to build a machine that fits your playstyle.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038660/30887d4e72283017a8aa35aab8099957091c725e/ss_30887d4e72283017a8aa35aab8099957091c725e.1920x1080.jpg?t=1796306143",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 4851410,
+      "name": "Antonym",
+      "description": "A collection of unique, challenging word puzzles where you uncover the rules as you play. The ants need to gather sugar for their Colony, and they're going to follow your lead - but how will you guide them?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851410/784aba0a6b6f923469e3ee4042448c889c85d3d9/ss_784aba0a6b6f923469e3ee4042448c889c85d3d9.1920x1080.jpg?t=1796504521",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "physics",
       "score": 6
@@ -68,7 +194,7 @@
       "id": 4071860,
       "name": "Ruba Guba",
       "description": "A calm physics puzzle about building small Rube Goldberg machines. Place ramps, turns and springboards across a cozy room, then press Start and watch one of the animals roll through your contraption. No timers, no failing — just the quiet joy of a route that works.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071860/1f64fdb732b5c685f53d85bc7b5b6a0a1b0379de/ss_1f64fdb732b5c685f53d85bc7b5b6a0a1b0379de.1920x1080.jpg?t=1796575963",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071860/1f64fdb732b5c685f53d85bc7b5b6a0a1b0379de/ss_1f64fdb732b5c685f53d85bc7b5b6a0a1b0379de.1920x1080.jpg?t=1796614283",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "physics",
       "score": 6
@@ -126,15 +252,6 @@
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "party",
       "score": 9
-    },
-    {
-      "id": 5663120,
-      "name": "Desktop Bonsai",
-      "description": "A small bonsai that lives on your desktop while you work or relax. Water it, prune it, wire it, and watch it grow season after season, through sun, rain and storms. No two trees grow alike, and how yours turns out is up to you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663120/81155ba8ecfff6fea5913d32e8a4edeca2edee31/ss_81155ba8ecfff6fea5913d32e8a4edeca2edee31.1920x1080.jpg?t=1796468938",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
     },
     {
       "id": 5657520,
@@ -326,6 +443,15 @@
       "score": 7
     },
     {
+      "id": 5584420,
+      "name": "Neon Quarry",
+      "description": "The Department of Necessary Clearance has blocks ready for your removal. It has requested you don't ask why the credits earned for doing the job can only be spent on upgrades to do the work faster... A 3D block-breaker incremental game narrated by the dry-humoured foreman voiced by Dave Jones.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584420/58940012cbbf75ad917f93e8916d6833b9d03984/ss_58940012cbbf75ad917f93e8916d6833b9d03984.1920x1080.jpg?t=1796187022",
+      "firstSeen": "2026-12-02T18:33:53.368Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
       "id": 5572850,
       "name": "Thieves Next Door",
       "description": "Every tenant of Building No. 8 is a collector, and every night the lights go out. Steal the piece that completes your set, hide it, and be back in your chair before FREEZE. Then talk your way past the X-ray. A social deduction party game for up to 8 players online, or solo with bots.",
@@ -366,15 +492,6 @@
       "name": "The Misprint: One in a Million Words",
       "description": "A cozy idle and incremental game about ONE typo. Somewhere in a book of ten million “meow”s, one word is misprinted. Strike words with your quill, unlock skills that turn pages and eat whole chapters for you, and hunt the one word that doesn’t belong.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628850/00df462418a9a2952959903a226b7d5671409d52/ss_00df462418a9a2952959903a226b7d5671409d52.1920x1080.jpg?t=1796208955",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5584420,
-      "name": "Neon Quarry",
-      "description": "The Department of Necessary Clearance has blocks ready for your removal. It has requested you don't ask why the credits earned for doing the job can only be spent on upgrades to do the work faster... A 3D block-breaker incremental game narrated by the dry-humoured foreman voiced by Dave Jones.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584420/58940012cbbf75ad917f93e8916d6833b9d03984/ss_58940012cbbf75ad917f93e8916d6833b9d03984.1920x1080.jpg?t=1796187022",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "incremental",
       "score": 6
@@ -423,123 +540,6 @@
       "firstSeen": "2026-12-01T23:41:51.901Z",
       "mechanic": "party",
       "score": 10
-    },
-    {
-      "id": 5511320,
-      "name": "Hay in a Needlestack",
-      "description": "Someone lost a piece of hay in a pile of 50 million needles. Dig it out alone or with up to 5 friends. Bare hands bleed. Climbing bleeds. The deep needles are rusty. Melt what you dig into metal and build drills, machines, and drones to dig faster, or trade it for bandages and tetanus shots.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5511320/f3c9a0a1972a4d03adf05117b2a718b723710c51/ss_f3c9a0a1972a4d03adf05117b2a718b723710c51.1920x1080.jpg?t=1796129009",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 4870640,
-      "name": "Steal Banana",
-      "description": "Grow your banana empire in a multiplayer farming simulator where nothing is safe. Plant rare trees and collect your bananas, then raid other players farms to steal their crops and take their best trees",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4870640/e02d5556a02e859e2023accd036abe13ab54f53c/ss_e02d5556a02e859e2023accd036abe13ab54f53c.1920x1080.jpg?t=1796342342",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 3796880,
-      "name": "Foxi's Day & Night Kitchen",
-      "description": "Chaotic 1-4 player co-op cooking! By day, boss around your little pangolin helper and team up with friends; after dark, every dish earns bonus points. But your pangolin must sleep, you get drowsy, and wolves steal your food and your pangolin. Grab a frying pan and push on, or find your own strategy?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3796880/59d1b6edec4bbf365bd83175640edddbe546e56f/ss_59d1b6edec4bbf365bd83175640edddbe546e56f.1920x1080.jpg?t=1796128092",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 9
-    },
-    {
-      "id": 5698530,
-      "name": "Ashes to Stars: Desktop Idler",
-      "description": "Grow stars in a quiet strip along your screen edge while you work. Watch them go supernova, forge elements across the Periodic Table, discover rare stars and binaries, align gravitational-wave pulsars, and feed a black hole to spark new universes - complete with a built-in focus timer.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698530/aafa9104826dc13a98e51a11f648d7ff3fcff4cb/ss_aafa9104826dc13a98e51a11f648d7ff3fcff4cb.1920x1080.jpg?t=1796499831",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5662790,
-      "name": "K-POP 티켓팅 시뮬레이터",
-      "description": "Your quest to see your favorite K-pop idol starts here! Beat tricky verification minigames and grab a seat before it’s gone. Level up, work part-time jobs, and upgrade your PC. Face unexpected weekly events and earn your place at the concert!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662790/c007aeea4b71b6e045774079d3d9e2e525bbaa4b/ss_c007aeea4b71b6e045774079d3d9e2e525bbaa4b.1920x1080.jpg?t=1796444846",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5657380,
-      "name": "Delivery Inc",
-      "description": "Drive every mile of your deliveries in a cozy voxel 1960s America. Haul freight from city streets through farm country and down the new interstate, find the address, unload, and grow a one-car hustle into a trucking empire. Side gigs too: food delivery and taxi.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657380/fae99ee73c5121b77b4abd71edbc1d25150fc06e/ss_fae99ee73c5121b77b4abd71edbc1d25150fc06e.1920x1080.jpg?t=1796133174",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5653680,
-      "name": "Dig Until Quiet",
-      "description": "An ASCII incremental game about digging. Dig against the clock, break the seal, and follow the ringing stairs down into the dark. Buy upgrades, wear strange rings, face what waits below. The pay is good. The contract says so.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653680/7f30017a1f5170898d1d6da13411b04c2c85a337/ss_7f30017a1f5170898d1d6da13411b04c2c85a337.1920x1080.jpg?t=1796565773",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5651360,
-      "name": "Sort It Out Santa",
-      "description": "The elves left Santa's workshop in chaos the night before Christmas Eve. Sort over 2,000 letters, toys, presents, cookies and parts across ten rooms and load the sleigh by morning. Every New Mess deals a fresh List. Put your own family on it, nice or naughty. Cozy, first-person, no fail state.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651360/5c7fe66f71304795635d9902b7412ec3208b353a/ss_5c7fe66f71304795635d9902b7412ec3208b353a.1920x1080.jpg?t=1796161615",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5607660,
-      "name": "Break the Waves",
-      "description": "Break the Waves is a voyage-survival RPG. Fuel burns, hulls wear out, storms roll in, and every passenger you pick up changes what happens next. Unlock occupations, traits and skills, and upgrade your vessel.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607660/d86dfc066533e08c33627bf6f817281ded1f9dbd/ss_d86dfc066533e08c33627bf6f817281ded1f9dbd.1920x1080.jpg?t=1796103936",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5606290,
-      "name": "Pilot Phase",
-      "description": "1957. A secret AI seizes an unmanned fleet. Hangar Nine and its retired aircraft survive. Take back the skies, land and sea in this flight roguelite. Intercept scouts, strike carriers and pick upgrades in combat. Back at the hangar, the mechanics are already preparing your next upgrade.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606290/29537d1f8434991c4e38f9db7eca45d6807517a6/ss_29537d1f8434991c4e38f9db7eca45d6807517a6.1920x1080.jpg?t=1796143946",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5605360,
-      "name": "FAST FOOD HUNTERS",
-      "description": "Chase runaway vegetables with a vacuum gun, then turn your catch into burgers, soups, and salads. Fast Food Hunters is a first-person cooking game where sprinting, sliding, and grappling are all part of getting dinner on the table.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605360/820e8693d3e43ba59edcfdbc00532808c2ad3cb3/ss_820e8693d3e43ba59edcfdbc00532808c2ad3cb3.1920x1080.jpg?t=1796125725",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5598530,
-      "name": "CUbear",
-      "description": "Aim, launch and smash your way through a colorful world of cubes! Build combos, break special blocks, collect cards and help CUbear conquer increasingly challenging puzzles across a bright, whimsical fantasy world.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5598530/be07aaa83eb5a90051579f11cbc5f42e0e7196c1/ss_be07aaa83eb5a90051579f11cbc5f42e0e7196c1.1920x1080.jpg?t=1796432495",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5593700,
-      "name": "Soda Pop!",
-      "description": "Hewwooo! Shake soda cans until they explode, earn coins, upgrade your skills, and discover 10 flavors and their adorable waifus! Try your luck at the gachapon, collect plush keychains, and enjoy this little incremental indie game!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593700/bacbd1a237c4c2df910e461e2b262e6f93da94e5/ss_bacbd1a237c4c2df910e461e2b262e6f93da94e5.1920x1080.jpg?t=1796572619",
-      "firstSeen": "2026-12-01T23:41:51.901Z",
-      "mechanic": "incremental",
-      "score": 8
     }
   ]
 }
