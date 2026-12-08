@@ -1,11 +1,74 @@
 {
-  "checkedAt": "2026-12-08T04:56:24.099Z",
+  "checkedAt": "2026-12-08T16:30:16.175Z",
   "games": [
+    {
+      "id": 5602790,
+      "name": "An Incremental Game About Poo",
+      "description": "An incremental game about poo. Feed slimes until they poo gems, hire a crew to squeeze out more, and stack it all into a tower that climbs six floors, past six bosses, toward the surface. Chop the tower down for permanent upgrades, then climb again, further each time. Crude and bloody, for adults.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602790/93eca3d655f5a9411dfd1b59b7774110a2f4181e/ss_93eca3d655f5a9411dfd1b59b7774110a2f4181e.1920x1080.jpg?t=1796329188",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5520760,
+      "name": "Sandpire: 砂と工業の奇跡",
+      "description": "Start by digging and selling sand, then build an automated factory and army of machines. Process every grain for higher value, reinvest in better industry, and grow your machines to speed up the factory. Dig deep into the pit to uncover the mystery of the sand falling from the sky.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520760/90b6ca2d1e6ea8d197995ffd1e2125c5bf7fd319/ss_90b6ca2d1e6ea8d197995ffd1e2125c5bf7fd319.1920x1080.jpg?t=1796707132",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5483630,
+      "name": "Marchling Idle",
+      "description": "A tiny army. A sprawling upgrade tree. One more battle. Grow your forces, unleash magic and siege engines, and march through four pixel-art lands. Let your army fight, or lend a hand with your cursor.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483630/838715afc937cb2c7b9e0147888550944fdd84a4/ss_838715afc937cb2c7b9e0147888550944fdd84a4.1920x1080.jpg?t=1796350185",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5287110,
+      "name": "Astro Riches",
+      "description": "An incremental game about blasting asteroids for riches! Unlock and upgrade your fleet of spaceships. Become the riches in the galaxy.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287110/56f5f91d97e11c1636871000d414e7caf70e75a0/ss_56f5f91d97e11c1636871000d414e7caf70e75a0.1920x1080.jpg?t=1796374252",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5111470,
+      "name": "Dubbed",
+      "description": "Pick a scene. Hand out the parts. Perform it together over your own microphones and get the clip back with your voices on it. Every line records separately, so you can retake the one that didn't land — then watch the finished dub with the whole room.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111470/7842e263c84849cad36664e3d45d904ee9fa1489/ss_7842e263c84849cad36664e3d45d904ee9fa1489.1920x1080.jpg?t=1796359092",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 4631610,
+      "name": "Piggy Patch",
+      "description": "Grandma left you a farm that grows piggy banks, and the Baron wants her debt paid. Smash piggies for coins, breed rare ones, scratch the tickets they drop and hire farmhands to keep it all running. A cozy pixel clicker about getting very, very rich.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4631610/9dfbeca95a30337eb3f6218aea44c27a7c2abb0c/ss_9dfbeca95a30337eb3f6218aea44c27a7c2abb0c.1920x1080.jpg?t=1796338686",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 3753260,
+      "name": "Forge, Craft, SHINIOUS",
+      "description": "Type in rhythm to forge blades, dig the mines with your keyboard, set gems and sell your treasures to picky customers. A pixel-art typing and management game where every keystroke grows your forge.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753260/17c358d296f473de4ae2d5dac1d5ffcfd86d56ab/ss_17c358d296f473de4ae2d5dac1d5ffcfd86d56ab.1920x1080.jpg?t=1796403232",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "physics",
+      "score": 8
+    },
     {
       "id": 2816100,
       "name": "Cookie",
       "description": "Cookie is an idle bakery game built around a shared player market. Harvest ingredients, hire workers to keep production running, and bake cookies to fund your farm. Every trade shifts real prices for everyone, and a passive skill tree shapes how you grow.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2816100/fccaa30be5a09432127b54c0d063069eb2aac80b/ss_fccaa30be5a09432127b54c0d063069eb2aac80b.1920x1080.jpg?t=1796637385",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2816100/fccaa30be5a09432127b54c0d063069eb2aac80b/ss_fccaa30be5a09432127b54c0d063069eb2aac80b.1920x1080.jpg?t=1796729845",
       "firstSeen": "2026-12-04T10:12:04.870Z",
       "mechanic": "physics",
       "score": 8
@@ -20,10 +83,37 @@
       "score": 8
     },
     {
+      "id": 4896540,
+      "name": "Aisle Architect",
+      "description": "Design, build, and manage your own supermarket from a top-down perspective. Shape efficient layouts, choose what to sell, manage your staff, keep customers satisfied, and turn a small store into a thriving supermarket.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4896540/e206fbb2c48f666ce7fd14ad1cbea0bad45c110f/ss_e206fbb2c48f666ce7fd14ad1cbea0bad45c110f.1920x1080.jpg?t=1796584660",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5113340,
+      "name": "Stackonauts",
+      "description": "The Stackonauts need your help. Build the sturdiest tower you can and get them to the safety of your transport ship. Time, unforgiving physics and your rivals' cannons stand against you across several modes for 1–4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113340/78b8c294ad54161a44c6db966c2156722e15aa05/ss_78b8c294ad54161a44c6db966c2156722e15aa05.1920x1080.jpg?t=1796731719",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5097590,
+      "name": "Hidden Joys: Spring Days",
+      "description": "A cosy hidden object game following a day in the life of an artist. Explore interactive hand-pixelled levels, uncover secret joys and restore colour to the artist's day!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097590/4c1f00864ef0b0007fb8d4815dd38ba11a50c715/ss_4c1f00864ef0b0007fb8d4815dd38ba11a50c715.1920x1080.jpg?t=1796245655",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
       "id": 5653040,
       "name": "Sort Them Flags",
-      "description": "193 countries. Over 1,000 cute flag balls. One tiny shop. Sort the whole world alone or with up to 4 friends: serve riddle-loving customers, pet the shop cat, repaint and decorate your shop, dress up as a banana and race other teams on Steam leaderboards!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653040/b3a84df163e96d3a523e50d16afe550073feaed4/ss_b3a84df163e96d3a523e50d16afe550073feaed4.1920x1080.jpg?t=1796282740",
+      "description": "193 countries. Over 1,000 cute flag balls. One tiny shop. Sort the whole world with 1–4 players: serve riddle-loving customers, pet the shop cat, repaint and decorate your shop, dress up as a banana and race other teams on Steam leaderboards!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653040/b3a84df163e96d3a523e50d16afe550073feaed4/ss_b3a84df163e96d3a523e50d16afe550073feaed4.1920x1080.jpg?t=1796721619",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "party",
       "score": 10
@@ -167,7 +257,7 @@
       "id": 5611750,
       "name": "Royal Pawn Chess",
       "description": "The Royal Pawn adds a new level of depth to the classic game of chess. Enjoy a quirky story with over 50 strange hats to collect. Unlock a total of 5 chess variants, explore the Position Editor, our unique &quot;Ghost Mode&quot; (+engine analysis!) and we've added 8 different ways to master Blindfold Chess.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5611750/5ab1fc0d2964631925b55675a62e60793a8a560a/ss_5ab1fc0d2964631925b55675a62e60793a8a560a.1920x1080.jpg?t=1796678483",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5611750/5ab1fc0d2964631925b55675a62e60793a8a560a/ss_5ab1fc0d2964631925b55675a62e60793a8a560a.1920x1080.jpg?t=1796746128",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "simulator",
       "score": 8
@@ -188,6 +278,15 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608030/fa7cc58f79b24acf68e336eb37258465f1d035d5/ss_fa7cc58f79b24acf68e336eb37258465f1d035d5.1920x1080.jpg?t=1796320503",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5600010,
+      "name": "Happy Dumplings",
+      "description": "A cozy office incremental where you smash adorable dumplings with your fist and tools to collect their souls. Upgrade your desk, discover new materials, summon gods with ridiculous powers and meet the weekly quota... even if this job feels a little less normal every day.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600010/96d60ca52b5eb1dd37334586828fba5e58151f35/ss_96d60ca52b5eb1dd37334586828fba5e58151f35.1920x1080.jpg?t=1796585939",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
       "score": 8
     },
     {
@@ -239,7 +338,7 @@
       "id": 5209580,
       "name": "Raftcraft",
       "description": "A 4-player co-op adventure where goblins build a fragile makeshift vessel, hunt for loot across dangerous lands, and use their Mage Hands to grab, swing, pull, and thoroughly inconvenience each other.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209580/bbbab122bc951c1d8d329cadeb716ad0a6cc5dce/ss_bbbab122bc951c1d8d329cadeb716ad0a6cc5dce.1920x1080.jpg?t=1796056961",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209580/bbbab122bc951c1d8d329cadeb716ad0a6cc5dce/ss_bbbab122bc951c1d8d329cadeb716ad0a6cc5dce.1920x1080.jpg?t=1796717287",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "party",
       "score": 8
@@ -288,15 +387,6 @@
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "simulator",
       "score": 8
-    },
-    {
-      "id": 5600010,
-      "name": "Happy Dumplings",
-      "description": "A cozy office incremental where you smash adorable dumplings with your fist and tools to collect their souls. Upgrade your desk, discover new materials, summon gods with ridiculous powers and meet the weekly quota... even if this job feels a little less normal every day.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600010/96d60ca52b5eb1dd37334586828fba5e58151f35/ss_96d60ca52b5eb1dd37334586828fba5e58151f35.1920x1080.jpg?t=1796585939",
-      "firstSeen": "2026-12-03T19:55:20.342Z",
-      "mechanic": "incremental",
-      "score": 7
     },
     {
       "id": 5657410,
@@ -410,7 +500,7 @@
       "id": 5660690,
       "name": "Loan Approved*",
       "description": "Every day, people come to your little window — to make it to payday, to pay for a cat's surgery, to save a small business. Some tell the truth. Some don't. Check their papers, hear their stories and decide whom to trust. A satire about microloans from someone who knows them from the inside.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660690/6eecced4e73220f3cb45af3fde2ac0c9bdf83b77/ss_6eecced4e73220f3cb45af3fde2ac0c9bdf83b77.1920x1080.jpg?t=1796572540",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660690/6eecced4e73220f3cb45af3fde2ac0c9bdf83b77/ss_6eecced4e73220f3cb45af3fde2ac0c9bdf83b77.1920x1080.jpg?t=1796728666",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "incremental",
       "score": 5
@@ -428,7 +518,7 @@
       "id": 5602510,
       "name": "Roadworthy",
       "description": "Run a vehicle inspection station with up to three friends and decide who drives and who cries. Check the papers, crawl under the car, test-drive it and stamp the verdict. Try not to put it through the office.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602510/53cc4664f1372b66bd92df07fad586b0d581d664/ss_53cc4664f1372b66bd92df07fad586b0d581d664.1920x1080.jpg?t=1796215758",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602510/53cc4664f1372b66bd92df07fad586b0d581d664/ss_53cc4664f1372b66bd92df07fad586b0d581d664.1920x1080.jpg?t=1796716391",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "party",
       "score": 10
@@ -437,7 +527,7 @@
       "id": 4102600,
       "name": "Chicken Frontier",
       "description": "You and up to three friends are eggs now. Sorry. Catch wild chickens, build them a coop, and sell the eggs to vultures (nobody talks about this). Foxes and hawks want your hens? There's a shotgun. Tired of walking? Ride on somebody's head.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4102600/7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c/ss_7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c.1920x1080.jpg?t=1796670286",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4102600/7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c/ss_7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c.1920x1080.jpg?t=1796724440",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "party",
       "score": 10
@@ -450,96 +540,6 @@
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "incremental",
       "score": 9
-    },
-    {
-      "id": 5628190,
-      "name": "Hanger University: School of Explosive Arts",
-      "description": "Easy to play. Surprisingly hard to master! Connect, swing, and smash hangers in a playful physics sandbox. Relax during a quick break, experiment with endless combinations, or chase your best score. Discover your own way to play!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628190/c469ee546b574c9c4ed247f89de6d23d737142ca/ss_c469ee546b574c9c4ed247f89de6d23d737142ca.1920x1080.jpg?t=1796220524",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "physics",
-      "score": 9
-    },
-    {
-      "id": 4912100,
-      "name": "The Fixers Below",
-      "description": "Keep a failing underground train alive in this unique co-op horror game. Repair critical systems, scavenge abandoned stations, manage limited equipment, and survive whatever follows you through the tunnels. The train must keep moving at all costs.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912100/bb9f8ad92e054adec212fbe524d4a72f99fc74f9/ss_bb9f8ad92e054adec212fbe524d4a72f99fc74f9.1920x1080.jpg?t=1796238330",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5657520,
-      "name": "Poop Cleaning Simulator",
-      "description": "Poopoo Cleaning Simulator is an epic strategy game about cleaning a prison where all the toilets are stopped up. You must eat HUNDREDS of THOUSANDS of poops. Abuse the inmates by throwing poop at them. Gain EPIC poop super-powers. Clean the prison from top to bottom. ",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657520/9dfb80f29fc5a4e180d28f134326ad9bbfee0e6d/ss_9dfb80f29fc5a4e180d28f134326ad9bbfee0e6d.1920x1080.jpg?t=1796232255",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5657000,
-      "name": "Sort Them Monkeys",
-      "description": "Sort 4,608 plush monkeys in a cozy first-person toy market. Dig through piles, match each toy to its shelf, unlock handy tools, and bring six shops back to life at your own pace.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657000/a86083885746ac0850c276ac5145a27d6144e11c/ss_a86083885746ac0850c276ac5145a27d6144e11c.1920x1080.jpg?t=1796675115",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5656960,
-      "name": "Sort Them Bears",
-      "description": "Dig through piles of plush bears and give every astronaut, chef, and gardener a place on the shelf. Discover 192 designs across 24 professions and build six miniature workshops in this cozy first-person sorting game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/dafc8248ec289ce8b96380624240d02b502da27d/ss_dafc8248ec289ce8b96380624240d02b502da27d.1920x1080.jpg?t=1796675004",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5655430,
-      "name": "Borad's Distillery",
-      "description": "A first-person distillery sim. Brew beer, vodka and whisky, spike them with strange effects like laser eyes, haggle with buyers on the street, dodge the police and grow a backyard still into the town's biggest booze empire - solo or with up to 4 friends in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655430/6a630c30e91721c1f4c21879cf1cbdb6181793cf/ss_6a630c30e91721c1f4c21879cf1cbdb6181793cf.1920x1080.jpg?t=1796631479",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5646010,
-      "name": "Egg Picker: A Cozy Incremental Game",
-      "description": "Collect thousands of dragon eggs, sell them, and upgrade from your bare hands to powerful vacuum, vortex gun, helpful pets and cosmic ball. Clear five elemental areas, discover ancient relics in this cozy first-person incremental game!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646010/588b2ed3207c1fc2711afde5dd58fb4353247ebd/ss_588b2ed3207c1fc2711afde5dd58fb4353247ebd.1920x1080.jpg?t=1796264802",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5645120,
-      "name": "Small Town Racing: Idle",
-      "description": "An idle car-workshop and drag-racing game that lives in a strip along the bottom of your screen. Your crew fixes cars while you work. Spend the cash on cars, upgrade and tune them and climb each town’s ladder of rivals, beat its boss, and move on to new towns and faster cars.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645120/975984d5450b76b4a186af27063f93156dd45541/ss_975984d5450b76b4a186af27063f93156dd45541.1920x1080.jpg?t=1796677254",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5638190,
-      "name": "Aurebay Tavern",
-      "description": "Build and run a cozy fantasy tavern in the bay town of Aurebay. Design every wall, floor and roof, hire cooks and servers, collect recipes and serve hungry adventurers, all while handling thieves, rowdy thugs and picky food critics.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638190/7b637a08f97825e6b28ce63444cb2299300fceab/ss_7b637a08f97825e6b28ce63444cb2299300fceab.1920x1080.jpg?t=1796175483",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5636190,
-      "name": "Post Bird",
-      "description": "In a world without signals, every letter matters. Run a cozy pigeon post office among the ruins: prepare mail by hand, care for your birds, discover new routes, and meet the people who depend on you. Deliver more than letters—help a broken world stay connected.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636190/f5d6f72877aceb50ac3853d4e6a769c56d01e4e7/ss_f5d6f72877aceb50ac3853d4e6a769c56d01e4e7.1920x1080.jpg?t=1796238134",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
     }
   ]
 }
