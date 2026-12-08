@@ -1,14 +1,41 @@
 {
-  "checkedAt": "2026-12-07T16:03:35.642Z",
+  "checkedAt": "2026-12-08T04:56:24.099Z",
   "games": [
     {
-      "id": 5210030,
-      "name": "Towa Powa",
-      "description": "Stack towers, make your own rules, and bring everyone into the same game — local and online. Take on a co-op campaign, create new modes, exploit unbalanced mechanics, share your creations through the Workshop, and relive your most epic matches.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5210030/61f7d10f846166453c36b166f37a0b8c6e8f0887/ss_61f7d10f846166453c36b166f37a0b8c6e8f0887.1920x1080.jpg?t=1794268801",
+      "id": 2816100,
+      "name": "Cookie",
+      "description": "Cookie is an idle bakery game built around a shared player market. Harvest ingredients, hire workers to keep production running, and bake cookies to fund your farm. Every trade shifts real prices for everyone, and a passive skill tree shapes how you grow.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2816100/fccaa30be5a09432127b54c0d063069eb2aac80b/ss_fccaa30be5a09432127b54c0d063069eb2aac80b.1920x1080.jpg?t=1796637385",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 1500880,
+      "name": "Sumo Cars",
+      "description": "Sumo wrestling, but with cars. Ram, shove and blast your friends off floating arenas in this chaotic physics party brawler. Grab rockets, mines and spring-loaded punches, dodge the wrecking balls, and be the last car standing. Friendships may not survive.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1500880/bc30bb1092086a502b7dd492c9c1508258fd2e74/ss_bc30bb1092086a502b7dd492c9c1508258fd2e74.1920x1080.jpg?t=1796344957",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5653040,
+      "name": "Sort Them Flags",
+      "description": "193 countries. Over 1,000 cute flag balls. One tiny shop. Sort the whole world alone or with up to 4 friends: serve riddle-loving customers, pet the shop cat, repaint and decorate your shop, dress up as a banana and race other teams on Steam leaderboards!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653040/b3a84df163e96d3a523e50d16afe550073feaed4/ss_b3a84df163e96d3a523e50d16afe550073feaed4.1920x1080.jpg?t=1796282740",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5655820,
+      "name": "Laundry Mountain",
+      "description": "A mountain of laundry fell over in Aunt Nermin's laundromat and somebody has to deal with it. Sort it, wash it, fold it, send it home with the night courier. There's no timer and you can't lose, but put one red sock in with the whites and you'll find out what Pink Chaos is.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655820/91a80b4ec46c187afef4cf6bb638b5fcec61c840/ss_91a80b4ec46c187afef4cf6bb638b5fcec61c840.1920x1080.jpg?t=1796302849",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "simulator",
+      "score": 9
     },
     {
       "id": 5651580,
@@ -36,6 +63,60 @@
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5735060,
+      "name": "Auto Supply Simulator",
+      "description": "Run your own auto parts store. Order stock on the PC, fill the shelves, set your prices and serve customers at the counter. Mix car paint to the gram, open trade accounts with the town's garages and deliver their orders in your van. Play solo or in online co-op with up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735060/f8c5b2c7e0b7dc2bebeeefd3c6c2493094e972d3/ss_f8c5b2c7e0b7dc2bebeeefd3c6c2493094e972d3.1920x1080.jpg?t=1796659974",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5659150,
+      "name": "Crestadium",
+      "description": "A little club, six players and big dreams… Merge items, grow your team and make every win part of your story. From café to pitch, put your heart into your club and set out from Division 7. How far will this little beginning take you? ⚽💙",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659150/589ea3961229ce9a40a5a9e295fcaa2fc13be267/ss_589ea3961229ce9a40a5a9e295fcaa2fc13be267.1920x1080.jpg?t=1796311627",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5658960,
+      "name": "Frontier Citadel",
+      "description": "Raise a fortress from a single tent to a citadel. Hold the wall against 120 waves and six armies, research seven ages of weapons from bows to plasma, and sell yesterday’s towers to build tomorrow’s. An old-school fortress defence where the numbers go up.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658960/6db1a4d4e3280731e3be7f0267fbb9efbf8645bf/ss_6db1a4d4e3280731e3be7f0267fbb9efbf8645bf.1920x1080.jpg?t=1796255825",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5657800,
+      "name": "FateTrigger",
+      "description": "Six chambers. One bullet. FateTrigger is an online Russian roulette game for 2–4 players. Risk your life to earn coins, spend them to target your rivals, and outsmart your friends in a deadly game of luck and strategy. Will you be the last one standing?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657800/9a55aaae24b2b3411671dd45d80115c578a48b5e/ss_9a55aaae24b2b3411671dd45d80115c578a48b5e.1920x1080.jpg?t=1796265348",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5656530,
+      "name": "Post Office Keeper",
+      "description": "A cozy first-person organizing simulator in a frontier post office. Sort up to 4,845 letters and parcels by stamp and surname, fill every pigeonhole, and unlock helpful skills. Restore order at your own pace in Cozy mode, or race the clock in Hardcore.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656530/ec1c10bd4cf672eadc54dc29016102456429c3d2/ss_ec1c10bd4cf672eadc54dc29016102456429c3d2.1920x1080.jpg?t=1796257619",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5655870,
+      "name": "Dog Click",
+      "description": "Pet the cutest dog ever, earn biscuits and build a pack of 20 helper breeds. A cozy idle clicker with 1,200+ upgrades, 500 in-game achievements, golden bones, holiday parks and prestige medals. One purchase, no microtransactions.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655870/55ffe70627255084b0b89fd1fb8707fa13d7f382/ss_55ffe70627255084b0b89fd1fb8707fa13d7f382.1920x1080.jpg?t=1796255764",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
+      "score": 8
     },
     {
       "id": 5643560,
@@ -86,7 +167,7 @@
       "id": 5611750,
       "name": "Royal Pawn Chess",
       "description": "The Royal Pawn adds a new level of depth to the classic game of chess. Enjoy a quirky story with over 50 strange hats to collect. Unlock a total of 5 chess variants, explore the Position Editor, our unique &quot;Ghost Mode&quot; (+engine analysis!) and we've added 8 different ways to master Blindfold Chess.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5611750/5ab1fc0d2964631925b55675a62e60793a8a560a/ss_5ab1fc0d2964631925b55675a62e60793a8a560a.1920x1080.jpg?t=1796608458",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5611750/5ab1fc0d2964631925b55675a62e60793a8a560a/ss_5ab1fc0d2964631925b55675a62e60793a8a560a.1920x1080.jpg?t=1796678483",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "simulator",
       "score": 8
@@ -141,6 +222,15 @@
       "name": "DUCK DUCK NUKE",
       "description": "My comrades, our reactor was sabotaged. You and the boys need to fix the reactor before everything blows up. Glory to the motherland!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402780/e5ac6e5627da5f50f10847832449856044972322/ss_e5ac6e5627da5f50f10847832449856044972322.1920x1080.jpg?t=1796254143",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5210030,
+      "name": "Towa Powa",
+      "description": "Stack towers, make your own rules, and bring everyone into the same game — local and online. Take on a co-op campaign, create new modes, exploit unbalanced mechanics, share your creations through the Workshop, and relive your most epic matches.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5210030/61f7d10f846166453c36b166f37a0b8c6e8f0887/ss_61f7d10f846166453c36b166f37a0b8c6e8f0887.1920x1080.jpg?t=1794268801",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "party",
       "score": 8
@@ -207,6 +297,24 @@
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5657410,
+      "name": "SoundBound",
+      "description": "A little steam train runs along the bottom of your screen while you work. Every note of the music plants its world, and every Pomodoro ends at a station for your break. Where will your music take you?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657410/9af1065ac564346b36a96736c31b1596584636a2/ss_9af1065ac564346b36a96736c31b1596584636a2.1920x1080.jpg?t=1796696742",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5655250,
+      "name": "Friendship Breakers",
+      "description": "Friends at the start. Rivals by the finish. Friendship Breakers is a physics-driven party game where you bend discs around obstacles, battle your way to the hockey goal, chase high scores through the air, and find out who can actually steer the raft.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655250/974ba8ae3b1684dfaad934bc5cb7c66f1ef23f0f/ss_974ba8ae3b1684dfaad934bc5cb7c66f1ef23f0f.1920x1080.jpg?t=1796633993",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5649330,
@@ -299,6 +407,15 @@
       "score": 6
     },
     {
+      "id": 5660690,
+      "name": "Loan Approved*",
+      "description": "Every day, people come to your little window — to make it to payday, to pay for a cat's surgery, to save a small business. Some tell the truth. Some don't. Check their papers, hear their stories and decide whom to trust. A satire about microloans from someone who knows them from the inside.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660690/6eecced4e73220f3cb45af3fde2ac0c9bdf83b77/ss_6eecced4e73220f3cb45af3fde2ac0c9bdf83b77.1920x1080.jpg?t=1796572540",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
       "id": 3883060,
       "name": "Dōkyūsei 2: Winter Heat",
       "description": "Dōkyūsei 2 is a 1995 classic visual novel. This updated remake adds HD art, optional modern features, and for the first time ever, a global release.",
@@ -320,7 +437,7 @@
       "id": 4102600,
       "name": "Chicken Frontier",
       "description": "You and up to three friends are eggs now. Sorry. Catch wild chickens, build them a coop, and sell the eggs to vultures (nobody talks about this). Foxes and hawks want your hens? There's a shotgun. Tired of walking? Ride on somebody's head.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4102600/7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c/ss_7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c.1920x1080.jpg?t=1796659156",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4102600/7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c/ss_7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c.1920x1080.jpg?t=1796670286",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "party",
       "score": 10
@@ -365,7 +482,7 @@
       "id": 5657000,
       "name": "Sort Them Monkeys",
       "description": "Sort 4,608 plush monkeys in a cozy first-person toy market. Dig through piles, match each toy to its shelf, unlock handy tools, and bring six shops back to life at your own pace.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657000/a86083885746ac0850c276ac5145a27d6144e11c/ss_a86083885746ac0850c276ac5145a27d6144e11c.1920x1080.jpg?t=1796239426",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657000/a86083885746ac0850c276ac5145a27d6144e11c/ss_a86083885746ac0850c276ac5145a27d6144e11c.1920x1080.jpg?t=1796675115",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "simulator",
       "score": 8
@@ -374,7 +491,7 @@
       "id": 5656960,
       "name": "Sort Them Bears",
       "description": "Dig through piles of plush bears and give every astronaut, chef, and gardener a place on the shelf. Discover 192 designs across 24 professions and build six miniature workshops in this cozy first-person sorting game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/dafc8248ec289ce8b96380624240d02b502da27d/ss_dafc8248ec289ce8b96380624240d02b502da27d.1920x1080.jpg?t=1796239303",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656960/dafc8248ec289ce8b96380624240d02b502da27d/ss_dafc8248ec289ce8b96380624240d02b502da27d.1920x1080.jpg?t=1796675004",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "simulator",
       "score": 8
@@ -401,7 +518,7 @@
       "id": 5645120,
       "name": "Small Town Racing: Idle",
       "description": "An idle car-workshop and drag-racing game that lives in a strip along the bottom of your screen. Your crew fixes cars while you work. Spend the cash on cars, upgrade and tune them and climb each town’s ladder of rivals, beat its boss, and move on to new towns and faster cars.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645120/975984d5450b76b4a186af27063f93156dd45541/ss_975984d5450b76b4a186af27063f93156dd45541.1920x1080.jpg?t=1796494734",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645120/975984d5450b76b4a186af27063f93156dd45541/ss_975984d5450b76b4a186af27063f93156dd45541.1920x1080.jpg?t=1796677254",
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "physics",
       "score": 8
@@ -423,123 +540,6 @@
       "firstSeen": "2026-12-02T18:33:53.368Z",
       "mechanic": "simulator",
       "score": 8
-    },
-    {
-      "id": 5627960,
-      "name": "Next Big Thing",
-      "description": "Run the toy shop by a Tokyo school gate in 1999. Every few days a new craze sweeps the playground, and every order takes two days. Listen to the kids in the park and phone the wholesaler before the rush, or watch last week's craze gather dust in your stock room. A first-person shop simulator.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627960/776c056cfe513e3dd1fbb620808104c9e04ad8d8/ss_776c056cfe513e3dd1fbb620808104c9e04ad8d8.1920x1080.jpg?t=1796222382",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5545220,
-      "name": "Deep Beep",
-      "description": "Follow the beep, dig up treasure and sell it at Sandy's beach shack. Then build a robot crew: crab-bots fetch, rovers comb the sand, drones scan, sifters rake. Kick back and watch the beach dig itself while the money rolls in.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545220/23f7daa6cdf912d7c4d689e2e072ed17530cff35/ss_23f7daa6cdf912d7c4d689e2e072ed17530cff35.1920x1080.jpg?t=1796641689",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5521900,
-      "name": "TAKARABAKO ～宝箱クラッシャー～",
-      "description": "Punch open treasure chests, stock the loot on your shelves, and sell it to passing adventurers. Reinvest in better chests, chain combos and boxes-within-boxes, and grow a back-alley stall into a Royal Purveyor — all the way to the fabled Chest of the Gods.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521900/30b0d65632185d1988196fddbeb1346e1a2bebb7/ss_30b0d65632185d1988196fddbeb1346e1a2bebb7.1920x1080.jpg?t=1796225228",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5499560,
-      "name": "Slapult",
-      "description": "An incremental physics destruction game where up to 10,000 blocks crumble at once. Fire slimes from your cannon, multiply them through chained magic circles to harvest resources, and upgrade your skill tree to obliterate towering structures!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499560/9e4ac760004c8b17a7e92908f893ba0cb5397315/ss_9e4ac760004c8b17a7e92908f893ba0cb5397315.1920x1080.jpg?t=1796205970",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5496730,
-      "name": "Streets Ahead: City Builder",
-      "description": "A relaxing, grid-based city builder where you play at your own pace. Grow your city block by block and win the space race! Continue building in endless mode to become too big to fail.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496730/4555500665e522f1d0b27cb0187f65838af86807/ss_4555500665e522f1d0b27cb0187f65838af86807.1920x1080.jpg?t=1796484876",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5452600,
-      "name": "Dome Bonkers",
-      "description": "We built a world inside a dome. Now we're letting the internet decide what happens next. Submit crazy ideas, vote for your favourites, and watch us turn them into a REAL video game. Every Sunday, YOU change the game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5452600/9e0de5e7e2c8e0ffbea8b12da18185bbdd8f4b9e/ss_9e0de5e7e2c8e0ffbea8b12da18185bbdd8f4b9e.1920x1080.jpg?t=1796218337",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5446220,
-      "name": "Parking Empire Simulator",
-      "description": "Be the valet. Take the keys at your booth, drive every car to a bay and park it perfectly, then have it back the moment its owner returns. Wash, charge, fuel and service the cars, hire valets and grow a three-bay lot into a parking empire - alone or with up to 3 friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446220/6381aada48981f821185c6d8b7c508a3d397a686/ss_6381aada48981f821185c6d8b7c508a3d397a686.1920x1080.jpg?t=1796201634",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5360930,
-      "name": "A Game About Breaking a Wall",
-      "description": "What’s waiting behind the next wall? Swing and find out. You’re sealed in and every wall you smash takes you closer to the way out. Uncover strange rooms and hidden items, sell your loot, upgrade your tools and gear and level up to hit harder every time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5360930/f6377539b99e36ced46bd82d985260658e93a6b1/ss_f6377539b99e36ced46bd82d985260658e93a6b1.1920x1080.jpg?t=1796231413",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5356550,
-      "name": "Dice of Babel",
-      "description": "A dice roguelike in an endless Library. Roll, play poker-style figures, stack over 200 items and outlast obsessed bosses who bend the rules, climbing the Tower hexagon by hexagon. Solo or co-op for up to 4. Each hexagon asks. Each throw answers.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356550/c3c64ea89256ccf6cb9b2eaccf3b8909f3248efb/ss_c3c64ea89256ccf6cb9b2eaccf3b8909f3248efb.1920x1080.jpg?t=1796594253",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5346940,
-      "name": "My Little Anthill",
-      "description": "An idle colony-management game that lives at the bottom of your desktop. Mark where to dig, decide what each chamber is for and choose whether each new ant becomes a worker, nurse, scout or soldier. Then get on with your day while your ants forage, raise their young and prepare for winter.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346940/f8782db68f0701249047e7a7d0d694bd3855c7d0/ss_f8782db68f0701249047e7a7d0d694bd3855c7d0.1920x1080.jpg?t=1796468554",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 3686020,
-      "name": "Cozy Trails",
-      "description": "Draw trails around your very own nature park, line them with trees, services and sights to see! Watch hikers and their pets wander, admire the views and grumble about the loos. A cozy park-builder where every star is earned by making a cozy trail.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3686020/62684674b47380d4427c9d340f448df915c9ca15/ss_62684674b47380d4427c9d340f448df915c9ca15.1920x1080.jpg?t=1796213418",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5609690,
-      "name": "Back to Scrap",
-      "description": "A chaotic 2D arena shooter for 2-6 players. Lose a round, draft an upgrade card - Drill Bullets, Time Stop, Teleport - and stack them into absurd builds. Every robot that dies falls apart into parts that stay on the arena. Online with friends or bots.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609690/0aeffdd7135172321ead79bdcedda9c6f1eb00bb/ss_0aeffdd7135172321ead79bdcedda9c6f1eb00bb.1920x1080.jpg?t=1796231026",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5589640,
-      "name": "Frontier Tavern: Prologue",
-      "description": "Run a tavern in the Old West in this free first-person prologue. Pour drinks, serve customers, buy supplies from the train merchant and reinvest your earnings to turn an old saloon into a thriving business.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589640/d524c52aa95ede129beda3ab90f2dbafa5216ec0/ss_d524c52aa95ede129beda3ab90f2dbafa5216ec0.1920x1080.jpg?t=1796404817",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "incremental",
-      "score": 7
     }
   ]
 }
