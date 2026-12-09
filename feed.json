@@ -1,6 +1,69 @@
 {
-  "checkedAt": "2026-12-08T16:30:16.175Z",
+  "checkedAt": "2026-12-09T02:03:46.283Z",
   "games": [
+    {
+      "id": 3134190,
+      "name": "Way Out",
+      "description": "Smash through walls with your pickaxe and use two clues to find the right exit. In this 2D mine escape game, even friends who dig a path together can shove each other at the exit. Play online with 2–12 players or solo offline.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134190/0af2220a7522e0f05e4bd7d1a18b4375d86bccf5/ss_0af2220a7522e0f05e4bd7d1a18b4375d86bccf5.1920x1080.jpg?t=1796655356",
+      "firstSeen": "2026-12-04T19:11:28.245Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 3884440,
+      "name": "ScramBrawl",
+      "description": "Fight your friends as clumsy, half-boiled eggs in this fast, chaotic physics-based party game for 1-4 players. Fire your yolk or grab whatever you can to knockout your enemies and scramble your way to victory across compact, hazardous arenas built for short, ridiculous rounds!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3884440/49db797f1ae49fc550ac45c508f22853973e58a6/ss_49db797f1ae49fc550ac45c508f22853973e58a6.1920x1080.jpg?t=1796384796",
+      "firstSeen": "2026-12-04T19:11:28.245Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 3860370,
+      "name": "Handymen Together",
+      "description": "A cooperative simulator for 1-4 players, where you and your friends take on the role of a team of handymen. Take on jobs, repair, paint, move, clean, and manage chaos in clients' homes. The more challenging, the more fun!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3860370/00b736f4d543ac394a8f512182501dc47ce07dfb/ss_00b736f4d543ac394a8f512182501dc47ce07dfb.1920x1080.jpg?t=1796387786",
+      "firstSeen": "2026-12-04T19:11:28.245Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 2681560,
+      "name": "Train Station Project",
+      "description": "Become a train station manager. Renovate and upgrade the station building. Expand available services, enhance your skills, and manage staff. Ensure visitor comfort to achieve success!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681560/1cd1dbcb8d9675e011bfd14395ff7c5a399eadfe/ss_1cd1dbcb8d9675e011bfd14395ff7c5a399eadfe.1920x1080.jpg?t=1796399159",
+      "firstSeen": "2026-12-04T19:11:28.245Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5608720,
+      "name": "Dead Dice Rumble",
+      "description": "The richest player wins. Unless they're a zombie. Roll dice, buy land and dodge infection through thrilling minigame showdowns in this 2-4 player online party board game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608720/df357cb02a9462447a4c97b517b48ea9e9397eca/ss_df357cb02a9462447a4c97b517b48ea9e9397eca.1920x1080.jpg?t=1796344198",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5771400,
+      "name": "슬롯 포지 (Slot Forge)",
+      "description": "Spin the reels for the elements you want, then strengthen your sword at the anvil. Tip the odds with Arcana cards, discover and collect every weapon, and equip a hero for his next expedition with a blade you forged yourself.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771400/42d13560a7a353a3c02fc1a0f606d16dc4fcf748/ss_42d13560a7a353a3c02fc1a0f606d16dc4fcf748.1920x1080.jpg?t=1796372676",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5658280,
+      "name": "Mountain Temple: Divination & Blessings",
+      "description": "After autumn rain, cross the maple-lined bridge into Song-style Qingyuan Temple. As a novice monk or nun, draw a poem slip, ring the bell, tap the 3D wooden fish, count 108 sandalwood beads, and find peace among gilded statues and glowing rice-paper windows. Wishlist this quiet mountain retreat.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658280/d815f5e1c8b200f7593a07907e2380c5a5321366/ss_d815f5e1c8b200f7593a07907e2380c5a5321366.1920x1080.jpg?t=1796781433",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
     {
       "id": 5602790,
       "name": "An Incremental Game About Poo",
@@ -68,7 +131,7 @@
       "id": 2816100,
       "name": "Cookie",
       "description": "Cookie is an idle bakery game built around a shared player market. Harvest ingredients, hire workers to keep production running, and bake cookies to fund your farm. Every trade shifts real prices for everyone, and a passive skill tree shapes how you grow.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2816100/fccaa30be5a09432127b54c0d063069eb2aac80b/ss_fccaa30be5a09432127b54c0d063069eb2aac80b.1920x1080.jpg?t=1796729845",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2816100/fccaa30be5a09432127b54c0d063069eb2aac80b/ss_fccaa30be5a09432127b54c0d063069eb2aac80b.1920x1080.jpg?t=1796759231",
       "firstSeen": "2026-12-04T10:12:04.870Z",
       "mechanic": "physics",
       "score": 8
@@ -90,6 +153,33 @@
       "firstSeen": "2026-12-04T10:12:04.870Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5653860,
+      "name": "After Hours GYM",
+      "description": "The members have gone home and the gym is a mess. Work the night shift, put every dumbbell, plate and bar back in its place, arrange the gym your way and get it ready for the grand reopening in 30 nights. A calm first-person tidy-up game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653860/4c82e7c848f9f4ab63e9761ededfefc4885d702c/ss_4c82e7c848f9f4ab63e9761ededfefc4885d702c.1920x1080.jpg?t=1796332820",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5630540,
+      "name": "Token Defenders",
+      "description": "Finance wants to cancel the AI budget. Grab the last AI tokens with IT and the Shadow IT and hold out until quitting time: pixel-art survival with 17 office weapons, evolutions and fusions, 16 heroes, ten workplaces and local co-op for up to four.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630540/6ce18ca47b2a8b313c3eb2f71e1f541d673c0dd7/ss_6ce18ca47b2a8b313c3eb2f71e1f541d673c0dd7.1920x1080.jpg?t=1796494628",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5607220,
+      "name": "Touhou Alkkagi",
+      "description": "Flick a go stone and send your rival's flying off the board. Alkkagi, Korea's stone-flicking game, now with Touhou spell cards: &quot;Master Spark&quot; smashes through, &quot;The World&quot; flicks twice. Nine Gensokyo guests, boss spell rushes, ten hell boards, local 2P and online ranked. Unofficial Touhou fan game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607220/88d82b9efb08ed634edee83dec6f86ec59898994/ss_88d82b9efb08ed634edee83dec6f86ec59898994.1920x1080.jpg?t=1796339268",
+      "firstSeen": "2026-12-04T10:12:04.870Z",
+      "mechanic": "party",
+      "score": 6
     },
     {
       "id": 5113340,
@@ -114,6 +204,15 @@
       "name": "Sort Them Flags",
       "description": "193 countries. Over 1,000 cute flag balls. One tiny shop. Sort the whole world with 1–4 players: serve riddle-loving customers, pet the shop cat, repaint and decorate your shop, dress up as a banana and race other teams on Steam leaderboards!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653040/b3a84df163e96d3a523e50d16afe550073feaed4/ss_b3a84df163e96d3a523e50d16afe550073feaed4.1920x1080.jpg?t=1796721619",
+      "firstSeen": "2026-12-03T19:55:20.342Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5210030,
+      "name": "Towa Powa",
+      "description": "Stack towers, make your own rules, and bring everyone into the same game — local and online. Take on a co-op campaign, create new modes, exploit unbalanced mechanics, share your creations through the Workshop, and relive your most epic matches.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5210030/61f7d10f846166453c36b166f37a0b8c6e8f0887/ss_61f7d10f846166453c36b166f37a0b8c6e8f0887.1920x1080.jpg?t=1794268801",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "party",
       "score": 10
@@ -257,7 +356,7 @@
       "id": 5611750,
       "name": "Royal Pawn Chess",
       "description": "The Royal Pawn adds a new level of depth to the classic game of chess. Enjoy a quirky story with over 50 strange hats to collect. Unlock a total of 5 chess variants, explore the Position Editor, our unique &quot;Ghost Mode&quot; (+engine analysis!) and we've added 8 different ways to master Blindfold Chess.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5611750/5ab1fc0d2964631925b55675a62e60793a8a560a/ss_5ab1fc0d2964631925b55675a62e60793a8a560a.1920x1080.jpg?t=1796746128",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5611750/5ab1fc0d2964631925b55675a62e60793a8a560a/ss_5ab1fc0d2964631925b55675a62e60793a8a560a.1920x1080.jpg?t=1796764374",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "simulator",
       "score": 8
@@ -293,7 +392,7 @@
       "id": 5556520,
       "name": "Just One More Leaf",
       "description": "Rake leaves, collect resources, and upgrade your tools in this incremental game. Manage your time, discover new ways to gather leaves, and unlock upgrades to make every run more efficient.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556520/17810887bfdf6dc3a95d1a33dffa60db421ffec3/ss_17810887bfdf6dc3a95d1a33dffa60db421ffec3.1920x1080.jpg?t=1796581867",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556520/17810887bfdf6dc3a95d1a33dffa60db421ffec3/ss_17810887bfdf6dc3a95d1a33dffa60db421ffec3.1920x1080.jpg?t=1796750752",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "incremental",
       "score": 8
@@ -326,15 +425,6 @@
       "score": 8
     },
     {
-      "id": 5210030,
-      "name": "Towa Powa",
-      "description": "Stack towers, make your own rules, and bring everyone into the same game — local and online. Take on a co-op campaign, create new modes, exploit unbalanced mechanics, share your creations through the Workshop, and relive your most epic matches.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5210030/61f7d10f846166453c36b166f37a0b8c6e8f0887/ss_61f7d10f846166453c36b166f37a0b8c6e8f0887.1920x1080.jpg?t=1794268801",
-      "firstSeen": "2026-12-03T19:55:20.342Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
       "id": 5209580,
       "name": "Raftcraft",
       "description": "A 4-player co-op adventure where goblins build a fragile makeshift vessel, hunt for loot across dangerous lands, and use their Mage Hands to grab, swing, pull, and thoroughly inconvenience each other.",
@@ -357,15 +447,6 @@
       "name": "StellarMythos:TheJourney",
       "description": "《StellarMythos》blends auto-chess synergies with lane pushing. Explore hex maps, expand territory, deploy producers, and activate race/element buffs. Your army advances automatically. Defeat bosses to unlock planets and commanders.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4785420/910efebe22851b03ab53344f344e2e2fbe6a0104/ss_910efebe22851b03ab53344f344e2e2fbe6a0104.1920x1080.jpg?t=1796273754",
-      "firstSeen": "2026-12-03T19:55:20.342Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4274830,
-      "name": "Dreamera: Figment of Dreams",
-      "description": "A charming point-and-click puzzle adventure. You're the new Dream Janitor, cleaning up the dreams of sleeping fairies and their very opinionated locals. Free demo available.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4274830/fc782f69c43c020de9457de93cb92c3f551fff28/ss_fc782f69c43c020de9457de93cb92c3f551fff28.1920x1080.jpg?t=1796311687",
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "physics",
       "score": 8
@@ -459,87 +540,6 @@
       "firstSeen": "2026-12-03T19:55:20.342Z",
       "mechanic": "physics",
       "score": 6
-    },
-    {
-      "id": 5038660,
-      "name": "PLACER-1",
-      "description": "PLACER-1 is a mining incremental where your build matters. Unlocking upgrades is just the beginning: choose which mining tools to activate and equip ability cartridges - from orbital lasers to resource-pulling magnets. Mix and match them to build a machine that fits your playstyle.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038660/30887d4e72283017a8aa35aab8099957091c725e/ss_30887d4e72283017a8aa35aab8099957091c725e.1920x1080.jpg?t=1796652152",
-      "firstSeen": "2026-12-03T19:55:20.342Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 4851410,
-      "name": "Antonym",
-      "description": "A collection of unique, challenging word puzzles where you uncover the rules as you play. The ants need to gather sugar for their Colony, and they're going to follow your lead - but how will you guide them?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851410/784aba0a6b6f923469e3ee4042448c889c85d3d9/ss_784aba0a6b6f923469e3ee4042448c889c85d3d9.1920x1080.jpg?t=1796504521",
-      "firstSeen": "2026-12-03T19:55:20.342Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4154290,
-      "name": "REC in Peace",
-      "description": "REC in Peace is a co-op game for 2-6 players, controlled through your camera and microphone. Complete challenges using your voice and gestures. Each round introduces a new mini-game – and leaves fewer players standing. Eliminate your opponents to survive and escape the Maniac’s grasp.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4154290/087a1b0c1c212ef106b9be518710d285eaa280d8/ss_087a1b0c1c212ef106b9be518710d285eaa280d8.1920x1080.jpg?t=1796304149",
-      "firstSeen": "2026-12-03T19:55:20.342Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 4071860,
-      "name": "Ruba Guba",
-      "description": "A calm physics puzzle about building small Rube Goldberg machines. Place ramps, turns and springboards across a cozy room, then press Start and watch one of the animals roll through your contraption. No timers, no failing — just the quiet joy of a route that works.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071860/1f64fdb732b5c685f53d85bc7b5b6a0a1b0379de/ss_1f64fdb732b5c685f53d85bc7b5b6a0a1b0379de.1920x1080.jpg?t=1796614283",
-      "firstSeen": "2026-12-03T19:55:20.342Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5660690,
-      "name": "Loan Approved*",
-      "description": "Every day, people come to your little window — to make it to payday, to pay for a cat's surgery, to save a small business. Some tell the truth. Some don't. Check their papers, hear their stories and decide whom to trust. A satire about microloans from someone who knows them from the inside.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660690/6eecced4e73220f3cb45af3fde2ac0c9bdf83b77/ss_6eecced4e73220f3cb45af3fde2ac0c9bdf83b77.1920x1080.jpg?t=1796728666",
-      "firstSeen": "2026-12-03T19:55:20.342Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 3883060,
-      "name": "Dōkyūsei 2: Winter Heat",
-      "description": "Dōkyūsei 2 is a 1995 classic visual novel. This updated remake adds HD art, optional modern features, and for the first time ever, a global release.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883060/ded17ad5398c82c3d1a7f7da7c97fbe557b25bd9/ss_ded17ad5398c82c3d1a7f7da7c97fbe557b25bd9.1920x1080.jpg?t=1796259523",
-      "firstSeen": "2026-12-03T19:55:20.342Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5602510,
-      "name": "Roadworthy",
-      "description": "Run a vehicle inspection station with up to three friends and decide who drives and who cries. Check the papers, crawl under the car, test-drive it and stamp the verdict. Try not to put it through the office.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602510/53cc4664f1372b66bd92df07fad586b0d581d664/ss_53cc4664f1372b66bd92df07fad586b0d581d664.1920x1080.jpg?t=1796716391",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 4102600,
-      "name": "Chicken Frontier",
-      "description": "You and up to three friends are eggs now. Sorry. Catch wild chickens, build them a coop, and sell the eggs to vultures (nobody talks about this). Foxes and hawks want your hens? There's a shotgun. Tired of walking? Ride on somebody's head.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4102600/7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c/ss_7fd707d4d8e160f4a48ca742095c6ca3eaeeed4c.1920x1080.jpg?t=1796724440",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5709890,
-      "name": "Gamble Taker",
-      "description": "Gamble Taker is an incremental game with one massive goal: collect one billion casino chips! Upgrade your tools, automate with drones, unlock new casino rooms and gain permanent upgrades through Prestige. Play solo or with up to 8 players!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709890/e1210282829e1b810d4f3c3839d580e06ae7a104/ss_e1210282829e1b810d4f3c3839d580e06ae7a104.1920x1080.jpg?t=1796479289",
-      "firstSeen": "2026-12-02T18:33:53.368Z",
-      "mechanic": "incremental",
-      "score": 9
     }
   ]
 }
