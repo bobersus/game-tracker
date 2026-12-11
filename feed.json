@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T20:58:58.804Z",
+  "checkedAt": "2026-12-11T10:51:08.302Z",
   "games": [
     {
       "id": 5267680,
@@ -27,6 +27,60 @@
       "firstSeen": "2026-12-05T01:53:13.576Z",
       "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5663680,
+      "name": "Grovebound",
+      "description": "Grovebound is a pixel-art incremental defense game. As the Warden, guard the last great tree against endless waves, collect gold and grow a huge skill tree of spells, skeleton armies, animal companions, holy light and songs. Beat bosses, find relics, replant the grove and climb higher.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663680/e54a0aefd0e5e7137a1dd828427767454f57ad84/ss_e54a0aefd0e5e7137a1dd828427767454f57ad84.1920x1080.jpg?t=1796425296",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5663290,
+      "name": "GymVally",
+      "description": "A low-poly gym tycoon packed with humor: Turn a garage into the city's most iconic gym! Design workout areas, place equipment, create wellness spaces, hire staff, and keep your members happy. Get hands-on as the boss: work out, mix protein shakes, and push towel carts.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663290/6efa26bb1da56f93c840897d56ff8bf31b721a16/ss_6efa26bb1da56f93c840897d56ff8bf31b721a16.1920x1080.jpg?t=1796595152",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5660200,
+      "name": "Brush Hour: Tidy up the art shop!",
+      "description": "Restore order to a chaotic art supply store with ~4,000 items—solo or with friends. Clean messy supplies, fulfill customer orders to buy stock and decorate your shop, and unwind together on a shared painting canvas.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660200/567c797267a417bf772100dd27792ec8bcf2652a/ss_567c797267a417bf772100dd27792ec8bcf2652a.1920x1080.jpg?t=1796944566",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5655130,
+      "name": "Tinselwood: The 12 Days of Digging",
+      "description": "A cozy real-time strategy game where the only enemy is the snow. Command squads of elves from the sky, tunnel to buried doors and dig Santa's Christmas village out before the twelfth day ends. Single-player, no combat, no game over: just you, your elves and a lot of snow.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655130/1a91ad036acbb329b79a229a858fea8afccd34c2/ss_1a91ad036acbb329b79a229a858fea8afccd34c2.1920x1080.jpg?t=1796418801",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5650880,
+      "name": "Mutant Clash",
+      "description": "Choose your mutant faction, evolve over time, grow your army, and battle rival factions for dominance. Start small, become stronger, and conquer the battlefield!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650880/9629bc4c5db4abec4aab70da0d96c0cf9d5bdf97/ss_9629bc4c5db4abec4aab70da0d96c0cf9d5bdf97.1920x1080.jpg?t=1796518781",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5634570,
+      "name": "Seabed Salvage: Idle",
+      "description": "Restore your damaged mothership on an alien ocean world. Sell the resources your salvage craft collect, or refine and craft them into repair parts. Balance transport and production in this idle resource-management game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634570/5d6b1542874c9b2cf16b415695318014f5b5b8f2/ss_5d6b1542874c9b2cf16b415695318014f5b5b8f2.1920x1080.jpg?t=1796436580",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "physics",
+      "score": 8
     },
     {
       "id": 5595490,
@@ -117,6 +171,60 @@
       "firstSeen": "2026-12-05T01:53:13.576Z",
       "mechanic": "simulator",
       "score": 8
+    },
+    {
+      "id": 5665160,
+      "name": "PixelPod",
+      "description": "Free, peer-to-peer Commander for friends. Share a pod code and everyone's games connect directly, with voice chat, no accounts and no game server. Real combat and responses, a mana helper for new players, and AI opponents from Easy to Godlike when your pod can't make it.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665160/a977effe0e12bea58b9cd7c44ec9a509d23954e5/ss_a977effe0e12bea58b9cd7c44ec9a509d23954e5.1920x1080.jpg?t=1796430110",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5659000,
+      "name": "Desktop Stray Cats: Café Days",
+      "description": "Desktop Stray Cats: Café Days is a pixel-art desktop idle cafe management game to keep you company as you work or study. Name your cafe, pick a cat, and start earning. Cats stroll, groom, and nap in cozy spots. While you go about your day, your little cafe has a life of its own.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659000/187832a06538e5e3c5a7b072f249e4fb71b90fc5/ss_187832a06538e5e3c5a7b072f249e4fb71b90fc5.1920x1080.jpg?t=1796948845",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5654690,
+      "name": "DeepFry County",
+      "description": "You have a food truck, a fryer and a pipe that rains potatoes. Cut, fry and season them with goofy physics and feed the whole town. Buy upgrades until the fries make themselves. Your goal: repay the mayor's one-dollar loan by serving him the best potato he has ever eaten.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5654690/9c0d3664a0f2b65a06c2e5beab5fdc2e4ee3f1e3/ss_9c0d3664a0f2b65a06c2e5beab5fdc2e4ee3f1e3.1920x1080.jpg?t=1796426205",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5631550,
+      "name": "Mash Up Mania",
+      "description": "Up to 8 players knock lumps out of each other with real physics. Pick from 33 fighters, including a mime, a ghost, a treasure chest and a walking bomb, then send your mates flying off 26 floating stages, on the sofa or online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631550/da5c6405d6aaf557405cd88774de12e18a1d1d3f/ss_da5c6405d6aaf557405cd88774de12e18a1d1d3f.1920x1080.jpg?t=1796948580",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5629950,
+      "name": "The Endgame is ME",
+      "description": "You are the raid boss. Walk your patrol path, flatten groups of tiny heroes and their panicking raid chat, then break your leash and wreck farms, villages, a walled city and a castle. A comedy pixel-art action game from the boss side of the fight.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629950/78278eebf3c1ce585534e43228115d482781db19/ss_78278eebf3c1ce585534e43228115d482781db19.1920x1080.jpg?t=1796664430",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5606330,
+      "name": "Simith",
+      "description": "One player is stuck in a giant sesame-bread ring and can only get out by yelling. Tag someone and the ring is theirs. Run out of breath and the whole lobby chases you home with slippers. A slapstick physics party game for up to 8 players online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606330/ccdf27b633c342b04a3e5b9f9ecf27b02ab44f82/ss_ccdf27b633c342b04a3e5b9f9ecf27b02ab44f82.1920x1080.jpg?t=1796658435",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5351840,
@@ -236,15 +344,6 @@
       "score": 8
     },
     {
-      "id": 5557910,
-      "name": "Night Archivar",
-      "description": "Night Archivar is an atmospheric first-person job simulation. Clear mountains of paper, read patient files, label folders, and file thousands of documents in a hospital archive at night. Upgrade your workspace with tools, technology, and robots.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557910/3ff5c3a104bdba23f514d07a0f6e0f2491ae5203/ss_3ff5c3a104bdba23f514d07a0f6e0f2491ae5203.1920x1080.jpg?t=1796390041",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
       "id": 5515370,
       "name": "Vaxter",
       "description": "Grow your dream gardens in Vaxter! Various plant types, decorations and environment tools are at your fingertips to create your vision.",
@@ -329,7 +428,7 @@
       "id": 5656940,
       "name": "Bankrupt all Billionaires",
       "description": "BAB is a clicker game where you live the fantasy of a world without billionaires. Summon the Poverty Goddess and bankrupt every billionaire: inflict misfortunes, take the credit, get murdered for it, and reincarnate to do it all again.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656940/4e9b6a88f3bd9f3a48ef491c1781a5d716290600/ss_4e9b6a88f3bd9f3a48ef491c1781a5d716290600.1920x1080.jpg?t=1796701157",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656940/b0ac7364642482d31610700174d13b7e00e7ede7/ss_b0ac7364642482d31610700174d13b7e00e7ede7.1920x1080.jpg?t=1796953869",
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "incremental",
       "score": 7
@@ -385,7 +484,7 @@
       "description": "Cozy cooking chaos for up to 4 chefs! Build your dream restaurant, vote on wild challenges and cook your way from one humble dish to 5-star fame, at whatever pace suits your crew.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535820/148ccceee7f9dfc69c5bbce464308c980be9f7ea/ss_148ccceee7f9dfc69c5bbce464308c980be9f7ea.1920x1080.jpg?t=1796917405",
       "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "party",
+      "mechanic": "incremental",
       "score": 6
     },
     {
@@ -441,105 +540,6 @@
       "firstSeen": "2026-12-04T10:12:04.870Z",
       "mechanic": "incremental",
       "score": 8
-    },
-    {
-      "id": 5520760,
-      "name": "Sandpire",
-      "description": "Start by digging and selling sand, then build an automated factory and army of machines. Process every grain for higher value, reinvest in better industry, and grow your machines to speed up the factory. Dig deep into the pit to uncover the mystery of the sand falling from the sky.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5520760/90b6ca2d1e6ea8d197995ffd1e2125c5bf7fd319/ss_90b6ca2d1e6ea8d197995ffd1e2125c5bf7fd319.1920x1080.jpg?t=1796842269",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5483630,
-      "name": "Marchling Idle",
-      "description": "A tiny army. A sprawling upgrade tree. One more battle. Grow your forces, unleash magic and siege engines, and march through four pixel-art lands. Let your army fight, or lend a hand with your cursor.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483630/838715afc937cb2c7b9e0147888550944fdd84a4/ss_838715afc937cb2c7b9e0147888550944fdd84a4.1920x1080.jpg?t=1796350185",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5287110,
-      "name": "Astro Riches",
-      "description": "An incremental game about blasting asteroids for riches! Unlock and upgrade your fleet of spaceships. Become the riches in the galaxy.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5287110/56f5f91d97e11c1636871000d414e7caf70e75a0/ss_56f5f91d97e11c1636871000d414e7caf70e75a0.1920x1080.jpg?t=1796374252",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5111470,
-      "name": "Dubbed",
-      "description": "Pick a scene. Hand out the parts. Perform it together over your own microphones and get the clip back with your voices on it. Every line records separately, so you can retake the one that didn't land — then watch the finished dub with the whole room.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111470/7842e263c84849cad36664e3d45d904ee9fa1489/ss_7842e263c84849cad36664e3d45d904ee9fa1489.1920x1080.jpg?t=1796359092",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 4631610,
-      "name": "Piggy Patch",
-      "description": "Grandma left you a farm that grows piggy banks, and the Baron wants her debt paid. Smash piggies for coins, breed rare ones, scratch the tickets they drop and hire farmhands to keep it all running. A cozy pixel clicker about getting very, very rich.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4631610/ce3ce5b76621602ff91e54af643f8fbf4312c73b/ss_ce3ce5b76621602ff91e54af643f8fbf4312c73b.1920x1080.jpg?t=1796922778",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 3753260,
-      "name": "Forge, Craft, SHINIOUS",
-      "description": "Type in rhythm to forge blades, dig the mines with your keyboard, set gems and sell your treasures to picky customers. A pixel-art typing and management game where every keystroke grows your forge.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753260/17c358d296f473de4ae2d5dac1d5ffcfd86d56ab/ss_17c358d296f473de4ae2d5dac1d5ffcfd86d56ab.1920x1080.jpg?t=1796403232",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 2816100,
-      "name": "Cookie",
-      "description": "Cookie is an idle bakery game built around a shared player market. Harvest ingredients, hire workers to keep production running, and bake cookies to fund your farm. Every trade shifts real prices for everyone, and a passive skill tree shapes how you grow.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2816100/fccaa30be5a09432127b54c0d063069eb2aac80b/ss_fccaa30be5a09432127b54c0d063069eb2aac80b.1920x1080.jpg?t=1796925305",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 1500880,
-      "name": "Sumo Cars",
-      "description": "Sumo wrestling, but with cars. Ram, shove and blast your friends off floating arenas in this chaotic physics party brawler. Grab rockets, mines and spring-loaded punches, dodge the wrecking balls, and be the last car standing. Friendships may not survive.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1500880/bc30bb1092086a502b7dd492c9c1508258fd2e74/ss_bc30bb1092086a502b7dd492c9c1508258fd2e74.1920x1080.jpg?t=1796344957",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4896540,
-      "name": "Aisle Architect",
-      "description": "Design, build, and manage your own supermarket from a top-down perspective. Shape efficient layouts, choose what to sell, manage your staff, keep customers satisfied, and turn a small store into a thriving supermarket.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4896540/e206fbb2c48f666ce7fd14ad1cbea0bad45c110f/ss_e206fbb2c48f666ce7fd14ad1cbea0bad45c110f.1920x1080.jpg?t=1796914368",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5653860,
-      "name": "After Hours GYM",
-      "description": "The members have gone home and the gym is a mess. Work the night shift, put every dumbbell, plate and bar back in its place, arrange the gym your way and get it ready for the grand reopening in 30 nights. A calm first-person tidy-up game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653860/4c82e7c848f9f4ab63e9761ededfefc4885d702c/ss_4c82e7c848f9f4ab63e9761ededfefc4885d702c.1920x1080.jpg?t=1796332820",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5630540,
-      "name": "Token Defenders",
-      "description": "Finance wants to cancel the AI budget. Grab the last AI tokens with IT and the Shadow IT and hold out until quitting time: pixel-art survival with 17 office weapons, evolutions and fusions, 16 heroes, ten workplaces and local co-op for up to four.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630540/6ce18ca47b2a8b313c3eb2f71e1f541d673c0dd7/ss_6ce18ca47b2a8b313c3eb2f71e1f541d673c0dd7.1920x1080.jpg?t=1796494628",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "physics",
-      "score": 6
     }
   ]
 }
