@@ -1,6 +1,42 @@
 {
-  "checkedAt": "2026-12-11T10:51:08.302Z",
+  "checkedAt": "2026-12-12T03:47:34.185Z",
   "games": [
+    {
+      "id": 4903140,
+      "name": "Hunker Down Dude!",
+      "description": "1–4 player co-op storm chasing in a falling-apart RV. Fly the drone, chase the storm, nail the shot, and keep the engine from cooking. Every dollar is a choice: patch the RV or buy the upgrade.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903140/b9354b53db1b4040bc1f56ddb92b4e0c5f872b47/ss_b9354b53db1b4040bc1f56ddb92b4e0c5f872b47.1920x1080.jpg?t=1796578146",
+      "firstSeen": "2026-12-05T10:29:29.490Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5553430,
+      "name": "Fuse Bead Simulator",
+      "description": "In the afternoon sun at your desk, place fuse beads one by one with tweezers; each finished patch chimes. Iron it and the pattern becomes a little keepsake: turn it in your hands, stick it on your wall, or sell it to someone who asked for it. No timers, no failing — and two cats asleep nearby.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553430/b35b20d61e28ef319f6632f98b4291eba8ea45a0/ss_b35b20d61e28ef319f6632f98b4291eba8ea45a0.1920x1080.jpg?t=1796460191",
+      "firstSeen": "2026-12-05T10:29:29.490Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5548990,
+      "name": "Ultimate Pet Shop Simulator - Pawlogue",
+      "description": "Take your first steps as a pet shop owner in Pawlogue, a free introduction to Ultimate Pet Shop Simulator. Run your shop in first person as you sell pets, set up stands, decorate your store, and keep your customers happy.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5548990/86555c93c6fa82b18181755521e7ee5cb719f499/ss_86555c93c6fa82b18181755521e7ee5cb719f499.1920x1080.jpg?t=1796504048",
+      "firstSeen": "2026-12-05T10:29:29.490Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5513630,
+      "name": "Desktop Terrarium",
+      "description": "A living jar on your desktop. Moss spreads, mold blooms, worms till the soil and snails graze the glass, all on its own, day and night, even while the game is closed. Watch it, buy new life and bigger vessels, and let it find its own balance.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513630/c1f05a16c7c4e0bd685ee0b6faa6776e21f1adc6/ss_c1f05a16c7c4e0bd685ee0b6faa6776e21f1adc6.1920x1080.jpg?t=1796454622",
+      "firstSeen": "2026-12-05T10:29:29.490Z",
+      "mechanic": "physics",
+      "score": 8
+    },
     {
       "id": 5267680,
       "name": "Creamy Ice Creams",
@@ -20,6 +56,15 @@
       "score": 10
     },
     {
+      "id": 4973090,
+      "name": "Forgotten Shop: Dust Off & Tidy Up",
+      "description": "A cozy cleaning and tidying sim. Four forgotten shops lie buried in dust: strip every shelf clean, then sort thousands of items back into their homes. As you tidy, each shop comes back to life, room by room, ready for its grand reopening. No timers: just you, the dust and your cats.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4973090/215818432dd86aa36494d3f965bb0ad938c7c0c8/ss_215818432dd86aa36494d3f965bb0ad938c7c0c8.1920x1080.jpg?t=1797002673",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
       "id": 5382550,
       "name": "Trust No Fruit",
       "description": "An online social deduction game with clue investigation and first-person demolition. Investigators verify leads and destroy the hidden infection core. The Infected blend in, protect the core, or eliminate every Investigator.",
@@ -27,6 +72,15 @@
       "firstSeen": "2026-12-05T01:53:13.576Z",
       "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5774450,
+      "name": "New Home: Tidy Up Together",
+      "description": "Restore a worn-out old house with a friend. Put every belonging back in its place, sweep, mop and paint, fix leaks and torn wallpaper, unpack boxes, pet the cat and play cozy mini-games. Online or split-screen co-op for 1-2 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774450/a1763a49e00f85a3293757767a9dfe356dc54008/ss_a1763a49e00f85a3293757767a9dfe356dc54008.1920x1080.jpg?t=1796418283",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "party",
+      "score": 8
     },
     {
       "id": 5663680,
@@ -94,8 +148,8 @@
     {
       "id": 5563720,
       "name": "Idle Pop",
-      "description": "A cozy balloon-popping idle companion that lives right on your desktop. Pop balloons, collect cosmetics, and climb 14 skies to Outer Space, or let Poppie and Auto-Darts pop for you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563720/b91471f01eb02a24b72f863f3f284bc3ca3781a4/ss_b91471f01eb02a24b72f863f3f284bc3ca3781a4.1920x1080.jpg?t=1796852118",
+      "description": "A cozy balloon-popping idle companion that lives right on your desktop. Pop balloons, buy upgrades, collect cosmetics, and climb 14 skies to Outer Space, or let Poppie and Auto-Darts pop for you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563720/b91471f01eb02a24b72f863f3f284bc3ca3781a4/ss_b91471f01eb02a24b72f863f3f284bc3ca3781a4.1920x1080.jpg?t=1796999219",
       "firstSeen": "2026-12-05T01:53:13.576Z",
       "mechanic": "simulator",
       "score": 8
@@ -164,13 +218,31 @@
       "score": 8
     },
     {
-      "id": 4973090,
-      "name": "Forgotten Shop: Dust Off & Tidy Up",
-      "description": "A cozy cleaning and tidying sim. Four forgotten shops lie buried in dust: strip every shelf clean, then sort thousands of items back into their homes. As you tidy, each shop comes back to life, room by room, ready for its grand reopening. No timers: just you, the dust and your cats.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4973090/215818432dd86aa36494d3f965bb0ad938c7c0c8/ss_215818432dd86aa36494d3f965bb0ad938c7c0c8.1920x1080.jpg?t=1796742826",
+      "id": 5774770,
+      "name": "Taskbar Town",
+      "description": "A tiny village wakes up at the bottom of your screen. Leave it running while you work as your tent grows into a cozy inn. No combat—just campfire chatter, four seasons, hourly mystery chests, and rare Steam cosmetics &amp; pets to trade on the Community Market.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774770/473da2aa548b1ea39413a73ad60be3346865a6f7/ss_473da2aa548b1ea39413a73ad60be3346865a6f7.1920x1080.jpg?t=1796547856",
       "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "simulator",
-      "score": 8
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5672530,
+      "name": "Odyssey Beat: Twenty Years Off-Beat",
+      "description": "Sail home with Odysseus to the beat of famous classical tunes. Fourteen chapters of Homer's Odyssey, each its own rhythm game: tiptoe past the Cyclops, plug your ears to the Sirens, outdance the Underworld. Miss a beat and the myth goes hilariously wrong.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672530/5136e0779b10fd0ecd67103aca9af2eea3471b7b/ss_5136e0779b10fd0ecd67103aca9af2eea3471b7b.1920x1080.jpg?t=1796750439",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5671510,
+      "name": "Brawlmancer",
+      "description": "Recruit, merge and fuse a team of pixel-art creatures, then watch them brawl on their own. A roguelike auto battler with 390 creatures, 36 fusions and 36 potions: win 10 battles before you run out of lives.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671510/f1697e86fcab9de1b843ddbd9b62133c4653b3b2/ss_f1697e86fcab9de1b843ddbd9b62133c4653b3b2.1920x1080.jpg?t=1796647004",
+      "firstSeen": "2026-12-05T01:53:13.576Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5665160,
@@ -239,7 +311,7 @@
       "id": 5669060,
       "name": "Dragon Gold",
       "description": "A dragon sleeps on 255 billion gold coins and I've brought a pouch. Skim the gold off his pile, fill the wagons, buy bigger tools and dig deeper under the mountain. Get loud and he opens an eye. Play solo or bring up to three friends. He eats the loudest one.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669060/8e524edf6f669db09d3e3cbede16d97d02e87dc9/ss_8e524edf6f669db09d3e3cbede16d97d02e87dc9.1920x1080.jpg?t=1796458892",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669060/8e524edf6f669db09d3e3cbede16d97d02e87dc9/ss_8e524edf6f669db09d3e3cbede16d97d02e87dc9.1920x1080.jpg?t=1796999973",
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "party",
       "score": 10
@@ -299,15 +371,6 @@
       "score": 8
     },
     {
-      "id": 5659610,
-      "name": "MerryMess",
-      "description": "A snowy Christmas house is covered in 1,739 snow globes. Pick them up, watch the snow swirl inside and glide each one back to its place until every shelf is tidy. Open advent calendar doors for new skills, check the tablet map and bet on a tiny sled race. No timers, just cozy.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659610/b9b2f012d152f0d3c5c0b1bfca5bf37a9b48b8d4/ss_b9b2f012d152f0d3c5c0b1bfca5bf37a9b48b8d4.1920x1080.jpg?t=1796380176",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5658760,
       "name": "Area 51 Tidy Up",
       "description": "Nevada, 1986. A baby alien pressed the one button nobody presses, and Wing 7 of Area 51 is a glorious mess. Pick it all up, put everything where it belongs, catch the little aliens and send them home in this cozy first-person tidy-up game.",
@@ -344,30 +407,12 @@
       "score": 8
     },
     {
-      "id": 5515370,
-      "name": "Vaxter",
-      "description": "Grow your dream gardens in Vaxter! Various plant types, decorations and environment tools are at your fingertips to create your vision.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5515370/b35ed8359e4cc4c4a12e3ce20fcc19bfcce0a2c0/ss_b35ed8359e4cc4c4a12e3ce20fcc19bfcce0a2c0.1920x1080.jpg?t=1796488878",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5407420,
       "name": "Roulette Incremental",
       "description": "Roulette Incremental is an absurd incremental game about one roulette wheel. Start with one ball, buy upgrades, add far too many balls and grow a huge skill tree. Cash out to face a croupier who likes you less every time, until the House itself is for sale. A crow in a top hat has opinions.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407420/48ecd03e26f62f97d6389f25782c513db763f07a/ss_48ecd03e26f62f97d6389f25782c513db763f07a.1920x1080.jpg?t=1796391849",
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5322550,
-      "name": "Big Tower",
-      "description": "Rebuild a sleeping world piece by piece in this 4-player couch co-op adventure. Explore the planet and uncover the secrets of an ancient universe as you raise a tower to the stars. For you and your friends, the sky is not the limit: it's just the beginning.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322550/5690dfc9f698407ac7a8b3f51e79cf58f425b19b/ss_5690dfc9f698407ac7a8b3f51e79cf58f425b19b.1920x1080.jpg?t=1796406963",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "party",
       "score": 8
     },
     {
@@ -383,7 +428,7 @@
       "id": 5108340,
       "name": "Duck Duck Grenade",
       "description": "Hot potato with a real grenade and up to 8 ducks. Nobody knows when the fuse runs out. Pass it, dodge it, steal a power-up, betray your friends, and when it finally blows up in your face, come back as a ghost and haunt them from beyond the pond.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5108340/4bd362f9cc735673331fdd2a6344ca934943ac8c/ss_4bd362f9cc735673331fdd2a6344ca934943ac8c.1920x1080.jpg?t=1796683907",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5108340/1c95cce0236bb120b34e28f5537ab7a2e7b06d22/ss_1c95cce0236bb120b34e28f5537ab7a2e7b06d22.1920x1080.jpg?t=1797035819",
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "party",
       "score": 8
@@ -428,7 +473,7 @@
       "id": 5656940,
       "name": "Bankrupt all Billionaires",
       "description": "BAB is a clicker game where you live the fantasy of a world without billionaires. Summon the Poverty Goddess and bankrupt every billionaire: inflict misfortunes, take the credit, get murdered for it, and reincarnate to do it all again.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656940/b0ac7364642482d31610700174d13b7e00e7ede7/ss_b0ac7364642482d31610700174d13b7e00e7ede7.1920x1080.jpg?t=1796953869",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656940/b0ac7364642482d31610700174d13b7e00e7ede7/ss_b0ac7364642482d31610700174d13b7e00e7ede7.1920x1080.jpg?t=1797003341",
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "incremental",
       "score": 7
@@ -446,16 +491,7 @@
       "id": 5641430,
       "name": "Ninja Nest Defense",
       "description": "Recruit, merge, and command a squad of animal ninjas in this real-time defense game. Read boss attacks, retreat, and strike back. Defend seven villages across three difficulties, then chase your personal best in Endless Mode, where permanent stat bonuses are disabled.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641430/6a46f3347d505a1d8166b9f211b0c2a9115afb3a/ss_6a46f3347d505a1d8166b9f211b0c2a9115afb3a.1920x1080.jpg?t=1796381397",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5639640,
-      "name": "Ghost Gate",
-      "description": "Ghost Gate is a tower defense game where heroes of Chinese myth guard the gate between the living and the dead. Turn the Five Elements against the demons, and pray your defences hold when the Ghost Month comes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639640/2446fb3446d5fc4a515839d16783ab53a2b07975/ss_2446fb3446d5fc4a515839d16783ab53a2b07975.1920x1080.jpg?t=1796923740",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641430/515a13a6d8758cfb0559c3235852a9ecf91b3827/ss_515a13a6d8758cfb0559c3235852a9ecf91b3827.1920x1080.jpg?t=1796992276",
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "physics",
       "score": 6
@@ -482,18 +518,9 @@
       "id": 5535820,
       "name": "Little Cooks",
       "description": "Cozy cooking chaos for up to 4 chefs! Build your dream restaurant, vote on wild challenges and cook your way from one humble dish to 5-star fame, at whatever pace suits your crew.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535820/148ccceee7f9dfc69c5bbce464308c980be9f7ea/ss_148ccceee7f9dfc69c5bbce464308c980be9f7ea.1920x1080.jpg?t=1796917405",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535820/148ccceee7f9dfc69c5bbce464308c980be9f7ea/ss_148ccceee7f9dfc69c5bbce464308c980be9f7ea.1920x1080.jpg?t=1797039854",
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5006860,
-      "name": "Silicon Spin",
-      "description": "Monday, your first day at MetaStasys. Nobody explained how things work around here: meetings happen at the ping pong table, and promotions are won with a deck of cards. Climb the corporate ladder by hitting the right backhand at the right moment!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5006860/085337e0f86a5865da70b21164dfd45e62ce237b/ss_085337e0f86a5865da70b21164dfd45e62ce237b.1920x1080.jpg?t=1796392113",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "physics",
       "score": 6
     },
     {
@@ -513,33 +540,6 @@
       "firstSeen": "2026-12-04T10:12:04.870Z",
       "mechanic": "party",
       "score": 9
-    },
-    {
-      "id": 5771400,
-      "name": "슬롯 포지 (Slot Forge)",
-      "description": "Spin the reels for the elements you want, then strengthen your sword at the anvil. Tip the odds with Arcana cards, discover and collect every weapon, and equip a hero for his next expedition with a blade you forged yourself.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771400/42d13560a7a353a3c02fc1a0f606d16dc4fcf748/ss_42d13560a7a353a3c02fc1a0f606d16dc4fcf748.1920x1080.jpg?t=1796372676",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5658280,
-      "name": "Mountain Temple: Divination & Blessings",
-      "description": "After autumn rain, cross the maple-lined bridge into Song-style Qingyuan Temple. As a novice monk or nun, draw a poem slip, ring the bell, tap the 3D wooden fish, count 108 sandalwood beads, and find peace among gilded statues and glowing rice-paper windows. Wishlist this quiet mountain retreat.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658280/d815f5e1c8b200f7593a07907e2380c5a5321366/ss_d815f5e1c8b200f7593a07907e2380c5a5321366.1920x1080.jpg?t=1796820989",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5602790,
-      "name": "An Incremental Game About Poo",
-      "description": "An incremental game about poo. Feed slimes until they poo gems, hire a crew to squeeze out more, and stack it all into a tower that climbs six floors, past six bosses, toward the surface. Chop the tower down for permanent upgrades, then climb again, further each time. Crude and bloody, for adults.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602790/93eca3d655f5a9411dfd1b59b7774110a2f4181e/ss_93eca3d655f5a9411dfd1b59b7774110a2f4181e.1920x1080.jpg?t=1796808018",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "incremental",
-      "score": 8
     }
   ]
 }
