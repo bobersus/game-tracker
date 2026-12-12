@@ -1,6 +1,60 @@
 {
-  "checkedAt": "2026-12-12T03:47:34.185Z",
+  "checkedAt": "2026-12-12T18:58:45.767Z",
   "games": [
+    {
+      "id": 5282820,
+      "name": "Inkmon",
+      "description": "Sketch a monster’s outline, dream up three skills and fight with your one-of-a-kind creation! Outplay rivals and knock them out of the arena, or watch the computer play both sides. Brawl online with up to three friends or try a Dark Duel. Collect other players’ monsters as desktop pets.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282820/c79ee96a486ae78d696f7eb44eebad1252d68f05/ss_c79ee96a486ae78d696f7eb44eebad1252d68f05.1920x1080.jpg?t=1796954846",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4843010,
+      "name": "Daily Android Doll",
+      "description": "Manage your own bionic girlfriend rental shop! Recruit and upgrade unique android companions, investigate customer secrets, negotiate prices, and match rentals perfectly. Maintain their sanity, prevent dangerous breakdowns, collect Awakening Soul Chips, and create your ultimate cyber girlfriend.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843010/1739b5cc5ebe25c47e6fcfdd31c75a364870f34e/ss_1739b5cc5ebe25c47e6fcfdd31c75a364870f34e.1920x1080.jpg?t=1796488008",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4131420,
+      "name": "Forager: Kingdoms",
+      "description": "Forager: Kingdoms is an incremental city-builder where you gather resources, craft essential tools, construct buildings, and collect taxes to expand into new territories. Build and automate your realm as your humble village grows into a thriving kingdom of prosperity.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131420/71ef872457ba64d3980ad7e5ee8a687cf3e86eb6/ss_71ef872457ba64d3980ad7e5ee8a687cf3e86eb6.1920x1080.jpg?t=1797003277",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 3645500,
+      "name": "Merky Bay",
+      "description": "You’ve returned home to the underwater town of Merky Bay, only to find everything covered in muck! It will take all the ocean magic you can muster to clean up the trash, regrow lost corals, rescue wayward sea creatures, and bring your fellow merfolk back to revitalize the reefs!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645500/d6dec800c6bfac283df6ffc57a50e3b8ef2866e8/ss_d6dec800c6bfac283df6ffc57a50e3b8ef2866e8.1920x1080.jpg?t=1796489349",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5308490,
+      "name": "Fulfillment Center",
+      "description": "Plot your route and survive your shift in Fulfillment Center, a narrative-driven isometric thriller where you are the last human left in a system designed to optimize you out. Clock in, hit quota, and plan your escape.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308490/4e74e894e9f0a81bebdebfa028932e9ddb3a3709/ss_4e74e894e9f0a81bebdebfa028932e9ddb3a3709.1920x1080.jpg?t=1796812253",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 5673600,
+      "name": "1,000,000 Zombies",
+      "description": "A whole planet, 1,000,000 zombies, and one stick to start. Relax and enjoy clearing them out, solo or in 4-player co-op. Feel yourself grow stronger with every new weapon, until one shot wipes out hundreds of zombies and your robots help with the rest.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673600/9102a57076982b0d66a511f12933d80e5bbce102/ss_9102a57076982b0d66a511f12933d80e5bbce102.1920x1080.jpg?t=1796823880",
+      "firstSeen": "2026-12-05T10:29:29.490Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 4903140,
       "name": "Hunker Down Dude!",
@@ -9,6 +63,51 @@
       "firstSeen": "2026-12-05T10:29:29.490Z",
       "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5672070,
+      "name": "The Hero Is Out Logging",
+      "description": "The Demon King has fallen, but the kingdom is in ruins and the party has scattered. Trading sword for axe, the Hero decides to build a home first. Chop trees, scoop up showers of logs, beat back monsters and grow a village in this satisfying 2D lumberjack action incremental game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672070/79108f8d309341c8a20ccb6828a20510319d9765/ss_79108f8d309341c8a20ccb6828a20510319d9765.1920x1080.jpg?t=1796454672",
+      "firstSeen": "2026-12-05T10:29:29.490Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5667170,
+      "name": "Käpt’n Krabbenkopp Eine Handvoll Seemannsgarn",
+      "description": "Skipper your own fishing boat among seven Atlantic islands. Track shoals on sonar, fish for bluefin tuna from the deck and haggle over the price of your catch back in port. Your crew gets a cut of the profits.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667170/2267d2b54e0bcc3df92b02ab757dd8b5de01cbaa/ss_2267d2b54e0bcc3df92b02ab757dd8b5de01cbaa.1920x1080.jpg?t=1796713635",
+      "firstSeen": "2026-12-05T10:29:29.490Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5652860,
+      "name": "Delve & Ditch",
+      "description": "A push-your-luck dwarven roguelite for 1–6 players! Secretly vote at every doorway: push deeper for boss relics, or ditch in the minecart to heist the floor gold and build a vault you can swim in!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5652860/9de0f8bd9fcbdb77556c3bd1a6d4e65ea343a701/ss_9de0f8bd9fcbdb77556c3bd1a6d4e65ea343a701.1920x1080.jpg?t=1796794578",
+      "firstSeen": "2026-12-05T10:29:29.490Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5640350,
+      "name": "Corner Greenhouse",
+      "description": "A cozy idle game about breeding rare houseplants, in a small window in the corner of your screen. Grow 37 species of Alocasia, keep their fragile variegation alive with the right cut, and run a little plant shop while you work.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640350/edc909278470aee72e05ae472cd5486fe52c62c4/ss_edc909278470aee72e05ae472cd5486fe52c62c4.1920x1080.jpg?t=1797061344",
+      "firstSeen": "2026-12-05T10:29:29.490Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5631920,
+      "name": "Wild Isle: Seasons of Adventure",
+      "description": "Fish, dig up treasure, decorate your home and land questionable skateboard tricks in a cozy island sandbox. Play solo or bring your favourite weirdos for minigames, exploring and doing absolutely nothing useful together. One more fish, then we’ll leave. Probably.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631920/cfeea36178d8c85e7a1d46a7f609c066d05a23ad/ss_cfeea36178d8c85e7a1d46a7f609c066d05a23ad.1920x1080.jpg?t=1796437117",
+      "firstSeen": "2026-12-05T10:29:29.490Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5553430,
@@ -29,13 +128,13 @@
       "score": 8
     },
     {
-      "id": 5513630,
-      "name": "Desktop Terrarium",
-      "description": "A living jar on your desktop. Moss spreads, mold blooms, worms till the soil and snails graze the glass, all on its own, day and night, even while the game is closed. Watch it, buy new life and bigger vessels, and let it find its own balance.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513630/c1f05a16c7c4e0bd685ee0b6faa6776e21f1adc6/ss_c1f05a16c7c4e0bd685ee0b6faa6776e21f1adc6.1920x1080.jpg?t=1796454622",
+      "id": 5658750,
+      "name": "Hellharrow",
+      "description": "A pixel-art action roguelite where you're one angel against all of Hell. Cut through endless demon hordes, pick new holy skills as you level, chain them into Litanies and call down your ultimate. Descend nine Depths, beat their lords, and go from weak to godlike.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658750/bf9a05cbcc78816ff91a5c67f01acb9b66fd63b1/ss_bf9a05cbcc78816ff91a5c67f01acb9b66fd63b1.1920x1080.jpg?t=1796438367",
       "firstSeen": "2026-12-05T10:29:29.490Z",
       "mechanic": "physics",
-      "score": 8
+      "score": 6
     },
     {
       "id": 5267680,
@@ -86,7 +185,7 @@
       "id": 5663680,
       "name": "Grovebound",
       "description": "Grovebound is a pixel-art incremental defense game. As the Warden, guard the last great tree against endless waves, collect gold and grow a huge skill tree of spells, skeleton armies, animal companions, holy light and songs. Beat bosses, find relics, replant the grove and climb higher.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663680/e54a0aefd0e5e7137a1dd828427767454f57ad84/ss_e54a0aefd0e5e7137a1dd828427767454f57ad84.1920x1080.jpg?t=1796425296",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663680/e54a0aefd0e5e7137a1dd828427767454f57ad84/ss_e54a0aefd0e5e7137a1dd828427767454f57ad84.1920x1080.jpg?t=1797073192",
       "firstSeen": "2026-12-05T01:53:13.576Z",
       "mechanic": "incremental",
       "score": 8
@@ -95,7 +194,7 @@
       "id": 5663290,
       "name": "GymVally",
       "description": "A low-poly gym tycoon packed with humor: Turn a garage into the city's most iconic gym! Design workout areas, place equipment, create wellness spaces, hire staff, and keep your members happy. Get hands-on as the boss: work out, mix protein shakes, and push towel carts.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663290/6efa26bb1da56f93c840897d56ff8bf31b721a16/ss_6efa26bb1da56f93c840897d56ff8bf31b721a16.1920x1080.jpg?t=1796595152",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663290/a1ae7d7e2cf909b6158db66a8b75a92abfd93db5/ss_a1ae7d7e2cf909b6158db66a8b75a92abfd93db5.1920x1080.jpg?t=1797073433",
       "firstSeen": "2026-12-05T01:53:13.576Z",
       "mechanic": "simulator",
       "score": 8
@@ -148,8 +247,8 @@
     {
       "id": 5563720,
       "name": "Idle Pop",
-      "description": "A cozy balloon-popping idle companion that lives right on your desktop. Pop balloons, buy upgrades, collect cosmetics, and climb 14 skies to Outer Space, or let Poppie and Auto-Darts pop for you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563720/b91471f01eb02a24b72f863f3f284bc3ca3781a4/ss_b91471f01eb02a24b72f863f3f284bc3ca3781a4.1920x1080.jpg?t=1796999219",
+      "description": "A cozy balloon-popping idle companion that lives right on your desktop while you work or game. Pop balloons, buy upgrades, collect cosmetics, and climb 14 skies to Outer Space, or let Poppie and Auto-Darts pop for you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563720/b91471f01eb02a24b72f863f3f284bc3ca3781a4/ss_b91471f01eb02a24b72f863f3f284bc3ca3781a4.1920x1080.jpg?t=1797071425",
       "firstSeen": "2026-12-05T01:53:13.576Z",
       "mechanic": "simulator",
       "score": 8
@@ -204,15 +303,6 @@
       "name": "Big Giant Skateboard",
       "description": "Let’s roll! Team up in this chaotic 1-20 player co-op skateboarding game with one big problem: you’re tiny but your board isn’t. Coordinate your moves on one gigantic skateboard to survive the run and rescue your girlfriend!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364740/c32cd81f8d62a375fb9981823a414da88ab2d82d/ss_c32cd81f8d62a375fb9981823a414da88ab2d82d.1920x1080.jpg?t=1796930414",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5140080,
-      "name": "Bike Friendzy",
-      "description": "Take on the world in this all out bicycle royal, and see if you have what it takes to become a top rider. This game is platforming insanity meets extreme action sports, in an online experience that will push your skills to the limit.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140080/b83efa41893b6845dda52568f38f8d35484bd1ef/ss_b83efa41893b6845dda52568f38f8d35484bd1ef.1920x1080.jpg?t=1796691745",
       "firstSeen": "2026-12-05T01:53:13.576Z",
       "mechanic": "party",
       "score": 8
@@ -311,7 +401,7 @@
       "id": 5669060,
       "name": "Dragon Gold",
       "description": "A dragon sleeps on 255 billion gold coins and I've brought a pouch. Skim the gold off his pile, fill the wagons, buy bigger tools and dig deeper under the mountain. Get loud and he opens an eye. Play solo or bring up to three friends. He eats the loudest one.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669060/8e524edf6f669db09d3e3cbede16d97d02e87dc9/ss_8e524edf6f669db09d3e3cbede16d97d02e87dc9.1920x1080.jpg?t=1796999973",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669060/8e524edf6f669db09d3e3cbede16d97d02e87dc9/ss_8e524edf6f669db09d3e3cbede16d97d02e87dc9.1920x1080.jpg?t=1797062095",
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "party",
       "score": 10
@@ -329,19 +419,10 @@
       "id": 3134190,
       "name": "Way Out",
       "description": "Smash through walls with your pickaxe and use two clues to find the right exit. In this 2D mine escape game, even friends who dig a path together can shove each other at the exit. Play online with 2–12 players or solo offline.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134190/0af2220a7522e0f05e4bd7d1a18b4375d86bccf5/ss_0af2220a7522e0f05e4bd7d1a18b4375d86bccf5.1920x1080.jpg?t=1796655356",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134190/0af2220a7522e0f05e4bd7d1a18b4375d86bccf5/ss_0af2220a7522e0f05e4bd7d1a18b4375d86bccf5.1920x1080.jpg?t=1797071354",
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "party",
       "score": 9
-    },
-    {
-      "id": 5672210,
-      "name": "Dig Through a Mountain",
-      "description": "A first-person mining game where the road is closed, so you dig. Tunnel through a mountain with a rusty pickaxe, mine 12 kinds of ore from coal to diamonds, sell it at camp and upgrade to jackhammers, drills and giant borers. Dig alone or with up to 3 friends in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672210/fff836b8c89ba7717b1791bc44eb66c95af6189b/ss_fff836b8c89ba7717b1791bc44eb66c95af6189b.1920x1080.jpg?t=1796774188",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "simulator",
-      "score": 8
     },
     {
       "id": 5668680,
@@ -359,15 +440,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667660/a4ef15a49ac7002bdc500cd1284a58e2abb35366/ss_a4ef15a49ac7002bdc500cd1284a58e2abb35366.1920x1080.jpg?t=1796816429",
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5665430,
-      "name": "After Party: Clean Up!",
-      "description": "You're the best party planner in town. Plan the party, watch it go wild, then clean up once it is over. Design the most special party for every client, keep the guests dancing, and when the last one heads home, turn the leftover mess back into spotless calm, one sparkling room at a time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665430/1b4227932512a1c46cae7ead035c6cef0c89c539/ss_1b4227932512a1c46cae7ead035c6cef0c89c539.1920x1080.jpg?t=1796638429",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -461,15 +533,6 @@
       "score": 8
     },
     {
-      "id": 5684060,
-      "name": "Common Man",
-      "description": "Common Man is an open-ended life and political simulation. Start as an ordinary citizen, earn a living, build relationships, pursue ambitions, and navigate a society where everyone has their own agenda. Live an ordinary life, build an empire, or rise to political power.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684060/5f6f1062040c02203b010bd7a262d197e3eef19d/ss_5f6f1062040c02203b010bd7a262d197e3eef19d.1920x1080.jpg?t=1796402427",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
       "id": 5656940,
       "name": "Bankrupt all Billionaires",
       "description": "BAB is a clicker game where you live the fantasy of a world without billionaires. Summon the Poverty Goddess and bankrupt every billionaire: inflict misfortunes, take the credit, get murdered for it, and reincarnate to do it all again.",
@@ -477,69 +540,6 @@
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "incremental",
       "score": 7
-    },
-    {
-      "id": 5670140,
-      "name": "One Long Peel",
-      "description": "Peel one long, unbroken strip and feel every curl. One Long Peel is a cozy incremental game where every strip earns coins for peeler upgrades. Take your time with 63 peelable objects, including 4 layered bosses, across 6 kitchens.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670140/589ab52cb20ce8e09d08f0d705127a3c4ac88886/ss_589ab52cb20ce8e09d08f0d705127a3c4ac88886.1920x1080.jpg?t=1796547263",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5641430,
-      "name": "Ninja Nest Defense",
-      "description": "Recruit, merge, and command a squad of animal ninjas in this real-time defense game. Read boss attacks, retreat, and strike back. Defend seven villages across three difficulties, then chase your personal best in Endless Mode, where permanent stat bonuses are disabled.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641430/515a13a6d8758cfb0559c3235852a9ecf91b3827/ss_515a13a6d8758cfb0559c3235852a9ecf91b3827.1920x1080.jpg?t=1796992276",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5573390,
-      "name": "Suspect!",
-      "description": "A first-person multiplayer social deduction game for up to 8 players. Play as a Detective hunting a Killer hidden among the group, or become the Serial Killer yourself, stalking your prey in plain sight!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573390/f5bc59d580876f3355b187f21de1b6cb605db025/ss_f5bc59d580876f3355b187f21de1b6cb605db025.1920x1080.jpg?t=1796384991",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5542240,
-      "name": "Art, Apparently",
-      "description": "One museum. One Curator. Up to five questionable Artists. Absolutely no artistic qualifications required. Welcome to Art, Apparently, a ridiculous 1–6 player multiplayer party game where you compete to turn everyday junk into prestigious works of art.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5542240/2b457a3577c08ceea4b07e09bc3a5418561171cc/ss_2b457a3577c08ceea4b07e09bc3a5418561171cc.1920x1080.jpg?t=1796802131",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5535820,
-      "name": "Little Cooks",
-      "description": "Cozy cooking chaos for up to 4 chefs! Build your dream restaurant, vote on wild challenges and cook your way from one humble dish to 5-star fame, at whatever pace suits your crew.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535820/148ccceee7f9dfc69c5bbce464308c980be9f7ea/ss_148ccceee7f9dfc69c5bbce464308c980be9f7ea.1920x1080.jpg?t=1797039854",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 3885770,
-      "name": "Darkphobia",
-      "description": "Turn off the lights. Reach the bed. Stay alive. Play through three intertwining nightmares where light is your only lifeline. Don't stay in the dark too long, or &quot;It&quot; will find you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3885770/03f2df53b6142bd330e5c1264d13f9218b4ccead/ss_03f2df53b6142bd330e5c1264d13f9218b4ccead.1920x1080.jpg?t=1796384526",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5608720,
-      "name": "Dead Dice Rumble",
-      "description": "The richest player wins. Unless they're a zombie. Roll dice, buy land and dodge infection through thrilling minigame showdowns in this 2-4 player online party board game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608720/df357cb02a9462447a4c97b517b48ea9e9397eca/ss_df357cb02a9462447a4c97b517b48ea9e9397eca.1920x1080.jpg?t=1796344198",
-      "firstSeen": "2026-12-04T10:12:04.870Z",
-      "mechanic": "party",
-      "score": 9
     }
   ]
 }
