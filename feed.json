@@ -1,6 +1,114 @@
 {
-  "checkedAt": "2026-12-12T18:58:45.767Z",
+  "checkedAt": "2026-12-13T07:55:46.165Z",
   "games": [
+    {
+      "id": 5296280,
+      "name": "Sheet Job",
+      "description": "Shred an endless stream of other people’s tasks to fund your retirement. Sheet Job is a first-person incremental game where every department has its own way of doing pointless work. Buy questionable tools and automate the grind. The company is already figuring out how to do it all without you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296280/144af8a9236fa0ecee620b13c17daa071aa466d8/ss_144af8a9236fa0ecee620b13c17daa071aa466d8.1920x1080.jpg?t=1797145927",
+      "firstSeen": "2026-12-06T00:52:16.658Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4302320,
+      "name": "Oreloop",
+      "description": "Break blocks in a first-person mine. Each run is short. Then spend your ore: grow a huge skill tree, evolve your pickaxe and build mines that dig for you. Wake up to a bigger mine. Start with one slow block. End with storms, black holes and catapults that clear the whole mine.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4302320/1d347a2c93c543ca78aaa2791ecc8ed6046d9080/ss_1d347a2c93c543ca78aaa2791ecc8ed6046d9080.1920x1080.jpg?t=1796508145",
+      "firstSeen": "2026-12-06T00:52:16.658Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 3556110,
+      "name": "You've Changed",
+      "description": "You've Changed is like scary &quot;spot the difference&quot;. Observe changes and catch enemies before they attack in this retro, anomaly horror game! Featuring hand-animated, rotoscoped enemies and challenging gameplay. Uncover the cause of the anomalies in Story mode.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3556110/b6be54124c1ca0eab1873050893ef3ad04e76396/ss_b6be54124c1ca0eab1873050893ef3ad04e76396.1920x1080.jpg?t=1796859932",
+      "firstSeen": "2026-12-06T00:52:16.658Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5586580,
+      "name": "No Bad Answers",
+      "description": "A party game show for 3 to 16 players. Your phones are the buzzers, your TV is the studio, and Dr. Von Fusion is your host. Nine games of funny answers, bluffing, drawing and spotting the liar. Only the TV needs a copy: everyone else joins in a browser.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586580/9449d5630a8a8c108e47dd83dde12814f0de1a76/ss_9449d5630a8a8c108e47dd83dde12814f0de1a76.1920x1080.jpg?t=1796511735",
+      "firstSeen": "2026-12-06T00:52:16.658Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5419690,
+      "name": "Willowrest",
+      "description": "Cozy co-op action RPG: a bright town, five heroes, and expeditions with friends. Play solo or with up to three others over Steam lobbies or LAN.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419690/dd037e64db3f38e98c84e4c8598906962fef90ae/ss_dd037e64db3f38e98c84e4c8598906962fef90ae.1920x1080.jpg?t=1796517823",
+      "firstSeen": "2026-12-06T00:52:16.658Z",
+      "mechanic": "party",
+      "score": 5
+    },
+    {
+      "id": 5672650,
+      "name": "Summit's Wrong",
+      "description": "A co-op rescue game for 1-6 players. Take the last van your rescue team has left, drive it out to where the road gives up, find the people stuck out there and bring them home alive.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/d86d05c77904be28d7f2a4cd959b315486831678/ss_d86d05c77904be28d7f2a4cd959b315486831678.1920x1080.jpg?t=1797003328",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5673800,
+      "name": "Voxel City",
+      "description": "Voxel City is a cosy city builder made of little blocks. Lay a road, zone a few homes and watch the Voxies move in, each with their own home, job and day. Grow a sleepy village into a bustling city with trains, a metro and an airfield, at your own pace. There's no game over.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673800/f65f31a4249d3c17e294ac40a958c75b3a7747d6/ss_f65f31a4249d3c17e294ac40a958c75b3a7747d6.1920x1080.jpg?t=1796807270",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5670300,
+      "name": "NoomiClone",
+      "description": "The hit phone game, now on PC. You control Noomi, a gymnastics, calisthenics and parkour robot built on real physics. Swing, let go, flip, twist and stick the landing, dive off cliffs, build and share your own maps, and play with friends. No ads, and your progress comes with you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670300/fc32cec2933db5dc0cf00edf67e31b55f7545b06/ss_fc32cec2933db5dc0cf00edf67e31b55f7545b06.1920x1080.jpg?t=1796918119",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5645060,
+      "name": "Dig Out the Village",
+      "description": "A blizzard buried a little village in Lapland up to its rooftops. Grab a shovel, dig out every house and bring the families home. Upgrade your tools, drive snowplows and trains, get animals to dig for you and clear all of Lapland with up to 8 friends in online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645060/e274f7de49939b36ebcf2b4db5637c45d5690802/ss_e274f7de49939b36ebcf2b4db5637c45d5690802.1920x1080.jpg?t=1797065644",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5629270,
+      "name": "Retro District - Game Store Simulator",
+      "description": "Take over a small video game store on a retro street straight out of the 80s and 90s. Ring up sales, set your prices, buy used consoles, repair them at your workbench, hire staff and design your shop – until it's the best spot in town. Solo or in online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629270/520abc8db515126a23fd8a75771866952d71523b/ss_520abc8db515126a23fd8a75771866952d71523b.1920x1080.jpg?t=1796829291",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5625250,
+      "name": "SingTogether",
+      "description": "A party game for rapping and singing together. Freestyle over beats and land the rhyme words on time, split songs into parts and record your roles with friends online, then listen back, vote and climb the podium. Build your own songs in the Pack Creator.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625250/7f727be8d109e00d596e214686f0d2442a260c39/ss_7f727be8d109e00d596e214686f0d2442a260c39.1920x1080.jpg?t=1797040578",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5579020,
+      "name": "ASTROFORGE: Idle Colony",
+      "description": "AstroForge is a cozy idle game about bringing dead planets back to life. Mine ore, hire astronauts and let the autopilot grow your base. Play full screen, or keep it in a corner of your desktop while you work. Fly to 12 planets across 3 solar systems and reach the Galaxy Gate.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579020/92bfc3d9ccd14acd92fc56a1b9b8b0d0df6bca1b/ss_92bfc3d9ccd14acd92fc56a1b9b8b0d0df6bca1b.1920x1080.jpg?t=1797032683",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
     {
       "id": 5282820,
       "name": "Inkmon",
@@ -29,13 +137,40 @@
       "score": 8
     },
     {
-      "id": 3645500,
-      "name": "Merky Bay",
-      "description": "You’ve returned home to the underwater town of Merky Bay, only to find everything covered in muck! It will take all the ocean magic you can muster to clean up the trash, regrow lost corals, rescue wayward sea creatures, and bring your fellow merfolk back to revitalize the reefs!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645500/d6dec800c6bfac283df6ffc57a50e3b8ef2866e8/ss_d6dec800c6bfac283df6ffc57a50e3b8ef2866e8.1920x1080.jpg?t=1796489349",
+      "id": 5673670,
+      "name": "Tengri Survivors",
+      "description": "A survivors-like steeped in Turkic mythology. Ride into the steppe as one of eleven legendary heroes, loose the bowstring as the horde closes in, and outlast Tepegöz, Erlik Han and the champions of seven cursed lands — fifteen minutes at a time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673670/02fb7dccde474a08dd171781fb25db53a8ce9202/ss_02fb7dccde474a08dd171781fb25db53a8ce9202.1920x1080.jpg?t=1796483799",
       "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "simulator",
-      "score": 8
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5668350,
+      "name": "Little Window Café",
+      "description": "A tiny pixel-art café that lives on your Windows taskbar. Customers stroll up to the window while you work, study or play. Invent drinks, get to know twelve regulars, adopt a cat and make the café your own. No timers, no rush: just a little café keeping you company.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668350/181be729a0846aa29850e8535dc1dfc107ab0f50/ss_181be729a0846aa29850e8535dc1dfc107ab0f50.1920x1080.jpg?t=1796824764",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5441240,
+      "name": "豚鼠花园",
+      "description": "Create a cozy garden with your virtual guinea pigs. Slow down and enjoy the little things.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441240/a5dab1c6fd7acf50e7a495101acae6e4ee02c8cb/ss_a5dab1c6fd7acf50e7a495101acae6e4ee02c8cb.1920x1080.jpg?t=1797052620",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5407850,
+      "name": "Bible Quest",
+      "description": "Read the Bible and level up. Leave a chapter open and it counts: XP, levels 1 to 99, six genre skills, 51 people cards and 84 achievements. Watch a map light up as you read, from Ur to Rome. No streaks, no accounts.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407850/91fc7d59f431cc4cf0b680c86e759675e0e433c7/ss_91fc7d59f431cc4cf0b680c86e759675e0e433c7.1920x1080.jpg?t=1797111345",
+      "firstSeen": "2026-12-05T18:53:47.433Z",
+      "mechanic": "incremental",
+      "score": 6
     },
     {
       "id": 5308490,
@@ -58,8 +193,8 @@
     {
       "id": 4903140,
       "name": "Hunker Down Dude!",
-      "description": "1–4 player co-op storm chasing in a falling-apart RV. Fly the drone, chase the storm, nail the shot, and keep the engine from cooking. Every dollar is a choice: patch the RV or buy the upgrade.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903140/b9354b53db1b4040bc1f56ddb92b4e0c5f872b47/ss_b9354b53db1b4040bc1f56ddb92b4e0c5f872b47.1920x1080.jpg?t=1796578146",
+      "description": "1–4 player chaotic co-op storm chasing in a falling-apart RV. Sell photos of the disaster, haul home its wreckage, and turn every storm into cash, if the RV survives the trip...",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903140/9b93828638f8b382085270943bac4e1847286f5c/ss_9b93828638f8b382085270943bac4e1847286f5c.1920x1080.jpg?t=1797130292",
       "firstSeen": "2026-12-05T10:29:29.490Z",
       "mechanic": "party",
       "score": 9
@@ -98,15 +233,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640350/edc909278470aee72e05ae472cd5486fe52c62c4/ss_edc909278470aee72e05ae472cd5486fe52c62c4.1920x1080.jpg?t=1797061344",
       "firstSeen": "2026-12-05T10:29:29.490Z",
       "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5631920,
-      "name": "Wild Isle: Seasons of Adventure",
-      "description": "Fish, dig up treasure, decorate your home and land questionable skateboard tricks in a cozy island sandbox. Play solo or bring your favourite weirdos for minigames, exploring and doing absolutely nothing useful together. One more fish, then we’ll leave. Probably.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631920/cfeea36178d8c85e7a1d46a7f609c066d05a23ad/ss_cfeea36178d8c85e7a1d46a7f609c066d05a23ad.1920x1080.jpg?t=1796437117",
-      "firstSeen": "2026-12-05T10:29:29.490Z",
-      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -185,7 +311,7 @@
       "id": 5663680,
       "name": "Grovebound",
       "description": "Grovebound is a pixel-art incremental defense game. As the Warden, guard the last great tree against endless waves, collect gold and grow a huge skill tree of spells, skeleton armies, animal companions, holy light and songs. Beat bosses, find relics, replant the grove and climb higher.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663680/e54a0aefd0e5e7137a1dd828427767454f57ad84/ss_e54a0aefd0e5e7137a1dd828427767454f57ad84.1920x1080.jpg?t=1797073192",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663680/e54a0aefd0e5e7137a1dd828427767454f57ad84/ss_e54a0aefd0e5e7137a1dd828427767454f57ad84.1920x1080.jpg?t=1797102621",
       "firstSeen": "2026-12-05T01:53:13.576Z",
       "mechanic": "incremental",
       "score": 8
@@ -401,7 +527,7 @@
       "id": 5669060,
       "name": "Dragon Gold",
       "description": "A dragon sleeps on 255 billion gold coins and I've brought a pouch. Skim the gold off his pile, fill the wagons, buy bigger tools and dig deeper under the mountain. Get loud and he opens an eye. Play solo or bring up to three friends. He eats the loudest one.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669060/8e524edf6f669db09d3e3cbede16d97d02e87dc9/ss_8e524edf6f669db09d3e3cbede16d97d02e87dc9.1920x1080.jpg?t=1797062095",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669060/8e524edf6f669db09d3e3cbede16d97d02e87dc9/ss_8e524edf6f669db09d3e3cbede16d97d02e87dc9.1920x1080.jpg?t=1797145559",
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "party",
       "score": 10
@@ -414,132 +540,6 @@
       "firstSeen": "2026-12-04T19:11:28.245Z",
       "mechanic": "simulator",
       "score": 9
-    },
-    {
-      "id": 3134190,
-      "name": "Way Out",
-      "description": "Smash through walls with your pickaxe and use two clues to find the right exit. In this 2D mine escape game, even friends who dig a path together can shove each other at the exit. Play online with 2–12 players or solo offline.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3134190/0af2220a7522e0f05e4bd7d1a18b4375d86bccf5/ss_0af2220a7522e0f05e4bd7d1a18b4375d86bccf5.1920x1080.jpg?t=1797071354",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5668680,
-      "name": "Watch Your Dragon Hatch",
-      "description": "Eggs appear. Dragons hatch. They wander, swim, nap and slowly grow up in a cozy pixel glade. Connect Twitch and your viewers hatch dragons of their own, steer them from chat and dress them up. An idle game to leave open on your second monitor.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668680/e4f09e866b96b5c55205a843023878966fe50815/ss_e4f09e866b96b5c55205a843023878966fe50815.1920x1080.jpg?t=1796398627",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5667660,
-      "name": "Gravity Recycler",
-      "description": "Pull in space junk with gravity and sort it at your base for cash. Upgrade your salvage ship and venture through black holes into new universes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667660/a4ef15a49ac7002bdc500cd1284a58e2abb35366/ss_a4ef15a49ac7002bdc500cd1284a58e2abb35366.1920x1080.jpg?t=1796816429",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5658760,
-      "name": "Area 51 Tidy Up",
-      "description": "Nevada, 1986. A baby alien pressed the one button nobody presses, and Wing 7 of Area 51 is a glorious mess. Pick it all up, put everything where it belongs, catch the little aliens and send them home in this cozy first-person tidy-up game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658760/6f489b102b4c4103735fb83db1f1c4f355dfabe4/ss_6f489b102b4c4103735fb83db1f1c4f355dfabe4.1920x1080.jpg?t=1796463508",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5626280,
-      "name": "Slime Verse",
-      "description": "Stranded on a planet of adorable slimes, you and your friends must run a chaotic café to earn enough money to fix your spaceship and return to Earth! Serve slime customers, upgrade your shop, drive around, and troll your crew in this online co-op party game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626280/4e9fd12c77b5af22d3b374643992599c5bbc1202/ss_4e9fd12c77b5af22d3b374643992599c5bbc1202.1920x1080.jpg?t=1796926553",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5603530,
-      "name": "Voxel Farm Tycoon",
-      "description": "Build a cozy voxel farm empire! Grow seasonal crops, raise animals, hire farmhands with personalities and craft bread, cheese and jam. Fill village orders, win festivals, ship goods to the city by tram and outgrow your rival in this relaxing isometric farm tycoon.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603530/655f4962e0f99b893146d923346cf805c8bf55b0/ss_655f4962e0f99b893146d923346cf805c8bf55b0.1920x1080.jpg?t=1796390469",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5579540,
-      "name": "Definitely a Panda",
-      "description": "All the animals have escaped, and the zoo opens in five minutes. Zip into a panda suit, crawl into the exhibit and perform: moo on cue, eat on request, pull off a trick. Then sprint backstage and become the giraffe next door. Co-op for 1–4 players. Just don't stand up while they're watching.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579540/1703aa1081fae094dc698c8ca166efcd0cc5b954/ss_1703aa1081fae094dc698c8ca166efcd0cc5b954.1920x1080.jpg?t=1796402204",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5407420,
-      "name": "Roulette Incremental",
-      "description": "Roulette Incremental is an absurd incremental game about one roulette wheel. Start with one ball, buy upgrades, add far too many balls and grow a huge skill tree. Cash out to face a croupier who likes you less every time, until the House itself is for sale. A crow in a top hat has opinions.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407420/48ecd03e26f62f97d6389f25782c513db763f07a/ss_48ecd03e26f62f97d6389f25782c513db763f07a.1920x1080.jpg?t=1796391849",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5306460,
-      "name": "Hyrax Hill",
-      "description": "Take control of a growing colony of adorable Rock Hyraxes in this cozy worker placement incremental game! Your goal is to gather resources, upgrade your habitats, and expand your family.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306460/a809b607caa9f0218368d67cade98c0b74aae825/ss_a809b607caa9f0218368d67cade98c0b74aae825.1920x1080.jpg?t=1796395532",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5108340,
-      "name": "Duck Duck Grenade",
-      "description": "Hot potato with a real grenade and up to 8 ducks. Nobody knows when the fuse runs out. Pass it, dodge it, steal a power-up, betray your friends, and when it finally blows up in your face, come back as a ghost and haunt them from beyond the pond.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5108340/1c95cce0236bb120b34e28f5537ab7a2e7b06d22/ss_1c95cce0236bb120b34e28f5537ab7a2e7b06d22.1920x1080.jpg?t=1797035819",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 3884440,
-      "name": "ScramBrawl",
-      "description": "Fight your friends as clumsy, half-boiled eggs in this fast, chaotic physics-based party game for 1-4 players. Fire your yolk or grab whatever you can to knockout your enemies and scramble your way to victory across compact, hazardous arenas built for short, ridiculous rounds!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3884440/49db797f1ae49fc550ac45c508f22853973e58a6/ss_49db797f1ae49fc550ac45c508f22853973e58a6.1920x1080.jpg?t=1796909319",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 3860370,
-      "name": "Handymen Together",
-      "description": "A cooperative simulator for 1-4 players, where you and your friends take on the role of a team of handymen. Take on jobs, repair, paint, move, clean, and manage chaos in clients' homes. The more challenging, the more fun!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3860370/00b736f4d543ac394a8f512182501dc47ce07dfb/ss_00b736f4d543ac394a8f512182501dc47ce07dfb.1920x1080.jpg?t=1796387786",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 2681560,
-      "name": "Train Station Project",
-      "description": "Become a train station manager. Renovate and upgrade the station building. Expand available services, enhance your skills, and manage staff. Ensure visitor comfort to achieve success!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681560/1cd1dbcb8d9675e011bfd14395ff7c5a399eadfe/ss_1cd1dbcb8d9675e011bfd14395ff7c5a399eadfe.1920x1080.jpg?t=1796399159",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5656940,
-      "name": "Bankrupt all Billionaires",
-      "description": "BAB is a clicker game where you live the fantasy of a world without billionaires. Summon the Poverty Goddess and bankrupt every billionaire: inflict misfortunes, take the credit, get murdered for it, and reincarnate to do it all again.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656940/b0ac7364642482d31610700174d13b7e00e7ede7/ss_b0ac7364642482d31610700174d13b7e00e7ede7.1920x1080.jpg?t=1797003341",
-      "firstSeen": "2026-12-04T19:11:28.245Z",
-      "mechanic": "incremental",
-      "score": 7
     }
   ]
 }
