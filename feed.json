@@ -1,6 +1,51 @@
 {
-  "checkedAt": "2026-12-13T23:41:20.504Z",
+  "checkedAt": "2026-12-14T11:00:31.447Z",
   "games": [
+    {
+      "id": 5540470,
+      "name": "Almost Settled",
+      "description": "A funny life sim with ragdoll physics and puzzles. Max has 30 days to settle into a new town: find a job, fix his house and make friends. Haul furniture, throw things and drive a bus full of passengers—before it all falls apart.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540470/7a10f00fe54f646e46a437b00814169dbe31af2b/ss_7a10f00fe54f646e46a437b00814169dbe31af2b.1920x1080.jpg?t=1796597868",
+      "firstSeen": "2026-12-06T23:24:58.872Z",
+      "mechanic": "physics",
+      "score": 9
+    },
+    {
+      "id": 5668540,
+      "name": "Bumholes in the Sky",
+      "description": "You and your mates are pigeons. Steal chips, snatch sandwiches, then poop on the people of Lower Plopton: Brenda at the supermarket, a big shot in a suit, the Mayor himself. Online co-op for 1-4 pigeons, and everyone has to land one.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668540/1b50211ed1f95f9558406eccf9cdb28d22cb2ce6/ss_1b50211ed1f95f9558406eccf9cdb28d22cb2ce6.1920x1080.jpg?t=1797031835",
+      "firstSeen": "2026-12-06T23:24:58.872Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5609130,
+      "name": "殺手坦克 TK KILLER",
+      "description": "Turn-based artillery combat where terrain is the weapon. 15 tanks, 4 factions, 45 skills, rage-fueled ultimates. Maps are fully destructible: dig craters, cut bridges, topple pillars. Wind and elevation decide each shot. Five themed maps, four AI levels, 4-player online and LAN.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609130/ddb9fd01661fd94cd90d9a37d2cff4b38e304f50/ss_ddb9fd01661fd94cd90d9a37d2cff4b38e304f50.1920x1080.jpg?t=1796578026",
+      "firstSeen": "2026-12-06T23:24:58.872Z",
+      "mechanic": "physics",
+      "score": 7
+    },
+    {
+      "id": 5537520,
+      "name": "Chaos Workshop",
+      "description": "Create chaos in a single-player physics sandbox. Spawn ragdolls, vehicles, weapons, and machines; stage AI battles, unleash a black hole, or test your aim in cannon challenges. Slow time and replay the destruction from cinematic angles.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537520/963836cce34b86905a089fdceb32d154face37f1/ss_963836cce34b86905a089fdceb32d154face37f1.1920x1080.jpg?t=1797203003",
+      "firstSeen": "2026-12-06T23:24:58.872Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5671520,
+      "name": "LINEBREAKERS",
+      "description": "The nine SKYCORPS heroes settle it head to head: up to four friends, on one couch or online via Steam, fly, blast and beam-clash through breaking arenas. Lock beams, mash out Rush Clashes, chain named combos and unleash a Final Stroke. CPU fighters, Sky Races, sports and tournaments.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671520/c004d9cd9bc69cb6ba2dbdd12500ed2527eccf71/ss_c004d9cd9bc69cb6ba2dbdd12500ed2527eccf71.1920x1080.jpg?t=1797168059",
+      "firstSeen": "2026-12-06T23:24:58.872Z",
+      "mechanic": "party",
+      "score": 5
+    },
     {
       "id": 5597440,
       "name": "One Million Nuts",
@@ -11,10 +56,37 @@
       "score": 10
     },
     {
-      "id": 5578220,
-      "name": "Bag Drop",
-      "description": "Sort bags at a little island airport. Read the tags, drag every bag to the right flight, pack the plane's hold, help the regulars at the help desk and drink tea with the crew. No timer, no fails, just a cozy shift in the baggage hall.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578220/23fc2f43efb0680f330b6bd862197b30da8bba03/ss_23fc2f43efb0680f330b6bd862197b30da8bba03.1920x1080.jpg?t=1797183269",
+      "id": 5673750,
+      "name": "Unhappy Campers",
+      "description": "A chaotic co-op road trip for up to 8 friends. Drive a battered motorhome into the mountains, fix breakdowns by hand, get flattened by moose and stampeding bison, and hunt 16 cryptids with a polaroid camera, all over proximity voice chat.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673750/f4aae01c0d7d92ae3cdf124a0610d56f2c941b9f/ss_f4aae01c0d7d92ae3cdf124a0610d56f2c941b9f.1920x1080.jpg?t=1797162965",
+      "firstSeen": "2026-12-06T17:15:14.364Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5775040,
+      "name": "Farming Rush",
+      "description": "Cozy island, chaotic harvest! A third-person 3D farming incremental game. Just run through your fields to plant, water and harvest in one go. Harvest, sell, upgrade, and watch your Gold sprout extra digits. A small farm that started with 2 Gold: how far can it grow?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5775040/ab961c85d85a0b2abf883b59988113735c618037/ss_ab961c85d85a0b2abf883b59988113735c618037.1920x1080.jpg?t=1797225117",
+      "firstSeen": "2026-12-06T17:15:14.364Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5666160,
+      "name": "One Million Tomatoes: Sun-Dried Harvest",
+      "description": "A relaxing incremental, about 3 hours long: 1,000,000 sun-dried tomatoes on one tarp, and you start with your bare hands. Rake, shovel, sell, upgrade, then bring in a vacuum cart and a cow. What happens at one million?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666160/6db1c2d82f571416515ebe286ff6ae06e2bf3d15/ss_6db1c2d82f571416515ebe286ff6ae06e2bf3d15.1920x1080.jpg?t=1796571174",
+      "firstSeen": "2026-12-06T17:15:14.364Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5646180,
+      "name": "Tiny Ants x Big Armies",
+      "description": "A nest-digging, swarm-commanding, cozy ant colony sim. From one queen and a patch of dirt, grow a peaceful nest, then send thousands of ants to raid rival colonies and carry the food home. War outside, peace underground.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646180/77dfae804ff497ef869878bf7ddf61c8c2279267/ss_77dfae804ff497ef869878bf7ddf61c8c2279267.1920x1080.jpg?t=1797001899",
       "firstSeen": "2026-12-06T17:15:14.364Z",
       "mechanic": "simulator",
       "score": 8
@@ -29,13 +101,31 @@
       "score": 8
     },
     {
-      "id": 5511530,
-      "name": "Nightclub Life",
-      "description": "Run the night in this isometric nightclub management sim. Hire your crew, mix cocktails and decide who gets past the velvet rope. Balance prices, music and guest needs. Revive a struggling club, then build your own from an empty plot.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5511530/8f55f702450a9b807e4998336850bd0d8d21d420/ss_8f55f702450a9b807e4998336850bd0d8d21d420.1920x1080.jpg?t=1796991857",
+      "id": 5674680,
+      "name": "Let's Pool",
+      "description": "Pool where you win by playing better. Real ball physics, an eighteen-night career from Rookie to Legend, eighteen trick shots, thirteen lessons and your own house rules. Play friends online through Steam or on one screen. Every cue and cloth is earned at the table: nothing to buy, no ads.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5674680/d8170de3db7c02d8d42747527d713a3fd1eeb77e/ss_d8170de3db7c02d8d42747527d713a3fd1eeb77e.1920x1080.jpg?t=1797079053",
       "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "incremental",
-      "score": 7
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5673320,
+      "name": "Tower Defense: Evolution",
+      "description": "Evolve your towers through 7 different ages and equip them with over 100 cards. Defend against powerful bosses and hordes of thousands of enemies in this tower defense game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673320/da2f412582911ae6fd35a5e28f6f1af16d1225cd/ss_da2f412582911ae6fd35a5e28f6f1af16d1225cd.1920x1080.jpg?t=1797172743",
+      "firstSeen": "2026-12-06T17:15:14.364Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5651200,
+      "name": "Wonder Nook",
+      "description": "Wonder Nook is a relaxing pixel-art decorating game. Complete open-ended challenges to unlock more items and room layouts, and return to your cozy home anytime to keep fine-tuning every detail.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651200/21eca60b2b6dfae30b2ca143fbe6eea9886f530c/ss_21eca60b2b6dfae30b2ca143fbe6eea9886f530c.1920x1080.jpg?t=1796611223",
+      "firstSeen": "2026-12-06T17:15:14.364Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 4915950,
@@ -45,6 +135,24 @@
       "firstSeen": "2026-12-06T17:15:14.364Z",
       "mechanic": "party",
       "score": 6
+    },
+    {
+      "id": 5646520,
+      "name": "Job Search Simulator 2027",
+      "description": "You've been fired in 2027. Tailor your resume to each job posting, handle job interviews, and find a new job before you run out of money, health and sanity.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646520/a15ddd38540f083220ef1d1cba4f6fee908c96f1/ss_a15ddd38540f083220ef1d1cba4f6fee908c96f1.1920x1080.jpg?t=1796556125",
+      "firstSeen": "2026-12-06T17:15:14.364Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 5511530,
+      "name": "Nightclub Life",
+      "description": "Would you let in a few more guests for the extra cash? A packed dance floor can cost you comfort. Turn a struggling nightclub around in this isometric management sim, then use your share of the profits to build a club of your own.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5511530/97d000133bdb0328076cd3e38d7738bc3106ef6a/ss_97d000133bdb0328076cd3e38d7738bc3106ef6a.1920x1080.jpg?t=1797242427",
+      "firstSeen": "2026-12-06T17:15:14.364Z",
+      "mechanic": "incremental",
+      "score": 5
     },
     {
       "id": 5777200,
@@ -236,15 +344,6 @@
       "score": 8
     },
     {
-      "id": 4843010,
-      "name": "Daily Android Doll",
-      "description": "Manage your own bionic girlfriend rental shop! Recruit and upgrade unique android companions, investigate customer secrets, negotiate prices, and match rentals perfectly. Maintain their sanity, prevent dangerous breakdowns, collect Awakening Soul Chips, and create your ultimate cyber girlfriend.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843010/1739b5cc5ebe25c47e6fcfdd31c75a364870f34e/ss_1739b5cc5ebe25c47e6fcfdd31c75a364870f34e.1920x1080.jpg?t=1796488008",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 4131420,
       "name": "Forager: Kingdoms",
       "description": "Forager: Kingdoms is an incremental city-builder where you gather resources, craft essential tools, construct buildings, and collect taxes to expand into new territories. Build and automate your realm as your humble village grows into a thriving kingdom of prosperity.",
@@ -311,7 +410,7 @@
       "id": 4903140,
       "name": "Hunker Down Dude!",
       "description": "1–4 player chaotic co-op storm chasing in a falling-apart RV. Sell photos of the disaster, haul home its wreckage, and turn every storm into cash, if the RV survives the trip...",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903140/9b93828638f8b382085270943bac4e1847286f5c/ss_9b93828638f8b382085270943bac4e1847286f5c.1920x1080.jpg?t=1797165714",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903140/9b93828638f8b382085270943bac4e1847286f5c/ss_9b93828638f8b382085270943bac4e1847286f5c.1920x1080.jpg?t=1797238346",
       "firstSeen": "2026-12-05T10:29:29.490Z",
       "mechanic": "party",
       "score": 9
@@ -440,105 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660200/567c797267a417bf772100dd27792ec8bcf2652a/ss_567c797267a417bf772100dd27792ec8bcf2652a.1920x1080.jpg?t=1796944566",
       "firstSeen": "2026-12-05T01:53:13.576Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5655130,
-      "name": "Tinselwood: The 12 Days of Digging",
-      "description": "A cozy real-time strategy game where the only enemy is the snow. Command squads of elves from the sky, tunnel to buried doors and dig Santa's Christmas village out before the twelfth day ends. Single-player, no combat, no game over: just you, your elves and a lot of snow.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655130/1a91ad036acbb329b79a229a858fea8afccd34c2/ss_1a91ad036acbb329b79a229a858fea8afccd34c2.1920x1080.jpg?t=1796418801",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5650880,
-      "name": "Mutant Clash",
-      "description": "Choose your mutant faction, evolve over time, grow your army, and battle rival factions for dominance. Start small, become stronger, and conquer the battlefield!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650880/9629bc4c5db4abec4aab70da0d96c0cf9d5bdf97/ss_9629bc4c5db4abec4aab70da0d96c0cf9d5bdf97.1920x1080.jpg?t=1796518781",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5634570,
-      "name": "Seabed Salvage: Idle",
-      "description": "Restore your damaged mothership on an alien ocean world. Sell the resources your salvage craft collect, or refine and craft them into repair parts. Balance transport and production in this idle resource-management game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634570/5d6b1542874c9b2cf16b415695318014f5b5b8f2/ss_5d6b1542874c9b2cf16b415695318014f5b5b8f2.1920x1080.jpg?t=1796436580",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5595490,
-      "name": "Bad Cops",
-      "description": "Run the worst police station on TV in this physics co-op comedy for 1–4 players. Cuff suspects, take mugshots, slam the table in interrogations and chase getaway cars through a city where everything breaks. The commander wants cases closed. The viewers want chaos.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595490/30cd25896da2e438b5a713f101eab46c4ec2e272/ss_30cd25896da2e438b5a713f101eab46c4ec2e272.1920x1080.jpg?t=1797195601",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5563720,
-      "name": "Idle Pop",
-      "description": "A cozy balloon-popping idle companion that lives right on your desktop while you work or game. Pop balloons, buy upgrades, collect cosmetics, and climb 14 skies to Outer Space, or let Poppie and Auto-Darts pop for you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563720/b91471f01eb02a24b72f863f3f284bc3ca3781a4/ss_b91471f01eb02a24b72f863f3f284bc3ca3781a4.1920x1080.jpg?t=1797071425",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5514380,
-      "name": "American Mail Service",
-      "description": "Start your own post office in any U.S. state in this hands-on simulator. Weigh parcels, print labels, stock packing supplies, sell stamps and count out change. Sort boxes by destination, load the truck, and get each shipment out on the right day.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5514380/fada64727dfe948be74141957603d4b882ec0386/ss_fada64727dfe948be74141957603d4b882ec0386.1920x1080.jpg?t=1796420686",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5497210,
-      "name": "Leaf Sorter Revolution",
-      "description": "Blow leaves. Sort leaves. Get coins. Buy a nuclear leaf blower. Repeat until you are sorting leaves in another galaxy. A cozy leaf sorting incremental game in the Leaf Blower Revolution universe, with pets, ALBs, cards, The Cheese Pub, BORBS, and more.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497210/cc501bb58a785ecc8253292a14676f78e6a47348/ss_cc501bb58a785ecc8253292a14676f78e6a47348.1920x1080.jpg?t=1796422871",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5442200,
-      "name": "Pizzarian: Tidy Up the Arcane Shop",
-      "description": "Pizzarian: Tidy Up the Arcane Shop is a relaxing single-player simulation where your task is to organize 4,000 scattered pizzas and place them neatly on the shelves. Sort, tidy up, and bring order to the arcane shop to achieve perfect organization.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5442200/0d05c06fe9961e7ca5c95c07763d5acc53996c81/ss_0d05c06fe9961e7ca5c95c07763d5acc53996c81.1920x1080.jpg?t=1796412481",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5421860,
-      "name": "Oekaki Utopia",
-      "description": "Connect in real time with artists and drawing fans all over the world. A drawing chat across borders. Play, learn and enjoy drawing. You might even meet new friends, or a new sensei.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5421860/d265ac8044374b1ca35f1ef865f30453b47e68c2/ss_d265ac8044374b1ca35f1ef865f30453b47e68c2.1920x1080.jpg?t=1796883785",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5382550,
-      "name": "Trust No Fruit",
-      "description": "An online social deduction FPS. Check clues against room signs to find and destroy the Infection Core. As one of the Infected, submit false reports and trick the Investigators into blowing up the wrong room.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382550/1dc07f44f8d60ab6084d00c104b066f70bc63a4b/ss_1dc07f44f8d60ab6084d00c104b066f70bc63a4b.1920x1080.jpg?t=1797162574",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5364740,
-      "name": "Big Giant Skateboard",
-      "description": "Stay on the giant skateboard or we lose! Team up in this chaotic 1-20 player co-op skateboarding game with one big problem: you’re tiny but your board isn’t. Coordinate your moves on one huge skateboard to survive the run and rescue your girlfriend!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364740/c32cd81f8d62a375fb9981823a414da88ab2d82d/ss_c32cd81f8d62a375fb9981823a414da88ab2d82d.1920x1080.jpg?t=1797194244",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "party",
       "score": 8
     }
   ]
