@@ -1,14 +1,86 @@
 {
-  "checkedAt": "2026-12-14T11:00:31.447Z",
+  "checkedAt": "2026-12-15T08:29:50.718Z",
   "games": [
     {
-      "id": 5540470,
-      "name": "Almost Settled",
-      "description": "A funny life sim with ragdoll physics and puzzles. Max has 30 days to settle into a new town: find a job, fix his house and make friends. Haul furniture, throw things and drive a bus full of passengers—before it all falls apart.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540470/7a10f00fe54f646e46a437b00814169dbe31af2b/ss_7a10f00fe54f646e46a437b00814169dbe31af2b.1920x1080.jpg?t=1796597868",
-      "firstSeen": "2026-12-06T23:24:58.872Z",
+      "id": 4895030,
+      "name": "Backrooms Clicker",
+      "description": "NO ONE HEARS SCREAMS THROUGH THE THICK WALLS OF THE LIMINAL SPACE. Backrooms Clicker is an analog horror idler. Click to drain anomalies, level up your hazmat operative, and send them into the deep field where the entities wait. Bank your loot or lose it.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895030/4b64b449420c3bd91ce8fa20408a5fd3662b570a/ss_4b64b449420c3bd91ce8fa20408a5fd3662b570a.1920x1080.jpg?t=1797165554",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4206000,
+      "name": "Zin & Zan",
+      "description": "Clock in as Zin the beagle and Zan the squirrel in a playful local co-op puzzle-platforming adventure. Drive forklifts, solve factory puzzles, pour molten zinc, and carry precious cargo across platforms together. Your first shift is a two-person job.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4206000/142d8c91003c4f213fa3e5ff365b60814f3bf42a/ss_142d8c91003c4f213fa3e5ff365b60814f3bf42a.1920x1080.jpg?t=1796802834",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4828800,
+      "name": "Alice's Desktop Adventure",
+      "description": "Alice's Desktop Adventure is a desktop idle RPG with online play and outfit customization. Alice fights and collects loot in the corner of your desktop; idle play may drop outfits and stat-bearing gear sets into your Steam Inventory to trade on the market.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/fab59e545ae124b10492b08bb1919cc50c8c240c/ss_fab59e545ae124b10492b08bb1919cc50c8c240c.1920x1080.jpg?t=1796701036",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
       "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 3658350,
+      "name": "Music Studio Tycoon",
+      "description": "One mic, your first session, and a city full of rivals. Negotiate bookings, record vocals, hire a crew, and decide where to spend your profits. Build a record label and compete for clients and studios against rivals with plans of their own.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/304b695b0ea0dc26fb95cb43cf2a06e2b828619e/ss_304b695b0ea0dc26fb95cb43cf2a06e2b828619e.1920x1080.jpg?t=1796723280",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 5672260,
+      "name": "Oink and Float",
+      "description": "A cheerful two-player co-op rafting adventure! Two little pigs share one boat, using gusts of wind to steer through sharp turns, whirlpools, and tricky hazards. Collect coins, reach checkpoints, and aim for three stars! Play together locally or through Steam online multiplayer.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672260/e282ba39417a5801232e2d611ac5a55c3c166045/ss_e282ba39417a5801232e2d611ac5a55c3c166045.1920x1080.jpg?t=1796695363",
+      "firstSeen": "2026-12-07T04:30:39.889Z",
+      "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5479860,
+      "name": "Going Up?",
+      "description": "Going Up? is a 1–4 player first-person online co-op horror-comedy, with bots for any empty seat. Race your friends up a billionaire's tower: take turns picking the floor, grab loot in 60 seconds, kick their haul out of the elevator, and be named his heir at the top.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479860/571631dd18d8f3e878e99ea5c153dfe5b66dda49/ss_571631dd18d8f3e878e99ea5c153dfe5b66dda49.1920x1080.jpg?t=1796606965",
+      "firstSeen": "2026-12-07T04:30:39.889Z",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5787640,
+      "name": "Meccha! Cat Sushi",
+      "description": "A cat sushi bar that sits at the bottom of your screen while you work. Catch rare fish and trade them on the Steam Market! Clicks on empty space go to the window behind, while Mongsil and the staff serve 182 dishes of sushi, ramen and desserts.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787640/bd9853fb913e7df0c332a07caac3b9c203612d21/ss_bd9853fb913e7df0c332a07caac3b9c203612d21.1920x1080.jpg?t=1797316391",
+      "firstSeen": "2026-12-07T04:30:39.889Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5719730,
+      "name": "Cash on Board: Armoured Logistics",
+      "description": "Run an armoured transport company in this logistics management sim. Schedule cash and high-value deliveries across real-world city maps, assign crews and vehicles, and grow from a single depot while keeping the company solvent.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5719730/f9f223df013ea9f4980d15c179be3f0090e21b2c/ss_f9f223df013ea9f4980d15c179be3f0090e21b2c.1920x1080.jpg?t=1796600781",
+      "firstSeen": "2026-12-07T04:30:39.889Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 4603450,
+      "name": "Mega Squad Survivors",
+      "description": "Become Hua Tuo and lead 50 great officers of the Three Kingdoms, reimagined as women, across 25 stages. Unlock new officers and art, master 200+ skills, and combine 35 Tales of Three Kingdoms lore with 5 formations to forge a peerless legion. Bullet heaven: revive fallen officers and heal the land!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4603450/f041df6198734b37beb87ab152843b171d1b0d03/ss_f041df6198734b37beb87ab152843b171d1b0d03.1920x1080.jpg?t=1796891476",
+      "firstSeen": "2026-12-07T04:30:39.889Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5668540,
@@ -17,6 +89,15 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668540/1b50211ed1f95f9558406eccf9cdb28d22cb2ce6/ss_1b50211ed1f95f9558406eccf9cdb28d22cb2ce6.1920x1080.jpg?t=1797031835",
       "firstSeen": "2026-12-06T23:24:58.872Z",
       "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5540470,
+      "name": "Almost Settled",
+      "description": "A funny life sim with ragdoll physics and puzzles. Max has 30 days to settle into a new town: find a job, fix his house and make friends. Haul furniture, throw things and drive a bus full of passengers—before it all falls apart.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540470/7a10f00fe54f646e46a437b00814169dbe31af2b/ss_7a10f00fe54f646e46a437b00814169dbe31af2b.1920x1080.jpg?t=1796597868",
+      "firstSeen": "2026-12-06T23:24:58.872Z",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -39,9 +120,9 @@
     },
     {
       "id": 5671520,
-      "name": "LINEBREAKERS",
-      "description": "The nine SKYCORPS heroes settle it head to head: up to four friends, on one couch or online via Steam, fly, blast and beam-clash through breaking arenas. Lock beams, mash out Rush Clashes, chain named combos and unleash a Final Stroke. CPU fighters, Sky Races, sports and tournaments.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671520/c004d9cd9bc69cb6ba2dbdd12500ed2527eccf71/ss_c004d9cd9bc69cb6ba2dbdd12500ed2527eccf71.1920x1080.jpg?t=1797168059",
+      "name": "SKYCORPS: Versus",
+      "description": "The nine SKYCORPS heroes settle it head to head: up to four friends, on one couch or online via Steam, fly, blast and beam-clash through breaking arenas. Lock beams, mash out Rush Clashes, chain named combos and unleash a Final Stroke. Sky Races, sports, tournaments and a co-op Static Raid.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671520/17c3b3af11d87a94d60b0c56093394894d1167ad/ss_17c3b3af11d87a94d60b0c56093394894d1167ad.1920x1080.jpg?t=1797279854",
       "firstSeen": "2026-12-06T23:24:58.872Z",
       "mechanic": "party",
       "score": 5
@@ -83,15 +164,6 @@
       "score": 8
     },
     {
-      "id": 5646180,
-      "name": "Tiny Ants x Big Armies",
-      "description": "A nest-digging, swarm-commanding, cozy ant colony sim. From one queen and a patch of dirt, grow a peaceful nest, then send thousands of ants to raid rival colonies and carry the food home. War outside, peace underground.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646180/77dfae804ff497ef869878bf7ddf61c8c2279267/ss_77dfae804ff497ef869878bf7ddf61c8c2279267.1920x1080.jpg?t=1797001899",
-      "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 4780560,
       "name": "Unboxed: Idle Case Tycoon",
       "description": "Open cases, collect rare weapon skins, and build a fully automated skin business. Upgrade your auto-openers, fill your Vault, and outbid the bots in the Auction House. One more case. Always one more.",
@@ -105,15 +177,6 @@
       "name": "Let's Pool",
       "description": "Pool where you win by playing better. Real ball physics, an eighteen-night career from Rookie to Legend, eighteen trick shots, thirteen lessons and your own house rules. Play friends online through Steam or on one screen. Every cue and cloth is earned at the table: nothing to buy, no ads.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5674680/d8170de3db7c02d8d42747527d713a3fd1eeb77e/ss_d8170de3db7c02d8d42747527d713a3fd1eeb77e.1920x1080.jpg?t=1797079053",
-      "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5673320,
-      "name": "Tower Defense: Evolution",
-      "description": "Evolve your towers through 7 different ages and equip them with over 100 cards. Defend against powerful bosses and hordes of thousands of enemies in this tower defense game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673320/da2f412582911ae6fd35a5e28f6f1af16d1225cd/ss_da2f412582911ae6fd35a5e28f6f1af16d1225cd.1920x1080.jpg?t=1797172743",
       "firstSeen": "2026-12-06T17:15:14.364Z",
       "mechanic": "physics",
       "score": 6
@@ -137,15 +200,6 @@
       "score": 6
     },
     {
-      "id": 5646520,
-      "name": "Job Search Simulator 2027",
-      "description": "You've been fired in 2027. Tailor your resume to each job posting, handle job interviews, and find a new job before you run out of money, health and sanity.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646520/a15ddd38540f083220ef1d1cba4f6fee908c96f1/ss_a15ddd38540f083220ef1d1cba4f6fee908c96f1.1920x1080.jpg?t=1796556125",
-      "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
       "id": 5511530,
       "name": "Nightclub Life",
       "description": "Would you let in a few more guests for the extra cash? A packed dance floor can cost you comfort. Turn a struggling nightclub around in this isometric management sim, then use your share of the profits to build a club of your own.",
@@ -153,15 +207,6 @@
       "firstSeen": "2026-12-06T17:15:14.364Z",
       "mechanic": "incremental",
       "score": 5
-    },
-    {
-      "id": 5777200,
-      "name": "Ore Else",
-      "description": "Grind falling rocks with saw gears, sell the dirt, and pay the bill that shows up every few days. Ore else. One-minute days, a 292-node skill tree, three mines. An idle roguelite with no click spam: just hover and let the pickaxe swing.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777200/9eee9b30b9a742e573baaf25a9390f483061e7bb/ss_9eee9b30b9a742e573baaf25a9390f483061e7bb.1920x1080.jpg?t=1796744640",
-      "firstSeen": "2026-12-06T08:18:44.358Z",
-      "mechanic": "physics",
-      "score": 8
     },
     {
       "id": 5433380,
@@ -272,15 +317,6 @@
       "score": 6
     },
     {
-      "id": 5419690,
-      "name": "Willowrest",
-      "description": "Cozy co-op action RPG: a bright town, five heroes, and expeditions with friends. Play solo or with up to three others over Steam lobbies or LAN.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419690/dd037e64db3f38e98c84e4c8598906962fef90ae/ss_dd037e64db3f38e98c84e4c8598906962fef90ae.1920x1080.jpg?t=1796517823",
-      "firstSeen": "2026-12-06T00:52:16.658Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
       "id": 5625250,
       "name": "SingTogether",
       "description": "A party game for rapping and singing together. Freestyle over beats and land the rhyme words on time, split songs into parts and record your roles with friends online, then listen back, vote and climb the podium. Build your own songs in the Pack Creator.",
@@ -293,7 +329,7 @@
       "id": 5672650,
       "name": "Summit's Wrong",
       "description": "A co-op rescue game for 1-6 players. Take the last van your rescue team has left, drive it out to where the road gives up, find the people stuck out there and bring them home alive.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/d86d05c77904be28d7f2a4cd959b315486831678/ss_d86d05c77904be28d7f2a4cd959b315486831678.1920x1080.jpg?t=1797194043",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/d86d05c77904be28d7f2a4cd959b315486831678/ss_d86d05c77904be28d7f2a4cd959b315486831678.1920x1080.jpg?t=1797252395",
       "firstSeen": "2026-12-05T18:53:47.433Z",
       "mechanic": "party",
       "score": 9
@@ -340,7 +376,7 @@
       "description": "Sketch a monster’s outline, dream up three skills and fight with your one-of-a-kind creation! Outplay rivals and knock them out of the arena, or watch the computer play both sides. Brawl online with up to three friends or try a Dark Duel. Collect other players’ monsters as desktop pets.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282820/c79ee96a486ae78d696f7eb44eebad1252d68f05/ss_c79ee96a486ae78d696f7eb44eebad1252d68f05.1920x1080.jpg?t=1796954846",
       "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "physics",
+      "mechanic": "party",
       "score": 8
     },
     {
@@ -351,15 +387,6 @@
       "firstSeen": "2026-12-05T18:53:47.433Z",
       "mechanic": "incremental",
       "score": 8
-    },
-    {
-      "id": 5673670,
-      "name": "Tengri Survivors",
-      "description": "A survivors-like steeped in Turkic mythology. Ride into the steppe as one of eleven legendary heroes, loose the bowstring as the horde closes in, and outlast Tepegöz, Erlik Han and the champions of seven cursed lands — fifteen minutes at a time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673670/02fb7dccde474a08dd171781fb25db53a8ce9202/ss_02fb7dccde474a08dd171781fb25db53a8ce9202.1920x1080.jpg?t=1796483799",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "physics",
-      "score": 6
     },
     {
       "id": 5668350,
@@ -383,7 +410,7 @@
       "id": 5407850,
       "name": "Bible Quest",
       "description": "Read the Bible and level up. Leave a chapter open and it counts: XP, levels 1 to 99, six genre skills, 51 people cards and 84 achievements. Watch a map light up as you read, from Ur to Rome. No streaks, no accounts.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407850/91fc7d59f431cc4cf0b680c86e759675e0e433c7/ss_91fc7d59f431cc4cf0b680c86e759675e0e433c7.1920x1080.jpg?t=1797111345",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407850/91fc7d59f431cc4cf0b680c86e759675e0e433c7/ss_91fc7d59f431cc4cf0b680c86e759675e0e433c7.1920x1080.jpg?t=1797260570",
       "firstSeen": "2026-12-05T18:53:47.433Z",
       "mechanic": "incremental",
       "score": 6
@@ -401,7 +428,7 @@
       "id": 5673600,
       "name": "1,000,000 Zombies",
       "description": "A whole planet, 1,000,000 zombies, and one stick to start. Relax and enjoy clearing them out, solo or in 4-player co-op. Feel yourself grow stronger with every new weapon, until one shot wipes out hundreds of zombies and your robots help with the rest.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673600/9102a57076982b0d66a511f12933d80e5bbce102/ss_9102a57076982b0d66a511f12933d80e5bbce102.1920x1080.jpg?t=1797164864",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673600/9102a57076982b0d66a511f12933d80e5bbce102/ss_9102a57076982b0d66a511f12933d80e5bbce102.1920x1080.jpg?t=1797317239",
       "firstSeen": "2026-12-05T10:29:29.490Z",
       "mechanic": "party",
       "score": 10
@@ -419,7 +446,7 @@
       "id": 5672070,
       "name": "The Hero Is Out Logging",
       "description": "The Demon King has fallen, but the kingdom is in ruins and the party has scattered. Trading sword for axe, the Hero decides to build a home first. Chop trees, scoop up showers of logs, beat back monsters and grow a village in this satisfying 2D lumberjack action incremental game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672070/79108f8d309341c8a20ccb6828a20510319d9765/ss_79108f8d309341c8a20ccb6828a20510319d9765.1920x1080.jpg?t=1796454672",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672070/79108f8d309341c8a20ccb6828a20510319d9765/ss_79108f8d309341c8a20ccb6828a20510319d9765.1920x1080.jpg?t=1797266777",
       "firstSeen": "2026-12-05T10:29:29.490Z",
       "mechanic": "incremental",
       "score": 8
@@ -453,9 +480,9 @@
     },
     {
       "id": 5553430,
-      "name": "Fuse Bead Simulator",
+      "name": "Fuse Bead Sorting Simulator",
       "description": "Start with tweezers, then a bead pen that holds just 3 beads, and finish a 121,104-bead Mountains &amp; Rivers landscape that covers an entire wall. Earn ¥0.01 for every bead you place right, upgrade your tools on your phone, and take your time: there's no clock.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553430/54d34b5c6161d6ee88bdd85b163419a3f125922a/ss_54d34b5c6161d6ee88bdd85b163419a3f125922a.1920x1080.jpg?t=1797161447",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553430/54d34b5c6161d6ee88bdd85b163419a3f125922a/ss_54d34b5c6161d6ee88bdd85b163419a3f125922a.1920x1080.jpg?t=1797301754",
       "firstSeen": "2026-12-05T10:29:29.490Z",
       "mechanic": "simulator",
       "score": 8
@@ -512,33 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774450/a1763a49e00f85a3293757767a9dfe356dc54008/ss_a1763a49e00f85a3293757767a9dfe356dc54008.1920x1080.jpg?t=1796418283",
       "firstSeen": "2026-12-05T01:53:13.576Z",
       "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5663680,
-      "name": "Grovebound",
-      "description": "Grovebound is a pixel-art incremental defense game. As the Warden, guard the last great tree against endless waves, collect gold and grow a huge skill tree of spells, skeleton armies, animal companions, holy light and songs. Beat bosses, find relics, replant the grove and climb higher.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663680/e54a0aefd0e5e7137a1dd828427767454f57ad84/ss_e54a0aefd0e5e7137a1dd828427767454f57ad84.1920x1080.jpg?t=1797102621",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5663290,
-      "name": "GymVally",
-      "description": "A low-poly gym tycoon packed with humor: Turn a garage into the city's most iconic gym! Design workout areas, place equipment, create wellness spaces, hire staff, and keep your members happy. Get hands-on as the boss: work out, mix protein shakes, and push towel carts.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663290/a1ae7d7e2cf909b6158db66a8b75a92abfd93db5/ss_a1ae7d7e2cf909b6158db66a8b75a92abfd93db5.1920x1080.jpg?t=1797073433",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5660200,
-      "name": "Brush Hour: Tidy up the art shop!",
-      "description": "Restore order to a chaotic art supply store with ~4,000 items—solo or with friends. Clean messy supplies, fulfill customer orders to buy stock and decorate your shop, and unwind together on a shared painting canvas.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660200/567c797267a417bf772100dd27792ec8bcf2652a/ss_567c797267a417bf772100dd27792ec8bcf2652a.1920x1080.jpg?t=1796944566",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "simulator",
       "score": 8
     }
   ]
