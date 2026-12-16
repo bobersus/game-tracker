@@ -1,6 +1,123 @@
 {
-  "checkedAt": "2026-12-15T08:29:50.718Z",
+  "checkedAt": "2026-12-16T03:53:34.259Z",
   "games": [
+    {
+      "id": 3711800,
+      "name": "Pet or Threat?",
+      "description": "Work with your friends at EveryPet Hotel. Feed the animals, clean up their poop, make some money and figure out which ones are going to turn into monsters tonight. A chaotic horror job simulator for 1-6 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3711800/3606191492bb6779ea2d088cda8c82b2c234378c/ss_3606191492bb6779ea2d088cda8c82b2c234378c.1920x1080.jpg?t=1796911651",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 4276000,
+      "name": "BadBald",
+      "description": "Hell's hottest reality show needs contestants. Team up with up to 3 friends, turn your neighbors into human curling stones, scam the whole block, blow up their cars and keep the demonic chat entertained — or the Devil comes to collect.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4276000/17a4a83172b92ee18c5405acdd86facfdb43db52/ss_17a4a83172b92ee18c5405acdd86facfdb43db52.1920x1080.jpg?t=1796661787",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 3823670,
+      "name": "Guilt Lurks Below",
+      "description": "Explore the deepest depths of an under ground ocean as you survey the environment by recording audio and taking pictures. Collect fuel found in the caves of these depths. Be careful though, Some thing lurks in these waters.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823670/fa92fc63f08665ce703df05ae9c87b6d3bd1265f/ss_fa92fc63f08665ce703df05ae9c87b6d3bd1265f.1920x1080.jpg?t=1796699627",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 3438450,
+      "name": "Wurloks",
+      "description": "Wurloks is a chaotic PvP spell brawler for up to 4 players. Draft spells, build powerful combinations, and outplay your friends in randomly generated, fully destructible arenas.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438450/8d79768093d27a1f4af5bf14b9b66aa6f1964101/ss_8d79768093d27a1f4af5bf14b9b66aa6f1964101.1920x1080.jpg?t=1797264918",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "party",
+      "score": 5
+    },
+    {
+      "id": 5650570,
+      "name": "Ragdoll Hotel Simulator",
+      "description": "A funny physics-based hotel sim with floppy ragdoll guests. Check them in, drag them to bed and pose them exactly how they asked to sleep. Dress them, tuck them in, clean up the mess. Play solo or in online co-op, earn money, renovate rooms and take your hotel from 1 to 5 stars.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650570/ba654afcd4d1809b1802e25f090a82ce6dc21d56/ss_ba654afcd4d1809b1802e25f090a82ce6dc21d56.1920x1080.jpg?t=1797267059",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "physics",
+      "score": 10
+    },
+    {
+      "id": 5589080,
+      "name": "Hangang Mart: Korean Convenience Store Simulator",
+      "description": "Take over your grandmother’s run-down kiosk in a Seoul riverside park and grow it into a 215 m² landmark store. Order stock, fill shelves, scan barcodes, check IDs, plan your layout and deal with outrageous customers through the seasons by the Han River, solo or in online co-op for up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589080/bbd408e445a218b37392397d34b890d8c8b06899/ss_bbd408e445a218b37392397d34b890d8c8b06899.1920x1080.jpg?t=1797249208",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5790590,
+      "name": "Blockrise",
+      "description": "Lay roads, zone homes, shops and industry, and watch a colorful cartoon city rise floor by floor. Keep neighborhoods happy with schools, clinics, police and parks, power every street, beat the traffic with buses, balance the budget, and unlock landmarks as you grow.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5790590/bcfebae316478496541845b8628b04bbbb65a80c/ss_bcfebae316478496541845b8628b04bbbb65a80c.1920x1080.jpg?t=1796800391",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5789300,
+      "name": "Fidget Dodge",
+      "description": "One fidget spinner. A screen full of bullets. How long can you survive? Let a bullet skim the tip of a wing for a Dodge bonus. No way through? Hit Dodge Time with Mint! Weave through obstacles, dodge falling meteors, and break this week’s high score.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789300/02a00586b970e81358dfc8f32bb362c83eabeda3/ss_02a00586b970e81358dfc8f32bb362c83eabeda3.1920x1080.jpg?t=1796614617",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5675220,
+      "name": "Tinksmith",
+      "description": "A tiny pixel-art blacksmith lives on your taskbar and forges while you use your PC. Type, click and play as usual: about every half hour of activity finishes a new item. Collect hats, hammers, anvils, weapons and gems, climb the monthly ranking and trade your rare finds. Small and cozy.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675220/0a98b0f59859e94a308e9a9d23091223262086cb/ss_0a98b0f59859e94a308e9a9d23091223262086cb.1920x1080.jpg?t=1797005877",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5662940,
+      "name": "Panda Fishing 2: Across China",
+      "description": "Panda Fishing 2 is a Chinese fishing sim built around authentic float fishing. Cast across 21 waters inspired by real landscapes, unlock regional species, cook local dishes, collect local rods — a happy panda angler's journey through China.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662940/d4e418705a630512807882c94d14d69fcdb153ae/ss_d4e418705a630512807882c94d14d69fcdb153ae.1920x1080.jpg?t=1796644060",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5654630,
+      "name": "Endless Deep",
+      "description": "Pilot a small submarine across an endless seabed. Let the autopilot drive and relax as fish and the glow of the deep drift past, or grab the camera, photograph the creatures you meet and collect cards for 1,166 real marine species.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5654630/b7c809054c347757a9b2ea0f2b2b0ee8c48aa127/ss_b7c809054c347757a9b2ea0f2b2b0ee8c48aa127.1920x1080.jpg?t=1796651367",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5591300,
+      "name": "Get Lost",
+      "description": "Everyone looks the same. Now try to get lost and win. Hide in the crowd. Punch your friends. Grab a pickup, sneak out, hide under cover, or dodge the chaos. A party game for up to 8 players on one screen.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591300/b50fa3a43c186fe1330010a8113014d847ab41ed/ss_b50fa3a43c186fe1330010a8113014d847ab41ed.1920x1080.jpg?t=1796656287",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5346540,
+      "name": "Brickin' A Toy Town",
+      "description": "Smash cubes, build adorable houses, and create the toy town of your dreams! Enjoy satisfying destruction, unlock and level up all kinds of helpers and automations. Choose a charming theme or mix and match everything to make your little world truly yours!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346540/ac8ca973c0bcea3fe1f2ac17165d232896dee9f3/ss_ac8ca973c0bcea3fe1f2ac17165d232896dee9f3.1920x1080.jpg?t=1796717006",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
     {
       "id": 4895030,
       "name": "Backrooms Clicker",
@@ -20,10 +137,37 @@
       "score": 8
     },
     {
+      "id": 5656300,
+      "name": "Munch World",
+      "description": "Be the hole. Eat the city. Swallow your friends. Drift and boost a hungry hole through four stages, gulp down cars, houses, zombies and whole skyscrapers, and eat any rival smaller than you. 2 players split-screen on one couch, up to 4 online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656300/398fd36b8cf8c47746b10d83b5361bc3b12f0dc2/ss_398fd36b8cf8c47746b10d83b5361bc3b12f0dc2.1920x1080.jpg?t=1796636421",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5632490,
+      "name": "Vegan Restaurant Simulator",
+      "description": "Cook everything yourself in your own country restaurant – chop, grill, plate, ring up. From getting up at 6 a.m. to closing time you run your place on the village square of Grünwald, expand it room by room and, if you like, play together with up to three friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632490/c80f277f39f8c4d9228ee6d14da90fa9f4f79817/ss_c80f277f39f8c4d9228ee6d14da90fa9f4f79817.1920x1080.jpg?t=1797031573",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5603610,
+      "name": "Pixel-town",
+      "description": "Build a cosy Polish old town in pixel art. Lay streets and tram lines, raise tenements and market squares, keep the power, water and sewage flowing, and steer your city through four seasons, storms, floods and rush-hour traffic — from an empty valley to a buzzing metropolis.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603610/1c951c818e7327802fed9a232e5eac15ff58f20f/ss_1c951c818e7327802fed9a232e5eac15ff58f20f.1920x1080.jpg?t=1796640726",
+      "firstSeen": "2026-12-07T16:03:35.642Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
       "id": 4828800,
       "name": "Alice's Desktop Adventure",
       "description": "Alice's Desktop Adventure is a desktop idle RPG with online play and outfit customization. Alice fights and collects loot in the corner of your desktop; idle play may drop outfits and stat-bearing gear sets into your Steam Inventory to trade on the market.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/fab59e545ae124b10492b08bb1919cc50c8c240c/ss_fab59e545ae124b10492b08bb1919cc50c8c240c.1920x1080.jpg?t=1796701036",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/fab59e545ae124b10492b08bb1919cc50c8c240c/ss_fab59e545ae124b10492b08bb1919cc50c8c240c.1920x1080.jpg?t=1797384474",
       "firstSeen": "2026-12-07T16:03:35.642Z",
       "mechanic": "physics",
       "score": 6
@@ -31,8 +175,8 @@
     {
       "id": 3658350,
       "name": "Music Studio Tycoon",
-      "description": "One mic, your first session, and a city full of rivals. Negotiate bookings, record vocals, hire a crew, and decide where to spend your profits. Build a record label and compete for clients and studios against rivals with plans of their own.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/304b695b0ea0dc26fb95cb43cf2a06e2b828619e/ss_304b695b0ea0dc26fb95cb43cf2a06e2b828619e.1920x1080.jpg?t=1796723280",
+      "description": "Build a music empire from scratch. Sign an unknown, turn them into a headliner and knock the biggest labels off the charts. No two careers follow the same script. One bad offer can cost you your next star. One empty arena can sink your label.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/b965723523b52ad3ca0f6e19c48e3962b45e8b7f/ss_b965723523b52ad3ca0f6e19c48e3962b45e8b7f.1920x1080.jpg?t=1797369498",
       "firstSeen": "2026-12-07T16:03:35.642Z",
       "mechanic": "incremental",
       "score": 5
@@ -83,21 +227,21 @@
       "score": 6
     },
     {
-      "id": 5668540,
-      "name": "Bumholes in the Sky",
-      "description": "You and your mates are pigeons. Steal chips, snatch sandwiches, then poop on the people of Lower Plopton: Brenda at the supermarket, a big shot in a suit, the Mayor himself. Online co-op for 1-4 pigeons, and everyone has to land one.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668540/1b50211ed1f95f9558406eccf9cdb28d22cb2ce6/ss_1b50211ed1f95f9558406eccf9cdb28d22cb2ce6.1920x1080.jpg?t=1797031835",
-      "firstSeen": "2026-12-06T23:24:58.872Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
       "id": 5540470,
       "name": "Almost Settled",
       "description": "A funny life sim with ragdoll physics and puzzles. Max has 30 days to settle into a new town: find a job, fix his house and make friends. Haul furniture, throw things and drive a bus full of passengers—before it all falls apart.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540470/7a10f00fe54f646e46a437b00814169dbe31af2b/ss_7a10f00fe54f646e46a437b00814169dbe31af2b.1920x1080.jpg?t=1796597868",
       "firstSeen": "2026-12-06T23:24:58.872Z",
       "mechanic": "physics",
+      "score": 9
+    },
+    {
+      "id": 5668540,
+      "name": "Bumholes in the Sky",
+      "description": "You and your mates are pigeons. Steal chips, snatch sandwiches, then poop on the people of Lower Plopton: Brenda at the supermarket, a big shot in a suit, the Mayor himself. Online co-op for 1-4 pigeons, and everyone has to land one.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668540/1b50211ed1f95f9558406eccf9cdb28d22cb2ce6/ss_1b50211ed1f95f9558406eccf9cdb28d22cb2ce6.1920x1080.jpg?t=1797031835",
+      "firstSeen": "2026-12-06T23:24:58.872Z",
+      "mechanic": "party",
       "score": 8
     },
     {
@@ -245,15 +389,6 @@
       "score": 5
     },
     {
-      "id": 5220920,
-      "name": "Stock Baron",
-      "description": "You managed $300 million before a crash wiped you out. Start over with $10,000 from Uncle Lin in this stock market sim. Master tactics, swap intel, and read the crowd. As your capital grows, your orders move prices. One big play can spark a rally or panic—while rival traders wait to strike.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220920/b196113b6eeeb6a87c84fe002e955482464ca3da/ss_b196113b6eeeb6a87c84fe002e955482464ca3da.1920x1080.jpg?t=1797086780",
-      "firstSeen": "2026-12-06T08:18:44.358Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
       "id": 5663590,
       "name": "Sold for Parts: Robot Shop Simulator",
       "description": "Run a robot parts shop beside the arena, as a robot. Order crates of fight wreckage, clean and grade what you find at your workbench, stock your shelves and count out change for drone customers. Every fight moves prices, so bet on the winner with your stock.",
@@ -376,7 +511,7 @@
       "description": "Sketch a monster’s outline, dream up three skills and fight with your one-of-a-kind creation! Outplay rivals and knock them out of the arena, or watch the computer play both sides. Brawl online with up to three friends or try a Dark Duel. Collect other players’ monsters as desktop pets.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282820/c79ee96a486ae78d696f7eb44eebad1252d68f05/ss_c79ee96a486ae78d696f7eb44eebad1252d68f05.1920x1080.jpg?t=1796954846",
       "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "party",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -398,15 +533,6 @@
       "score": 6
     },
     {
-      "id": 5441240,
-      "name": "豚鼠花园",
-      "description": "Create a cozy garden with your virtual guinea pigs. Slow down and enjoy the little things.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441240/a5dab1c6fd7acf50e7a495101acae6e4ee02c8cb/ss_a5dab1c6fd7acf50e7a495101acae6e4ee02c8cb.1920x1080.jpg?t=1797052620",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
       "id": 5407850,
       "name": "Bible Quest",
       "description": "Read the Bible and level up. Leave a chapter open and it counts: XP, levels 1 to 99, six genre skills, 51 people cards and 84 achievements. Watch a map light up as you read, from Ur to Rome. No streaks, no accounts.",
@@ -414,132 +540,6 @@
       "firstSeen": "2026-12-05T18:53:47.433Z",
       "mechanic": "incremental",
       "score": 6
-    },
-    {
-      "id": 5308490,
-      "name": "Fulfillment Center",
-      "description": "Plot your route and survive your shift in Fulfillment Center, a narrative-driven isometric thriller where you are the last human left in a system designed to optimize you out. Clock in, hit quota, and plan your escape.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5308490/4e74e894e9f0a81bebdebfa028932e9ddb3a3709/ss_4e74e894e9f0a81bebdebfa028932e9ddb3a3709.1920x1080.jpg?t=1796812253",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5673600,
-      "name": "1,000,000 Zombies",
-      "description": "A whole planet, 1,000,000 zombies, and one stick to start. Relax and enjoy clearing them out, solo or in 4-player co-op. Feel yourself grow stronger with every new weapon, until one shot wipes out hundreds of zombies and your robots help with the rest.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673600/9102a57076982b0d66a511f12933d80e5bbce102/ss_9102a57076982b0d66a511f12933d80e5bbce102.1920x1080.jpg?t=1797317239",
-      "firstSeen": "2026-12-05T10:29:29.490Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 4903140,
-      "name": "Hunker Down Dude!",
-      "description": "1–4 player chaotic co-op storm chasing in a falling-apart RV. Sell photos of the disaster, haul home its wreckage, and turn every storm into cash, if the RV survives the trip...",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903140/9b93828638f8b382085270943bac4e1847286f5c/ss_9b93828638f8b382085270943bac4e1847286f5c.1920x1080.jpg?t=1797238346",
-      "firstSeen": "2026-12-05T10:29:29.490Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5672070,
-      "name": "The Hero Is Out Logging",
-      "description": "The Demon King has fallen, but the kingdom is in ruins and the party has scattered. Trading sword for axe, the Hero decides to build a home first. Chop trees, scoop up showers of logs, beat back monsters and grow a village in this satisfying 2D lumberjack action incremental game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672070/79108f8d309341c8a20ccb6828a20510319d9765/ss_79108f8d309341c8a20ccb6828a20510319d9765.1920x1080.jpg?t=1797266777",
-      "firstSeen": "2026-12-05T10:29:29.490Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5667170,
-      "name": "Käpt’n Krabbenkopp Eine Handvoll Seemannsgarn",
-      "description": "Skipper your own fishing boat among seven Atlantic islands. Track shoals on sonar, fish for bluefin tuna from the deck and haggle over the price of your catch back in port. Your crew gets a cut of the profits.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667170/2267d2b54e0bcc3df92b02ab757dd8b5de01cbaa/ss_2267d2b54e0bcc3df92b02ab757dd8b5de01cbaa.1920x1080.jpg?t=1796713635",
-      "firstSeen": "2026-12-05T10:29:29.490Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5652860,
-      "name": "Delve & Ditch",
-      "description": "A push-your-luck dwarven roguelite for 1–6 players! Secretly vote at every doorway: push deeper for boss relics, or ditch in the minecart to heist the floor gold and build a vault you can swim in!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5652860/9de0f8bd9fcbdb77556c3bd1a6d4e65ea343a701/ss_9de0f8bd9fcbdb77556c3bd1a6d4e65ea343a701.1920x1080.jpg?t=1796794578",
-      "firstSeen": "2026-12-05T10:29:29.490Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5640350,
-      "name": "Corner Greenhouse",
-      "description": "A cozy idle game about breeding rare houseplants, in a small window in the corner of your screen. Grow 37 species of Alocasia, keep their fragile variegation alive with the right cut, and run a little plant shop while you work.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640350/edc909278470aee72e05ae472cd5486fe52c62c4/ss_edc909278470aee72e05ae472cd5486fe52c62c4.1920x1080.jpg?t=1797061344",
-      "firstSeen": "2026-12-05T10:29:29.490Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5553430,
-      "name": "Fuse Bead Sorting Simulator",
-      "description": "Start with tweezers, then a bead pen that holds just 3 beads, and finish a 121,104-bead Mountains &amp; Rivers landscape that covers an entire wall. Earn ¥0.01 for every bead you place right, upgrade your tools on your phone, and take your time: there's no clock.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553430/54d34b5c6161d6ee88bdd85b163419a3f125922a/ss_54d34b5c6161d6ee88bdd85b163419a3f125922a.1920x1080.jpg?t=1797301754",
-      "firstSeen": "2026-12-05T10:29:29.490Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5548990,
-      "name": "Ultimate Pet Shop Simulator - Pawlogue",
-      "description": "Take your first steps as a pet shop owner in Pawlogue, a free introduction to Ultimate Pet Shop Simulator. Run your shop in first person as you sell pets, set up stands, decorate your store, and keep your customers happy.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5548990/86555c93c6fa82b18181755521e7ee5cb719f499/ss_86555c93c6fa82b18181755521e7ee5cb719f499.1920x1080.jpg?t=1796504048",
-      "firstSeen": "2026-12-05T10:29:29.490Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5658750,
-      "name": "Hellharrow",
-      "description": "A pixel-art action roguelite where you're one angel against all of Hell. Cut through endless demon hordes, pick new holy skills as you level, chain them into Litanies and call down your ultimate. Descend nine Depths, beat their lords, and go from weak to godlike.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658750/bf9a05cbcc78816ff91a5c67f01acb9b66fd63b1/ss_bf9a05cbcc78816ff91a5c67f01acb9b66fd63b1.1920x1080.jpg?t=1796438367",
-      "firstSeen": "2026-12-05T10:29:29.490Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5267680,
-      "name": "Creamy Ice Creams",
-      "description": "Freeze, smash and slide through 42 levels as a brave little scoop of ice cream. Wall off monsters with your frosty breath, beat five bosses across five worlds, play the adventure with friends or battle them in versus, then build your own levels for the Workshop.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5267680/ec8e09ca3c2dbf2ecad6bf1fcce2ed6be1dc022f/ss_ec8e09ca3c2dbf2ecad6bf1fcce2ed6be1dc022f.1920x1080.jpg?t=1796415427",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5231510,
-      "name": "SCRAP THE GIANT",
-      "description": "Take apart a fallen giant robot, solo or with up to 19 friends, in this first-person incremental game. Haul its armor back to camp, upgrade your tools, and build a factory from the scrap. Roam the valley, climb to the ruins above the falls, and discover what once held the giant in the sky.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5231510/183b0d22ecf91cf8949e33ca919b8bee77e5fa8a/ss_183b0d22ecf91cf8949e33ca919b8bee77e5fa8a.1920x1080.jpg?t=1796791771",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "incremental",
-      "score": 10
-    },
-    {
-      "id": 4973090,
-      "name": "Forgotten Shop: Dust Off & Tidy Up",
-      "description": "A cozy cleaning and tidying sim. Four forgotten shops lie buried in dust: strip every shelf clean, then sort thousands of items back into their homes. As you tidy, each shop comes back to life, room by room, ready for its grand reopening. No timers: just you, the dust and your cats.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4973090/215818432dd86aa36494d3f965bb0ad938c7c0c8/ss_215818432dd86aa36494d3f965bb0ad938c7c0c8.1920x1080.jpg?t=1797179381",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5774450,
-      "name": "New Home: Tidy Up Together",
-      "description": "Restore a worn-out old house with a friend. Put every belonging back in its place, sweep, mop and paint, fix leaks and torn wallpaper, unpack boxes, pet the cat and play cozy mini-games. Online or split-screen co-op for 1-2 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774450/a1763a49e00f85a3293757767a9dfe356dc54008/ss_a1763a49e00f85a3293757767a9dfe356dc54008.1920x1080.jpg?t=1796418283",
-      "firstSeen": "2026-12-05T01:53:13.576Z",
-      "mechanic": "party",
-      "score": 8
     }
   ]
 }
