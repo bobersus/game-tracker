@@ -1,6 +1,24 @@
 {
-  "checkedAt": "2026-12-16T03:53:34.259Z",
+  "checkedAt": "2026-12-16T15:15:52.705Z",
   "games": [
+    {
+      "id": 5625360,
+      "name": "Cluck & Pack",
+      "description": "A game where you pick up eggs, match them to the right carton lid, and pack them full. Basically, it's a sorting game about eggs. You can play solo or with up to 3 friends online!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625360/f3c4c74eda1ae580dfcd2d3a73ce54c145fbf7fa/ss_f3c4c74eda1ae580dfcd2d3a73ce54c145fbf7fa.1920x1080.jpg?t=1796670114",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5565680,
+      "name": "Cut The Scrap",
+      "description": "Cut anything with a plasma welder and sell the scrap. Every piece you cut falls apart exactly how you sliced it. You can even melt a private jet! Cut The Scrap is a shop sim with physics objects and a nostalgic style.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565680/b34681eb4c940d68cae6d5c352c46274ffb766f3/ss_b34681eb4c940d68cae6d5c352c46274ffb766f3.1920x1080.jpg?t=1797179276",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "physics",
+      "score": 10
+    },
     {
       "id": 3711800,
       "name": "Pet or Threat?",
@@ -9,6 +27,15 @@
       "firstSeen": "2026-12-08T04:56:24.099Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5050970,
+      "name": "Dwarf Wars",
+      "description": "Place your base, purchase armies of witless dwarves with no pathfinding, and watch them decimate your friends or shoot themselves in the foot in this physics driven, 2D Auto Battler!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050970/b1a3ca1f291f003b09ccfc6a1ccc134dd716454d/ss_b1a3ca1f291f003b09ccfc6a1ccc134dd716454d.1920x1080.jpg?t=1797292057",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "physics",
+      "score": 9
     },
     {
       "id": 4276000,
@@ -20,6 +47,69 @@
       "score": 9
     },
     {
+      "id": 5649670,
+      "name": "The Car Dealer 2",
+      "description": "Run a used car dealership from a cramped street garage to a premium showroom. Find cars on your phone, haggle with sellers, check the inspection report, fix them up at the industrial zone, drive them across the city and sell them to customers who walk through your door.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649670/7fd8d31d1320681131cf0a3708a3c2d7ed7ff2a4/ss_7fd8d31d1320681131cf0a3708a3c2d7ed7ff2a4.1920x1080.jpg?t=1796675032",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5643800,
+      "name": "Rudler",
+      "description": "A first-person incremental sim about renovating a casino. Throw the ball, catch the chips pouring from the ceiling and turn a boarded-up ruin into a grand casino with your own hands - while the Jokers unionize, Gobblers eat the chips and your uncle sleeps on the roulette table.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643800/81af908fec182dab644fa968157097756fd81f44/ss_81af908fec182dab644fa968157097756fd81f44.1920x1080.jpg?t=1796907509",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5642930,
+      "name": "Gym Simulator",
+      "description": "Build the gym everyone in town wants to join. Pack it with squat racks, spin studios, a pool and a spa, hire the staff, set the prices, then watch your members sweat, queue, grumble and keep coming back as you grow from one room to a five-star, eight-storey gym.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642930/a180c0cbf79ee40eff088ae4b5923ba7a56fd3ac/ss_a180c0cbf79ee40eff088ae4b5923ba7a56fd3ac.1920x1080.jpg?t=1796667001",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5626570,
+      "name": "REMACHE",
+      "description": "Stack cards to turn space junk into machines, fuel and trade. The scrappers collect a fee every 10 minutes: pay it or lose a Villager. Repair your ship, travel to other factions, buy land and announce your own faction.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626570/fce5449575f8c0e20a28c0cd9649bfe95feec18a/ss_fce5449575f8c0e20a28c0cd9649bfe95feec18a.1920x1080.jpg?t=1796699181",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5622630,
+      "name": "Deliver IT",
+      "description": "Step into the everyday chaos of IT support and being the intern technician. Solve problems, deliver equipment, and tackle requests as you keep the workplace running!. With a mysterie lurking in the shadows, will you be able to make it to the end?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622630/0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e/ss_0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e.1920x1080.jpg?t=1797189111",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5590550,
+      "name": "Space Holic",
+      "description": "Pirate swarms close in from every side. Combine 40 weapons and 74 relics into a different ship every run, break through the encirclement for 16 minutes, and take down the bosses. A space survivors-like roguelite: shoot, dodge, level up.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590550/f68aa897a1c35a6c37b7de564e7ef7f4e3107eef/ss_f68aa897a1c35a6c37b7de564e7ef7f4e3107eef.1920x1080.jpg?t=1796692695",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5270640,
+      "name": "My Little Seedling",
+      "description": "One playthrough. No restarts. Spend a few days with a little Seedling on your desktop: care for him, grow his flower, then collect it to buy toys and decorations for your island. Every day hides new interactions and games to discover together, all the way to a meaningful ending.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270640/c1aca90de5b880edcfb00a966c0e8eac6548e257/ss_c1aca90de5b880edcfb00a966c0e8eac6548e257.1920x1080.jpg?t=1797260274",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
       "id": 3823670,
       "name": "Guilt Lurks Below",
       "description": "Explore the deepest depths of an under ground ocean as you survey the environment by recording audio and taking pictures. Collect fuel found in the caves of these depths. Be careful though, Some thing lurks in these waters.",
@@ -27,6 +117,42 @@
       "firstSeen": "2026-12-08T04:56:24.099Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5604990,
+      "name": "Centimental",
+      "description": "Write ridiculous greeting cards for a living and pay rent every night. Coming up short? Gus, a loveable, incorrigible spider grandpa, will buy anything: your Backspace, your pinkies, the letter E. Items and sold keys multiply your pay, but make every quirky card a challenge.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604990/5b717302f32c2ecf3db138ecb53cec3bfa8b4b47/ss_5b717302f32c2ecf3db138ecb53cec3bfa8b4b47.1920x1080.jpg?t=1796672756",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5559490,
+      "name": "In My Living Room",
+      "description": "A 5v5 party shooter on a board game on the coffee table. The dice roll themselves, so fight your way to your square and win its game while everyone is shooting at you. Bring a friend as your buddy, split-screen or online. Jetpacks, tanks, rocket bikes, a dragon, and a vacuum with knives.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559490/71f3c3eb74f068220b78e428ad3f7f1420bd5e1b/ss_71f3c3eb74f068220b78e428ad3f7f1420bd5e1b.1920x1080.jpg?t=1797041540",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5033220,
+      "name": "Crazy Carnivores",
+      "description": "A chaotic couch-competitive sports-like where carnivores hurl herbivores in pinball-style arenas. Carefully distribute and combine double-edged power-ups to create overpowered or crippling builds. Quick and easy fun for a night in with friends. Up to 2v2.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5033220/cd4e41649da831d4c2df6f7ff24943147dff2582/ss_cd4e41649da831d4c2df6f7ff24943147dff2582.1920x1080.jpg?t=1796680897",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5568530,
+      "name": "Portbound",
+      "description": "A 2-4 player turn-based naval board game. Spin the compass, trade between ports and backstab your friends with powder kegs, arson, customs reports, hired pirates and monster bait. The giant monster ZIKERTIROS and vortex EMCUKLARUS hunt you all. Play online with friends or solo against smart bots.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568530/e851572e5b74cc7d27eaf734f70afa32166b72cf/ss_e851572e5b74cc7d27eaf734f70afa32166b72cf.1920x1080.jpg?t=1796667699",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "party",
+      "score": 5
     },
     {
       "id": 3438450,
@@ -56,15 +182,6 @@
       "score": 9
     },
     {
-      "id": 5790590,
-      "name": "Blockrise",
-      "description": "Lay roads, zone homes, shops and industry, and watch a colorful cartoon city rise floor by floor. Keep neighborhoods happy with schools, clinics, police and parks, power every street, beat the traffic with buses, balance the budget, and unlock landmarks as you grow.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5790590/bcfebae316478496541845b8628b04bbbb65a80c/ss_bcfebae316478496541845b8628b04bbbb65a80c.1920x1080.jpg?t=1796800391",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5789300,
       "name": "Fidget Dodge",
       "description": "One fidget spinner. A screen full of bullets. How long can you survive? Let a bullet skim the tip of a wing for a Dodge bonus. No way through? Hit Dodge Time with Mint! Weave through obstacles, dodge falling meteors, and break this week’s high score.",
@@ -80,24 +197,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675220/0a98b0f59859e94a308e9a9d23091223262086cb/ss_0a98b0f59859e94a308e9a9d23091223262086cb.1920x1080.jpg?t=1797005877",
       "firstSeen": "2026-12-07T16:03:35.642Z",
       "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5662940,
-      "name": "Panda Fishing 2: Across China",
-      "description": "Panda Fishing 2 is a Chinese fishing sim built around authentic float fishing. Cast across 21 waters inspired by real landscapes, unlock regional species, cook local dishes, collect local rods — a happy panda angler's journey through China.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662940/d4e418705a630512807882c94d14d69fcdb153ae/ss_d4e418705a630512807882c94d14d69fcdb153ae.1920x1080.jpg?t=1796644060",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5654630,
-      "name": "Endless Deep",
-      "description": "Pilot a small submarine across an endless seabed. Let the autopilot drive and relax as fish and the glow of the deep drift past, or grab the camera, photograph the creatures you meet and collect cards for 1,166 real marine species.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5654630/b7c809054c347757a9b2ea0f2b2b0ee8c48aa127/ss_b7c809054c347757a9b2ea0f2b2b0ee8c48aa127.1920x1080.jpg?t=1796651367",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -146,15 +245,6 @@
       "score": 6
     },
     {
-      "id": 5632490,
-      "name": "Vegan Restaurant Simulator",
-      "description": "Cook everything yourself in your own country restaurant – chop, grill, plate, ring up. From getting up at 6 a.m. to closing time you run your place on the village square of Grünwald, expand it room by room and, if you like, play together with up to three friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632490/c80f277f39f8c4d9228ee6d14da90fa9f4f79817/ss_c80f277f39f8c4d9228ee6d14da90fa9f4f79817.1920x1080.jpg?t=1797031573",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
       "id": 5603610,
       "name": "Pixel-town",
       "description": "Build a cosy Polish old town in pixel art. Lay streets and tram lines, raise tenements and market squares, keep the power, water and sewage flowing, and steer your city through four seasons, storms, floods and rush-hour traffic — from an empty valley to a buzzing metropolis.",
@@ -180,15 +270,6 @@
       "firstSeen": "2026-12-07T16:03:35.642Z",
       "mechanic": "incremental",
       "score": 5
-    },
-    {
-      "id": 5672260,
-      "name": "Oink and Float",
-      "description": "A cheerful two-player co-op rafting adventure! Two little pigs share one boat, using gusts of wind to steer through sharp turns, whirlpools, and tricky hazards. Collect coins, reach checkpoints, and aim for three stars! Play together locally or through Steam online multiplayer.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672260/e282ba39417a5801232e2d611ac5a55c3c166045/ss_e282ba39417a5801232e2d611ac5a55c3c166045.1920x1080.jpg?t=1796695363",
-      "firstSeen": "2026-12-07T04:30:39.889Z",
-      "mechanic": "party",
-      "score": 9
     },
     {
       "id": 5479860,
@@ -293,7 +374,7 @@
       "id": 5775040,
       "name": "Farming Rush",
       "description": "Cozy island, chaotic harvest! A third-person 3D farming incremental game. Just run through your fields to plant, water and harvest in one go. Harvest, sell, upgrade, and watch your Gold sprout extra digits. A small farm that started with 2 Gold: how far can it grow?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5775040/ab961c85d85a0b2abf883b59988113735c618037/ss_ab961c85d85a0b2abf883b59988113735c618037.1920x1080.jpg?t=1797225117",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5775040/ab961c85d85a0b2abf883b59988113735c618037/ss_ab961c85d85a0b2abf883b59988113735c618037.1920x1080.jpg?t=1797398133",
       "firstSeen": "2026-12-06T17:15:14.364Z",
       "mechanic": "incremental",
       "score": 8
@@ -459,87 +540,6 @@
       "firstSeen": "2026-12-05T18:53:47.433Z",
       "mechanic": "party",
       "score": 10
-    },
-    {
-      "id": 5672650,
-      "name": "Summit's Wrong",
-      "description": "A co-op rescue game for 1-6 players. Take the last van your rescue team has left, drive it out to where the road gives up, find the people stuck out there and bring them home alive.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/d86d05c77904be28d7f2a4cd959b315486831678/ss_d86d05c77904be28d7f2a4cd959b315486831678.1920x1080.jpg?t=1797252395",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5670300,
-      "name": "NoomiClone",
-      "description": "The hit phone game, now on PC. You control Noomi, a gymnastics, calisthenics and parkour robot built on real physics. Swing, let go, flip, twist and stick the landing, dive off cliffs, build and share your own maps, and play with friends. No ads, and your progress comes with you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670300/fc32cec2933db5dc0cf00edf67e31b55f7545b06/ss_fc32cec2933db5dc0cf00edf67e31b55f7545b06.1920x1080.jpg?t=1796918119",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5645060,
-      "name": "Dig Out the Village",
-      "description": "A blizzard buried a little village in Lapland up to its rooftops. Grab a shovel, dig out every house and bring the families home. Upgrade your tools, drive snowplows and trains, get animals to dig for you and clear all of Lapland with up to 8 friends in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645060/e274f7de49939b36ebcf2b4db5637c45d5690802/ss_e274f7de49939b36ebcf2b4db5637c45d5690802.1920x1080.jpg?t=1797065644",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5629270,
-      "name": "Retro District - Game Store Simulator",
-      "description": "Take over a small video game store on a retro street straight out of the 80s and 90s. Ring up sales, set your prices, buy used consoles, repair them at your workbench, hire staff and design your shop – until it's the best spot in town. Solo or in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629270/520abc8db515126a23fd8a75771866952d71523b/ss_520abc8db515126a23fd8a75771866952d71523b.1920x1080.jpg?t=1796829291",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5579020,
-      "name": "ASTROFORGE: Idle Colony",
-      "description": "AstroForge is a cozy idle game about bringing dead planets back to life. Mine ore, hire astronauts and let the autopilot grow your base. Play full screen, or keep it in a corner of your desktop while you work. Fly to 12 planets across 3 solar systems and reach the Galaxy Gate.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579020/92bfc3d9ccd14acd92fc56a1b9b8b0d0df6bca1b/ss_92bfc3d9ccd14acd92fc56a1b9b8b0d0df6bca1b.1920x1080.jpg?t=1797032683",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5282820,
-      "name": "Inkmon",
-      "description": "Sketch a monster’s outline, dream up three skills and fight with your one-of-a-kind creation! Outplay rivals and knock them out of the arena, or watch the computer play both sides. Brawl online with up to three friends or try a Dark Duel. Collect other players’ monsters as desktop pets.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282820/c79ee96a486ae78d696f7eb44eebad1252d68f05/ss_c79ee96a486ae78d696f7eb44eebad1252d68f05.1920x1080.jpg?t=1796954846",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4131420,
-      "name": "Forager: Kingdoms",
-      "description": "Forager: Kingdoms is an incremental city-builder where you gather resources, craft essential tools, construct buildings, and collect taxes to expand into new territories. Build and automate your realm as your humble village grows into a thriving kingdom of prosperity.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131420/71ef872457ba64d3980ad7e5ee8a687cf3e86eb6/ss_71ef872457ba64d3980ad7e5ee8a687cf3e86eb6.1920x1080.jpg?t=1797003277",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5668350,
-      "name": "Little Window Café",
-      "description": "A tiny pixel-art café that lives on your Windows taskbar. Customers stroll up to the window while you work, study or play. Invent drinks, get to know twelve regulars, adopt a cat and make the café your own. No timers, no rush: just a little café keeping you company.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668350/181be729a0846aa29850e8535dc1dfc107ab0f50/ss_181be729a0846aa29850e8535dc1dfc107ab0f50.1920x1080.jpg?t=1796824764",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5407850,
-      "name": "Bible Quest",
-      "description": "Read the Bible and level up. Leave a chapter open and it counts: XP, levels 1 to 99, six genre skills, 51 people cards and 84 achievements. Watch a map light up as you read, from Ur to Rome. No streaks, no accounts.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407850/91fc7d59f431cc4cf0b680c86e759675e0e433c7/ss_91fc7d59f431cc4cf0b680c86e759675e0e433c7.1920x1080.jpg?t=1797260570",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "incremental",
-      "score": 6
     }
   ]
 }
