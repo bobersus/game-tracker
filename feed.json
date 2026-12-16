@@ -1,6 +1,69 @@
 {
-  "checkedAt": "2026-12-16T15:15:52.705Z",
+  "checkedAt": "2026-12-16T22:39:22.266Z",
   "games": [
+    {
+      "id": 4195340,
+      "name": "Path of Idle Immortals",
+      "description": "Path of Idle Immortals is an ink-wash styled idle cultivation RPG.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4195340/1c0edac8e31e6324faaab3213bae9126dbfccbe1/ss_1c0edac8e31e6324faaab3213bae9126dbfccbe1.1920x1080.jpg?t=1796734597",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4134420,
+      "name": "BOTCLOPS",
+      "description": "BOTCLOPS is an explosive 2-4 player co-op action puzzle game! Encounter various strange one-eyed robots, and use blocks to solve and survive 28 unique levels.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4134420/0cf85f8e27e8444f2240f28bfbb19a6594b13cef/ss_0cf85f8e27e8444f2240f28bfbb19a6594b13cef.1920x1080.jpg?t=1796742753",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 4130640,
+      "name": "Tiny Miners",
+      "description": "Mine ores, automate production, and build a massive underground factory. Manage dwarves, create production chains, unlock incremental upgrades, and grow your mining empire in this idle incremental automation game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4130640/64f7b8f6a46eca4beae90f2286e5bb21887e6e34/ss_64f7b8f6a46eca4beae90f2286e5bb21887e6e34.1920x1080.jpg?t=1796719580",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4068270,
+      "name": "Rainbow Chickens",
+      "description": "Manage your cozy pixel art chicken farm! Feed, breed, and collect colorful chickens by completing achievements. Master the egg cycle, customize your flock with accessories, and unlock the legendary Rainbow Chicken in this charming farming sim!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4068270/7900c2d24c0004466a269229e2737d78a8e6f0f6/ss_7900c2d24c0004466a269229e2737d78a8e6f0f6.1920x1080.jpg?t=1797357998",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 3225880,
+      "name": "Lenin Street Geek Shop",
+      "description": "Become a shopkeeper in the first geek store in a snowy 2000s town: sell CDs, snacks, and fan merch, influence your customers' lives, get involved in shady business, and grow your small store.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225880/af8a75b6ac883a9ddde6d4c38e459b2219930350/ss_af8a75b6ac883a9ddde6d4c38e459b2219930350.1920x1080.jpg?t=1796721125",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 3349170,
+      "name": "Tech Tycoon - Tech Company Simulator",
+      "description": "Run a hardware tech company in this business management sim. Build workshops, manage teams, research new technologies, design and sell hardware from PCs and smartphones to advanced components like CPUs and GPUs. Can you survive the ruthless tech world?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3349170/44ed1ac982f7385023a7b67aa1f79f95e91fb45f/ss_44ed1ac982f7385023a7b67aa1f79f95e91fb45f.1920x1080.jpg?t=1796779964",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 3257790,
+      "name": "Farked",
+      "description": "Farkle has gone rogue. Step into a high-stakes, retro-futuristic world where strategy, physics, and high-risk &quot;gambling&quot; meet classic dice rolling. Build outrageous combinations, outsmart floor bosses, and work your way up the elevator to financial freedom. Will you master the odds, or get Farked?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3257790/302c14f7d29e5e5c4a760b25d695115237b9f321/ss_302c14f7d29e5e5c4a760b25d695115237b9f321.1920x1080.jpg?t=1797249018",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "physics",
+      "score": 6
+    },
     {
       "id": 5625360,
       "name": "Cluck & Pack",
@@ -29,6 +92,15 @@
       "score": 10
     },
     {
+      "id": 5666430,
+      "name": "Plankrupt",
+      "description": "Ruin friendships. Burn bridges. Destroy the entire arena. Plankrupt is a ridiculous physics-based PvP game where you eliminate your opponents by breaking everything beneath their feet. Up to 8 players, team battles, free-for-all, and online matchmaking!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666430/16adea0fba636a851f5ca5e0b713118a1989f19e/ss_16adea0fba636a851f5ca5e0b713118a1989f19e.1920x1080.jpg?t=1797286989",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "physics",
+      "score": 9
+    },
+    {
       "id": 5050970,
       "name": "Dwarf Wars",
       "description": "Place your base, purchase armies of witless dwarves with no pathfinding, and watch them decimate your friends or shoot themselves in the foot in this physics driven, 2D Auto Battler!",
@@ -45,6 +117,42 @@
       "firstSeen": "2026-12-08T04:56:24.099Z",
       "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5682180,
+      "name": "Three Kingdoms: Ten Thousand Strong",
+      "description": "An incremental auto battler of the Three Kingdoms. From the Yellow Turbans to the war of Shu, Wei and Wu, tens of thousands clash on one field. Raise barracks, hold your walls, drive the front into the enemy camp, and watch Guan Yu, Cao Cao and Sun Ce carve through the horde as your army grows.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5682180/01f87cbd3626df34acd2d57beb53091e2362f401/ss_01f87cbd3626df34acd2d57beb53091e2362f401.1920x1080.jpg?t=1796686185",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5681920,
+      "name": "ONE MORE BITE",
+      "description": "Steer a swarm of mosquitoes, steal blood from sleepers, and get out before they wake up. Spend what you bank on upgrades as you grow from one bite in a bedroom to a cloud over a city. A short, active incremental with three endings and no endless grind.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681920/645762ae12e5da40492ddffee8478f35179888eb/ss_645762ae12e5da40492ddffee8478f35179888eb.1920x1080.jpg?t=1796673178",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5680870,
+      "name": "Mars Valley: Dig & Plant",
+      "description": "Start with bare hands. Dig for ore, upgrade your tools, and plant 20,206 saplings across a Martian canyon in this relaxing first-person game. Put robots to work, turn red soil green, and rebuild your rocket for the trip home. Play solo or in online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680870/4efff4ccd964547451f833c423aa3087e495c17d/ss_4efff4ccd964547451f833c423aa3087e495c17d.1920x1080.jpg?t=1796676679",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5665100,
+      "name": "Quota",
+      "description": "Quota is a first-person cleaning sim set in a two-square-metre bathroom. Read your daughter's letters, scrub toilets for cash, buy better tools, and meet the daily quota — the more you earn, the more they take.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665100/8f1f04a0b8ba875d020efcfb36d56bbaa059c6ac/ss_8f1f04a0b8ba875d020efcfb36d56bbaa059c6ac.1920x1080.jpg?t=1796698255",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5649670,
@@ -89,15 +197,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622630/0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e/ss_0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e.1920x1080.jpg?t=1797189111",
       "firstSeen": "2026-12-08T04:56:24.099Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5590550,
-      "name": "Space Holic",
-      "description": "Pirate swarms close in from every side. Combine 40 weapons and 74 relics into a different ship every run, break through the encirclement for 16 minutes, and take down the bosses. A space survivors-like roguelite: shoot, dodge, level up.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590550/f68aa897a1c35a6c37b7de564e7ef7f4e3107eef/ss_f68aa897a1c35a6c37b7de564e7ef7f4e3107eef.1920x1080.jpg?t=1796692695",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -146,6 +245,24 @@
       "score": 6
     },
     {
+      "id": 5783060,
+      "name": "No Honest Guests",
+      "description": "Trust your friends. Question their alibis. No Honest Guests is a first-person social deduction horror game for 3–10 players. Search a mansion, complete tasks, and escape while hidden imposters sabotage your plans, set traps, and turn guests against each other.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783060/10be680e068b77d20e78e3938dc77090ce22d0c6/ss_10be680e068b77d20e78e3938dc77090ce22d0c6.1920x1080.jpg?t=1796959789",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "party",
+      "score": 5
+    },
+    {
+      "id": 5655910,
+      "name": "The Simulation Project",
+      "description": "Build a civilization inside a hidden simulation. Generate processing power, expand your population, advance intelligence, and keep your inhabitants distracted. Their greatest discovery could also be your biggest failure: the truth about their world.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655910/a055131f77f327bc848142276cdee1ee16e6dcc6/ss_a055131f77f327bc848142276cdee1ee16e6dcc6.1920x1080.jpg?t=1796683881",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
       "id": 5568530,
       "name": "Portbound",
       "description": "A 2-4 player turn-based naval board game. Spin the compass, trade between ports and backstab your friends with powder kegs, arson, customs reports, hired pirates and monster bait. The giant monster ZIKERTIROS and vortex EMCUKLARUS hunt you all. Play online with friends or solo against smart bots.",
@@ -158,7 +275,7 @@
       "id": 3438450,
       "name": "Wurloks",
       "description": "Wurloks is a chaotic PvP spell brawler for up to 4 players. Draft spells, build powerful combinations, and outplay your friends in randomly generated, fully destructible arenas.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438450/8d79768093d27a1f4af5bf14b9b66aa6f1964101/ss_8d79768093d27a1f4af5bf14b9b66aa6f1964101.1920x1080.jpg?t=1797264918",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438450/8d79768093d27a1f4af5bf14b9b66aa6f1964101/ss_8d79768093d27a1f4af5bf14b9b66aa6f1964101.1920x1080.jpg?t=1797452492",
       "firstSeen": "2026-12-08T04:56:24.099Z",
       "mechanic": "party",
       "score": 5
@@ -308,21 +425,21 @@
       "score": 6
     },
     {
-      "id": 5540470,
-      "name": "Almost Settled",
-      "description": "A funny life sim with ragdoll physics and puzzles. Max has 30 days to settle into a new town: find a job, fix his house and make friends. Haul furniture, throw things and drive a bus full of passengers—before it all falls apart.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540470/7a10f00fe54f646e46a437b00814169dbe31af2b/ss_7a10f00fe54f646e46a437b00814169dbe31af2b.1920x1080.jpg?t=1796597868",
-      "firstSeen": "2026-12-06T23:24:58.872Z",
-      "mechanic": "physics",
-      "score": 9
-    },
-    {
       "id": 5668540,
       "name": "Bumholes in the Sky",
       "description": "You and your mates are pigeons. Steal chips, snatch sandwiches, then poop on the people of Lower Plopton: Brenda at the supermarket, a big shot in a suit, the Mayor himself. Online co-op for 1-4 pigeons, and everyone has to land one.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668540/1b50211ed1f95f9558406eccf9cdb28d22cb2ce6/ss_1b50211ed1f95f9558406eccf9cdb28d22cb2ce6.1920x1080.jpg?t=1797031835",
       "firstSeen": "2026-12-06T23:24:58.872Z",
       "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5540470,
+      "name": "Almost Settled",
+      "description": "A funny life sim with ragdoll physics and puzzles. Max has 30 days to settle into a new town: find a job, fix his house and make friends. Haul furniture, throw things and drive a bus full of passengers—before it all falls apart.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540470/7a10f00fe54f646e46a437b00814169dbe31af2b/ss_7a10f00fe54f646e46a437b00814169dbe31af2b.1920x1080.jpg?t=1796597868",
+      "firstSeen": "2026-12-06T23:24:58.872Z",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -423,123 +540,6 @@
       "firstSeen": "2026-12-06T17:15:14.364Z",
       "mechanic": "party",
       "score": 6
-    },
-    {
-      "id": 5511530,
-      "name": "Nightclub Life",
-      "description": "Would you let in a few more guests for the extra cash? A packed dance floor can cost you comfort. Turn a struggling nightclub around in this isometric management sim, then use your share of the profits to build a club of your own.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5511530/97d000133bdb0328076cd3e38d7738bc3106ef6a/ss_97d000133bdb0328076cd3e38d7738bc3106ef6a.1920x1080.jpg?t=1797242427",
-      "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5433380,
-      "name": "Can You Lend Me 30K?",
-      "description": "Can you lend me 30k is a pachinko-style roguelike deckbuilder. Collect and upgrade a variety of pins to build a board of your own. Turn your designs into outrageous amounts of money. Hit the jackpot with a girl you happen to meet in a dimly lit arcade.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433380/21c57f2f78c6119dc266d917f202606eeebc4a5b/ss_21c57f2f78c6119dc266d917f202606eeebc4a5b.1920x1080.jpg?t=1796534596",
-      "firstSeen": "2026-12-06T08:18:44.358Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5666520,
-      "name": "StarBurst Incremental",
-      "description": "StarBurst Incremental is a fast-paced incremental game that will not make you wait. Cleverly prestige and automate your way through interconnected scifi-themed layers while you enjoy calming music and beautiful space visuals.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666520/dd37697caaa5d7f591f0269a89b182798db750cd/ss_dd37697caaa5d7f591f0269a89b182798db750cd.1920x1080.jpg?t=1796989882",
-      "firstSeen": "2026-12-06T08:18:44.358Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5456350,
-      "name": "Galactic Games",
-      "description": "A space party game with 21 minigames, a branching board and customizable pilots. Compete for trophies with up to 20 players online, take on computer pilots solo, or skip the board and build your own minigame rotation.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456350/e7c082d9101d98fe9caf87ba9b1ac345cf5cc02f/ss_e7c082d9101d98fe9caf87ba9b1ac345cf5cc02f.1920x1080.jpg?t=1796528154",
-      "firstSeen": "2026-12-06T08:18:44.358Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5648170,
-      "name": "Cloakroom",
-      "description": "You work a cloakroom and you owe your creditors 750 coins. Take the coats, hang them, hand out tokens, give everything back fast. Honest tips will never cover the debt. Stealing will, but with every theft the guests look less like people.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5648170/6164906d70a930b3d3ed394281d3f01be6a4e500/ss_6164906d70a930b3d3ed394281d3f01be6a4e500.1920x1080.jpg?t=1797138050",
-      "firstSeen": "2026-12-06T08:18:44.358Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5663590,
-      "name": "Sold for Parts: Robot Shop Simulator",
-      "description": "Run a robot parts shop beside the arena, as a robot. Order crates of fight wreckage, clean and grade what you find at your workbench, stock your shelves and count out change for drone customers. Every fight moves prices, so bet on the winner with your stock.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663590/14b51176a7c9ce448d227082fa2f1fa972f70c7d/ss_14b51176a7c9ce448d227082fa2f1fa972f70c7d.1920x1080.jpg?t=1796945523",
-      "firstSeen": "2026-12-06T00:52:16.658Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5661690,
-      "name": "Feed The Fat",
-      "description": "A mountain of 1,000,000 tomatoes stands between you and a very hungry FAT man. Automate your kitchen to keep up with his appetite. Play solo or with friends (up to 4 players).",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661690/68b0a0641d6318fbcdbb0dea24afdc17950b1d24/ss_68b0a0641d6318fbcdbb0dea24afdc17950b1d24.1920x1080.jpg?t=1797184250",
-      "firstSeen": "2026-12-06T00:52:16.658Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5296280,
-      "name": "Sheet Job",
-      "description": "Shred an endless stream of other people’s tasks to fund your retirement. Sheet Job is a first-person incremental game where every department has its own way of doing pointless work. Buy questionable tools and automate the grind. The company is already figuring out how to do it all without you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296280/144af8a9236fa0ecee620b13c17daa071aa466d8/ss_144af8a9236fa0ecee620b13c17daa071aa466d8.1920x1080.jpg?t=1797158766",
-      "firstSeen": "2026-12-06T00:52:16.658Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4302320,
-      "name": "Oreloop",
-      "description": "Break blocks in a first-person mine. Each run is short. Then spend your ore: grow a huge skill tree, evolve your pickaxe and build mines that dig for you. Wake up to a bigger mine. Start with one slow block. End with storms, black holes and catapults that clear the whole mine.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4302320/1d347a2c93c543ca78aaa2791ecc8ed6046d9080/ss_1d347a2c93c543ca78aaa2791ecc8ed6046d9080.1920x1080.jpg?t=1796508145",
-      "firstSeen": "2026-12-06T00:52:16.658Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 3556110,
-      "name": "You've Changed",
-      "description": "You've Changed is like scary &quot;spot the difference&quot;. Observe changes and catch enemies before they attack in this retro, anomaly horror game! Featuring hand-animated, rotoscoped enemies and challenging gameplay. Uncover the cause of the anomalies in Story mode.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3556110/b6be54124c1ca0eab1873050893ef3ad04e76396/ss_b6be54124c1ca0eab1873050893ef3ad04e76396.1920x1080.jpg?t=1796859932",
-      "firstSeen": "2026-12-06T00:52:16.658Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5620010,
-      "name": "Common Years",
-      "description": "Live one life from birth to death, drawn from real-world statistics. Choose what each year is for, decide with the odds in view, watch four other lives age beside yours, then look back on everything that happened. A quiet, offline life simulation in pixel art.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620010/d1e7de972a1a7426f8d396edc9d47e597fef208c/ss_d1e7de972a1a7426f8d396edc9d47e597fef208c.1920x1080.jpg?t=1796583345",
-      "firstSeen": "2026-12-06T00:52:16.658Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5586580,
-      "name": "No Bad Answers",
-      "description": "A party game show for 3 to 16 players. Your phones are the buzzers, your TV is the studio, and Dr. Von Fusion is your host. Nine games of funny answers, bluffing, drawing and spotting the liar. Only the TV needs a copy: everyone else joins in a browser.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586580/9449d5630a8a8c108e47dd83dde12814f0de1a76/ss_9449d5630a8a8c108e47dd83dde12814f0de1a76.1920x1080.jpg?t=1796511735",
-      "firstSeen": "2026-12-06T00:52:16.658Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5625250,
-      "name": "SingTogether",
-      "description": "A party game for rapping and singing together. Freestyle over beats and land the rhyme words on time, split songs into parts and record your roles with friends online, then listen back, vote and climb the podium. Build your own songs in the Pack Creator.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625250/7f727be8d109e00d596e214686f0d2442a260c39/ss_7f727be8d109e00d596e214686f0d2442a260c39.1920x1080.jpg?t=1797040578",
-      "firstSeen": "2026-12-05T18:53:47.433Z",
-      "mechanic": "party",
-      "score": 10
     }
   ]
 }
