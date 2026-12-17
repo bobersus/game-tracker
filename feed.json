@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2026-12-17T16:00:24.509Z",
+  "checkedAt": "2026-12-17T20:27:20.302Z",
   "games": [
+    {
+      "id": 5666350,
+      "name": "PADUBADU",
+      "description": "1–4 player first-person co-op: fishing without fish. Proximity voice and party modes. You get plastic suction-cup rods to catch a strawberry mouse, an avocado squirrel, a cabbage hare, and... a pineapple moose? Well. Good luck.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666350/607b2547e49165981a5a5ae577b87c8226b71703/ss_607b2547e49165981a5a5ae577b87c8226b71703.1920x1080.jpg?t=1796921829",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 5595210,
       "name": "One More Floor!",
@@ -20,6 +29,78 @@
       "score": 10
     },
     {
+      "id": 5785480,
+      "name": "Plumo",
+      "description": "Harvest, automate, and expand your floating islands in a cozy first-person 3D incremental game with no danger and no pressure. Place your machines, unlock new biomes, and watch your sky sanctuary come to life.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785480/4751edb5d7abd8212a61289cb1e84f03ca95b574/ss_4751edb5d7abd8212a61289cb1e84f03ca95b574.1920x1080.jpg?t=1796932998",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5693650,
+      "name": "SHOAL: One Among Many",
+      "description": "You are one fish in a shoal of hundreds. You can steer only yourself and the six fish beside you, yet every move you make ripples through the shoal as a silver wave until hundreds turn as one. Read the signs, dodge predators and guide your kin to safe reefs across 20 stages.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5693650/cd89ea3f817efd74415d35ee929593d8fce13dab/ss_cd89ea3f817efd74415d35ee929593d8fce13dab.1920x1080.jpg?t=1797031081",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5685100,
+      "name": "The Last Shop in Town",
+      "description": "Inherit the last shop in a fading medieval town. Trade goods, serve customers, build businesses and sponsor risky expeditions. Balance your gold against opportunity as changing seasons reshape the market—and decide what kind of legacy you’ll leave behind.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685100/117797723926ebfeb986c446a696aec0bed96788/ss_117797723926ebfeb986c446a696aec0bed96788.1920x1080.jpg?t=1796879820",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5678880,
+      "name": "Tiny Tracks",
+      "description": "Build toy car tracks around furniture in this cozy sandbox. Shape curves around the table, or fine-tune a series of jumps and loops until your car makes it through in one run. Build at your own pace or earn stars in puzzle levels.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678880/9886124d7f1a44dc7c71cb69d729633223b17027/ss_9886124d7f1a44dc7c71cb69d729633223b17027.1920x1080.jpg?t=1797111306",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5675090,
+      "name": "Puffabout",
+      "description": "A tiny train runs along the edge of your screen while you work or study. Deliver goods, grow your village, grant your residents' wishes and travel through four eras on focus trips – from steam locomotive to maglev.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675090/4c3bcd7951089cd48d1ebcef42639bf3e6c14cb6/ss_4c3bcd7951089cd48d1ebcef42639bf3e6c14cb6.1920x1080.jpg?t=1796758174",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5668690,
+      "name": "Wishlist Billionaire: A Game Dev Story",
+      "description": "Run a tiny indie game studio on the glossy Frutiger Aero desktop of a 2010 computer. Pick your partner, make games, open packs, draw your covers, beg the internet for wishlists, survive launch day and grow a studio of your own.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668690/59b77e3a7e0ec998cc92f205f866e2a85fdc8c3a/ss_59b77e3a7e0ec998cc92f205f866e2a85fdc8c3a.1920x1080.jpg?t=1797334735",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5656280,
+      "name": "Mow & Grow",
+      "description": "Just touch a tool with your cursor and it flies off to mow! Cut the field with cute animal companions, earn money, and grow your skill tree to dive beneath the sea, into the Sealed Ruins and beyond in this incremental idle game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656280/f42c7ca1fe4bd91e9c8738be61d85ba364225bdb/ss_f42c7ca1fe4bd91e9c8738be61d85ba364225bdb.1920x1080.jpg?t=1796816428",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5642770,
+      "name": "Casino Magnate Clicker",
+      "description": "It starts with one old slot machine, a lucky black cat, and barely any chips. Every click deals a hand. Every business keeps working on its own. Reach the Moon with 23 games, 100 achievements, and a chain that won't quit. You close for the night. Tomorrow you open bigger.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/7517cb3012a59468706dcc6f9c10e38182b87434/ss_7517cb3012a59468706dcc6f9c10e38182b87434.1920x1080.jpg?t=1796956961",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
       "id": 5568450,
       "name": "Bonko",
       "description": "Build your own stretch of an obstacle course, link it with your friends’ creations, and race to the finish! BONKO is a physics-based multiplayer party game where everyone helps build the course they’ll have to survive.",
@@ -31,8 +112,8 @@
     {
       "id": 5506670,
       "name": "Washout",
-      "description": "Make the river do your gold mining. Dig channels, build dams and unleash floods to uncover buried gold. Watch simulated water carve through mountains, upgrade your tools and tackle increasingly challenging landscapes in this physics-based sandbox.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5506670/5f01471154ff292c079bf886147b7c34320d3249/ss_5f01471154ff292c079bf886147b7c34320d3249.1920x1080.jpg?t=1797104981",
+      "description": "Make the river do your gold mining. Dig channels, build dams and let the current uncover buried gold. Spend your gold on bigger tools, cloudbursts and blasting powder in a physics sandbox where every flood reshapes the land.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5506670/f963816f274cac19b1c5ee91f161c868c67784c0/ss_f963816f274cac19b1c5ee91f161c868c67784c0.1920x1080.jpg?t=1797536816",
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "physics",
       "score": 8
@@ -65,15 +146,6 @@
       "score": 8
     },
     {
-      "id": 3928180,
-      "name": "Logistik",
-      "description": "Build, schedule, and grow your rail network to fulfill transportation demands. Optimize paths around forests, mountains and rivers, and balance fuel costs. Across real-world continents or on endlessly unique maps, build the best railway company, one train at a time!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3928180/552a23073919c8b5abafbf0328d19a74f7d4c948/ss_552a23073919c8b5abafbf0328d19a74f7d4c948.1920x1080.jpg?t=1796837823",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 3591510,
       "name": "Frutiger Space",
       "description": "Frutiger Space is a social multiplayer game that brings the optimistic vibes of the mid-2000s internet to life. Everything here is yours to make: dress up your Webiie, decorate your page and home, build tracks to race Dorfins above the clouds and share it all with friends.",
@@ -83,12 +155,39 @@
       "score": 8
     },
     {
-      "id": 5633250,
-      "name": "Polish Prototype",
-      "description": "Your job as the commander of a Prototype Polish 10TP tank is to escape the German invasion and travel to Romania in order to keep the prototype tank out of German hands. Good luck. ",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633250/10182f4a2df0f3ff1615f21e371ed7dcf73f2f3d/ss_10182f4a2df0f3ff1615f21e371ed7dcf73f2f3d.1920x1080.jpg?t=1796715509",
+      "id": 5690030,
+      "name": "Blind Golf with a Friend",
+      "description": "You can’t see where to hit. Your friend can, and they sound pretty sure about it. Follow their directions, get past the obstacles, and clear every Challenge Mode map together.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5690030/727a7153f1f60c37c01599497531bdcc389da78a/ss_727a7153f1f60c37c01599497531bdcc389da78a.1920x1080.jpg?t=1797310857",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5688280,
+      "name": "Play It Cool",
+      "description": "Can you Blend in and look like an NPC? Move like the crowd and hunt your friends down in 13 party modes for 1-8 players, local same screen or online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5688280/509c0781328b78c525ee093087160c9873eb709f/ss_509c0781328b78c525ee093087160c9873eb709f.1920x1080.jpg?t=1796757467",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5672440,
+      "name": "Mechaslayer",
+      "description": "Kill various robotic enemies in this 2D shooter game",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672440/efc0c746c7646d55b9c009e46e5e63a0659ad4c6/ss_efc0c746c7646d55b9c009e46e5e63a0659ad4c6.1920x1080.jpg?t=1797123063",
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5667010,
+      "name": "Launch the Looters",
+      "description": "Launch porch pirates sky-high with silly traps! Defenders get 2 minutes to set up springs, punch gloves and banana peels. Thieves sneak in to grab the packages. A blocky slapstick party game for up to 8 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667010/ed75410cfc49fd59c0f8af040ddee13b53ded9e5/ss_ed75410cfc49fd59c0f8af040ddee13b53ded9e5.1920x1080.jpg?t=1797332311",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "party",
       "score": 6
     },
     {
@@ -135,6 +234,15 @@
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "incremental",
       "score": 6
+    },
+    {
+      "id": 5776420,
+      "name": "Souls on Board",
+      "description": "Souls on Board is a first-person mystery thriller set in an airport control tower on the night shift. Question pilots over the radio, check their stories against the flight plan, and decide who lands. One wrong call can cost hundreds of souls.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776420/9079fd7961ac0d68ca36a93c3a940b520104c79e/ss_9079fd7961ac0d68ca36a93c3a940b520104c79e.1920x1080.jpg?t=1797491905",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "incremental",
+      "score": 5
     },
     {
       "id": 5539360,
@@ -187,7 +295,7 @@
       "description": "A 2–8 player mining party game. Everyone digs for treasure in the same mine, then has to haul it back to the surface before the water rises. Careful: the block under your feet can be dug by anyone.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702830/204826f09f95e2bf8631a8e812bb5066158eac00/ss_204826f09f95e2bf8631a8e812bb5066158eac00.1920x1080.jpg?t=1797044756",
       "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "party",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -432,114 +540,6 @@
       "firstSeen": "2026-12-08T04:56:24.099Z",
       "mechanic": "physics",
       "score": 9
-    },
-    {
-      "id": 5682180,
-      "name": "Three Kingdoms: Ten Thousand Strong",
-      "description": "An incremental auto battler of the Three Kingdoms. From the Yellow Turbans to the war of Shu, Wei and Wu, tens of thousands clash on one field. Raise barracks, hold your walls, drive the front into the enemy camp, and watch Guan Yu, Cao Cao and Sun Ce carve through the horde as your army grows.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5682180/01f87cbd3626df34acd2d57beb53091e2362f401/ss_01f87cbd3626df34acd2d57beb53091e2362f401.1920x1080.jpg?t=1796686185",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5681920,
-      "name": "ONE MORE BITE",
-      "description": "Steer a swarm of mosquitoes, steal blood from sleepers, and get out before they wake up. Spend what you bank on upgrades as you grow from one bite in a bedroom to a cloud over a city. A short, active incremental with three endings and no endless grind.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681920/645762ae12e5da40492ddffee8478f35179888eb/ss_645762ae12e5da40492ddffee8478f35179888eb.1920x1080.jpg?t=1796673178",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5680870,
-      "name": "Mars Valley: Dig & Plant",
-      "description": "Start with bare hands. Dig for ore, upgrade your tools, and plant 20,206 saplings across a Martian canyon in this relaxing first-person game. Put robots to work, turn red soil green, and rebuild your rocket for the trip home. Play solo or in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680870/4efff4ccd964547451f833c423aa3087e495c17d/ss_4efff4ccd964547451f833c423aa3087e495c17d.1920x1080.jpg?t=1796676679",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5643800,
-      "name": "Rudler",
-      "description": "A first-person incremental sim about renovating a casino. Throw the ball, catch the chips pouring from the ceiling and turn a boarded-up ruin into a grand casino with your own hands - while the Jokers unionize, Gobblers eat the chips and your uncle sleeps on the roulette table.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643800/81af908fec182dab644fa968157097756fd81f44/ss_81af908fec182dab644fa968157097756fd81f44.1920x1080.jpg?t=1796907509",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5642930,
-      "name": "Gym Simulator",
-      "description": "Build the gym everyone in town wants to join. Pack it with squat racks, spin studios, a pool and a spa, hire the staff, set the prices, then watch your members sweat, queue, grumble and keep coming back as you grow from one room to a five-star, eight-storey gym.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642930/a180c0cbf79ee40eff088ae4b5923ba7a56fd3ac/ss_a180c0cbf79ee40eff088ae4b5923ba7a56fd3ac.1920x1080.jpg?t=1796667001",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5626570,
-      "name": "REMACHE",
-      "description": "Stack cards to turn space junk into machines, fuel and trade. The scrappers collect a fee every 10 minutes: pay it or lose a Villager. Repair your ship, travel to other factions, buy land and announce your own faction.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5626570/fce5449575f8c0e20a28c0cd9649bfe95feec18a/ss_fce5449575f8c0e20a28c0cd9649bfe95feec18a.1920x1080.jpg?t=1796699181",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5622630,
-      "name": "Deliver IT",
-      "description": "Step into the everyday chaos of IT support and being the intern technician. Solve problems, deliver equipment, and tackle requests as you keep the workplace running!. With a mysterie lurking in the shadows, will you be able to make it to the end?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622630/0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e/ss_0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e.1920x1080.jpg?t=1797517193",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5270640,
-      "name": "My Little Seedling",
-      "description": "One playthrough. No restarts. Spend a few days with a little Seedling on your desktop: care for him, grow his flower, then collect it to buy toys and decorations for your island. Every day hides new interactions and games to discover together, all the way to a meaningful ending.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270640/c1aca90de5b880edcfb00a966c0e8eac6548e257/ss_c1aca90de5b880edcfb00a966c0e8eac6548e257.1920x1080.jpg?t=1797507832",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5050970,
-      "name": "Dwarf Wars",
-      "description": "Place your base, purchase armies of witless dwarves with no pathfinding, and watch them decimate your friends or shoot themselves in the foot in this physics driven, 2D Auto Battler!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050970/b1a3ca1f291f003b09ccfc6a1ccc134dd716454d/ss_b1a3ca1f291f003b09ccfc6a1ccc134dd716454d.1920x1080.jpg?t=1797292057",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "physics",
-      "score": 7
-    },
-    {
-      "id": 3823670,
-      "name": "Guilt Lurks Below",
-      "description": "Explore the deepest depths of an under ground ocean as you survey the environment by recording audio and taking pictures. Collect fuel found in the caves of these depths. Be careful though, Some thing lurks in these waters.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3823670/fa92fc63f08665ce703df05ae9c87b6d3bd1265f/ss_fa92fc63f08665ce703df05ae9c87b6d3bd1265f.1920x1080.jpg?t=1796699627",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5559490,
-      "name": "In My Living Room",
-      "description": "A 5v5 party shooter on a board game on the coffee table. The dice roll themselves, so fight your way to your square and win its game while everyone is shooting at you. Bring a friend as your buddy, split-screen or online. Jetpacks, tanks, rocket bikes, a dragon, and a vacuum with knives.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559490/71f3c3eb74f068220b78e428ad3f7f1420bd5e1b/ss_71f3c3eb74f068220b78e428ad3f7f1420bd5e1b.1920x1080.jpg?t=1797041540",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5033220,
-      "name": "Crazy Carnivores",
-      "description": "A chaotic couch-competitive sports-like where carnivores hurl herbivores in pinball-style arenas. Carefully distribute and combine double-edged power-ups to create overpowered or crippling builds. Quick and easy fun for a night in with friends. Up to 2v2.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5033220/cd4e41649da831d4c2df6f7ff24943147dff2582/ss_cd4e41649da831d4c2df6f7ff24943147dff2582.1920x1080.jpg?t=1796680897",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "physics",
-      "score": 6
     }
   ]
 }
