@@ -1,6 +1,60 @@
 {
-  "checkedAt": "2026-12-16T22:39:22.266Z",
+  "checkedAt": "2026-12-17T02:52:24.009Z",
   "games": [
+    {
+      "id": 4685010,
+      "name": "Cat Chefs",
+      "description": "You drew a carrot. Your friend threw you a tomato. In Cat Chefs, three players share a kitchen in first-person online co-op. One cat has limited sight, one hears muffled voices and one relies on drawings. Can you solve the kitchen puzzles and serve dinner before it burns?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4685010/00cc9d34f2f8c0c229b7ee3f7b316f92905ea31b/ss_00cc9d34f2f8c0c229b7ee3f7b316f92905ea31b.1920x1080.jpg?t=1797291842",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "incremental",
+      "score": 10
+    },
+    {
+      "id": 5545090,
+      "name": "Planed Together",
+      "description": "Fly chained-together biplanes in a chaotic online co-op adventure for 2–4 players. Carry passengers in a suspended swimming pool, coordinate your turns, and dodge tornadoes. One pilot’s mistake becomes everyone’s problem.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545090/250e6ba3f40ce40ba3f60aed7514dfa2e36d1375/ss_250e6ba3f40ce40ba3f60aed7514dfa2e36d1375.1920x1080.jpg?t=1797367346",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5496070,
+      "name": "The Fickle Wand",
+      "description": "Restore order in a magical wand shop! Sort 1,000 wands by element, maker, and year, master the art of wandkeeping, and uncover the mystery behind the chaos. Enjoy a calmer Classic shift or face mischievous magic in Restless Shift.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496070/50749a58f0314414ca5fae891aa1addf7230f37c/ss_50749a58f0314414ca5fae891aa1addf7230f37c.1920x1080.jpg?t=1797445142",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5375290,
+      "name": "Wall Breaker",
+      "description": "Wall Breaker is a short, incremental digging game where you drill, earn coins, buy upgrades and pick perks to get a little deeper with every run, and find out what’s waiting at the bottom.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375290/7346349a8f424048ac727618dfaa6121e698610d/ss_7346349a8f424048ac727618dfaa6121e698610d.1920x1080.jpg?t=1796736433",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5198810,
+      "name": "Idler Coin Pusher",
+      "description": "Drop coins. Push chips. Build a passive skill tree. a plinko board, a full collectible skin economy with real Steam Inventory items, and coinflips against real players and much more!!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198810/4d684a9111e6eeee4fe753a6283198743f2e5e14/ss_4d684a9111e6eeee4fe753a6283198743f2e5e14.1920x1080.jpg?t=1796728424",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5080340,
+      "name": "Zombie Cleaner",
+      "description": "A top-down incremental cleaning game and loads of gore. The zombie apocalypse isn’t over yet, but humanity is still standing and fighting back. Take out the remaining zombies, clean up the mess and make the world livable again. Includes Co-op mode to play with a friend!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080340/83fd18ea9ffd3906bef95a7cae724bf06703a85e/ss_83fd18ea9ffd3906bef95a7cae724bf06703a85e.1920x1080.jpg?t=1796987980",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
     {
       "id": 4195340,
       "name": "Path of Idle Immortals",
@@ -47,13 +101,49 @@
       "score": 8
     },
     {
-      "id": 3349170,
-      "name": "Tech Tycoon - Tech Company Simulator",
-      "description": "Run a hardware tech company in this business management sim. Build workshops, manage teams, research new technologies, design and sell hardware from PCs and smartphones to advanced components like CPUs and GPUs. Can you survive the ruthless tech world?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3349170/44ed1ac982f7385023a7b67aa1f79f95e91fb45f/ss_44ed1ac982f7385023a7b67aa1f79f95e91fb45f.1920x1080.jpg?t=1796779964",
+      "id": 5283140,
+      "name": "WHAT THE BOOM AM I?",
+      "description": "An online party game for 2–8 players where everyone tries to guess the word on their own forehead! Take turns asking and answering yes-or-no questions across different game modes to figure out your word. Get a NO? Cut a wire on the bomb. Cut the wrong one, and BOOM!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283140/3585953d26d342458b8c8654e5065cd5c895a40f/ss_3585953d26d342458b8c8654e5065cd5c895a40f.1920x1080.jpg?t=1797346847",
       "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "incremental",
+      "mechanic": "party",
       "score": 7
+    },
+    {
+      "id": 5558960,
+      "name": "Paw Trials",
+      "description": "A cat card roguelike inspired by Triple Triad. Place your kittens on a 3x3 board, capture enemy cards by comparing numbers and break the rules with over 200 augments. Face bosses that turn the game upside down and uncover secret rooms.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558960/797670305dc885e3432f57353e16d5e182682e18/ss_797670305dc885e3432f57353e16d5e182682e18.1920x1080.jpg?t=1796872363",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5384040,
+      "name": "Clayboo",
+      "description": "Sculpt clay props, hide them in plain sight, and hunt for other players' creations in Clayboo, a playful multiplayer party game. Fool your friends to score points, knead suspicious objects to uncover hidden clay, and keep your own clay hydrated before it gives you away!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/a92620b03c6c4b1bb03de47d173eb46013b9c493/ss_a92620b03c6c4b1bb03de47d173eb46013b9c493.1920x1080.jpg?t=1797447131",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5212790,
+      "name": "BATTLE SHRIMP",
+      "description": "If you’re a shrimp, fight! BATTLE SHRIMP is a chaotic underwater shooting battle game starring gun-toting shrimp. Master a variety of weapons with a unique combat system where attack and evasion are one, and become the strongest shrimp!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212790/02a88ea2d9565dbb31da9c74e92705c88373c1b9/ss_02a88ea2d9565dbb31da9c74e92705c88373c1b9.1920x1080.jpg?t=1797470085",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 4426570,
+      "name": "Rong",
+      "description": "Battle your way through a dystopian internet to save the future in this Rogue-Like Ping-Pong adventure.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4426570/3caf1d5971158ea804d7a6b1d37573117122e786/ss_3caf1d5971158ea804d7a6b1d37573117122e786.1920x1080.jpg?t=1797030044",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 3257790,
@@ -63,6 +153,24 @@
       "firstSeen": "2026-12-08T16:30:16.175Z",
       "mechanic": "physics",
       "score": 6
+    },
+    {
+      "id": 5252170,
+      "name": "Boomfish",
+      "description": "Captain, open fire! Blast swarms of monster fish in an explosive incremental cannon game. Mix special ammo, secondary weapons, and crew perks for screen-clearing firepower, then haul your loot home. Unlock cannons, train your crew, and claim deep-sea blessings to face giant bosses in deeper seas!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5252170/23053e2cf524e81a79d415d5c572acbcb0c43bfa/ss_23053e2cf524e81a79d415d5c572acbcb0c43bfa.1920x1080.jpg?t=1797162207",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 4848510,
+      "name": "《Bubble Love》戀愛泡沫",
+      "description": "「身為優質男性，控制所有女人是理所當然的。」 反傳統，開局即後宮，戀愛（？）文字遊戲。",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848510/b3703dcb3a4e247f8a4d85ee9bdd3c075a2f80bd/ss_b3703dcb3a4e247f8a4d85ee9bdd3c075a2f80bd.1920x1080.jpg?t=1797046212",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "incremental",
+      "score": 5
     },
     {
       "id": 5625360,
@@ -150,15 +258,6 @@
       "name": "Quota",
       "description": "Quota is a first-person cleaning sim set in a two-square-metre bathroom. Read your daughter's letters, scrub toilets for cash, buy better tools, and meet the daily quota — the more you earn, the more they take.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665100/8f1f04a0b8ba875d020efcfb36d56bbaa059c6ac/ss_8f1f04a0b8ba875d020efcfb36d56bbaa059c6ac.1920x1080.jpg?t=1796698255",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5649670,
-      "name": "The Car Dealer 2",
-      "description": "Run a used car dealership from a cramped street garage to a premium showroom. Find cars on your phone, haggle with sellers, check the inspection report, fix them up at the industrial zone, drive them across the city and sell them to customers who walk through your door.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649670/7fd8d31d1320681131cf0a3708a3c2d7ed7ff2a4/ss_7fd8d31d1320681131cf0a3708a3c2d7ed7ff2a4.1920x1080.jpg?t=1796675032",
       "firstSeen": "2026-12-08T04:56:24.099Z",
       "mechanic": "simulator",
       "score": 8
@@ -425,6 +524,15 @@
       "score": 6
     },
     {
+      "id": 5540470,
+      "name": "Almost Settled",
+      "description": "A funny life sim with ragdoll physics and puzzles. Max has 30 days to settle into a new town: find a job, fix his house and make friends. Haul furniture, throw things and drive a bus full of passengers—before it all falls apart.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540470/7a10f00fe54f646e46a437b00814169dbe31af2b/ss_7a10f00fe54f646e46a437b00814169dbe31af2b.1920x1080.jpg?t=1796597868",
+      "firstSeen": "2026-12-06T23:24:58.872Z",
+      "mechanic": "physics",
+      "score": 9
+    },
+    {
       "id": 5668540,
       "name": "Bumholes in the Sky",
       "description": "You and your mates are pigeons. Steal chips, snatch sandwiches, then poop on the people of Lower Plopton: Brenda at the supermarket, a big shot in a suit, the Mayor himself. Online co-op for 1-4 pigeons, and everyone has to land one.",
@@ -432,114 +540,6 @@
       "firstSeen": "2026-12-06T23:24:58.872Z",
       "mechanic": "party",
       "score": 8
-    },
-    {
-      "id": 5540470,
-      "name": "Almost Settled",
-      "description": "A funny life sim with ragdoll physics and puzzles. Max has 30 days to settle into a new town: find a job, fix his house and make friends. Haul furniture, throw things and drive a bus full of passengers—before it all falls apart.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540470/7a10f00fe54f646e46a437b00814169dbe31af2b/ss_7a10f00fe54f646e46a437b00814169dbe31af2b.1920x1080.jpg?t=1796597868",
-      "firstSeen": "2026-12-06T23:24:58.872Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5609130,
-      "name": "殺手坦克 TK KILLER",
-      "description": "Turn-based artillery combat where terrain is the weapon. 15 tanks, 4 factions, 45 skills, rage-fueled ultimates. Maps are fully destructible: dig craters, cut bridges, topple pillars. Wind and elevation decide each shot. Five themed maps, four AI levels, 4-player online and LAN.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609130/ddb9fd01661fd94cd90d9a37d2cff4b38e304f50/ss_ddb9fd01661fd94cd90d9a37d2cff4b38e304f50.1920x1080.jpg?t=1796578026",
-      "firstSeen": "2026-12-06T23:24:58.872Z",
-      "mechanic": "physics",
-      "score": 7
-    },
-    {
-      "id": 5537520,
-      "name": "Chaos Workshop",
-      "description": "Create chaos in a single-player physics sandbox. Spawn ragdolls, vehicles, weapons, and machines; stage AI battles, unleash a black hole, or test your aim in cannon challenges. Slow time and replay the destruction from cinematic angles.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537520/963836cce34b86905a089fdceb32d154face37f1/ss_963836cce34b86905a089fdceb32d154face37f1.1920x1080.jpg?t=1797203003",
-      "firstSeen": "2026-12-06T23:24:58.872Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5671520,
-      "name": "SKYCORPS: Versus",
-      "description": "The nine SKYCORPS heroes settle it head to head: up to four friends, on one couch or online via Steam, fly, blast and beam-clash through breaking arenas. Lock beams, mash out Rush Clashes, chain named combos and unleash a Final Stroke. Sky Races, sports, tournaments and a co-op Static Raid.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671520/17c3b3af11d87a94d60b0c56093394894d1167ad/ss_17c3b3af11d87a94d60b0c56093394894d1167ad.1920x1080.jpg?t=1797279854",
-      "firstSeen": "2026-12-06T23:24:58.872Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 5597440,
-      "name": "One Million Nuts",
-      "description": "4-player co-op squirrel chaos! A garden buried under one million hazelnuts and a storehouse waiting to be filled. Team up with up to 3 friends, haul every nut home, and pick a new upgrade card each time you hit a delivery goal.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597440/9cfb7005e09741ad3bde80b7a0f6167c7c417748/ss_9cfb7005e09741ad3bde80b7a0f6167c7c417748.1920x1080.jpg?t=1796563362",
-      "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5673750,
-      "name": "Unhappy Campers",
-      "description": "A chaotic co-op road trip for up to 8 friends. Drive a battered motorhome into the mountains, fix breakdowns by hand, get flattened by moose and stampeding bison, and hunt 16 cryptids with a polaroid camera, all over proximity voice chat.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673750/f4aae01c0d7d92ae3cdf124a0610d56f2c941b9f/ss_f4aae01c0d7d92ae3cdf124a0610d56f2c941b9f.1920x1080.jpg?t=1797162965",
-      "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5775040,
-      "name": "Farming Rush",
-      "description": "Cozy island, chaotic harvest! A third-person 3D farming incremental game. Just run through your fields to plant, water and harvest in one go. Harvest, sell, upgrade, and watch your Gold sprout extra digits. A small farm that started with 2 Gold: how far can it grow?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5775040/ab961c85d85a0b2abf883b59988113735c618037/ss_ab961c85d85a0b2abf883b59988113735c618037.1920x1080.jpg?t=1797398133",
-      "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5666160,
-      "name": "One Million Tomatoes: Sun-Dried Harvest",
-      "description": "A relaxing incremental, about 3 hours long: 1,000,000 sun-dried tomatoes on one tarp, and you start with your bare hands. Rake, shovel, sell, upgrade, then bring in a vacuum cart and a cow. What happens at one million?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666160/6db1c2d82f571416515ebe286ff6ae06e2bf3d15/ss_6db1c2d82f571416515ebe286ff6ae06e2bf3d15.1920x1080.jpg?t=1796571174",
-      "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4780560,
-      "name": "Unboxed: Idle Case Tycoon",
-      "description": "Open cases, collect rare weapon skins, and build a fully automated skin business. Upgrade your auto-openers, fill your Vault, and outbid the bots in the Auction House. One more case. Always one more.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4780560/4bdf606ba97fda682a516835f609d7ff2a2f6867/ss_4bdf606ba97fda682a516835f609d7ff2a2f6867.1920x1080.jpg?t=1796824818",
-      "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5674680,
-      "name": "Let's Pool",
-      "description": "Pool where you win by playing better. Real ball physics, an eighteen-night career from Rookie to Legend, eighteen trick shots, thirteen lessons and your own house rules. Play friends online through Steam or on one screen. Every cue and cloth is earned at the table: nothing to buy, no ads.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5674680/d8170de3db7c02d8d42747527d713a3fd1eeb77e/ss_d8170de3db7c02d8d42747527d713a3fd1eeb77e.1920x1080.jpg?t=1797079053",
-      "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5651200,
-      "name": "Wonder Nook",
-      "description": "Wonder Nook is a relaxing pixel-art decorating game. Complete open-ended challenges to unlock more items and room layouts, and return to your cozy home anytime to keep fine-tuning every detail.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651200/21eca60b2b6dfae30b2ca143fbe6eea9886f530c/ss_21eca60b2b6dfae30b2ca143fbe6eea9886f530c.1920x1080.jpg?t=1796611223",
-      "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4915950,
-      "name": "Anvil United!",
-      "description": "Anvil United! is a action-adventure for up to four players focused on crafting, management and skill. Gather materials, follow recipes, avoid hazards, optimize and manage your team. Become a legendary blacksmith and save the Kingdom!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4915950/2c7873bcf10fc8cf21bb7738833ad1382e45a7ff/ss_2c7873bcf10fc8cf21bb7738833ad1382e45a7ff.1920x1080.jpg?t=1796736429",
-      "firstSeen": "2026-12-06T17:15:14.364Z",
-      "mechanic": "party",
-      "score": 6
     }
   ]
 }
