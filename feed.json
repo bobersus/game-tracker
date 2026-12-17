@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2026-12-17T09:35:12.635Z",
+  "checkedAt": "2026-12-17T16:00:24.509Z",
   "games": [
+    {
+      "id": 5595210,
+      "name": "One More Floor!",
+      "description": "Start a construction company with your friends (1-4 players) and take on wild tower-building contracts. The more carefully you build, the more residents will move in. But every floor you add makes the tower harder to balance. Keep an eye on the tilt and decide whether to risk one more floor.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595210/91c05391fac72068263f4768e260fa629888fb4c/ss_91c05391fac72068263f4768e260fa629888fb4c.1920x1080.jpg?t=1797200589",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 2868480,
       "name": "Watch Out!",
@@ -9,6 +18,105 @@
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5568450,
+      "name": "Bonko",
+      "description": "Build your own stretch of an obstacle course, link it with your friends’ creations, and race to the finish! BONKO is a physics-based multiplayer party game where everyone helps build the course they’ll have to survive.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568450/c630d6087223efe7a391debc88aa4efc19aa5ca6/ss_c630d6087223efe7a391debc88aa4efc19aa5ca6.1920x1080.jpg?t=1796977417",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5506670,
+      "name": "Washout",
+      "description": "Make the river do your gold mining. Dig channels, build dams and unleash floods to uncover buried gold. Watch simulated water carve through mountains, upgrade your tools and tackle increasingly challenging landscapes in this physics-based sandbox.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5506670/5f01471154ff292c079bf886147b7c34320d3249/ss_5f01471154ff292c079bf886147b7c34320d3249.1920x1080.jpg?t=1797104981",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5377850,
+      "name": "Hooking the Leviathan",
+      "description": "Hooking the Leviathan is a top-down deep-sea fishing incremental game. Catch new fish, explore new waters, master new skills, and finally catch the legendary Leviathan.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377850/4a27ffe96adca206df037e8eaa53beb515fc5d3a/ss_4a27ffe96adca206df037e8eaa53beb515fc5d3a.1920x1080.jpg?t=1797166220",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5365370,
+      "name": "Survive in Spaceshit - THE REVERSAL",
+      "description": "Your ship is falling apart and the universe is collapsing behind you. Grab up to 5 friends in this chaotic online co-op: put out fires, seal breaches, carry plates together and clear 50+ minigames while everything breaks at once. How long can your crew keep the ship together?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365370/1d22f4e36e9f15f9a163b5d5df59479559f0fccc/ss_1d22f4e36e9f15f9a163b5d5df59479559f0fccc.1920x1080.jpg?t=1796774302",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4816000,
+      "name": "ChessRogue",
+      "description": "Take on a chess engine that doesn't lose, armed with new ways to win. In this chess roguelite you battle through over 130 hand-picked positions and collect items and powers that give your pieces new moves, poison their attackers, and raise them from the dead as you climb 12 levels to conquer AI",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816000/ff7dc72dd6b30d64dad48bd9d68b7babaca98836/ss_ff7dc72dd6b30d64dad48bd9d68b7babaca98836.1920x1080.jpg?t=1796826203",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 3928180,
+      "name": "Logistik",
+      "description": "Build, schedule, and grow your rail network to fulfill transportation demands. Optimize paths around forests, mountains and rivers, and balance fuel costs. Across real-world continents or on endlessly unique maps, build the best railway company, one train at a time!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3928180/552a23073919c8b5abafbf0328d19a74f7d4c948/ss_552a23073919c8b5abafbf0328d19a74f7d4c948.1920x1080.jpg?t=1796837823",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 3591510,
+      "name": "Frutiger Space",
+      "description": "Frutiger Space is a social multiplayer game that brings the optimistic vibes of the mid-2000s internet to life. Everything here is yours to make: dress up your Webiie, decorate your page and home, build tracks to race Dorfins above the clouds and share it all with friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3591510/d0e2de16180a8e6c15aaed381a6f1f7b5c7fd22c/ss_d0e2de16180a8e6c15aaed381a6f1f7b5c7fd22c.1920x1080.jpg?t=1796753987",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5633250,
+      "name": "Polish Prototype",
+      "description": "Your job as the commander of a Prototype Polish 10TP tank is to escape the German invasion and travel to Romania in order to keep the prototype tank out of German hands. Good luck. ",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633250/10182f4a2df0f3ff1615f21e371ed7dcf73f2f3d/ss_10182f4a2df0f3ff1615f21e371ed7dcf73f2f3d.1920x1080.jpg?t=1796715509",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5631210,
+      "name": "Corner Kings",
+      "description": "Inherit a run-down kiosk in 1994 and punch, scheme and idle your way up from street corner to kingpin. Build a crew of misfits, take over shops across eight districts and bring down the Baron who owns the city – one knockout at a time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631210/237589bd12bf7d9d9918d2147a87f0be34d39b8c/ss_237589bd12bf7d9d9918d2147a87f0be34d39b8c.1920x1080.jpg?t=1796770680",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5615900,
+      "name": "罐头避难所(TinCanShelter)",
+      "description": "A lonely yet warm, quiet idle “search, fight, extract” game. After a doomsday incident makes a whole city vanish, you and survivor kitten Guanguan build the TinCanShelter: scavenge, craft gear, fight remaining foes, survive, and uncover the truth.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615900/7b4db9e42e9d6d5f0acec96426579bd787c7b4e3/ss_7b4db9e42e9d6d5f0acec96426579bd787c7b4e3.1920x1080.jpg?t=1796987144",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 4958490,
+      "name": "Teeth, Claws & Football",
+      "description": "Stomp, bite, score! Team up or go head-to-head to see who rules the pitch! Pick your favorite animals, unleash special abilities, and watch out for surprises on the field and your opponent’s dirty tricks.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4958490/53f3a4e90d6b3143f09872111d98926f0e35ef84/ss_53f3a4e90d6b3143f09872111d98926f0e35ef84.1920x1080.jpg?t=1797418380",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "party",
+      "score": 6
     },
     {
       "id": 3063400,
@@ -27,6 +135,15 @@
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "incremental",
       "score": 6
+    },
+    {
+      "id": 5539360,
+      "name": "GymShot",
+      "description": "A PvP roguelite twin-stick shooter for 1-4 players where your build stacks until every shot splits, bounces and homes in on your friends. Loot, train and shop between short arena fights, team up when a boss walks in, then go straight back to shooting each other. Couch, online or solo against bots.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539360/4d4e90267ec19c0433601a19db209d30b47f4a3d/ss_4d4e90267ec19c0433601a19db209d30b47f4a3d.1920x1080.jpg?t=1797498587",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "party",
+      "score": 5
     },
     {
       "id": 4685010,
@@ -70,7 +187,7 @@
       "description": "A 2–8 player mining party game. Everyone digs for treasure in the same mine, then has to haul it back to the surface before the water rises. Careful: the block under your feet can be dug by anyone.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702830/204826f09f95e2bf8631a8e812bb5066158eac00/ss_204826f09f95e2bf8631a8e812bb5066158eac00.1920x1080.jpg?t=1797044756",
       "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "physics",
+      "mechanic": "party",
       "score": 8
     },
     {
@@ -105,15 +222,6 @@
       "name": "Wall Breaker",
       "description": "Wall Breaker is a short, incremental digging game where you drill, earn coins, buy upgrades and pick perks to get a little deeper with every run, and find out what’s waiting at the bottom.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375290/7346349a8f424048ac727618dfaa6121e698610d/ss_7346349a8f424048ac727618dfaa6121e698610d.1920x1080.jpg?t=1796736433",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5198810,
-      "name": "Idler Coin Pusher",
-      "description": "Drop coins. Push chips. Build a passive skill tree. a plinko board, a full collectible skin economy with real Steam Inventory items, and coinflips against real players and much more!!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198810/4d684a9111e6eeee4fe753a6283198743f2e5e14/ss_4d684a9111e6eeee4fe753a6283198743f2e5e14.1920x1080.jpg?t=1796728424",
       "firstSeen": "2026-12-08T16:30:16.175Z",
       "mechanic": "incremental",
       "score": 8
@@ -326,15 +434,6 @@
       "score": 9
     },
     {
-      "id": 5050970,
-      "name": "Dwarf Wars",
-      "description": "Place your base, purchase armies of witless dwarves with no pathfinding, and watch them decimate your friends or shoot themselves in the foot in this physics driven, 2D Auto Battler!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050970/b1a3ca1f291f003b09ccfc6a1ccc134dd716454d/ss_b1a3ca1f291f003b09ccfc6a1ccc134dd716454d.1920x1080.jpg?t=1797292057",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "physics",
-      "score": 9
-    },
-    {
       "id": 5682180,
       "name": "Three Kingdoms: Ten Thousand Strong",
       "description": "An incremental auto battler of the Three Kingdoms. From the Yellow Turbans to the war of Shu, Wei and Wu, tens of thousands clash on one field. Raise barracks, hold your walls, drive the front into the enemy camp, and watch Guan Yu, Cao Cao and Sun Ce carve through the horde as your army grows.",
@@ -392,7 +491,7 @@
       "id": 5622630,
       "name": "Deliver IT",
       "description": "Step into the everyday chaos of IT support and being the intern technician. Solve problems, deliver equipment, and tackle requests as you keep the workplace running!. With a mysterie lurking in the shadows, will you be able to make it to the end?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622630/0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e/ss_0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e.1920x1080.jpg?t=1797189111",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622630/0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e/ss_0927e6427e6bfda4617c0df4fb0cb9cb5ca7ef0e.1920x1080.jpg?t=1797517193",
       "firstSeen": "2026-12-08T04:56:24.099Z",
       "mechanic": "incremental",
       "score": 8
@@ -401,10 +500,19 @@
       "id": 5270640,
       "name": "My Little Seedling",
       "description": "One playthrough. No restarts. Spend a few days with a little Seedling on your desktop: care for him, grow his flower, then collect it to buy toys and decorations for your island. Every day hides new interactions and games to discover together, all the way to a meaningful ending.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270640/c1aca90de5b880edcfb00a966c0e8eac6548e257/ss_c1aca90de5b880edcfb00a966c0e8eac6548e257.1920x1080.jpg?t=1797260274",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270640/c1aca90de5b880edcfb00a966c0e8eac6548e257/ss_c1aca90de5b880edcfb00a966c0e8eac6548e257.1920x1080.jpg?t=1797507832",
       "firstSeen": "2026-12-08T04:56:24.099Z",
       "mechanic": "simulator",
       "score": 8
+    },
+    {
+      "id": 5050970,
+      "name": "Dwarf Wars",
+      "description": "Place your base, purchase armies of witless dwarves with no pathfinding, and watch them decimate your friends or shoot themselves in the foot in this physics driven, 2D Auto Battler!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050970/b1a3ca1f291f003b09ccfc6a1ccc134dd716454d/ss_b1a3ca1f291f003b09ccfc6a1ccc134dd716454d.1920x1080.jpg?t=1797292057",
+      "firstSeen": "2026-12-08T04:56:24.099Z",
+      "mechanic": "physics",
+      "score": 7
     },
     {
       "id": 3823670,
@@ -414,15 +522,6 @@
       "firstSeen": "2026-12-08T04:56:24.099Z",
       "mechanic": "incremental",
       "score": 7
-    },
-    {
-      "id": 5604990,
-      "name": "Centimental",
-      "description": "Write ridiculous greeting cards for a living and pay rent every night. Coming up short? Gus, a loveable, incorrigible spider grandpa, will buy anything: your Backspace, your pinkies, the letter E. Items and sold keys multiply your pay, but make every quirky card a challenge.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604990/5b717302f32c2ecf3db138ecb53cec3bfa8b4b47/ss_5b717302f32c2ecf3db138ecb53cec3bfa8b4b47.1920x1080.jpg?t=1796672756",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "physics",
-      "score": 6
     },
     {
       "id": 5559490,
@@ -441,105 +540,6 @@
       "firstSeen": "2026-12-08T04:56:24.099Z",
       "mechanic": "physics",
       "score": 6
-    },
-    {
-      "id": 5783060,
-      "name": "No Honest Guests",
-      "description": "Trust your friends. Question their alibis. No Honest Guests is a first-person social deduction horror game for 3–10 players. Search a mansion, complete tasks, and escape while hidden imposters sabotage your plans, set traps, and turn guests against each other.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783060/10be680e068b77d20e78e3938dc77090ce22d0c6/ss_10be680e068b77d20e78e3938dc77090ce22d0c6.1920x1080.jpg?t=1796959789",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 5655910,
-      "name": "The Simulation Project",
-      "description": "Build a civilization inside a hidden simulation. Generate processing power, expand your population, advance intelligence, and keep your inhabitants distracted. Their greatest discovery could also be your biggest failure: the truth about their world.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655910/a055131f77f327bc848142276cdee1ee16e6dcc6/ss_a055131f77f327bc848142276cdee1ee16e6dcc6.1920x1080.jpg?t=1796683881",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5568530,
-      "name": "Portbound",
-      "description": "A 2-4 player turn-based naval board game. Spin the compass, trade between ports and backstab your friends with powder kegs, arson, customs reports, hired pirates and monster bait. The giant monster ZIKERTIROS and vortex EMCUKLARUS hunt you all. Play online with friends or solo against smart bots.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568530/e851572e5b74cc7d27eaf734f70afa32166b72cf/ss_e851572e5b74cc7d27eaf734f70afa32166b72cf.1920x1080.jpg?t=1796667699",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 3438450,
-      "name": "Wurloks",
-      "description": "Wurloks is a chaotic PvP spell brawler for up to 4 players. Draft spells, build powerful combinations, and outplay your friends in randomly generated, fully destructible arenas.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3438450/8d79768093d27a1f4af5bf14b9b66aa6f1964101/ss_8d79768093d27a1f4af5bf14b9b66aa6f1964101.1920x1080.jpg?t=1797452492",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 5650570,
-      "name": "Ragdoll Hotel Simulator",
-      "description": "A funny physics-based hotel sim with floppy ragdoll guests. Check them in, drag them to bed and pose them exactly how they asked to sleep. Dress them, tuck them in, clean up the mess. Play solo or in online co-op, earn money, renovate rooms and take your hotel from 1 to 5 stars.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650570/ba654afcd4d1809b1802e25f090a82ce6dc21d56/ss_ba654afcd4d1809b1802e25f090a82ce6dc21d56.1920x1080.jpg?t=1797267059",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
-      "id": 5589080,
-      "name": "Hangang Mart: Korean Convenience Store Simulator",
-      "description": "Take over your grandmother’s run-down kiosk in a Seoul riverside park and grow it into a 215 m² landmark store. Order stock, fill shelves, scan barcodes, check IDs, plan your layout and deal with outrageous customers through the seasons by the Han River, solo or in online co-op for up to 4 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589080/bbd408e445a218b37392397d34b890d8c8b06899/ss_bbd408e445a218b37392397d34b890d8c8b06899.1920x1080.jpg?t=1797249208",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "incremental",
-      "score": 9
-    },
-    {
-      "id": 5789300,
-      "name": "Fidget Dodge",
-      "description": "One fidget spinner. A screen full of bullets. How long can you survive? Let a bullet skim the tip of a wing for a Dodge bonus. No way through? Hit Dodge Time with Mint! Weave through obstacles, dodge falling meteors, and break this week’s high score.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789300/02a00586b970e81358dfc8f32bb362c83eabeda3/ss_02a00586b970e81358dfc8f32bb362c83eabeda3.1920x1080.jpg?t=1796614617",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5675220,
-      "name": "Tinksmith",
-      "description": "A tiny pixel-art blacksmith lives on your taskbar and forges while you use your PC. Type, click and play as usual: about every half hour of activity finishes a new item. Collect hats, hammers, anvils, weapons and gems, climb the monthly ranking and trade your rare finds. Small and cozy.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675220/0a98b0f59859e94a308e9a9d23091223262086cb/ss_0a98b0f59859e94a308e9a9d23091223262086cb.1920x1080.jpg?t=1797005877",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5591300,
-      "name": "Get Lost",
-      "description": "Everyone looks the same. Now try to get lost and win. Hide in the crowd. Punch your friends. Grab a pickup, sneak out, hide under cover, or dodge the chaos. A party game for up to 8 players on one screen.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591300/b50fa3a43c186fe1330010a8113014d847ab41ed/ss_b50fa3a43c186fe1330010a8113014d847ab41ed.1920x1080.jpg?t=1796656287",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5346540,
-      "name": "Brickin' A Toy Town",
-      "description": "Smash cubes, build adorable houses, and create the toy town of your dreams! Enjoy satisfying destruction, unlock and level up all kinds of helpers and automations. Choose a charming theme or mix and match everything to make your little world truly yours!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346540/ac8ca973c0bcea3fe1f2ac17165d232896dee9f3/ss_ac8ca973c0bcea3fe1f2ac17165d232896dee9f3.1920x1080.jpg?t=1796717006",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 4895030,
-      "name": "Backrooms Clicker",
-      "description": "NO ONE HEARS SCREAMS THROUGH THE THICK WALLS OF THE LIMINAL SPACE. Backrooms Clicker is an analog horror idler. Click to drain anomalies, level up your hazmat operative, and send them into the deep field where the entities wait. Bank your loot or lose it.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895030/4b64b449420c3bd91ce8fa20408a5fd3662b570a/ss_4b64b449420c3bd91ce8fa20408a5fd3662b570a.1920x1080.jpg?t=1797165554",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "incremental",
-      "score": 8
     }
   ]
 }
