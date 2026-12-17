@@ -1,6 +1,105 @@
 {
-  "checkedAt": "2026-12-17T20:27:20.302Z",
+  "checkedAt": "2026-12-17T23:47:59.245Z",
   "games": [
+    {
+      "id": 5612850,
+      "name": "Has Anyone Seen the Code?",
+      "description": "A bomb is ticking under a government records hall, and the only copy of the disarm code went through the shredder. Dig through a mountain of shredded paperwork with up to three friends, sell it by the bale, and buy absurd machines until the code turns up.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612850/b813f2a1dacdc46512c8249bde5b81132b15acf6/ss_b813f2a1dacdc46512c8249bde5b81132b15acf6.1920x1080.jpg?t=1796822153",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5594830,
+      "name": "Domino Land: Stack & Topple",
+      "description": "A physics-based co-op building game for 1–4 players. Set up dominoes for Domino Land's shows, tame the troublemakers who snuck in early, then topple the first domino and watch tens of thousands fall in a spectacular display of domino art and tricks.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594830/2e1f233955b8a4d19d6c3ee78a3904b725173682/ss_2e1f233955b8a4d19d6c3ee78a3904b725173682.1920x1080.jpg?t=1797415146",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "physics",
+      "score": 10
+    },
+    {
+      "id": 5321330,
+      "name": "Color Me Crazy!",
+      "description": "Mix colors, haul buckets, and put brushes, rollers, and paint guns to work on an enormous canvas. Race the clock to paint a masterpiece, then zoom out to see what you really painted in this chaotic first-person co-op paint-by-numbers game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5321330/98966518c55645e18e688bf747e966fe4f18956a/ss_98966518c55645e18e688bf747e966fe4f18956a.1920x1080.jpg?t=1796834645",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "incremental",
+      "score": 10
+    },
+    {
+      "id": 5627850,
+      "name": "Let's Be The Forge Master!",
+      "description": "Mine, forge, enhance, sell. Upgrade the skill tree, unlock automation, and keep pushing for higher enhancement levels. In short, let's be the Forge Master!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627850/ef0f4e47ed6489ef460e344578ec55f9a051c594/ss_ef0f4e47ed6489ef460e344578ec55f9a051c594.1920x1080.jpg?t=1796827071",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5423140,
+      "name": "Scrap Together",
+      "description": "Scrap Together is a satisfying co op salvage yard sim. Pick through a mountain of scrap, blast away the rust to reveal what you've found, then melt it down or sell it on. Stack bars, fill pallets, buy bigger machines and automate the yard with cranes and belts until the heap is gone.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423140/a3d348d9e664b27df9b50580566e71821eda0f7b/ss_a3d348d9e664b27df9b50580566e71821eda0f7b.1920x1080.jpg?t=1796800851",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5116940,
+      "name": "ciaocargo",
+      "description": "Master the art of truck driving in this minimalist 2D top-down physics simulator set in Italy. Navigate tight Mediterranean streets and perfect your parking geometry. Relax in the stress-free Zen mode, or push your precision driving skills to the absolute limit in Time Attack.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116940/995f045ef50b173700e2e638d4611f9c4ccd4ba5/ss_995f045ef50b173700e2e638d4611f9c4ccd4ba5.1920x1080.jpg?t=1796814202",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 3208010,
+      "name": "Mojing",
+      "description": "Grow a penjing, the Chinese art that bonsai grew from. Start with a small sapling and watch it grow. Will it be a plum, birch or a more traditional pine? Trim the branches, guide them with wires, or just leave it be and admire it quietly. Most importantly, don't rush. You have time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208010/245178168a384d83e879aaa025e7f6a934b69cfc/ss_245178168a384d83e879aaa025e7f6a934b69cfc.1920x1080.jpg?t=1797140033",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 1143070,
+      "name": "Dynasty of the Sands",
+      "description": "Rise as Pharaoh and build a civilization in this ancient Egyptian city builder. Grow a fragile camp along the Nile into a thriving dynasty across eight Eras. Master the floods, bring life to the desert with canals, raise monuments, and seek the favour of the gods.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143070/6aee745964334d9f4eeb36a697339479816037a5/ss_6aee745964334d9f4eeb36a697339479816037a5.1920x1080.jpg?t=1796821895",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5628110,
+      "name": "OneShot: The Pancake Episode",
+      "description": "A special interactive cooking lesson in OneShot Cafe, the coffee shop AU where nobody dies.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628110/7f663925ced77f204b7b02d0adef3265c62c2c7b/ss_7f663925ced77f204b7b02d0adef3265c62c2c7b.1920x1080.jpg?t=1796986186",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4982000,
+      "name": "Operation Backstab",
+      "description": "Split-screen spy duel in low-res pixel art! Search a maze of rooms for secret documents, rig doors and furniture with deadly traps, and outsmart your rival in split-screen – or take on the AI. Endless procedural levels, submachine gun shootouts, and a brand-new soundtrack by Chris Huelsbeck.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982000/e05976d74e69361a3ce7e63ee3c9ea41414f31a9/ss_e05976d74e69361a3ce7e63ee3c9ea41414f31a9.1920x1080.jpg?t=1796818375",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 3340830,
+      "name": "Idle Cave Miner 2",
+      "description": "Idle Cave Miner 2 is an idle incremental game about mining resources, crafting items, and improving your team of miners. Discover unique worlds, battle monsters, and strengthen your team on your quest to explore the mines, and find out what secrets lay at the bottom.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3340830/4a25c4da7609a2277be916ed691072a47620ce41/ss_4a25c4da7609a2277be916ed691072a47620ce41.1920x1080.jpg?t=1796804313",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
     {
       "id": 5666350,
       "name": "PADUBADU",
@@ -15,15 +114,6 @@
       "name": "One More Floor!",
       "description": "Start a construction company with your friends (1-4 players) and take on wild tower-building contracts. The more carefully you build, the more residents will move in. But every floor you add makes the tower harder to balance. Keep an eye on the tilt and decide whether to risk one more floor.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595210/91c05391fac72068263f4768e260fa629888fb4c/ss_91c05391fac72068263f4768e260fa629888fb4c.1920x1080.jpg?t=1797200589",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 2868480,
-      "name": "Watch Out!",
-      "description": "Fight your friends in a chaotic TV show as cardboard characters! Punch, throw tomatoes, use crazy items and dodge wild events like giant fans, cannons, sharks and sweepers. Choose your character, wear ridiculous hats, and overpower your friends. (•_•)ノ˜⌒˜🍅 WATCH OUT!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868480/f70332e75c1ba5d0df8b4c325b790ec352ab33f4/ss_f70332e75c1ba5d0df8b4c325b790ec352ab33f4.1920x1080.jpg?t=1796900218",
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "party",
       "score": 10
@@ -70,7 +160,7 @@
       "description": "A tiny train runs along the edge of your screen while you work or study. Deliver goods, grow your village, grant your residents' wishes and travel through four eras on focus trips – from steam locomotive to maglev.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675090/4c3bcd7951089cd48d1ebcef42639bf3e6c14cb6/ss_4c3bcd7951089cd48d1ebcef42639bf3e6c14cb6.1920x1080.jpg?t=1796758174",
       "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "simulator",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -153,6 +243,24 @@
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "simulator",
       "score": 8
+    },
+    {
+      "id": 2868480,
+      "name": "Watch Out!",
+      "description": "Fight your friends in a chaotic TV show as cardboard characters! Punch, throw tomatoes, use crazy items and dodge wild events like giant fans, cannons, sharks and sweepers. Choose your character, wear ridiculous hats, and overpower your friends. (•_•)ノ˜⌒˜🍅 WATCH OUT!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868480/f70332e75c1ba5d0df8b4c325b790ec352ab33f4/ss_f70332e75c1ba5d0df8b4c325b790ec352ab33f4.1920x1080.jpg?t=1796900218",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5789080,
+      "name": "COZEN",
+      "description": "Cozen is an asymmetrical multiplayer horror game for groups of friends. Survivors sneak through a dark port to carry out capsules holding pieces of the monster. One player is the monster, hunting them down to take its pieces back. Grab your friends and try not to scream.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789080/e87f97db66b20caaeaa0ef97b4f5d1009d0e423e/ss_e87f97db66b20caaeaa0ef97b4f5d1009d0e423e.1920x1080.jpg?t=1796778128",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "party",
+      "score": 7
     },
     {
       "id": 5690030,
@@ -245,15 +353,6 @@
       "score": 5
     },
     {
-      "id": 5539360,
-      "name": "GymShot",
-      "description": "A PvP roguelite twin-stick shooter for 1-4 players where your build stacks until every shot splits, bounces and homes in on your friends. Loot, train and shop between short arena fights, team up when a boss walks in, then go straight back to shooting each other. Couch, online or solo against bots.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539360/4d4e90267ec19c0433601a19db209d30b47f4a3d/ss_4d4e90267ec19c0433601a19db209d30b47f4a3d.1920x1080.jpg?t=1797498587",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
       "id": 4685010,
       "name": "Cat Chefs",
       "description": "You drew a carrot. Your friend threw you a tomato. In Cat Chefs, three players share a kitchen in first-person online co-op. One cat has limited sight, one hears muffled voices and one relies on drawings. Can you solve the kitchen puzzles and serve dinner before it burns?",
@@ -266,7 +365,7 @@
       "id": 5545090,
       "name": "Planed Together",
       "description": "Fly chained-together biplanes in a chaotic online co-op adventure for 2–4 players. Carry passengers in a suspended swimming pool, coordinate your turns, and dodge tornadoes. One pilot’s mistake becomes everyone’s problem.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545090/250e6ba3f40ce40ba3f60aed7514dfa2e36d1375/ss_250e6ba3f40ce40ba3f60aed7514dfa2e36d1375.1920x1080.jpg?t=1797367346",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545090/250e6ba3f40ce40ba3f60aed7514dfa2e36d1375/ss_250e6ba3f40ce40ba3f60aed7514dfa2e36d1375.1920x1080.jpg?t=1797550466",
       "firstSeen": "2026-12-08T16:30:16.175Z",
       "mechanic": "party",
       "score": 9
@@ -441,105 +540,6 @@
       "firstSeen": "2026-12-08T16:30:16.175Z",
       "mechanic": "physics",
       "score": 6
-    },
-    {
-      "id": 5384040,
-      "name": "Clayboo",
-      "description": "Sculpt clay props, hide them in plain sight, and hunt for other players' creations in Clayboo, a playful multiplayer party game. Fool your friends to score points, knead suspicious objects to uncover hidden clay, and keep your own clay hydrated before it gives you away!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/a92620b03c6c4b1bb03de47d173eb46013b9c493/ss_a92620b03c6c4b1bb03de47d173eb46013b9c493.1920x1080.jpg?t=1797497478",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5212790,
-      "name": "BATTLE SHRIMP",
-      "description": "If you’re a shrimp, fight! BATTLE SHRIMP is a chaotic underwater shooting battle game starring gun-toting shrimp. Master a variety of weapons with a unique combat system where attack and evasion are one, and become the strongest shrimp!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212790/02a88ea2d9565dbb31da9c74e92705c88373c1b9/ss_02a88ea2d9565dbb31da9c74e92705c88373c1b9.1920x1080.jpg?t=1797470085",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 4426570,
-      "name": "Rong",
-      "description": "Battle your way through a dystopian internet to save the future in this Rogue-Like Ping-Pong adventure.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4426570/3caf1d5971158ea804d7a6b1d37573117122e786/ss_3caf1d5971158ea804d7a6b1d37573117122e786.1920x1080.jpg?t=1797030044",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 3257790,
-      "name": "Farked",
-      "description": "Farkle has gone rogue. Step into a high-stakes, retro-futuristic world where strategy, physics, and high-risk &quot;gambling&quot; meet classic dice rolling. Build outrageous combinations, outsmart floor bosses, and work your way up the elevator to financial freedom. Will you master the odds, or get Farked?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3257790/302c14f7d29e5e5c4a760b25d695115237b9f321/ss_302c14f7d29e5e5c4a760b25d695115237b9f321.1920x1080.jpg?t=1797249018",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5629860,
-      "name": "Lurkers Labyrinth",
-      "description": "A first-person horror maze where you hunt for a trophy, fuses, a key or a torch in the dark. Friends vote the monsters in from their phones, and every monster has one rule you have to learn.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629860/c34c688e91cace2cf88080615bc6cf95bd02a258/ss_c34c688e91cace2cf88080615bc6cf95bd02a258.1920x1080.jpg?t=1796754485",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 5252170,
-      "name": "Boomfish",
-      "description": "Captain, open fire! Blast swarms of monster fish in an explosive incremental cannon game. Mix special ammo, secondary weapons, and crew perks for screen-clearing firepower, then haul your loot home. Unlock cannons, train your crew, and claim deep-sea blessings to face giant bosses in deeper seas!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5252170/23053e2cf524e81a79d415d5c572acbcb0c43bfa/ss_23053e2cf524e81a79d415d5c572acbcb0c43bfa.1920x1080.jpg?t=1797162207",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 4848510,
-      "name": "《Bubble Love》戀愛泡沫",
-      "description": "「身為優質男性，控制所有女人是理所當然的。」 反傳統，開局即後宮，戀愛（？）文字遊戲。",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848510/b3703dcb3a4e247f8a4d85ee9bdd3c075a2f80bd/ss_b3703dcb3a4e247f8a4d85ee9bdd3c075a2f80bd.1920x1080.jpg?t=1797046212",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5625360,
-      "name": "Cluck & Pack",
-      "description": "A game where you pick up eggs, match them to the right carton lid, and pack them full. Basically, it's a sorting game about eggs. You can play solo or with up to 3 friends online!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625360/f3c4c74eda1ae580dfcd2d3a73ce54c145fbf7fa/ss_f3c4c74eda1ae580dfcd2d3a73ce54c145fbf7fa.1920x1080.jpg?t=1796670114",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5565680,
-      "name": "Cut The Scrap",
-      "description": "Cut anything with a plasma welder and sell the scrap. Every piece you cut falls apart exactly how you sliced it. You can even melt a private jet! Cut The Scrap is a shop sim with physics objects and a nostalgic style.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565680/b34681eb4c940d68cae6d5c352c46274ffb766f3/ss_b34681eb4c940d68cae6d5c352c46274ffb766f3.1920x1080.jpg?t=1797179276",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
-      "id": 3711800,
-      "name": "Pet or Threat?",
-      "description": "Work with your friends at EveryPet Hotel. Feed the animals, clean up their poop, make some money and figure out which ones are going to turn into monsters tonight. A chaotic horror job simulator for 1-6 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3711800/3606191492bb6779ea2d088cda8c82b2c234378c/ss_3606191492bb6779ea2d088cda8c82b2c234378c.1920x1080.jpg?t=1796911651",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5666430,
-      "name": "Plankrupt",
-      "description": "Ruin friendships. Burn bridges. Destroy the entire arena. Plankrupt is a ridiculous physics-based PvP game where you eliminate your opponents by breaking everything beneath their feet. Up to 8 players, team battles, free-for-all, and online matchmaking!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666430/16adea0fba636a851f5ca5e0b713118a1989f19e/ss_16adea0fba636a851f5ca5e0b713118a1989f19e.1920x1080.jpg?t=1797286989",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "physics",
-      "score": 9
     }
   ]
 }
