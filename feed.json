@@ -1,6 +1,33 @@
 {
-  "checkedAt": "2026-12-17T02:52:24.009Z",
+  "checkedAt": "2026-12-17T09:35:12.635Z",
   "games": [
+    {
+      "id": 2868480,
+      "name": "Watch Out!",
+      "description": "Fight your friends in a chaotic TV show as cardboard characters! Punch, throw tomatoes, use crazy items and dodge wild events like giant fans, cannons, sharks and sweepers. Choose your character, wear ridiculous hats, and overpower your friends. (•_•)ノ˜⌒˜🍅 WATCH OUT!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868480/f70332e75c1ba5d0df8b4c325b790ec352ab33f4/ss_f70332e75c1ba5d0df8b4c325b790ec352ab33f4.1920x1080.jpg?t=1796900218",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 3063400,
+      "name": "LAUNDRY / ランドリー",
+      "description": "LAUNDRY is undergoing a reboot. Stay tuned for more details.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3063400/ss_b244a271c52fe87ce2b0f496bfc1dc6748efbfc0.1920x1080.jpg?t=1797085058",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 1412860,
+      "name": "Elementality",
+      "description": "Find each element's place from memory in a colorful periodic-table puzzle. Use row, column, and nearby-tile clues, lock in your answers before their value fizzles, and build the periodic table one element at a time - if you can remember. 118 elements - can you place them all?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1412860/d391ffc51304e2ee7f2f34d915fcda7a77bc71cf/ss_d391ffc51304e2ee7f2f34d915fcda7a77bc71cf.1920x1080.jpg?t=1796777198",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
     {
       "id": 4685010,
       "name": "Cat Chefs",
@@ -18,6 +45,51 @@
       "firstSeen": "2026-12-08T16:30:16.175Z",
       "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5803850,
+      "name": "Drifting Fins: Ink Aquarium",
+      "description": "Drifting Fins is a Chinese ink-wash desktop aquarium resting along the bottom of your screen. Collect 120 ink-painted species and 8 graceful mermaids, scape seasonal ponds, feed fish, uncover shells, and draw fortune slips while you work or relax.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803850/a53f0449d58c0295d57b98195c75514bdd7dbf73/ss_a53f0449d58c0295d57b98195c75514bdd7dbf73.1920x1080.jpg?t=1796733723",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5802410,
+      "name": "懒人挂机修仙传",
+      "description": "Idle Cultivation Chronicle is a single-player idle cultivation RPG. Choose your techniques and set skill priorities, then let your character fight automatically as you explore and grow stronger. When a boss stands in your way, return to your retreat to grow herbs and brew elixirs, swap your gear",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5802410/d6e6011fe70697bdf0cb9741e8dfa313b28754be/ss_d6e6011fe70697bdf0cb9741e8dfa313b28754be.1920x1080.jpg?t=1796729975",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5702830,
+      "name": "DIG DIRTY!",
+      "description": "A 2–8 player mining party game. Everyone digs for treasure in the same mine, then has to haul it back to the surface before the water rises. Careful: the block under your feet can be dug by anyone.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702830/204826f09f95e2bf8631a8e812bb5066158eac00/ss_204826f09f95e2bf8631a8e812bb5066158eac00.1920x1080.jpg?t=1797044756",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5619970,
+      "name": "Sea Glass Simulator",
+      "description": "A relaxing first-person beachcombing game. Collect sea glass in 405 colours, wash away the dirt and fill your shop's jars. Unlock sieves and sorting machines, dig for buried treasures and search the shore by UV light after dark.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619970/b81e3e00ec1779fc70410c4c62734a0c0b0df1f8/ss_b81e3e00ec1779fc70410c4c62734a0c0b0df1f8.1920x1080.jpg?t=1796795053",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5616490,
+      "name": "Bomb and Run",
+      "description": "Remember classic arcade bomb games? Bomb and Run brings those battles into fully 3D arenas. Climb, dodge, set traps and turn the environment against your rivals in fast, unpredictable multiplayer matches.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616490/1b96e1c595a3ccca0097e7f94bfdc1396722a2e2/ss_1b96e1c595a3ccca0097e7f94bfdc1396722a2e2.1920x1080.jpg?t=1797341024",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "party",
+      "score": 8
     },
     {
       "id": 5496070,
@@ -101,6 +173,33 @@
       "score": 8
     },
     {
+      "id": 5670340,
+      "name": "Harbor Rush",
+      "description": "Draw sea lanes, command busy world ports, and watch quiet coastlines boom into thriving harbor cities! Pause anytime to untangle rush hour, deploy smart buoys that auto-sort twenty ships at once, and master 11 real-world harbors.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670340/6ee38b496334d9f4076bbde8fbc58fff69b954f3/ss_6ee38b496334d9f4076bbde8fbc58fff69b954f3.1920x1080.jpg?t=1796722016",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5656110,
+      "name": "Fall Off And Die",
+      "description": "An online co-op horde game for 1 to 16 players on a bridge over a bottomless cavern. Pick one of six ridiculous classes, smack hundreds of enemies off the edge with 70+ weapons and props, and hang on to the ledge when you fall. Or skip the enemies and knock your friends off instead.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656110/d171b3ebd55343ee4e49a3c978e01f1a87c04261/ss_d171b3ebd55343ee4e49a3c978e01f1a87c04261.1920x1080.jpg?t=1796746363",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5618150,
+      "name": "December 25th 5AM",
+      "description": "A frantic first-person co-op Christmas horror odyssey for two players. Something in a Santa suit is coming for you. Working as a team, you must cook, build, drive and hide your way through the other-worldly places he keeps, with too many jobs to keep it at bay and only two pairs of hands.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618150/a1dcc4cedbe76acef37dad33b8be2650bf6ed965/ss_a1dcc4cedbe76acef37dad33b8be2650bf6ed965.1920x1080.jpg?t=1796864291",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
       "id": 5283140,
       "name": "WHAT THE BOOM AM I?",
       "description": "An online party game for 2–8 players where everyone tries to guess the word on their own forehead! Take turns asking and answering yes-or-no questions across different game modes to figure out your word. Get a NO? Cut a wire on the bomb. Cut the wrong one, and BOOM!",
@@ -108,6 +207,15 @@
       "firstSeen": "2026-12-08T16:30:16.175Z",
       "mechanic": "party",
       "score": 7
+    },
+    {
+      "id": 5666310,
+      "name": "Goblin Mode",
+      "description": "You’re a wizard with a keep to defend and an absurd number of goblins at the gate. Build walls to funnel the horde, hold the gaps with magic towers, and drop a spell right where they bunch up. If they get through, rewind time and build a better defense.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666310/ae2740fadba7d3834566c56e2aafd98ee1a1ff16/ss_ae2740fadba7d3834566c56e2aafd98ee1a1ff16.1920x1080.jpg?t=1797492540",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5558960,
@@ -122,7 +230,7 @@
       "id": 5384040,
       "name": "Clayboo",
       "description": "Sculpt clay props, hide them in plain sight, and hunt for other players' creations in Clayboo, a playful multiplayer party game. Fool your friends to score points, knead suspicious objects to uncover hidden clay, and keep your own clay hydrated before it gives you away!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/a92620b03c6c4b1bb03de47d173eb46013b9c493/ss_a92620b03c6c4b1bb03de47d173eb46013b9c493.1920x1080.jpg?t=1797447131",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/a92620b03c6c4b1bb03de47d173eb46013b9c493/ss_a92620b03c6c4b1bb03de47d173eb46013b9c493.1920x1080.jpg?t=1797497478",
       "firstSeen": "2026-12-08T16:30:16.175Z",
       "mechanic": "party",
       "score": 6
@@ -153,6 +261,15 @@
       "firstSeen": "2026-12-08T16:30:16.175Z",
       "mechanic": "physics",
       "score": 6
+    },
+    {
+      "id": 5629860,
+      "name": "Lurkers Labyrinth",
+      "description": "A first-person horror maze where you hunt for a trophy, fuses, a key or a torch in the dark. Friends vote the monsters in from their phones, and every monster has one rule you have to learn.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629860/c34c688e91cace2cf88080615bc6cf95bd02a258/ss_c34c688e91cace2cf88080615bc6cf95bd02a258.1920x1080.jpg?t=1796754485",
+      "firstSeen": "2026-12-08T16:30:16.175Z",
+      "mechanic": "party",
+      "score": 5
     },
     {
       "id": 5252170,
@@ -218,15 +335,6 @@
       "score": 9
     },
     {
-      "id": 4276000,
-      "name": "BadBald",
-      "description": "Hell's hottest reality show needs contestants. Team up with up to 3 friends, turn your neighbors into human curling stones, scam the whole block, blow up their cars and keep the demonic chat entertained — or the Devil comes to collect.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4276000/17a4a83172b92ee18c5405acdd86facfdb43db52/ss_17a4a83172b92ee18c5405acdd86facfdb43db52.1920x1080.jpg?t=1796661787",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
       "id": 5682180,
       "name": "Three Kingdoms: Ten Thousand Strong",
       "description": "An incremental auto battler of the Three Kingdoms. From the Yellow Turbans to the war of Shu, Wei and Wu, tens of thousands clash on one field. Raise barracks, hold your walls, drive the front into the enemy camp, and watch Guan Yu, Cao Cao and Sun Ce carve through the horde as your army grows.",
@@ -249,15 +357,6 @@
       "name": "Mars Valley: Dig & Plant",
       "description": "Start with bare hands. Dig for ore, upgrade your tools, and plant 20,206 saplings across a Martian canyon in this relaxing first-person game. Put robots to work, turn red soil green, and rebuild your rocket for the trip home. Play solo or in online co-op.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680870/4efff4ccd964547451f833c423aa3087e495c17d/ss_4efff4ccd964547451f833c423aa3087e495c17d.1920x1080.jpg?t=1796676679",
-      "firstSeen": "2026-12-08T04:56:24.099Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5665100,
-      "name": "Quota",
-      "description": "Quota is a first-person cleaning sim set in a two-square-metre bathroom. Read your daughter's letters, scrub toilets for cash, buy better tools, and meet the daily quota — the more you earn, the more they take.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665100/8f1f04a0b8ba875d020efcfb36d56bbaa059c6ac/ss_8f1f04a0b8ba875d020efcfb36d56bbaa059c6ac.1920x1080.jpg?t=1796698255",
       "firstSeen": "2026-12-08T04:56:24.099Z",
       "mechanic": "simulator",
       "score": 8
@@ -440,105 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895030/4b64b449420c3bd91ce8fa20408a5fd3662b570a/ss_4b64b449420c3bd91ce8fa20408a5fd3662b570a.1920x1080.jpg?t=1797165554",
       "firstSeen": "2026-12-07T16:03:35.642Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4206000,
-      "name": "Zin & Zan",
-      "description": "Clock in as Zin the beagle and Zan the squirrel in a playful local co-op puzzle-platforming adventure. Drive forklifts, solve factory puzzles, pour molten zinc, and carry precious cargo across platforms together. Your first shift is a two-person job.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4206000/142d8c91003c4f213fa3e5ff365b60814f3bf42a/ss_142d8c91003c4f213fa3e5ff365b60814f3bf42a.1920x1080.jpg?t=1796802834",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5656300,
-      "name": "Munch World",
-      "description": "Be the hole. Eat the city. Swallow your friends. Drift and boost a hungry hole through four stages, gulp down cars, houses, zombies and whole skyscrapers, and eat any rival smaller than you. 2 players split-screen on one couch, up to 4 online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656300/398fd36b8cf8c47746b10d83b5361bc3b12f0dc2/ss_398fd36b8cf8c47746b10d83b5361bc3b12f0dc2.1920x1080.jpg?t=1796636421",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5603610,
-      "name": "Pixel-town",
-      "description": "Build a cosy Polish old town in pixel art. Lay streets and tram lines, raise tenements and market squares, keep the power, water and sewage flowing, and steer your city through four seasons, storms, floods and rush-hour traffic — from an empty valley to a buzzing metropolis.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603610/1c951c818e7327802fed9a232e5eac15ff58f20f/ss_1c951c818e7327802fed9a232e5eac15ff58f20f.1920x1080.jpg?t=1796640726",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4828800,
-      "name": "Alice's Desktop Adventure",
-      "description": "Alice's Desktop Adventure is a desktop idle RPG with online play and outfit customization. Alice fights and collects loot in the corner of your desktop; idle play may drop outfits and stat-bearing gear sets into your Steam Inventory to trade on the market.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4828800/fab59e545ae124b10492b08bb1919cc50c8c240c/ss_fab59e545ae124b10492b08bb1919cc50c8c240c.1920x1080.jpg?t=1797384474",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 3658350,
-      "name": "Music Studio Tycoon",
-      "description": "Build a music empire from scratch. Sign an unknown, turn them into a headliner and knock the biggest labels off the charts. No two careers follow the same script. One bad offer can cost you your next star. One empty arena can sink your label.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/b965723523b52ad3ca0f6e19c48e3962b45e8b7f/ss_b965723523b52ad3ca0f6e19c48e3962b45e8b7f.1920x1080.jpg?t=1797369498",
-      "firstSeen": "2026-12-07T16:03:35.642Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5479860,
-      "name": "Going Up?",
-      "description": "Going Up? is a 1–4 player first-person online co-op horror-comedy, with bots for any empty seat. Race your friends up a billionaire's tower: take turns picking the floor, grab loot in 60 seconds, kick their haul out of the elevator, and be named his heir at the top.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479860/571631dd18d8f3e878e99ea5c153dfe5b66dda49/ss_571631dd18d8f3e878e99ea5c153dfe5b66dda49.1920x1080.jpg?t=1796606965",
-      "firstSeen": "2026-12-07T04:30:39.889Z",
-      "mechanic": "incremental",
-      "score": 9
-    },
-    {
-      "id": 5787640,
-      "name": "Meccha! Cat Sushi",
-      "description": "A cat sushi bar that sits at the bottom of your screen while you work. Catch rare fish and trade them on the Steam Market! Clicks on empty space go to the window behind, while Mongsil and the staff serve 182 dishes of sushi, ramen and desserts.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787640/bd9853fb913e7df0c332a07caac3b9c203612d21/ss_bd9853fb913e7df0c332a07caac3b9c203612d21.1920x1080.jpg?t=1797316391",
-      "firstSeen": "2026-12-07T04:30:39.889Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5719730,
-      "name": "Cash on Board: Armoured Logistics",
-      "description": "Run an armoured transport company in this logistics management sim. Schedule cash and high-value deliveries across real-world city maps, assign crews and vehicles, and grow from a single depot while keeping the company solvent.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5719730/f9f223df013ea9f4980d15c179be3f0090e21b2c/ss_f9f223df013ea9f4980d15c179be3f0090e21b2c.1920x1080.jpg?t=1796600781",
-      "firstSeen": "2026-12-07T04:30:39.889Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 4603450,
-      "name": "Mega Squad Survivors",
-      "description": "Become Hua Tuo and lead 50 great officers of the Three Kingdoms, reimagined as women, across 25 stages. Unlock new officers and art, master 200+ skills, and combine 35 Tales of Three Kingdoms lore with 5 formations to forge a peerless legion. Bullet heaven: revive fallen officers and heal the land!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4603450/f041df6198734b37beb87ab152843b171d1b0d03/ss_f041df6198734b37beb87ab152843b171d1b0d03.1920x1080.jpg?t=1796891476",
-      "firstSeen": "2026-12-07T04:30:39.889Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5540470,
-      "name": "Almost Settled",
-      "description": "A funny life sim with ragdoll physics and puzzles. Max has 30 days to settle into a new town: find a job, fix his house and make friends. Haul furniture, throw things and drive a bus full of passengers—before it all falls apart.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540470/7a10f00fe54f646e46a437b00814169dbe31af2b/ss_7a10f00fe54f646e46a437b00814169dbe31af2b.1920x1080.jpg?t=1796597868",
-      "firstSeen": "2026-12-06T23:24:58.872Z",
-      "mechanic": "physics",
-      "score": 9
-    },
-    {
-      "id": 5668540,
-      "name": "Bumholes in the Sky",
-      "description": "You and your mates are pigeons. Steal chips, snatch sandwiches, then poop on the people of Lower Plopton: Brenda at the supermarket, a big shot in a suit, the Mayor himself. Online co-op for 1-4 pigeons, and everyone has to land one.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668540/1b50211ed1f95f9558406eccf9cdb28d22cb2ce6/ss_1b50211ed1f95f9558406eccf9cdb28d22cb2ce6.1920x1080.jpg?t=1797031835",
-      "firstSeen": "2026-12-06T23:24:58.872Z",
-      "mechanic": "party",
       "score": 8
     }
   ]
