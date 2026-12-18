@@ -1,6 +1,114 @@
 {
-  "checkedAt": "2026-12-18T02:46:28.662Z",
+  "checkedAt": "2026-12-18T08:52:24.439Z",
   "games": [
+    {
+      "id": 5023160,
+      "name": "Mergeopolis",
+      "description": "Merge matching buildings to grow a tiny island into a thriving city. Plan residential, commercial, industrial, and civic districts, reinvest their income, unlock more land, and build at your own pace in this relaxing incremental city builder.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023160/4c9f797e4bd1cbe6dd27ffbf15658824da9a48d3/ss_4c9f797e4bd1cbe6dd27ffbf15658824da9a48d3.1920x1080.jpg?t=1796877778",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4839010,
+      "name": "A Difficult Tidy Up Game About Smoking",
+      "description": "The rules are simple: sort cigarettes, smoke, avoid mistakes, don't jump from a tower that's twenty-five times taller than you are, don't die. Well, the last one is optional. Casual mode included.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839010/cad1c1799835c30197f1b417fce5c5668df71a50/ss_cad1c1799835c30197f1b417fce5c5668df71a50.1920x1080.jpg?t=1797513317",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 3961000,
+      "name": "Flaunt",
+      "description": "Pour, stir, shake and layer real liquids in a 2D fluid simulation. Serve more than 160 classic cocktails, beers and mocktails to impatient guests, keep your bar spotless, pay the rent and win over the hidden critics whose awards make your bar famous.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3961000/4bf7d1883b6e064a2d80d85103267f3a8d46507e/ss_4bf7d1883b6e064a2d80d85103267f3a8d46507e.1920x1080.jpg?t=1797458306",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4413700,
+      "name": "Monster Mash",
+      "description": "Race up to 8 friends on one screen in this party racer - as long as you stay on screen. Knocked out? Blame someone and treat them to a homing missile. 😁",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413700/7c7f00048accd4df1c8271e11984bb8ab5a8474d/ss_7c7f00048accd4df1c8271e11984bb8ab5a8474d.1920x1080.jpg?t=1797514956",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 4077210,
+      "name": "My Wet Leto Comic : Fan Anthem of Deduction",
+      "description": "Wota (otaku) Culture × Life Sim × Mystery: A Slice-of-Life Mystery Adventure Game—Balance your daily life, manage your time, build friendships over the course of a year, and unravel the truth behind a series of incidents in Hohsen's idol wota community.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4077210/115e5cd93cf710e5dd3ca0e13c34e78e39e2a650/ss_115e5cd93cf710e5dd3ca0e13c34e78e39e2a650.1920x1080.jpg?t=1797129336",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5004490,
+      "name": "Moonlit Curios",
+      "description": "Run a cozy occult shop in this first-person shop simulator. Stock crystals, candles, tarot, incense, and fossils, and ring up quirky customers by hand. Draw a tarot card each morning, trade with merchants who visit with the moon, assemble dinosaur bones, and refine gems in hopes of a precious stone.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004490/a63244c04c2104f5bfc4c332d820bde0e06321d4/ss_a63244c04c2104f5bfc4c332d820bde0e06321d4.1920x1080.jpg?t=1796851942",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 4759630,
+      "name": "War Asunder",
+      "description": "A dark fantasy roguelite that transforms the classic card game War (Battle) into a strategic adventure. Battle monstrous creatures, explore dungeons, and wield powerful magic as you journey through a realm consumed by corruption. Master your cards, and fight to restore the kingdom.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4759630/cec087b530094e08c4da3be1e629e94ddf522a10/ss_cec087b530094e08c4da3be1e629e94ddf522a10.1920x1080.jpg?t=1797515104",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4186970,
+      "name": "BLOK 200: Prologue",
+      "description": "A visual novel in the Samosbor setting. You are a student of the technical college who wakes up in a stranger's hab-cell after your own death. You must come to terms with your new grim nature and face the cruel world far from the walls of your native incubator block.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4186970/7d8b037aefbce24f59030d7e806c612fe604d129/ss_7d8b037aefbce24f59030d7e806c612fe604d129.1920x1080.jpg?t=1796839104",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4097480,
+      "name": "Freight Misconductor",
+      "description": "Freight Misconductor is a railroad switching train puzzle game, inspired by model railway shunting puzzle layouts like the Inglenook. You operate a modern steam engine on an alien planet, moving cars between sidings, navigating more &amp; more convoluted railyards--all while keeping your conductor sane!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4097480/c7ecbc61890e208140d852a3ad804d14fc181fc0/ss_c7ecbc61890e208140d852a3ad804d14fc181fc0.1920x1080.jpg?t=1796864467",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 1277660,
+      "name": "VisualHacker",
+      "description": "Set in a world of Magic, Hacking and Augmentations, rescue your newborn baby from the evil clutches of the Hospital Corporation. &quot;They add additional charges to your bill knowing you can't pay&quot;. Will you pay or will you fight your way up the 4 floors of the hospital and fight to save your baby?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1277660/023c7c425e82469d73ec5dcda57644df0ab11d35/ss_023c7c425e82469d73ec5dcda57644df0ab11d35.1920x1080.jpg?t=1797024737",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4861640,
+      "name": "That pricing Man",
+      "description": "During a series of negotiations with the local old aristocracy, his partner is poisoned and killed. After several days of deliberation, he decides to use his remaining advantage as the caravan manager to manipulate the town’s economy and uproot every local faction that stands in his way.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861640/f636d9d0766b1de17879166d79623bb6018870ba/ss_f636d9d0766b1de17879166d79623bb6018870ba.1920x1080.jpg?t=1797429260",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 5763760,
+      "name": "Brick Battle",
+      "description": "Who's the best builder? Everyone gets the same theme and the same bricks. Build your creation, then vote in the final showcase. After that, build cars and planes in Free Mode and take them for a spin, or bring your ride to the Crazy Race.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763760/93ecefc6f770392f3fbf3d5d7f52758be7ff06b9/ss_93ecefc6f770392f3fbf3d5d7f52758be7ff06b9.1920x1080.jpg?t=1797570880",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 5661980,
       "name": "DomiDomiDomino",
@@ -45,6 +153,15 @@
       "firstSeen": "2026-12-09T14:40:32.588Z",
       "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5734460,
+      "name": "Christmas Gnomes",
+      "description": "You are Christmas Gnomes who must deliver gifts to houses on Christmas night, and most importantly! You must not be caught on camera!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734460/ea73aada3c873d92403947310defa9b93a2749c3/ss_ea73aada3c873d92403947310defa9b93a2749c3.1920x1080.jpg?t=1797335402",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "party",
+      "score": 8
     },
     {
       "id": 5691900,
@@ -284,7 +401,7 @@
       "id": 5668690,
       "name": "Wishlist Billionaire: A Game Dev Story",
       "description": "Run a tiny indie game studio on the glossy Frutiger Aero desktop of a 2010 computer. Pick your partner, make games, open packs, draw your covers, beg the internet for wishlists, survive launch day and grow a studio of your own.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668690/59b77e3a7e0ec998cc92f205f866e2a85fdc8c3a/ss_59b77e3a7e0ec998cc92f205f866e2a85fdc8c3a.1920x1080.jpg?t=1797334735",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668690/59b77e3a7e0ec998cc92f205f866e2a85fdc8c3a/ss_59b77e3a7e0ec998cc92f205f866e2a85fdc8c3a.1920x1080.jpg?t=1797581488",
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "simulator",
       "score": 8
@@ -380,15 +497,6 @@
       "score": 7
     },
     {
-      "id": 5688280,
-      "name": "Play It Cool",
-      "description": "Can you Blend in and look like an NPC? Move like the crowd and hunt your friends down in 13 party modes for 1-8 players, local same screen or online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5688280/509c0781328b78c525ee093087160c9873eb709f/ss_509c0781328b78c525ee093087160c9873eb709f.1920x1080.jpg?t=1796757467",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
       "id": 5672440,
       "name": "Mechaslayer",
       "description": "Kill various robotic enemies in this 2D shooter game",
@@ -432,114 +540,6 @@
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "physics",
       "score": 6
-    },
-    {
-      "id": 1412860,
-      "name": "Elementality",
-      "description": "Find each element's place from memory in a colorful periodic-table puzzle. Use row, column, and nearby-tile clues, lock in your answers before their value fizzles, and build the periodic table one element at a time - if you can remember. 118 elements - can you place them all?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1412860/d391ffc51304e2ee7f2f34d915fcda7a77bc71cf/ss_d391ffc51304e2ee7f2f34d915fcda7a77bc71cf.1920x1080.jpg?t=1796777198",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5776420,
-      "name": "Souls on Board",
-      "description": "Souls on Board is a first-person mystery thriller set in an airport control tower on the night shift. Question pilots over the radio, check their stories against the flight plan, and decide who lands. One wrong call can cost hundreds of souls.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776420/9079fd7961ac0d68ca36a93c3a940b520104c79e/ss_9079fd7961ac0d68ca36a93c3a940b520104c79e.1920x1080.jpg?t=1797491905",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 4685010,
-      "name": "Cat Chefs",
-      "description": "You drew a carrot. Your friend threw you a tomato. In Cat Chefs, three players share a kitchen in first-person online co-op. One cat has limited sight, one hears muffled voices and one relies on drawings. Can you solve the kitchen puzzles and serve dinner before it burns?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4685010/00cc9d34f2f8c0c229b7ee3f7b316f92905ea31b/ss_00cc9d34f2f8c0c229b7ee3f7b316f92905ea31b.1920x1080.jpg?t=1797291842",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "incremental",
-      "score": 10
-    },
-    {
-      "id": 5545090,
-      "name": "Planed Together",
-      "description": "Fly chained-together biplanes in a chaotic online co-op adventure for 2–4 players. Carry passengers in a suspended swimming pool, coordinate your turns, and dodge tornadoes. One pilot’s mistake becomes everyone’s problem.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545090/250e6ba3f40ce40ba3f60aed7514dfa2e36d1375/ss_250e6ba3f40ce40ba3f60aed7514dfa2e36d1375.1920x1080.jpg?t=1797550466",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5803850,
-      "name": "Drifting Fins: Ink Aquarium",
-      "description": "Drifting Fins is a Chinese ink-wash desktop aquarium resting along the bottom of your screen. Collect 120 ink-painted species and 8 graceful mermaids, scape seasonal ponds, feed fish, uncover shells, and draw fortune slips while you work or relax.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803850/a53f0449d58c0295d57b98195c75514bdd7dbf73/ss_a53f0449d58c0295d57b98195c75514bdd7dbf73.1920x1080.jpg?t=1796733723",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5802410,
-      "name": "懒人挂机修仙传",
-      "description": "Idle Cultivation Chronicle is a single-player idle cultivation RPG. Choose your techniques and set skill priorities, then let your character fight automatically as you explore and grow stronger. When a boss stands in your way, return to your retreat to grow herbs and brew elixirs, swap your gear",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5802410/d6e6011fe70697bdf0cb9741e8dfa313b28754be/ss_d6e6011fe70697bdf0cb9741e8dfa313b28754be.1920x1080.jpg?t=1796729975",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5702830,
-      "name": "DIG DIRTY!",
-      "description": "A 2–8 player mining party game. Everyone digs for treasure in the same mine, then has to haul it back to the surface before the water rises. Careful: the block under your feet can be dug by anyone.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702830/204826f09f95e2bf8631a8e812bb5066158eac00/ss_204826f09f95e2bf8631a8e812bb5066158eac00.1920x1080.jpg?t=1797044756",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5619970,
-      "name": "Sea Glass Simulator",
-      "description": "A relaxing first-person beachcombing game. Collect sea glass in 405 colours, wash away the dirt and fill your shop's jars. Unlock sieves and sorting machines, dig for buried treasures and search the shore by UV light after dark.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619970/b81e3e00ec1779fc70410c4c62734a0c0b0df1f8/ss_b81e3e00ec1779fc70410c4c62734a0c0b0df1f8.1920x1080.jpg?t=1796795053",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5616490,
-      "name": "Bomb and Run",
-      "description": "Remember classic arcade bomb games? Bomb and Run brings those battles into fully 3D arenas. Climb, dodge, set traps and turn the environment against your rivals in fast, unpredictable multiplayer matches.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616490/1b96e1c595a3ccca0097e7f94bfdc1396722a2e2/ss_1b96e1c595a3ccca0097e7f94bfdc1396722a2e2.1920x1080.jpg?t=1797341024",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5496070,
-      "name": "The Fickle Wand",
-      "description": "Restore order in a magical wand shop! Sort 1,000 wands by element, maker, and year, master the art of wandkeeping, and uncover the mystery behind the chaos. Enjoy a calmer Classic shift or face mischievous magic in Restless Shift.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496070/50749a58f0314414ca5fae891aa1addf7230f37c/ss_50749a58f0314414ca5fae891aa1addf7230f37c.1920x1080.jpg?t=1797445142",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5375290,
-      "name": "Wall Breaker",
-      "description": "Wall Breaker is a short, incremental digging game where you drill, earn coins, buy upgrades and pick perks to get a little deeper with every run, and find out what’s waiting at the bottom.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375290/7346349a8f424048ac727618dfaa6121e698610d/ss_7346349a8f424048ac727618dfaa6121e698610d.1920x1080.jpg?t=1796736433",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5080340,
-      "name": "Zombie Cleaner",
-      "description": "A top-down incremental cleaning game and loads of gore. The zombie apocalypse isn’t over yet, but humanity is still standing and fighting back. Take out the remaining zombies, clean up the mess and make the world livable again. Includes Co-op mode to play with a friend!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080340/83fd18ea9ffd3906bef95a7cae724bf06703a85e/ss_83fd18ea9ffd3906bef95a7cae724bf06703a85e.1920x1080.jpg?t=1796987980",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "incremental",
-      "score": 8
     }
   ]
 }
