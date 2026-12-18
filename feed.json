@@ -1,6 +1,24 @@
 {
-  "checkedAt": "2026-12-18T20:07:54.492Z",
+  "checkedAt": "2026-12-18T23:44:23.655Z",
   "games": [
+    {
+      "id": 5683780,
+      "name": "Dune Sweepers",
+      "description": "Clean up the desert solo or in co-op for up to 16 players. Leave your shelter with a spoon, sell the sand you collect, and upgrade your tools and skills. Uncover secrets beneath the dunes and go from scooping sand by hand to automating cleanup with sweepers, factories, and cargo vehicles.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5683780/c5deb243717a87e33f30e004a386356a9cef2699/ss_c5deb243717a87e33f30e004a386356a9cef2699.1920x1080.jpg?t=1797477575",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 5681590,
+      "name": "Mars Bloom",
+      "description": "Mars Bloom is a cosy co-op farming game about watering a whole planet green. Pour water on the red Martian dust, pick the fruit, sell it to Earth and upgrade from a single cup to tractors, drones and a fruit factory. Play solo or with up to 16 friends online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681590/075b2173b5b372b7d1248236bb8618b54ccca2c2/ss_075b2173b5b372b7d1248236bb8618b54ccca2c2.1920x1080.jpg?t=1796831231",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
     {
       "id": 5669520,
       "name": "I Am A Chair",
@@ -20,21 +38,57 @@
       "score": 9
     },
     {
+      "id": 5704030,
+      "name": "Party Party Time Super",
+      "description": "Party fun just got even more super! Popular minigames are back! Let the fun begin!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704030/d5bba5e6d55495f6e7a90f39c73b6aee877bc9c8/ss_d5bba5e6d55495f6e7a90f39c73b6aee877bc9c8.1920x1080.jpg?t=1796860640",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5696390,
+      "name": "Vacuum Everything!",
+      "description": "Biscuit the robot vacuum wakes up to 646 days of dust in this cozy incremental game. Clean every room, sell the dust, buy upgrades, then take the job from the house to the street, a museum and the Moon. Mind the cat.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5696390/3ab12fcf5c29174aec96d3844795f7fe8e037e7c/ss_3ab12fcf5c29174aec96d3844795f7fe8e037e7c.1920x1080.jpg?t=1797325673",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5682960,
+      "name": "Celeb Gossip Detective",
+      "description": "Tremble, showbiz! A scrapped beagle AI saves broke editor Ash to storm the industry. Text mystery: dig through chats, socials and delivery apps on a simulated PC and phone, crack five cases (time-managing idol, CP shilling, idol show, elite clique, reunion show), write the exposé that goes viral.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5682960/2e15796f9a74989d9cd4c2bf2fd08afddfa1493a/ss_2e15796f9a74989d9cd4c2bf2fd08afddfa1493a.1920x1080.jpg?t=1797072774",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5681080,
+      "name": "Prevent the Big Crunch",
+      "description": "Click to gather matter, ignite stars, and grow clusters and galaxies in a stark black-and-white universe. Once a black hole has swallowed enough matter, pass through it into the next generation of the universe. Spend gene points to evolve it, and prevent the Big Crunch.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681080/2bdfdf8e36389bd02f441e8620b5d841091330db/ss_2bdfdf8e36389bd02f441e8620b5d841091330db.1920x1080.jpg?t=1797538106",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5678620,
+      "name": "Little Boulder Gym",
+      "description": "Drag each hand and foot to climb for real in a cozy bouldering gym. Grip, balance, stamina and power moves are all physics: 953 problems across 34 city gyms and 6 real outdoor areas, from V0 warm-ups to V17 boulders in Fontainebleau and Bishop, scored like a real bouldering competition.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678620/28be94ac7444c5ff4ed1eb9df6a11c608b2aa430/ss_28be94ac7444c5ff4ed1eb9df6a11c608b2aa430.1920x1080.jpg?t=1796874767",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
       "id": 5676010,
       "name": "Dados Inc.",
       "description": "Dados Inc. is an incremental auto battler where you drop soldiers to fight for you and collect their loot. Win new soldiers in the casino, upgrade your skill tree and raise your own bosses to fight them.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676010/258a4848365ac235bafe44960fc0e73c6f844003/ss_258a4848365ac235bafe44960fc0e73c6f844003.1920x1080.jpg?t=1796852728",
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5654120,
-      "name": "Belt and Bite",
-      "description": "Build belts, machines and tunnels to turn raw ingredients into dishes, and serve every customer's order. Belt &amp; Bite is a cozy kitchen-logistics puzzle with 100 hand-made levels.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5654120/b4ac4f62f32d19e4865877ca7cfcc03576d341b3/ss_b4ac4f62f32d19e4865877ca7cfcc03576d341b3.1920x1080.jpg?t=1797229314",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -50,7 +104,7 @@
       "id": 5618850,
       "name": "Glitch in the Hay",
       "description": "A cozy co-op wobbly physics adventure where you wobble, climb, and tumble through Haystack Hollow and beyond as a scarecrow magically brought to life. Search, build, automate, and tidy up to achieve your goal to save the town while battling pests and exploring solo or with friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618850/180ef8b2d44e17442efcb1abf874c5b40df90b33/ss_180ef8b2d44e17442efcb1abf874c5b40df90b33.1920x1080.jpg?t=1797248254",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618850/180ef8b2d44e17442efcb1abf874c5b40df90b33/ss_180ef8b2d44e17442efcb1abf874c5b40df90b33.1920x1080.jpg?t=1797625286",
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "physics",
       "score": 8
@@ -146,6 +200,15 @@
       "score": 8
     },
     {
+      "id": 5679310,
+      "name": "Arachis Party",
+      "description": "Arachis Party is a chaotic 3D party game for up to 24 players. Jump, dodge, push and outsmart your rivals across 30+ fast minigames, from collapsing floors to laser mazes, earn stars round after round, and become the one and only champion.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5679310/8603e810c455fa06c875f40a053857e6927ae538/ss_8603e810c455fa06c875f40a053857e6927ae538.1920x1080.jpg?t=1797616792",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
       "id": 5677680,
       "name": "Idle Looksmaxxer",
       "description": "An idle game about looksmaxxing! Improve your mogging, farm clout, and customize your appearance to transform from a rizzless unlovable subhuman chud to a looksmaxxed terachad.",
@@ -159,15 +222,6 @@
       "name": "Fissor",
       "description": "Build a factory, keep your reactor cool – and push your rival's into meltdown. Build in secret, reveal in battle, shoot up pumps and pipes until their core overheats. Round-based strategy solo against the AI or in a duel with friends.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667050/6daaf47d7df2fefdb6c30c222f0729b1f6b81428/ss_6daaf47d7df2fefdb6c30c222f0729b1f6b81428.1920x1080.jpg?t=1796837536",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5657110,
-      "name": "Tuna Don't Talk",
-      "description": "A horror game about a night job at a fish counter. Cut the tuna and serve the customers who come to the window, but only the ones who are human.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657110/6552d7651fd942f5abdf092533369a27ccdb96a4/ss_6552d7651fd942f5abdf092533369a27ccdb96a4.1920x1080.jpg?t=1796931213",
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "incremental",
       "score": 7
@@ -198,6 +252,51 @@
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5695640,
+      "name": "CARROM ADALAM",
+      "description": "Line it up and let it fly. Indian street carrom with real disc physics: cut, bank and double-pot against the AI, play online, duel a friend on one PC, or crack the trick shots. A power arc shows the window that pots your aimed shot.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695640/225f3d8b97de31916e99ad4cf1d53492ca14d9c2/ss_225f3d8b97de31916e99ad4cf1d53492ca14d9c2.1920x1080.jpg?t=1796869230",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5688550,
+      "name": "Candy Mountain",
+      "description": "Eat a mountain. All of it. Start with one Chompling, end with over a hundred of them chewing through gumballs, toffee and popping candy to the Sugar Core. Then a star portal opens onto the next mountain. An idle game that runs on your second monitor.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5688550/bf0fb59539731da185eb0c86cc2da7116f81ce93/ss_bf0fb59539731da185eb0c86cc2da7116f81ce93.1920x1080.jpg?t=1796840624",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5687670,
+      "name": "Bailey The Bounty Hunter",
+      "description": "Play as a raging alcoholic that has just ran out of booze money! Needing some quick cash, Bailey takes on the deadly world of bounty hunting. Take on dangerous outlaws, battle hordes of ruthless enemies, and survive increasingly chaotic encounters as you fight your way across a lawless frontier.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5687670/38728217be28914b25657971297cbeecabe44fc3/ss_38728217be28914b25657971297cbeecabe44fc3.1920x1080.jpg?t=1797440023",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5686550,
+      "name": "Unstapled",
+      "description": "██████ staples... Procurement wants them back. A hands-on incremental comedy about satisfying repetitive work, increasingly unreasonable office equipment, and earning the right to go to lunch. Play on desktop or in VR.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686550/3b26a13faf9682e3f3c2e74bf37da87b447d996e/ss_3b26a13faf9682e3f3c2e74bf37da87b447d996e.1920x1080.jpg?t=1796841358",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5685040,
+      "name": "Sweet Roll Matching Simulator",
+      "description": "Pick a man and a woman, then watch where their romance leads, in a pixel-art game of quiet observation. From a school club to a corner of the big city, the wider the world grows, the more the way love blossoms changes.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685040/add2d1ee99615e8b95675ac5ad17d048fd29bcf8/ss_add2d1ee99615e8b95675ac5ad17d048fd29bcf8.1920x1080.jpg?t=1796904037",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5667250,
@@ -254,15 +353,6 @@
       "score": 6
     },
     {
-      "id": 4759630,
-      "name": "War Asunder",
-      "description": "A dark fantasy roguelite that transforms the classic card game War (Battle) into a strategic adventure. Battle monstrous creatures, explore dungeons, and wield powerful magic as you journey through a realm consumed by corruption. Master your cards, and fight to restore the kingdom.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4759630/cec087b530094e08c4da3be1e629e94ddf522a10/ss_cec087b530094e08c4da3be1e629e94ddf522a10.1920x1080.jpg?t=1797515104",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
       "id": 4186970,
       "name": "BLOK 200: Prologue",
       "description": "A visual novel in the Samosbor setting. You are a student of the technical college who wakes up in a stranger's hab-cell after your own death. You must come to terms with your new grim nature and face the cruel world far from the walls of your native incubator block.",
@@ -288,6 +378,24 @@
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "physics",
       "score": 6
+    },
+    {
+      "id": 5697060,
+      "name": "Life of Dotheg",
+      "description": "Hole No. 5 is where Dotheg, a mole dad, earns his wages. Read the mallet cues, climb the ladder, and meet your quota. Stay up a little longer for bonus coins, or duck before the hammer falls. After work, pick up soup ingredients on the way to the burrow, where your family is waiting.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697060/b5d4e3b95559580bd20d78e074ebc88f2970aa2e/ss_b5d4e3b95559580bd20d78e074ebc88f2970aa2e.1920x1080.jpg?t=1796864622",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 5684490,
+      "name": "Roach Motel",
+      "description": "Kill roaches, get paid, buy better gear, repeat. Roach Motel is a 1-4 player co-op incremental game where every shift starts with a full building and a ticking clock. Go from a fly swat to flamethrowers, miniguns and drones, and clear millions of roaches across three infested locations.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684490/fd37c63848a25062c55527e9661a58ee35f82cfd/ss_fd37c63848a25062c55527e9661a58ee35f82cfd.1920x1080.jpg?t=1796869329",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 5
     },
     {
       "id": 5622640,
@@ -335,6 +443,15 @@
       "score": 10
     },
     {
+      "id": 5594830,
+      "name": "Domino Land: Stack & Topple",
+      "description": "A physics-based co-op building game for 1–4 players. Set up dominoes for Domino Land's shows, tame the troublemakers who snuck in early, then topple the first domino and watch tens of thousands fall in a spectacular display of domino art and tricks.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594830/2e1f233955b8a4d19d6c3ee78a3904b725173682/ss_2e1f233955b8a4d19d6c3ee78a3904b725173682.1920x1080.jpg?t=1797415146",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "physics",
+      "score": 10
+    },
+    {
       "id": 5321330,
       "name": "Color Me Crazy!",
       "description": "Mix colors, haul buckets, and put brushes, rollers, and paint guns to work on an enormous canvas. Race the clock to paint a masterpiece, then zoom out to see what you really painted in this chaotic first-person co-op paint-by-numbers game.",
@@ -350,15 +467,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684340/8085056428d0afa3a82d83cb038cdb961cb3e81f/ss_8085056428d0afa3a82d83cb038cdb961cb3e81f.1920x1080.jpg?t=1796885414",
       "firstSeen": "2026-12-09T14:40:32.588Z",
       "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5594830,
-      "name": "Domino Land: Stack & Topple",
-      "description": "A physics-based co-op building game for 1–4 players. Set up dominoes for Domino Land's shows, tame the troublemakers who snuck in early, then topple the first domino and watch tens of thousands fall in a spectacular display of domino art and tricks.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594830/2e1f233955b8a4d19d6c3ee78a3904b725173682/ss_2e1f233955b8a4d19d6c3ee78a3904b725173682.1920x1080.jpg?t=1797415146",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "physics",
       "score": 9
     },
     {
@@ -432,114 +540,6 @@
       "firstSeen": "2026-12-09T14:40:32.588Z",
       "mechanic": "simulator",
       "score": 8
-    },
-    {
-      "id": 5116940,
-      "name": "ciaocargo",
-      "description": "Master the art of truck driving in this minimalist 2D top-down physics simulator set in Italy. Navigate tight Mediterranean streets and perfect your parking geometry. Relax in the stress-free Zen mode, or push your precision driving skills to the absolute limit in Time Attack.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116940/995f045ef50b173700e2e638d4611f9c4ccd4ba5/ss_995f045ef50b173700e2e638d4611f9c4ccd4ba5.1920x1080.jpg?t=1796814202",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 3208010,
-      "name": "Mojing",
-      "description": "Grow a penjing, the Chinese art that bonsai grew from. Start with a small sapling and watch it grow. Will it be a plum, birch or a more traditional pine? Trim the branches, guide them with wires, or just leave it be and admire it quietly. Most importantly, don't rush. You have time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3208010/245178168a384d83e879aaa025e7f6a934b69cfc/ss_245178168a384d83e879aaa025e7f6a934b69cfc.1920x1080.jpg?t=1797140033",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 1143070,
-      "name": "Dynasty of the Sands",
-      "description": "Rise as Pharaoh and build a civilization in this ancient Egyptian city builder. Grow a fragile camp along the Nile into a thriving dynasty across eight Eras. Master the floods, bring life to the desert with canals, raise monuments, and seek the favour of the gods.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1143070/6aee745964334d9f4eeb36a697339479816037a5/ss_6aee745964334d9f4eeb36a697339479816037a5.1920x1080.jpg?t=1796821895",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5686360,
-      "name": "Hold Short",
-      "description": "Run the tower at Madrid-Barajas, Palma and Barcelona-El Prat on their real layouts. Clear landings, pushbacks, takeoffs and runway crossings, keep wake turbulence separation and handle emergencies, fog and wind shifts without a single incident.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686360/1f4a6fc321b0447d2dfb0dc658d19dd7b239230d/ss_1f4a6fc321b0447d2dfb0dc658d19dd7b239230d.1920x1080.jpg?t=1797408031",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5681610,
-      "name": "Time Gloop",
-      "description": "Vacuum alien goo alongside your past selves. Rewind time, turn your previous actions into phantoms, and build a faster cleanup crew with every loop.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681610/4d8aee2a910ed8abc37a4943681ff4fb101915f5/ss_4d8aee2a910ed8abc37a4943681ff4fb101915f5.1920x1080.jpg?t=1796846278",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5665920,
-      "name": "Happy Bite Day",
-      "description": "A chaotic party game for 1–4 players, online or local. Compete in 32 quick minigames at a giant monster's birthday table… and whoever loses gets fished out with a rod and eaten. Happy birthday to him. Not so happy for you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665920/2bd392f66311ddcf01c72d369e1d8d835397ca92/ss_2bd392f66311ddcf01c72d369e1d8d835397ca92.1920x1080.jpg?t=1797557958",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5628110,
-      "name": "OneShot: The Pancake Episode",
-      "description": "A special interactive cooking lesson in OneShot Cafe, the coffee shop AU where nobody dies.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628110/7f663925ced77f204b7b02d0adef3265c62c2c7b/ss_7f663925ced77f204b7b02d0adef3265c62c2c7b.1920x1080.jpg?t=1796986186",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4982000,
-      "name": "Operation Backstab",
-      "description": "Split-screen spy duel in low-res pixel art! Search a maze of rooms for secret documents, rig doors and furniture with deadly traps, and outsmart your rival in split-screen – or take on the AI. Endless procedural levels, submachine gun shootouts, and a brand-new soundtrack by Chris Huelsbeck.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982000/e05976d74e69361a3ce7e63ee3c9ea41414f31a9/ss_e05976d74e69361a3ce7e63ee3c9ea41414f31a9.1920x1080.jpg?t=1796818375",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 3340830,
-      "name": "Idle Cave Miner 2",
-      "description": "Idle Cave Miner 2 is an idle incremental game about mining resources, crafting items, and improving your team of miners. Discover unique worlds, battle monsters, and strengthen your team on your quest to explore the mines, and find out what secrets lay at the bottom.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3340830/4a25c4da7609a2277be916ed691072a47620ce41/ss_4a25c4da7609a2277be916ed691072a47620ce41.1920x1080.jpg?t=1796804313",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5655190,
-      "name": "Paddle Pros Online",
-      "description": "Welcome to Paddle Pros! A realistic physics simulation of Table Tennis and Pickleball. Play bots or friends in singles and doubles, drill shots in practice, replay your best rallies and climb the ranked ladder. Grab your friends, talk some smack, and get the rallies going!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655190/b46222f769c6b97a5c366d3080b1dc4c4fd6756f/ss_b46222f769c6b97a5c366d3080b1dc4c4fd6756f.1920x1080.jpg?t=1796855646",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 5666350,
-      "name": "PADUBADU",
-      "description": "1–4 player first-person co-op: fishing without fish. Proximity voice and party modes. You get plastic suction-cup rods to catch a strawberry mouse, an avocado squirrel, a cabbage hare, and... a pineapple moose? Well. Good luck.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666350/607b2547e49165981a5a5ae577b87c8226b71703/ss_607b2547e49165981a5a5ae577b87c8226b71703.1920x1080.jpg?t=1796921829",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5595210,
-      "name": "One More Floor!",
-      "description": "Start a construction company with your friends (1-4 players) and take on wild tower-building contracts. The more carefully you build, the more residents will move in. But every floor you add makes the tower harder to balance. Keep an eye on the tilt and decide whether to risk one more floor.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595210/91c05391fac72068263f4768e260fa629888fb4c/ss_91c05391fac72068263f4768e260fa629888fb4c.1920x1080.jpg?t=1797200589",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "party",
-      "score": 10
     }
   ]
 }
