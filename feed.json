@@ -1,6 +1,69 @@
 {
-  "checkedAt": "2026-12-18T08:52:24.439Z",
+  "checkedAt": "2026-12-18T15:41:42.948Z",
   "games": [
+    {
+      "id": 5617640,
+      "name": "Monster Konbini: Tidy-Up",
+      "description": "Bring order to monster chaos! In Monster Konbini: Tidy-Up, you tidy up a shop for monsters, sort quirky goods and stock the right shelves. Enjoy a relaxing tidying and sorting game with a spookily charming selection of products.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617640/3ff9cbb230b3836ffc87773d731afc4f09ad54bb/ss_3ff9cbb230b3836ffc87773d731afc4f09ad54bb.1920x1080.jpg?t=1797066256",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5604600,
+      "name": "Deep Blue Haven",
+      "description": "Bring a living deep-sea aquarium to your Windows desktop. Follow a goblin shark into a trench, drift with jellyfish, or let a documentary camera catch a hunt across four regions. Keep your everyday files close in collapsible desktop groups.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604600/578679f33b33c8f1b32dfceba22a3e5646d7fd62/ss_578679f33b33c8f1b32dfceba22a3e5646d7fd62.1920x1080.jpg?t=1797209789",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5535400,
+      "name": "Mountain Miner",
+      "description": "The mountain never did anything to you. Break it anyway. Click it apart block by block, build a village of miners, archers and witches to smash it for you, then dig out its glowing heart and ascend to an even bigger one.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535400/908d6bebefaa91fc0e8cee52c8428f06db1100a3/ss_908d6bebefaa91fc0e8cee52c8428f06db1100a3.1920x1080.jpg?t=1797084573",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5401270,
+      "name": "Sorta High",
+      "description": "A cozy first-person tidying game set in a trashed cannabis store. Sort over a thousand buds, edibles, pre-rolls and glass pieces into their exact homes, and take a hit from a finished tray for a high that makes the strain you're hunting glow through the mess.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401270/e2ce13637b7db9d36ce739dd2e9a52a8f695a3fb/ss_e2ce13637b7db9d36ce739dd2e9a52a8f695a3fb.1920x1080.jpg?t=1796844560",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5122580,
+      "name": "Catering Nightmare: Tip Tycoon",
+      "description": "An incremental tycoon where numbers go up one catering gig at a time. Earn tips, reinvest them in upgrades, automation, recipes and crew, and watch every purchase make the next gig bigger and more profitable, until your grandmother's shuttered kitchen becomes a catering franchise.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122580/22b532637de5a651624f00291dfbc3eb8d816b99/ss_22b532637de5a651624f00291dfbc3eb8d816b99.1920x1080.jpg?t=1797061704",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5102690,
+      "name": "Fun, Cool, Sexy City Life",
+      "description": "Work as a part-time server in a futuristic portal restaurant! In this typing-driven simulation game, test your speed and accuracy to take customer orders, balance your health against high tips, and uncover seven unique store stories in Dome City.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102690/cb6e4d1ef55e7c5d15232dcaf15bc99ff5504af8/ss_cb6e4d1ef55e7c5d15232dcaf15bc99ff5504af8.1920x1080.jpg?t=1796869423",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5044040,
+      "name": "The Stakes Get Higher",
+      "description": "A satisfying casino incremental where you rig the games in your favor. Start off broke, upgrade games to build synergies, and amass towering riches. How far can you tilt the odds in your favor?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044040/b870e5205c928034b869670c81fc87267ac663a9/ss_b870e5205c928034b869670c81fc87267ac663a9.1920x1080.jpg?t=1797236590",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
     {
       "id": 5023160,
       "name": "Mergeopolis",
@@ -45,6 +108,42 @@
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5540330,
+      "name": "Homestead Defenders",
+      "description": "You control our hero defending the Homestead and recruit Soldiers to stop the invasion. Move Soldiers to strategic positions and keep the waves of enemies from Destroying our Home.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540330/54553cd42dec48c6f3ea96b728f4025d8518aff9/ss_54553cd42dec48c6f3ea96b728f4025d8518aff9.1920x1080.jpg?t=1797322415",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5427260,
+      "name": "BIRDWORLDO",
+      "description": "Sillybird is in trouble! Hatch your own bird, move to Birdville and team up with Sweetiebird, Gothybird, Daniel and the rest of the gang in a cozy pixel RPG with turn-based battles, imaginary places and very silly birds.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427260/0a268de02cb3a58c2f9049cffb7bea39116e339c/ss_0a268de02cb3a58c2f9049cffb7bea39116e339c.1920x1080.jpg?t=1796858467",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5326120,
+      "name": "Traitors in Town",
+      "description": "A chaotic multiplayer social deduction shooter where nobody can be trusted. Identify the traitors, deceive your friends, set deadly traps, and turn every round into a battle of wits, bullets, and betrayal.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326120/44a6f7922732d85e415377ed6f297db29ae04c5f/ss_44a6f7922732d85e415377ed6f297db29ae04c5f.1920x1080.jpg?t=1797543749",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5112160,
+      "name": "Melt Antarctica",
+      "description": "Melt Antarctica into your own private beach in this cozy co-op incremental automation game. Plug in a hair dryer and work up to flamethrowers and sky lasers to melt the whole continent after you got scammed for a $49 flight vacation ticket❄️🏖️",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112160/7bc81149f908e93bc23adeb9f955535d29512b11/ss_7bc81149f908e93bc23adeb9f955535d29512b11.1920x1080.jpg?t=1797606977",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 6
     },
     {
       "id": 5004490,
@@ -128,15 +227,6 @@
       "score": 10
     },
     {
-      "id": 5594830,
-      "name": "Domino Land: Stack & Topple",
-      "description": "A physics-based co-op building game for 1–4 players. Set up dominoes for Domino Land's shows, tame the troublemakers who snuck in early, then topple the first domino and watch tens of thousands fall in a spectacular display of domino art and tricks.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594830/2e1f233955b8a4d19d6c3ee78a3904b725173682/ss_2e1f233955b8a4d19d6c3ee78a3904b725173682.1920x1080.jpg?t=1797415146",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
       "id": 5321330,
       "name": "Color Me Crazy!",
       "description": "Mix colors, haul buckets, and put brushes, rollers, and paint guns to work on an enormous canvas. Race the clock to paint a masterpiece, then zoom out to see what you really painted in this chaotic first-person co-op paint-by-numbers game.",
@@ -152,6 +242,15 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684340/8085056428d0afa3a82d83cb038cdb961cb3e81f/ss_8085056428d0afa3a82d83cb038cdb961cb3e81f.1920x1080.jpg?t=1796885414",
       "firstSeen": "2026-12-09T14:40:32.588Z",
       "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5594830,
+      "name": "Domino Land: Stack & Topple",
+      "description": "A physics-based co-op building game for 1–4 players. Set up dominoes for Domino Land's shows, tame the troublemakers who snuck in early, then topple the first domino and watch tens of thousands fall in a spectacular display of domino art and tricks.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594830/2e1f233955b8a4d19d6c3ee78a3904b725173682/ss_2e1f233955b8a4d19d6c3ee78a3904b725173682.1920x1080.jpg?t=1797415146",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "physics",
       "score": 9
     },
     {
@@ -194,7 +293,7 @@
       "id": 5659820,
       "name": "Golemental",
       "description": "Golemental is a pixel-art incremental game where every click bursts with juice. Wake a lone stone, mine, then raise an army of golems to rebuild their lost civilization: from the deep caves to the surface, all the way to the stars. A complete adventure of a few hours.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659820/4f2ce07b69e21ddc993932a1665f403fa7133411/ss_4f2ce07b69e21ddc993932a1665f403fa7133411.1920x1080.jpg?t=1797261332",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659820/4f2ce07b69e21ddc993932a1665f403fa7133411/ss_4f2ce07b69e21ddc993932a1665f403fa7133411.1920x1080.jpg?t=1797591361",
       "firstSeen": "2026-12-09T14:40:32.588Z",
       "mechanic": "incremental",
       "score": 8
@@ -344,15 +443,6 @@
       "score": 10
     },
     {
-      "id": 2868480,
-      "name": "Watch Out!",
-      "description": "Fight your friends in a chaotic TV show as cardboard characters! Punch, throw tomatoes, use crazy items and dodge wild events like giant fans, cannons, sharks and sweepers. Choose your character, wear ridiculous hats, and overpower your friends. (•_•)ノ˜⌒˜🍅 WATCH OUT!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868480/f70332e75c1ba5d0df8b4c325b790ec352ab33f4/ss_f70332e75c1ba5d0df8b4c325b790ec352ab33f4.1920x1080.jpg?t=1796900218",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
       "id": 5785480,
       "name": "Plumo",
       "description": "Harvest, automate, and expand your floating islands in a cozy first-person 3D incremental game with no danger and no pressure. Place your machines, unlock new biomes, and watch your sky sanctuary come to life.",
@@ -380,21 +470,12 @@
       "score": 8
     },
     {
-      "id": 5678880,
-      "name": "Tiny Tracks",
-      "description": "Build toy car tracks around furniture in this cozy sandbox. Shape curves around the table, or fine-tune a series of jumps and loops until your car makes it through in one run. Build at your own pace or earn stars in puzzle levels.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678880/9886124d7f1a44dc7c71cb69d729633223b17027/ss_9886124d7f1a44dc7c71cb69d729633223b17027.1920x1080.jpg?t=1797111306",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5675090,
       "name": "Puffabout",
       "description": "A tiny train runs along the edge of your screen while you work or study. Deliver goods, grow your village, grant your residents' wishes and travel through four eras on focus trips – from steam locomotive to maglev.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675090/4c3bcd7951089cd48d1ebcef42639bf3e6c14cb6/ss_4c3bcd7951089cd48d1ebcef42639bf3e6c14cb6.1920x1080.jpg?t=1796758174",
       "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "simulator",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -459,87 +540,6 @@
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "incremental",
       "score": 8
-    },
-    {
-      "id": 4816000,
-      "name": "ChessRogue",
-      "description": "Take on a chess engine that doesn't lose, armed with new ways to win. In this chess roguelite you battle through over 130 hand-picked positions and collect items and powers that give your pieces new moves, poison their attackers, and raise them from the dead as you climb 12 levels to conquer AI",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816000/ff7dc72dd6b30d64dad48bd9d68b7babaca98836/ss_ff7dc72dd6b30d64dad48bd9d68b7babaca98836.1920x1080.jpg?t=1796826203",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 3591510,
-      "name": "Frutiger Space",
-      "description": "Frutiger Space is a social multiplayer game that brings the optimistic vibes of the mid-2000s internet to life. Everything here is yours to make: dress up your Webiie, decorate your page and home, build tracks to race Dorfins above the clouds and share it all with friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3591510/d0e2de16180a8e6c15aaed381a6f1f7b5c7fd22c/ss_d0e2de16180a8e6c15aaed381a6f1f7b5c7fd22c.1920x1080.jpg?t=1796753987",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5789080,
-      "name": "COZEN",
-      "description": "Cozen is an asymmetrical multiplayer horror game for groups of friends. Survivors sneak through a dark port to carry out capsules holding pieces of the monster. One player is the monster, hunting them down to take its pieces back. Grab your friends and try not to scream.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789080/e87f97db66b20caaeaa0ef97b4f5d1009d0e423e/ss_e87f97db66b20caaeaa0ef97b4f5d1009d0e423e.1920x1080.jpg?t=1796778128",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5690030,
-      "name": "Blind Golf with a Friend",
-      "description": "You can’t see where to hit. Your friend can, and they sound pretty sure about it. Follow their directions, get past the obstacles, and clear every Challenge Mode map together.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5690030/727a7153f1f60c37c01599497531bdcc389da78a/ss_727a7153f1f60c37c01599497531bdcc389da78a.1920x1080.jpg?t=1797310857",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5672440,
-      "name": "Mechaslayer",
-      "description": "Kill various robotic enemies in this 2D shooter game",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672440/efc0c746c7646d55b9c009e46e5e63a0659ad4c6/ss_efc0c746c7646d55b9c009e46e5e63a0659ad4c6.1920x1080.jpg?t=1797123063",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5667010,
-      "name": "Launch the Looters",
-      "description": "Launch porch pirates sky-high with silly traps! Defenders get 2 minutes to set up springs, punch gloves and banana peels. Thieves sneak in to grab the packages. A blocky slapstick party game for up to 8 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667010/ed75410cfc49fd59c0f8af040ddee13b53ded9e5/ss_ed75410cfc49fd59c0f8af040ddee13b53ded9e5.1920x1080.jpg?t=1797332311",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5615900,
-      "name": "罐头避难所(TinCanShelter)",
-      "description": "A lonely yet warm, quiet idle “search, fight, extract” game. After a doomsday incident makes a whole city vanish, you and survivor kitten Guanguan build the TinCanShelter: scavenge, craft gear, fight remaining foes, survive, and uncover the truth.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615900/7b4db9e42e9d6d5f0acec96426579bd787c7b4e3/ss_7b4db9e42e9d6d5f0acec96426579bd787c7b4e3.1920x1080.jpg?t=1796987144",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 4958490,
-      "name": "Teeth, Claws & Football",
-      "description": "Stomp, bite, score! Team up or go head-to-head to see who rules the pitch! Pick your favorite animals, unleash special abilities, and watch out for surprises on the field and your opponent’s dirty tricks.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4958490/53f3a4e90d6b3143f09872111d98926f0e35ef84/ss_53f3a4e90d6b3143f09872111d98926f0e35ef84.1920x1080.jpg?t=1797418380",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 3063400,
-      "name": "LAUNDRY / ランドリー",
-      "description": "LAUNDRY is undergoing a reboot. Stay tuned for more details.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3063400/ss_b244a271c52fe87ce2b0f496bfc1dc6748efbfc0.1920x1080.jpg?t=1797085058",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "physics",
-      "score": 6
     }
   ]
 }
