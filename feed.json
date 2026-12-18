@@ -1,6 +1,60 @@
 {
-  "checkedAt": "2026-12-18T15:41:42.948Z",
+  "checkedAt": "2026-12-18T20:07:54.492Z",
   "games": [
+    {
+      "id": 5669520,
+      "name": "I Am A Chair",
+      "description": "Become a chair 🪑 Seriously. A co-op stealth horror for 1-8 players: turn into furniture, freeze right under the seekers' noses, collect signs and escape through the portal. They can't see furniture - until your nerves crack and you tumble out at their feet.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669520/ab6c063999b5188f8fd4a76eea35ca480d6089e6/ss_ab6c063999b5188f8fd4a76eea35ca480d6089e6.1920x1080.jpg?t=1797423235",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5650740,
+      "name": "Dear Santa & Co.",
+      "description": "Join Santa’s workshop crew! Read your own letters, hunt for toys across a festive warehouse, pack each order, and get gifts ready for delivery. Work alongside friends in a cozy Christmas co-op where every shift brings new orders and holiday chaos.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650740/2639f06637cf4caf759ed00d9dadaed802f41fd7/ss_2639f06637cf4caf759ed00d9dadaed802f41fd7.1920x1080.jpg?t=1796847028",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 5676010,
+      "name": "Dados Inc.",
+      "description": "Dados Inc. is an incremental auto battler where you drop soldiers to fight for you and collect their loot. Win new soldiers in the casino, upgrade your skill tree and raise your own bosses to fight them.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676010/258a4848365ac235bafe44960fc0e73c6f844003/ss_258a4848365ac235bafe44960fc0e73c6f844003.1920x1080.jpg?t=1796852728",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5654120,
+      "name": "Belt and Bite",
+      "description": "Build belts, machines and tunnels to turn raw ingredients into dishes, and serve every customer's order. Belt &amp; Bite is a cozy kitchen-logistics puzzle with 100 hand-made levels.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5654120/b4ac4f62f32d19e4865877ca7cfcc03576d341b3/ss_b4ac4f62f32d19e4865877ca7cfcc03576d341b3.1920x1080.jpg?t=1797229314",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5619310,
+      "name": "We the Gamblers",
+      "description": "You have $1,000, a mountain of debt and one brilliant plan: beat the most ridiculous casino in Washington before the people in suits come for you. Bring up to five friends. We the Gamblers is a co-op comedy about getting rich the only honest way left. Pure satire.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619310/9826b4f949678f0c3c9a1563ee0e845d30a16ba7/ss_9826b4f949678f0c3c9a1563ee0e845d30a16ba7.1920x1080.jpg?t=1796857588",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5618850,
+      "name": "Glitch in the Hay",
+      "description": "A cozy co-op wobbly physics adventure where you wobble, climb, and tumble through Haystack Hollow and beyond as a scarecrow magically brought to life. Search, build, automate, and tidy up to achieve your goal to save the town while battling pests and exploring solo or with friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618850/180ef8b2d44e17442efcb1abf874c5b40df90b33/ss_180ef8b2d44e17442efcb1abf874c5b40df90b33.1920x1080.jpg?t=1797248254",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 8
+    },
     {
       "id": 5617640,
       "name": "Monster Konbini: Tidy-Up",
@@ -92,6 +146,42 @@
       "score": 8
     },
     {
+      "id": 5677680,
+      "name": "Idle Looksmaxxer",
+      "description": "An idle game about looksmaxxing! Improve your mogging, farm clout, and customize your appearance to transform from a rizzless unlovable subhuman chud to a looksmaxxed terachad.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677680/f980b7e69147f7ccdb1a70612be547c8334f7888/ss_f980b7e69147f7ccdb1a70612be547c8334f7888.1920x1080.jpg?t=1796853931",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5667050,
+      "name": "Fissor",
+      "description": "Build a factory, keep your reactor cool – and push your rival's into meltdown. Build in secret, reveal in battle, shoot up pumps and pipes until their core overheats. Round-based strategy solo against the AI or in a duel with friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667050/6daaf47d7df2fefdb6c30c222f0729b1f6b81428/ss_6daaf47d7df2fefdb6c30c222f0729b1f6b81428.1920x1080.jpg?t=1796837536",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5657110,
+      "name": "Tuna Don't Talk",
+      "description": "A horror game about a night job at a fish counter. Cut the tuna and serve the customers who come to the window, but only the ones who are human.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657110/6552d7651fd942f5abdf092533369a27ccdb96a4/ss_6552d7651fd942f5abdf092533369a27ccdb96a4.1920x1080.jpg?t=1796931213",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5639270,
+      "name": "Boca do Poço",
+      "description": "Boca do Poço is a floating diner at the mouth of the deepest pool in an Amazon river. Dive with a harpoon for peacock bass, tambaqui and pirarucu, bring the catch to Grandma Naná's grill and serve the regulars who paddle in. Every good night pays off a piece of the debt your grandfather left.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639270/f70113f7627d724d97c0c369d6f02050afba0278/ss_f70113f7627d724d97c0c369d6f02050afba0278.1920x1080.jpg?t=1797286522",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
       "id": 4413700,
       "name": "Monster Mash",
       "description": "Race up to 8 friends on one screen in this party racer - as long as you stay on screen. Knocked out? Blame someone and treat them to a homing missile. 😁",
@@ -110,19 +200,28 @@
       "score": 7
     },
     {
+      "id": 5667250,
+      "name": "Double R: Red Roulette",
+      "description": "The bass shakes the ceiling as the party rages on upstairs. In the basement, a revolver passes from hand to hand around the makeshift table. And across the dark web, bets keep pouring in. Join us in playing Russian roulette under the busiest club in town. Sick beats, sicker games.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667250/b8529d47948f4c7676fe28c59574cd3f1ed07de8/ss_b8529d47948f4c7676fe28c59574cd3f1ed07de8.1920x1080.jpg?t=1797182440",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5632770,
+      "name": "A Short Hunt",
+      "description": "A Short Hunt is a relaxing, casual short incremental game. Play as a little fox cowboy, travel across different lands to hunt monsters, unlock new gear, and become the greatest cowboy of all!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632770/d2af1d0c9f49aef76c126e7b467e4c3836472a3b/ss_d2af1d0c9f49aef76c126e7b467e4c3836472a3b.1920x1080.jpg?t=1796867527",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
       "id": 5540330,
       "name": "Homestead Defenders",
       "description": "You control our hero defending the Homestead and recruit Soldiers to stop the invasion. Move Soldiers to strategic positions and keep the waves of enemies from Destroying our Home.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540330/54553cd42dec48c6f3ea96b728f4025d8518aff9/ss_54553cd42dec48c6f3ea96b728f4025d8518aff9.1920x1080.jpg?t=1797322415",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5427260,
-      "name": "BIRDWORLDO",
-      "description": "Sillybird is in trouble! Hatch your own bird, move to Birdville and team up with Sweetiebird, Gothybird, Daniel and the rest of the gang in a cozy pixel RPG with turn-based battles, imaginary places and very silly birds.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427260/0a268de02cb3a58c2f9049cffb7bea39116e339c/ss_0a268de02cb3a58c2f9049cffb7bea39116e339c.1920x1080.jpg?t=1796858467",
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "physics",
       "score": 6
@@ -191,6 +290,15 @@
       "score": 6
     },
     {
+      "id": 5622640,
+      "name": "Nanjing Massacre: Evidence No. 1",
+      "description": "A narrative survival game set during the Nanjing Massacre. Keep Luo Jin's family alive in the Safety Zone for forty-nine days. If you make it far enough, secretly print and move photographs of Japanese atrocities from a photo studio. Preserve the evidence. Keep the family alive.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622640/91281d9e8b45684cf3f594a8456c888123276ca8/ss_91281d9e8b45684cf3f594a8456c888123276ca8.1920x1080.jpg?t=1796910129",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
       "id": 4861640,
       "name": "That pricing Man",
       "description": "During a series of negotiations with the local old aristocracy, his partner is poisoned and killed. After several days of deliberation, he decides to use his remaining advantage as the caravan manager to manipulate the town’s economy and uproot every local faction that stands in his way.",
@@ -252,15 +360,6 @@
       "firstSeen": "2026-12-09T14:40:32.588Z",
       "mechanic": "physics",
       "score": 9
-    },
-    {
-      "id": 5734460,
-      "name": "Christmas Gnomes",
-      "description": "You are Christmas Gnomes who must deliver gifts to houses on Christmas night, and most importantly! You must not be caught on camera!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734460/ea73aada3c873d92403947310defa9b93a2749c3/ss_ea73aada3c873d92403947310defa9b93a2749c3.1920x1080.jpg?t=1797335402",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "party",
-      "score": 8
     },
     {
       "id": 5691900,
@@ -441,105 +540,6 @@
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "party",
       "score": 10
-    },
-    {
-      "id": 5785480,
-      "name": "Plumo",
-      "description": "Harvest, automate, and expand your floating islands in a cozy first-person 3D incremental game with no danger and no pressure. Place your machines, unlock new biomes, and watch your sky sanctuary come to life.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785480/4751edb5d7abd8212a61289cb1e84f03ca95b574/ss_4751edb5d7abd8212a61289cb1e84f03ca95b574.1920x1080.jpg?t=1796932998",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5693650,
-      "name": "SHOAL: One Among Many",
-      "description": "You are one fish in a shoal of hundreds. You can steer only yourself and the six fish beside you, yet every move you make ripples through the shoal as a silver wave until hundreds turn as one. Read the signs, dodge predators and guide your kin to safe reefs across 20 stages.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5693650/cd89ea3f817efd74415d35ee929593d8fce13dab/ss_cd89ea3f817efd74415d35ee929593d8fce13dab.1920x1080.jpg?t=1797031081",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5685100,
-      "name": "The Last Shop in Town",
-      "description": "Inherit the last shop in a fading medieval town. Trade goods, serve customers, build businesses and sponsor risky expeditions. Balance your gold against opportunity as changing seasons reshape the market—and decide what kind of legacy you’ll leave behind.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685100/117797723926ebfeb986c446a696aec0bed96788/ss_117797723926ebfeb986c446a696aec0bed96788.1920x1080.jpg?t=1796879820",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5675090,
-      "name": "Puffabout",
-      "description": "A tiny train runs along the edge of your screen while you work or study. Deliver goods, grow your village, grant your residents' wishes and travel through four eras on focus trips – from steam locomotive to maglev.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675090/4c3bcd7951089cd48d1ebcef42639bf3e6c14cb6/ss_4c3bcd7951089cd48d1ebcef42639bf3e6c14cb6.1920x1080.jpg?t=1796758174",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5668690,
-      "name": "Wishlist Billionaire: A Game Dev Story",
-      "description": "Run a tiny indie game studio on the glossy Frutiger Aero desktop of a 2010 computer. Pick your partner, make games, open packs, draw your covers, beg the internet for wishlists, survive launch day and grow a studio of your own.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5668690/59b77e3a7e0ec998cc92f205f866e2a85fdc8c3a/ss_59b77e3a7e0ec998cc92f205f866e2a85fdc8c3a.1920x1080.jpg?t=1797581488",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5656280,
-      "name": "Mow & Grow",
-      "description": "Just touch a tool with your cursor and it flies off to mow! Cut the field with cute animal companions, earn money, and grow your skill tree to dive beneath the sea, into the Sealed Ruins and beyond in this incremental idle game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656280/f42c7ca1fe4bd91e9c8738be61d85ba364225bdb/ss_f42c7ca1fe4bd91e9c8738be61d85ba364225bdb.1920x1080.jpg?t=1796816428",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5642770,
-      "name": "Casino Magnate Clicker",
-      "description": "It starts with one old slot machine, a lucky black cat, and barely any chips. Every click deals a hand. Every business keeps working on its own. Reach the Moon with 23 games, 100 achievements, and a chain that won't quit. You close for the night. Tomorrow you open bigger.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642770/7517cb3012a59468706dcc6f9c10e38182b87434/ss_7517cb3012a59468706dcc6f9c10e38182b87434.1920x1080.jpg?t=1796956961",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5568450,
-      "name": "Bonko",
-      "description": "Build your own stretch of an obstacle course, link it with your friends’ creations, and race to the finish! BONKO is a physics-based multiplayer party game where everyone helps build the course they’ll have to survive.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568450/c630d6087223efe7a391debc88aa4efc19aa5ca6/ss_c630d6087223efe7a391debc88aa4efc19aa5ca6.1920x1080.jpg?t=1796977417",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5506670,
-      "name": "Washout",
-      "description": "Make the river do your gold mining. Dig channels, build dams and let the current uncover buried gold. Spend your gold on bigger tools, cloudbursts and blasting powder in a physics sandbox where every flood reshapes the land.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5506670/f963816f274cac19b1c5ee91f161c868c67784c0/ss_f963816f274cac19b1c5ee91f161c868c67784c0.1920x1080.jpg?t=1797536816",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5377850,
-      "name": "Hooking the Leviathan",
-      "description": "Hooking the Leviathan is a top-down deep-sea fishing incremental game. Catch new fish, explore new waters, master new skills, and finally catch the legendary Leviathan.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5377850/4a27ffe96adca206df037e8eaa53beb515fc5d3a/ss_4a27ffe96adca206df037e8eaa53beb515fc5d3a.1920x1080.jpg?t=1797166220",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5365370,
-      "name": "Survive in Spaceshit - THE REVERSAL",
-      "description": "Your ship is falling apart and the universe is collapsing behind you. Grab up to 5 friends in this chaotic online co-op: put out fires, seal breaches, carry plates together and clear 50+ minigames while everything breaks at once. How long can your crew keep the ship together?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365370/1d22f4e36e9f15f9a163b5d5df59479559f0fccc/ss_1d22f4e36e9f15f9a163b5d5df59479559f0fccc.1920x1080.jpg?t=1796774302",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "incremental",
-      "score": 8
     }
   ]
 }
