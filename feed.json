@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2026-12-17T23:47:59.245Z",
+  "checkedAt": "2026-12-18T02:46:28.662Z",
   "games": [
+    {
+      "id": 5661980,
+      "name": "DomiDomiDomino",
+      "description": "Team up with 1–4 players to stand up a domino run — then knock it ALL down together. You want to hurry, but hurry and it all comes crashing down. Earn coins, buy risky upgrades, and build chain reactions of hundreds. Playable solo, too.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661980/c084ac26e1f64a47c1ae2258ecd51487a4755b24/ss_c084ac26e1f64a47c1ae2258ecd51487a4755b24.1920x1080.jpg?t=1797488037",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 5612850,
       "name": "Has Anyone Seen the Code?",
@@ -29,12 +38,75 @@
       "score": 10
     },
     {
-      "id": 5627850,
-      "name": "Let's Be The Forge Master!",
-      "description": "Mine, forge, enhance, sell. Upgrade the skill tree, unlock automation, and keep pushing for higher enhancement levels. In short, let's be the Forge Master!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627850/ef0f4e47ed6489ef460e344578ec55f9a051c594/ss_ef0f4e47ed6489ef460e344578ec55f9a051c594.1920x1080.jpg?t=1796827071",
+      "id": 5684340,
+      "name": "Filter Faker",
+      "description": "Everyone's voice should go through a voice changer, but one player is faking it with their real voice! An online party game where you all listen to the recordings, compare them, and find the werewolf whose voice wasn't changed. Can you fool everyone, or catch what sounds off? Challenge your friends!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684340/8085056428d0afa3a82d83cb038cdb961cb3e81f/ss_8085056428d0afa3a82d83cb038cdb961cb3e81f.1920x1080.jpg?t=1796885414",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5691900,
+      "name": "Fortune Cat",
+      "description": "Type or click and the little cat on your taskbar taps its wooden fish drum. Collect cats, hats and drums with different sounds, browse your hand-drawn journal, and take a break with a silly cat duel.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5691900/202dca76b2702a3c3c9a83a39172493cf0f74d7e/ss_202dca76b2702a3c3c9a83a39172493cf0f74d7e.1920x1080.jpg?t=1797417902",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5677710,
+      "name": "Dice Go Boom",
+      "description": "Shake the cup, throw and BOOM! Physics dice clash, bounce off the rails and set off chain explosions. Build hands, collect charms and fight through 15 rounds and their bosses across five wild rooms. A pixel dice roguelite where every throw plays out differently.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677710/696cd6c3ced012cf61a02f4fe02cdfd529730710/ss_696cd6c3ced012cf61a02f4fe02cdfd529730710.1920x1080.jpg?t=1796794543",
       "firstSeen": "2026-12-09T14:40:32.588Z",
       "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5673290,
+      "name": "Psycho's house: Tidy Up",
+      "description": "Sort and organize around 3000 items in a psycho's house. Your job is simple: tidy up, put everything back where it belongs, and leave no mess behind. And of course, keep an ear on the phone, he might call to reveal some new things.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673290/bd505b916c2348faa533166f70e42fc1503e1659/ss_bd505b916c2348faa533166f70e42fc1503e1659.1920x1080.jpg?t=1797451237",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5659820,
+      "name": "Golemental",
+      "description": "Golemental is a pixel-art incremental game where every click bursts with juice. Wake a lone stone, mine, then raise an army of golems to rebuild their lost civilization: from the deep caves to the surface, all the way to the stars. A complete adventure of a few hours.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659820/4f2ce07b69e21ddc993932a1665f403fa7133411/ss_4f2ce07b69e21ddc993932a1665f403fa7133411.1920x1080.jpg?t=1797261332",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5651000,
+      "name": "Brick Town: Tidy Up Together",
+      "description": "Rebuild a toppled wizard village brick by brick with up to 4 friends. Dig through heaps of toy bricks, carry them, toss them to your crew and snap every piece into place. No timers, no fail states, just cozy co-op building.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651000/cd3cf0a1847361c5fedc6f5f6a7175e65dbae142/ss_cd3cf0a1847361c5fedc6f5f6a7175e65dbae142.1920x1080.jpg?t=1796803852",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5634960,
+      "name": "Quiz Party Together",
+      "description": "A party quiz game where you write the questions. Buzzer, multiple choice, handwritten flip boards and comedy prompts: trivia, riddles or jokes, it all depends on what you create. Play online with up to 9 players, around one PC, or solo. Share your packs on Steam Workshop.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634960/49cb4a3c8d88f83d23b7a5c4be2b900765bada30/ss_49cb4a3c8d88f83d23b7a5c4be2b900765bada30.1920x1080.jpg?t=1796793524",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5630560,
+      "name": "COILS & KIN",
+      "description": "Start with a single snake. Build a breeding empire. Raise ball pythons, breed stunning morphs, and hatch rare snakes as you grow from a small setup into a fully equipped reptile breeding studio. Upgrade your space, expand your collection, and turn your passion into a thriving business.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630560/1318bb3d7000d99a85b64a3d3186c5c4f508a33e/ss_1318bb3d7000d99a85b64a3d3186c5c4f508a33e.1920x1080.jpg?t=1796752827",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -74,6 +146,33 @@
       "score": 8
     },
     {
+      "id": 5686360,
+      "name": "Hold Short",
+      "description": "Run the tower at Madrid-Barajas, Palma and Barcelona-El Prat on their real layouts. Clear landings, pushbacks, takeoffs and runway crossings, keep wake turbulence separation and handle emergencies, fog and wind shifts without a single incident.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686360/1f4a6fc321b0447d2dfb0dc658d19dd7b239230d/ss_1f4a6fc321b0447d2dfb0dc658d19dd7b239230d.1920x1080.jpg?t=1797408031",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5681610,
+      "name": "Time Gloop",
+      "description": "Vacuum alien goo alongside your past selves. Rewind time, turn your previous actions into phantoms, and build a faster cleanup crew with every loop.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681610/4d8aee2a910ed8abc37a4943681ff4fb101915f5/ss_4d8aee2a910ed8abc37a4943681ff4fb101915f5.1920x1080.jpg?t=1796846278",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5665920,
+      "name": "Happy Bite Day",
+      "description": "A chaotic party game for 1–4 players, online or local. Compete in 32 quick minigames at a giant monster's birthday table… and whoever loses gets fished out with a rod and eaten. Happy birthday to him. Not so happy for you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665920/2bd392f66311ddcf01c72d369e1d8d835397ca92/ss_2bd392f66311ddcf01c72d369e1d8d835397ca92.1920x1080.jpg?t=1797557958",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
       "id": 5628110,
       "name": "OneShot: The Pancake Episode",
       "description": "A special interactive cooking lesson in OneShot Cafe, the coffee shop AU where nobody dies.",
@@ -101,6 +200,15 @@
       "score": 6
     },
     {
+      "id": 5655190,
+      "name": "Paddle Pros Online",
+      "description": "Welcome to Paddle Pros! A realistic physics simulation of Table Tennis and Pickleball. Play bots or friends in singles and doubles, drill shots in practice, replay your best rallies and climb the ranked ladder. Grab your friends, talk some smack, and get the rallies going!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655190/b46222f769c6b97a5c366d3080b1dc4c4fd6756f/ss_b46222f769c6b97a5c366d3080b1dc4c4fd6756f.1920x1080.jpg?t=1796855646",
+      "firstSeen": "2026-12-09T14:40:32.588Z",
+      "mechanic": "party",
+      "score": 5
+    },
+    {
       "id": 5666350,
       "name": "PADUBADU",
       "description": "1–4 player first-person co-op: fishing without fish. Proximity voice and party modes. You get plastic suction-cup rods to catch a strawberry mouse, an avocado squirrel, a cabbage hare, and... a pineapple moose? Well. Good luck.",
@@ -114,6 +222,15 @@
       "name": "One More Floor!",
       "description": "Start a construction company with your friends (1-4 players) and take on wild tower-building contracts. The more carefully you build, the more residents will move in. But every floor you add makes the tower harder to balance. Keep an eye on the tilt and decide whether to risk one more floor.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595210/91c05391fac72068263f4768e260fa629888fb4c/ss_91c05391fac72068263f4768e260fa629888fb4c.1920x1080.jpg?t=1797200589",
+      "firstSeen": "2026-12-09T02:03:46.283Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 2868480,
+      "name": "Watch Out!",
+      "description": "Fight your friends in a chaotic TV show as cardboard characters! Punch, throw tomatoes, use crazy items and dodge wild events like giant fans, cannons, sharks and sweepers. Choose your character, wear ridiculous hats, and overpower your friends. (•_•)ノ˜⌒˜🍅 WATCH OUT!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868480/f70332e75c1ba5d0df8b4c325b790ec352ab33f4/ss_f70332e75c1ba5d0df8b4c325b790ec352ab33f4.1920x1080.jpg?t=1796900218",
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "party",
       "score": 10
@@ -160,7 +277,7 @@
       "description": "A tiny train runs along the edge of your screen while you work or study. Deliver goods, grow your village, grant your residents' wishes and travel through four eras on focus trips – from steam locomotive to maglev.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675090/4c3bcd7951089cd48d1ebcef42639bf3e6c14cb6/ss_4c3bcd7951089cd48d1ebcef42639bf3e6c14cb6.1920x1080.jpg?t=1796758174",
       "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "physics",
+      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -245,15 +362,6 @@
       "score": 8
     },
     {
-      "id": 2868480,
-      "name": "Watch Out!",
-      "description": "Fight your friends in a chaotic TV show as cardboard characters! Punch, throw tomatoes, use crazy items and dodge wild events like giant fans, cannons, sharks and sweepers. Choose your character, wear ridiculous hats, and overpower your friends. (•_•)ノ˜⌒˜🍅 WATCH OUT!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868480/f70332e75c1ba5d0df8b4c325b790ec352ab33f4/ss_f70332e75c1ba5d0df8b4c325b790ec352ab33f4.1920x1080.jpg?t=1796900218",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
       "id": 5789080,
       "name": "COZEN",
       "description": "Cozen is an asymmetrical multiplayer horror game for groups of friends. Survivors sneak through a dark port to carry out capsules holding pieces of the monster. One player is the monster, hunting them down to take its pieces back. Grab your friends and try not to scream.",
@@ -296,15 +404,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667010/ed75410cfc49fd59c0f8af040ddee13b53ded9e5/ss_ed75410cfc49fd59c0f8af040ddee13b53ded9e5.1920x1080.jpg?t=1797332311",
       "firstSeen": "2026-12-09T02:03:46.283Z",
       "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5631210,
-      "name": "Corner Kings",
-      "description": "Inherit a run-down kiosk in 1994 and punch, scheme and idle your way up from street corner to kingpin. Build a crew of misfits, take over shops across eight districts and bring down the Baron who owns the city – one knockout at a time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631210/237589bd12bf7d9d9918d2147a87f0be34d39b8c/ss_237589bd12bf7d9d9918d2147a87f0be34d39b8c.1920x1080.jpg?t=1796770680",
-      "firstSeen": "2026-12-09T02:03:46.283Z",
-      "mechanic": "physics",
       "score": 6
     },
     {
@@ -394,7 +493,7 @@
       "description": "A 2–8 player mining party game. Everyone digs for treasure in the same mine, then has to haul it back to the surface before the water rises. Careful: the block under your feet can be dug by anyone.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702830/204826f09f95e2bf8631a8e812bb5066158eac00/ss_204826f09f95e2bf8631a8e812bb5066158eac00.1920x1080.jpg?t=1797044756",
       "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "physics",
+      "mechanic": "party",
       "score": 8
     },
     {
@@ -441,105 +540,6 @@
       "firstSeen": "2026-12-08T16:30:16.175Z",
       "mechanic": "incremental",
       "score": 8
-    },
-    {
-      "id": 4195340,
-      "name": "Path of Idle Immortals",
-      "description": "Path of Idle Immortals is an ink-wash styled idle cultivation RPG.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4195340/1c0edac8e31e6324faaab3213bae9126dbfccbe1/ss_1c0edac8e31e6324faaab3213bae9126dbfccbe1.1920x1080.jpg?t=1796734597",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4134420,
-      "name": "BOTCLOPS",
-      "description": "BOTCLOPS is an explosive 2-4 player co-op action puzzle game! Encounter various strange one-eyed robots, and use blocks to solve and survive 28 unique levels.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4134420/0cf85f8e27e8444f2240f28bfbb19a6594b13cef/ss_0cf85f8e27e8444f2240f28bfbb19a6594b13cef.1920x1080.jpg?t=1796742753",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 4130640,
-      "name": "Tiny Miners",
-      "description": "Mine ores, automate production, and build a massive underground factory. Manage dwarves, create production chains, unlock incremental upgrades, and grow your mining empire in this idle incremental automation game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4130640/64f7b8f6a46eca4beae90f2286e5bb21887e6e34/ss_64f7b8f6a46eca4beae90f2286e5bb21887e6e34.1920x1080.jpg?t=1796719580",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4068270,
-      "name": "Rainbow Chickens",
-      "description": "Manage your cozy pixel art chicken farm! Feed, breed, and collect colorful chickens by completing achievements. Master the egg cycle, customize your flock with accessories, and unlock the legendary Rainbow Chicken in this charming farming sim!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4068270/7900c2d24c0004466a269229e2737d78a8e6f0f6/ss_7900c2d24c0004466a269229e2737d78a8e6f0f6.1920x1080.jpg?t=1797357998",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 3225880,
-      "name": "Lenin Street Geek Shop",
-      "description": "Become a shopkeeper in the first geek store in a snowy 2000s town: sell CDs, snacks, and fan merch, influence your customers' lives, get involved in shady business, and grow your small store.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3225880/af8a75b6ac883a9ddde6d4c38e459b2219930350/ss_af8a75b6ac883a9ddde6d4c38e459b2219930350.1920x1080.jpg?t=1796721125",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5670340,
-      "name": "Harbor Rush",
-      "description": "Draw sea lanes, command busy world ports, and watch quiet coastlines boom into thriving harbor cities! Pause anytime to untangle rush hour, deploy smart buoys that auto-sort twenty ships at once, and master 11 real-world harbors.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670340/6ee38b496334d9f4076bbde8fbc58fff69b954f3/ss_6ee38b496334d9f4076bbde8fbc58fff69b954f3.1920x1080.jpg?t=1796722016",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5656110,
-      "name": "Fall Off And Die",
-      "description": "An online co-op horde game for 1 to 16 players on a bridge over a bottomless cavern. Pick one of six ridiculous classes, smack hundreds of enemies off the edge with 70+ weapons and props, and hang on to the ledge when you fall. Or skip the enemies and knock your friends off instead.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656110/d171b3ebd55343ee4e49a3c978e01f1a87c04261/ss_d171b3ebd55343ee4e49a3c978e01f1a87c04261.1920x1080.jpg?t=1796746363",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5618150,
-      "name": "December 25th 5AM",
-      "description": "A frantic first-person co-op Christmas horror odyssey for two players. Something in a Santa suit is coming for you. Working as a team, you must cook, build, drive and hide your way through the other-worldly places he keeps, with too many jobs to keep it at bay and only two pairs of hands.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618150/a1dcc4cedbe76acef37dad33b8be2650bf6ed965/ss_a1dcc4cedbe76acef37dad33b8be2650bf6ed965.1920x1080.jpg?t=1796864291",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5283140,
-      "name": "WHAT THE BOOM AM I?",
-      "description": "An online party game for 2–8 players where everyone tries to guess the word on their own forehead! Take turns asking and answering yes-or-no questions across different game modes to figure out your word. Get a NO? Cut a wire on the bomb. Cut the wrong one, and BOOM!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283140/3585953d26d342458b8c8654e5065cd5c895a40f/ss_3585953d26d342458b8c8654e5065cd5c895a40f.1920x1080.jpg?t=1797346847",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5666310,
-      "name": "Goblin Mode",
-      "description": "You’re a wizard with a keep to defend and an absurd number of goblins at the gate. Build walls to funnel the horde, hold the gaps with magic towers, and drop a spell right where they bunch up. If they get through, rewind time and build a better defense.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666310/ae2740fadba7d3834566c56e2aafd98ee1a1ff16/ss_ae2740fadba7d3834566c56e2aafd98ee1a1ff16.1920x1080.jpg?t=1797492540",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5558960,
-      "name": "Paw Trials",
-      "description": "A cat card roguelike inspired by Triple Triad. Place your kittens on a 3x3 board, capture enemy cards by comparing numbers and break the rules with over 200 augments. Face bosses that turn the game upside down and uncover secret rooms.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558960/797670305dc885e3432f57353e16d5e182682e18/ss_797670305dc885e3432f57353e16d5e182682e18.1920x1080.jpg?t=1796872363",
-      "firstSeen": "2026-12-08T16:30:16.175Z",
-      "mechanic": "physics",
-      "score": 6
     }
   ]
 }
