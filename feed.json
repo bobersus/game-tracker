@@ -1,6 +1,60 @@
 {
-  "checkedAt": "2026-12-18T23:44:23.655Z",
+  "checkedAt": "2026-12-19T02:43:04.102Z",
   "games": [
+    {
+      "id": 4296640,
+      "name": "Office Chaos",
+      "description": "Co-op office chaos for 1-4 players. Chase loose chickens, wrestle crabs and put out fires before the 8-minute workday ends, while the Deputy CEO sabotages your climb from Intern to CEO. Every mistake starts the next disaster.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4296640/d4f0885ee264ad361158d4e6bf29b72bc9ce98a3/ss_d4f0885ee264ad361158d4e6bf29b72bc9ce98a3.1920x1080.jpg?t=1797266401",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 3964760,
+      "name": "Mancycle",
+      "description": "One of you is the engine, the other is the steering wheel. A two-player co-op adventure where two muscle men on unicycles ride as one. Flex together, break together.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3964760/3bbc135e0d756ebfef58f4e2a4d68894cd69b2b2/ss_3bbc135e0d756ebfef58f4e2a4d68894cd69b2b2.1920x1080.jpg?t=1797644848",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 3089860,
+      "name": "Food Delivery Simulator 2027",
+      "description": "Take orders on your phone, pick up meals from restaurants serving world cuisines and deliver them across a living city on foot, by bike, scooter or car. Grow from your first delivery to your own delivery business!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3089860/5196c389e85f40c0160762d53f379fa54cfaaea7/ss_5196c389e85f40c0160762d53f379fa54cfaaea7.1920x1080.jpg?t=1796901162",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 2007800,
+      "name": "Ninja Cat Ascent Complete Edition",
+      "description": "A pixel-art vertical arcade action game. As a tiny ninja cat, wall-kick, slash and throw shuriken through six worlds, from bamboo forests to a moon base, and ride the Ninja Boost. The Complete Edition adds four giant bosses, Boss Rush, new music and costumes. Gamepad support, 9 languages.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007800/bdea239ddcb07b7ffb84ab45ab74c92891c29301/ss_bdea239ddcb07b7ffb84ab45ab74c92891c29301.1920x1080.jpg?t=1796889029",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4293570,
+      "name": "ONE MORE ROOM",
+      "description": "2 IN 1! A 4-player PvP hide-and-seek game where you hide an item, search your friends' rooms, and use pretty much everything around you to screw them over. Hide it. Find it. Don't die doing it. Or go solo and dig through the clutter to find every hidden object on your list.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4293570/3dbd97ad73fece749eda97ea4987f3137611933d/ss_3dbd97ad73fece749eda97ea4987f3137611933d.1920x1080.jpg?t=1797591502",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5736090,
+      "name": "HOLD IT!",
+      "description": "Grab it. Carry it. Throw it. Hold it together, or watch it all fall apart. HOLD IT! is an online co-op party game for 2 to 4 friends (up to 7 in rotation mode): stages that are each their own game, and competitive mini games in between.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5736090/85a610e3e44ebb5b9c6fc2120e1244329405c4ea/ss_85a610e3e44ebb5b9c6fc2120e1244329405c4ea.1920x1080.jpg?t=1797071286",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 5683780,
       "name": "Dune Sweepers",
@@ -36,6 +90,69 @@
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "simulator",
       "score": 9
+    },
+    {
+      "id": 5773980,
+      "name": "KAVRO",
+      "description": "Explore mysterious underground worlds, mine rare minerals, upgrade your tools, build your fortune and test your luck in a 2D sandbox mining adventure.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773980/32910ef555b341926821867c74fb7f8a6649f29c/ss_32910ef555b341926821867c74fb7f8a6649f29c.1920x1080.jpg?t=1797377740",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5736870,
+      "name": "Pass the Chaos",
+      "description": "A mouse-only party board game for 2-6 players. Win one of 100 hard minigames to earn a dice roll and survive 34 event spaces. Play on one PC or host a private network game. English and Japanese supported.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5736870/875dc7287e1be71eaacb7794d70c634d7e64b3a4/ss_875dc7287e1be71eaacb7794d70c634d7e64b3a4.1920x1080.jpg?t=1796878457",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5732530,
+      "name": "Patch Squad",
+      "description": "In a world called a game, something broke, and bugs are pouring out of the cracks. Lead the five-member Patch Squad: pop out of cover to shoot, duck back to reload, and patch every bug before the world crashes. Two chapters, a first-person Free Ops mode, and a final boss called The Deadline.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732530/771096f2ce394fc5b183c6982fea2d9a26408bd3/ss_771096f2ce394fc5b183c6982fea2d9a26408bd3.1920x1080.jpg?t=1797260064",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5727130,
+      "name": "London Legacy Wrestling",
+      "description": "Run a wrestling promotion in London. Sign wrestlers, book shows and title matches, build rivalries and storylines, and balance the budget while your talent heals. A deep, offline management game with over 100 wrestlers, where every decision sticks.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5727130/e4973fa11c6c30150aa8e9270e840dc5fd8ced3b/ss_e4973fa11c6c30150aa8e9270e840dc5fd8ced3b.1920x1080.jpg?t=1796860423",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5718240,
+      "name": "PACKHOLD",
+      "description": "Pack each floor of your fortress like a backpack. Fit weapons of different shapes into the grid and merge matching pairs. Hold off alien swarms from all sides and build a stronger fortress after every fall.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5718240/27b23f555a6bca3c4a0f7a9f23fd9193ea548fe3/ss_27b23f555a6bca3c4a0f7a9f23fd9193ea548fe3.1920x1080.jpg?t=1797234151",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5718220,
+      "name": "INKOMPETENT",
+      "description": "Take turns drawing and solve physics puzzles with 1–4 players, online or on the same PC. Ink is limited, and everyone has to pitch in. Even your friend who “knows what they’re doing.” Four brains. One terrible idea.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5718220/b4804edee09e69ae3fa82c7b67b6106ae8f701e3/ss_b4804edee09e69ae3fa82c7b67b6106ae8f701e3.1920x1080.jpg?t=1797046289",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5711360,
+      "name": "Sort The Teddies",
+      "description": "Sort up to 4,022 teddies in a two-floor toy shop, solo or in online co-op for up to 5 players. Dig into a mountain of 400 kinds, fill shelves ten at a time, earn perks at the prize machine, find legendary teddies and keep sorting in Endless mode.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711360/401d6f467f2f041418e7e9c5b0f216e9224aeb7a/ss_401d6f467f2f041418e7e9c5b0f216e9224aeb7a.1920x1080.jpg?t=1796867717",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5704030,
@@ -218,15 +335,6 @@
       "score": 7
     },
     {
-      "id": 5667050,
-      "name": "Fissor",
-      "description": "Build a factory, keep your reactor cool – and push your rival's into meltdown. Build in secret, reveal in battle, shoot up pumps and pipes until their core overheats. Round-based strategy solo against the AI or in a duel with friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667050/6daaf47d7df2fefdb6c30c222f0729b1f6b81428/ss_6daaf47d7df2fefdb6c30c222f0729b1f6b81428.1920x1080.jpg?t=1796837536",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
       "id": 5639270,
       "name": "Boca do Poço",
       "description": "Boca do Poço is a floating diner at the mouth of the deepest pool in an Amazon river. Dive with a harpoon for peacock bass, tambaqui and pirarucu, bring the catch to Grandma Naná's grill and serve the regulars who paddle in. Every good night pays off a piece of the debt your grandfather left.",
@@ -252,6 +360,15 @@
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5705170,
+      "name": "Draw & Dynamite",
+      "description": "Draw, duck behind a hay bale and blow the saloon wall to splinters. A top-down western shooter for up to four players online or on one screen: quick duels where everything wooden breaks, 2 vs 2 raids on the powder store and two co-op campaigns with 20 chapters.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5705170/2b0e45c01781c2e16d1730f01ba6f58c7a6fe04e/ss_2b0e45c01781c2e16d1730f01ba6f58c7a6fe04e.1920x1080.jpg?t=1797118858",
+      "firstSeen": "2026-12-10T05:18:23.342Z",
+      "mechanic": "party",
+      "score": 6
     },
     {
       "id": 5695640,
@@ -362,15 +479,6 @@
       "score": 6
     },
     {
-      "id": 4097480,
-      "name": "Freight Misconductor",
-      "description": "Freight Misconductor is a railroad switching train puzzle game, inspired by model railway shunting puzzle layouts like the Inglenook. You operate a modern steam engine on an alien planet, moving cars between sidings, navigating more &amp; more convoluted railyards--all while keeping your conductor sane!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4097480/c7ecbc61890e208140d852a3ad804d14fc181fc0/ss_c7ecbc61890e208140d852a3ad804d14fc181fc0.1920x1080.jpg?t=1796864467",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
       "id": 1277660,
       "name": "VisualHacker",
       "description": "Set in a world of Magic, Hacking and Augmentations, rescue your newborn baby from the evil clutches of the Hospital Corporation. &quot;They add additional charges to your bill knowing you can't pay&quot;. Will you pay or will you fight your way up the 4 floors of the hospital and fight to save your baby?",
@@ -432,114 +540,6 @@
       "firstSeen": "2026-12-09T14:40:32.588Z",
       "mechanic": "party",
       "score": 10
-    },
-    {
-      "id": 5612850,
-      "name": "Has Anyone Seen the Code?",
-      "description": "A bomb is ticking under a government records hall, and the only copy of the disarm code went through the shredder. Dig through a mountain of shredded paperwork with up to three friends, sell it by the bale, and buy absurd machines until the code turns up.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5612850/b813f2a1dacdc46512c8249bde5b81132b15acf6/ss_b813f2a1dacdc46512c8249bde5b81132b15acf6.1920x1080.jpg?t=1796822153",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5594830,
-      "name": "Domino Land: Stack & Topple",
-      "description": "A physics-based co-op building game for 1–4 players. Set up dominoes for Domino Land's shows, tame the troublemakers who snuck in early, then topple the first domino and watch tens of thousands fall in a spectacular display of domino art and tricks.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594830/2e1f233955b8a4d19d6c3ee78a3904b725173682/ss_2e1f233955b8a4d19d6c3ee78a3904b725173682.1920x1080.jpg?t=1797415146",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
-      "id": 5321330,
-      "name": "Color Me Crazy!",
-      "description": "Mix colors, haul buckets, and put brushes, rollers, and paint guns to work on an enormous canvas. Race the clock to paint a masterpiece, then zoom out to see what you really painted in this chaotic first-person co-op paint-by-numbers game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5321330/98966518c55645e18e688bf747e966fe4f18956a/ss_98966518c55645e18e688bf747e966fe4f18956a.1920x1080.jpg?t=1796834645",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "incremental",
-      "score": 10
-    },
-    {
-      "id": 5684340,
-      "name": "Filter Faker",
-      "description": "Everyone's voice should go through a voice changer, but one player is faking it with their real voice! An online party game where you all listen to the recordings, compare them, and find the werewolf whose voice wasn't changed. Can you fool everyone, or catch what sounds off? Challenge your friends!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684340/8085056428d0afa3a82d83cb038cdb961cb3e81f/ss_8085056428d0afa3a82d83cb038cdb961cb3e81f.1920x1080.jpg?t=1796885414",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5691900,
-      "name": "Fortune Cat",
-      "description": "Type or click and the little cat on your taskbar taps its wooden fish drum. Collect cats, hats and drums with different sounds, browse your hand-drawn journal, and take a break with a silly cat duel.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5691900/202dca76b2702a3c3c9a83a39172493cf0f74d7e/ss_202dca76b2702a3c3c9a83a39172493cf0f74d7e.1920x1080.jpg?t=1797417902",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5677710,
-      "name": "Dice Go Boom",
-      "description": "Shake the cup, throw and BOOM! Physics dice clash, bounce off the rails and set off chain explosions. Build hands, collect charms and fight through 15 rounds and their bosses across five wild rooms. A pixel dice roguelite where every throw plays out differently.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677710/696cd6c3ced012cf61a02f4fe02cdfd529730710/ss_696cd6c3ced012cf61a02f4fe02cdfd529730710.1920x1080.jpg?t=1796794543",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5673290,
-      "name": "Psycho's house: Tidy Up",
-      "description": "Sort and organize around 3000 items in a psycho's house. Your job is simple: tidy up, put everything back where it belongs, and leave no mess behind. And of course, keep an ear on the phone, he might call to reveal some new things.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673290/bd505b916c2348faa533166f70e42fc1503e1659/ss_bd505b916c2348faa533166f70e42fc1503e1659.1920x1080.jpg?t=1797451237",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5659820,
-      "name": "Golemental",
-      "description": "Golemental is a pixel-art incremental game where every click bursts with juice. Wake a lone stone, mine, then raise an army of golems to rebuild their lost civilization: from the deep caves to the surface, all the way to the stars. A complete adventure of a few hours.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659820/4f2ce07b69e21ddc993932a1665f403fa7133411/ss_4f2ce07b69e21ddc993932a1665f403fa7133411.1920x1080.jpg?t=1797591361",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5651000,
-      "name": "Brick Town: Tidy Up Together",
-      "description": "Rebuild a toppled wizard village brick by brick with up to 4 friends. Dig through heaps of toy bricks, carry them, toss them to your crew and snap every piece into place. No timers, no fail states, just cozy co-op building.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651000/cd3cf0a1847361c5fedc6f5f6a7175e65dbae142/ss_cd3cf0a1847361c5fedc6f5f6a7175e65dbae142.1920x1080.jpg?t=1796803852",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5634960,
-      "name": "Quiz Party Together",
-      "description": "A party quiz game where you write the questions. Buzzer, multiple choice, handwritten flip boards and comedy prompts: trivia, riddles or jokes, it all depends on what you create. Play online with up to 9 players, around one PC, or solo. Share your packs on Steam Workshop.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634960/49cb4a3c8d88f83d23b7a5c4be2b900765bada30/ss_49cb4a3c8d88f83d23b7a5c4be2b900765bada30.1920x1080.jpg?t=1796793524",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5630560,
-      "name": "COILS & KIN",
-      "description": "Start with a single snake. Build a breeding empire. Raise ball pythons, breed stunning morphs, and hatch rare snakes as you grow from a small setup into a fully equipped reptile breeding studio. Upgrade your space, expand your collection, and turn your passion into a thriving business.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630560/1318bb3d7000d99a85b64a3d3186c5c4f508a33e/ss_1318bb3d7000d99a85b64a3d3186c5c4f508a33e.1920x1080.jpg?t=1796752827",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5423140,
-      "name": "Scrap Together",
-      "description": "Scrap Together is a satisfying co op salvage yard sim. Pick through a mountain of scrap, blast away the rust to reveal what you've found, then melt it down or sell it on. Stack bars, fill pallets, buy bigger machines and automate the yard with cranes and belts until the heap is gone.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423140/a3d348d9e664b27df9b50580566e71821eda0f7b/ss_a3d348d9e664b27df9b50580566e71821eda0f7b.1920x1080.jpg?t=1796800851",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "simulator",
-      "score": 8
     }
   ]
 }
