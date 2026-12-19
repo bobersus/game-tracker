@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2026-12-19T08:40:21.060Z",
+  "checkedAt": "2026-12-19T14:43:46.114Z",
   "games": [
+    {
+      "id": 5484780,
+      "name": "Hangar Hero Simulator",
+      "description": "Run a general-aviation workshop in a mountain valley. Wash aircraft down to the rivet, hunt the fault, fix it by hand, fuel it and test-fly what you repaired. Take contracts, buy your hangar and build the business — alone, or with friends in drop-in co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484780/bddb945e2381280589db1a9c05e859a29d43d3d1/ss_bddb945e2381280589db1a9c05e859a29d43d3d1.1920x1080.jpg?t=1797601351",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
     {
       "id": 5084190,
       "name": "Ciao Pizza: Cooking Chaos",
@@ -9,6 +18,78 @@
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "simulator",
       "score": 9
+    },
+    {
+      "id": 5591260,
+      "name": "Dogwash",
+      "description": "Dogwash is a happy little incremental. Start treating your clients with a single sponge and upgrade to a fully automated dog spa. Discover every breed, adapt to your customers' quirks and learn what they think about your service.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591260/3eeda356833c1dba657b48b4cfffc7a291ae35c2/ss_3eeda356833c1dba657b48b4cfffc7a291ae35c2.1920x1080.jpg?t=1797423150",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5569790,
+      "name": "Bricks And Dynamite",
+      "description": "Bricks And Dynamite is a classic brick breaker arcade action game. Don't let the ball fall through the floor, while collecting power-ups and avoiding poison items. Break all the bricks, explode them, shoot them, burn them. Clear all the levels and win the game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569790/663cc60d0ece41bce3f505d79131cd2cc15724d3/ss_663cc60d0ece41bce3f505d79131cd2cc15724d3.1920x1080.jpg?t=1797264332",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5567800,
+      "name": "Truck Parking",
+      "description": "Take the wheel of a powerful truck and master 50 challenging parking levels! Customize your vehicle, upgrade its performance, and prove your precision.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5567800/c7c1f084ddf673d16e6753d577bf0778c52d6847/ss_c7c1f084ddf673d16e6753d577bf0778c52d6847.1920x1080.jpg?t=1796902799",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5556530,
+      "name": "Please Remain Calm",
+      "description": "A social deduction game for up to 8 players online, played over proximity voice chat. Something has escaped containment, and it could be the chair you just walked past or one of your teammates. Finish your tasks and get out through the blast door. Please remain calm.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556530/0c27935a6c9a5ba6a0ddf58ccf1880abbe455230/ss_0c27935a6c9a5ba6a0ddf58ccf1880abbe455230.1920x1080.jpg?t=1797485478",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5556070,
+      "name": "Clean That Starship!",
+      "description": "An online 1-4 player co-op “Incremental Ship Cleaner” where you and your crew work together to restore colossal starships back to their former glory. Start with nothing but a tooth brush and work up to Vortex Cleaning Cannons and Automated Heavy Cleaning Turrets!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556070/0e8358c0bf77d97373f1253a8a96253d2436e5b3/ss_0e8358c0bf77d97373f1253a8a96253d2436e5b3.1920x1080.jpg?t=1797332478",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5482790,
+      "name": "Smith & Tales",
+      "description": "They fight the battles. You forge their fate. Run your own blacksmith shop in a medieval fantasy world. Design and craft weapons piece by piece, experiment with materials, and master the art of blacksmithing. Equip adventurers for their quests, build your reputation, and grow your business.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482790/b2dbab1ff8ad78b08249bdad2e444ce511aebf5b/ss_b2dbab1ff8ad78b08249bdad2e444ce511aebf5b.1920x1080.jpg?t=1797024570",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5477830,
+      "name": "A Malatang Shop in Ancient China",
+      "description": "You've landed in Tang-dynasty China, and the plan is simple: sell malatang. Shop the markets, simmer the broth, cook each bowl your customers pick and get it to the table hot. Count your coins, make rent, and do it all again tomorrow. Play solo or team up in online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5477830/9dc7101e39b84d37319edf721ade730269576244/ss_9dc7101e39b84d37319edf721ade730269576244.1920x1080.jpg?t=1797313921",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5471150,
+      "name": "Useless Spider Idle Simulator",
+      "description": "A spider has moved onto your screen. It did not ask. It spins a web over your work, catches bugs, wraps them up, naps and slowly grows. The more you type and click, the faster it spins. It still won’t help you. No two webs are alike. No points, no purpose. Useless. Lovely. Yours now.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471150/d05fbb7835faa544685018268aebcc47a4919fa1/ss_d05fbb7835faa544685018268aebcc47a4919fa1.1920x1080.jpg?t=1797356122",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5458130,
@@ -24,24 +105,6 @@
       "name": "Anime Shop Together",
       "description": "Run a cozy anime figure shop alone or with up to 3 friends. Order sealed blind boxes, sell them or open them for a shot at a Legendary, fill your shelves, serve customers and complete a collection of 66 figures.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433700/00060864e08479ebf6ce7a23291a80a98564a6fc/ss_00060864e08479ebf6ce7a23291a80a98564a6fc.1920x1080.jpg?t=1796921573",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5397790,
-      "name": "Gacha Shop Together",
-      "description": "Run a cozy gacha capsule shop with up to 4 friends in online co-op. Fill the capsule machines, empty their coin trays, open capsules to reveal 500 collectible figures across 20 colourful series, and grow your little shop into the best capsule store in town.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5397790/88af4599173b3264d34bcc7d641301a2876cb24a/ss_88af4599173b3264d34bcc7d641301a2876cb24a.1920x1080.jpg?t=1796921736",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5397730,
-      "name": "VPet Shop Together",
-      "description": "Run a cozy virtual pet shop with up to 4 friends in online co-op. Order stock, fill the shelves, serve customers and rip open mystery packs to reveal rare and Shiny VPets for your Collection. Then grow your little shop into the best store in town.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5397730/8e03c937e896f7313a263591d618606082dc454a/ss_8e03c937e896f7313a263591d618606082dc454a.1920x1080.jpg?t=1796921511",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "simulator",
       "score": 8
@@ -110,6 +173,78 @@
       "score": 8
     },
     {
+      "id": 5534110,
+      "name": "Harvest Souls",
+      "description": "Become a demon of death in a first-person survival and deduction game. Listen to villagers, write their names in the notebook of death to kill them, and harvest their souls to prolong your existence. Choose whom to sacrifice without upsetting the village’s balance.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534110/59b76866f86602a80a178270138d1455546a8170/ss_59b76866f86602a80a178270138d1455546a8170.1920x1080.jpg?t=1796908340",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5592160,
+      "name": "Murim Inn Simulator",
+      "description": "Run your own inn (with up to 3 friends) in a wuxia inspired fantasy martial arts crossroad. Cook delicious meals like mapo tofu, beef noodles and dumplings from scratch for hungry swordsmen and merchants. Drop-kick the troublemakers out the door before they can steal your ingredients!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592160/af89ceb7a28e795c8e221256cd1d7c6b918d11c5/ss_af89ceb7a28e795c8e221256cd1d7c6b918d11c5.1920x1080.jpg?t=1797386855",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5589530,
+      "name": "KANKERI - Kick the Can Online",
+      "description": "Relive those after-school days. Get hooked once again on &quot;kick the can,&quot; the game you loved as a kid. Win with speed, or win by hiding your presence: it's up to you. Customize your character and take on the match! Teamwork matters too, so don't forget to practice your gestures.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589530/90b32825de643396deb96898493f885a1a9ff29d/ss_90b32825de643396deb96898493f885a1a9ff29d.1920x1080.jpg?t=1797451410",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5584530,
+      "name": "The Loot Institute",
+      "description": "Welcome to the academy for young pirates! Sail, gather, build and plunder your way across a sunny archipelago in real time, on your own or with up to three friends on one screen. Use questionable weapons and voodoo magic, and try not to fail your Practical Exam.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584530/1744e969cb1bd5bdceddc6332691d53acc607a92/ss_1744e969cb1bd5bdceddc6332691d53acc607a92.1920x1080.jpg?t=1797632437",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5574890,
+      "name": "ROTATOR",
+      "description": "One arrow. One ring. Thirty rounds. An arcade game about rhythm and reaction where a miss costs blood and a precise hit deals damage. Read the moment, strike the colored sectors and turn perfect timing into damage.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5574890/986d97ff71fd50c01e01afe84a1b0d0a4327178a/ss_986d97ff71fd50c01e01afe84a1b0d0a4327178a.1920x1080.jpg?t=1796906343",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5553400,
+      "name": "Hivekeeper",
+      "description": "Hold a dying meadow against endless swarms. Your bees fight for you: you choose where to stand, plant hives with the honey from every kill, and wall the swarm out with wax. Alone or with a friend on one screen, last ten minutes and the meadow lives.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553400/93cb9b3ec764361b3e54288af3d6d7c967156162/ss_93cb9b3ec764361b3e54288af3d6d7c967156162.1920x1080.jpg?t=1797380141",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5534330,
+      "name": "MIRROR MANNEQUINS",
+      "description": "You're invisible. Except in mirrors. One Inspector with a two-shell shotgun hunts porcelain mannequins through a grand hotel, a department store and an ocean liner. Crawl on the ceiling, fake your reflection, shove him, and never stand still.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534330/148127c653c87d1665f003cebcf4c0d76884600a/ss_148127c653c87d1665f003cebcf4c0d76884600a.1920x1080.jpg?t=1797034963",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5515080,
+      "name": "INCREdiBALLS",
+      "description": "An incremental arkanoid where the balls fly on their own and you are the one aiming. Break blocks, invest in upgrades and watch your damage and income snowball from run to run.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5515080/1300f112c833ef976a3bbcb407ed1ed988a2883f/ss_1300f112c833ef976a3bbcb407ed1ed988a2883f.1920x1080.jpg?t=1796906346",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
       "id": 5455150,
       "name": "Life Warp",
       "description": "Ascend to an alternate dimension known as The Warp and interact with its residents in mysteriously formed worlds.",
@@ -161,15 +296,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030690/4008e4265844d496beba049807e174b2fbe1accc/ss_4008e4265844d496beba049807e174b2fbe1accc.1920x1080.jpg?t=1797102215",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4989040,
-      "name": "Penguin Warfare",
-      "description": "Silly penguins, crazy warfare. A fully destructible multiplayer shooter where penguins tunnel into bases, blow craters through the map, fortify their defenses and commit war crimes with a stupid amount of weapons. Hats included.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989040/e30d3cfe50a1c1f71dc14b69d85471dd9a5253a5/ss_e30d3cfe50a1c1f71dc14b69d85471dd9a5253a5.1920x1080.jpg?t=1797555955",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
       "score": 6
     },
     {
@@ -227,30 +353,12 @@
       "score": 8
     },
     {
-      "id": 5732530,
-      "name": "Patch Squad",
-      "description": "In a world called a game, something broke, and bugs are pouring out of the cracks. Lead the five-member Patch Squad: pop out of cover to shoot, duck back to reload, and patch every bug before the world crashes. Two chapters, a first-person Free Ops mode, and a final boss called The Deadline.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732530/771096f2ce394fc5b183c6982fea2d9a26408bd3/ss_771096f2ce394fc5b183c6982fea2d9a26408bd3.1920x1080.jpg?t=1797260064",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
       "id": 5727130,
       "name": "London Legacy Wrestling",
       "description": "Run a wrestling promotion in London. Sign wrestlers, book shows and title matches, build rivalries and storylines, and balance the budget while your talent heals. A deep, offline management game with over 100 wrestlers, where every decision sticks.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5727130/e4973fa11c6c30150aa8e9270e840dc5fd8ced3b/ss_e4973fa11c6c30150aa8e9270e840dc5fd8ced3b.1920x1080.jpg?t=1796860423",
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5718240,
-      "name": "PACKHOLD",
-      "description": "Pack each floor of your fortress like a backpack. Fit weapons of different shapes into the grid and merge matching pairs. Hold off alien swarms from all sides and build a stronger fortress after every fall.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5718240/27b23f555a6bca3c4a0f7a9f23fd9193ea548fe3/ss_27b23f555a6bca3c4a0f7a9f23fd9193ea548fe3.1920x1080.jpg?t=1797234151",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -284,7 +392,7 @@
       "id": 5696390,
       "name": "Vacuum Everything!",
       "description": "Biscuit the robot vacuum wakes up to 646 days of dust in this cozy incremental game. Clean every room, sell the dust, buy upgrades, then take the job from the house to the street, a museum and the Moon. Mind the cat.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5696390/3ab12fcf5c29174aec96d3844795f7fe8e037e7c/ss_3ab12fcf5c29174aec96d3844795f7fe8e037e7c.1920x1080.jpg?t=1797325673",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5696390/581e734804aa88d0c4a9871454a2a373012d2b5a/ss_581e734804aa88d0c4a9871454a2a373012d2b5a.1920x1080.jpg?t=1797688341",
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "incremental",
       "score": 8
@@ -356,7 +464,7 @@
       "id": 5604600,
       "name": "Deep Blue Haven",
       "description": "Bring a living deep-sea aquarium to your Windows desktop. Follow a goblin shark into a trench, drift with jellyfish, or let a documentary camera catch a hunt across four regions. Keep your everyday files close in collapsible desktop groups.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604600/578679f33b33c8f1b32dfceba22a3e5646d7fd62/ss_578679f33b33c8f1b32dfceba22a3e5646d7fd62.1920x1080.jpg?t=1797209789",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604600/578679f33b33c8f1b32dfceba22a3e5646d7fd62/ss_578679f33b33c8f1b32dfceba22a3e5646d7fd62.1920x1080.jpg?t=1797691287",
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "simulator",
       "score": 8
@@ -432,114 +540,6 @@
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "simulator",
       "score": 8
-    },
-    {
-      "id": 5679310,
-      "name": "Arachis Party",
-      "description": "Arachis Party is a chaotic 3D party game for up to 24 players. Jump, dodge, push and outsmart your rivals across 30+ fast minigames, from collapsing floors to laser mazes, earn stars round after round, and become the one and only champion.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5679310/8603e810c455fa06c875f40a053857e6927ae538/ss_8603e810c455fa06c875f40a053857e6927ae538.1920x1080.jpg?t=1797616792",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5677680,
-      "name": "Idle Looksmaxxer",
-      "description": "An idle game about looksmaxxing! Improve your mogging, farm clout, and customize your appearance to transform from a rizzless unlovable subhuman chud to a looksmaxxed terachad.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677680/f980b7e69147f7ccdb1a70612be547c8334f7888/ss_f980b7e69147f7ccdb1a70612be547c8334f7888.1920x1080.jpg?t=1796853931",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5639270,
-      "name": "Boca do Poço",
-      "description": "Boca do Poço is a floating diner at the mouth of the deepest pool in an Amazon river. Dive with a harpoon for peacock bass, tambaqui and pirarucu, bring the catch to Grandma Naná's grill and serve the regulars who paddle in. Every good night pays off a piece of the debt your grandfather left.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639270/f70113f7627d724d97c0c369d6f02050afba0278/ss_f70113f7627d724d97c0c369d6f02050afba0278.1920x1080.jpg?t=1797286522",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 4413700,
-      "name": "Monster Mash",
-      "description": "Race up to 8 friends on one screen in this party racer - as long as you stay on screen. Knocked out? Blame someone and treat them to a homing missile. 😁",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4413700/7c7f00048accd4df1c8271e11984bb8ab5a8474d/ss_7c7f00048accd4df1c8271e11984bb8ab5a8474d.1920x1080.jpg?t=1797514956",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 4077210,
-      "name": "My Wet Leto Comic : Fan Anthem of Deduction",
-      "description": "Wota (otaku) Culture × Life Sim × Mystery: A Slice-of-Life Mystery Adventure Game—Balance your daily life, manage your time, build friendships over the course of a year, and unravel the truth behind a series of incidents in Hohsen's idol wota community.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4077210/115e5cd93cf710e5dd3ca0e13c34e78e39e2a650/ss_115e5cd93cf710e5dd3ca0e13c34e78e39e2a650.1920x1080.jpg?t=1797129336",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5705170,
-      "name": "Draw & Dynamite",
-      "description": "Draw, duck behind a hay bale and blow the saloon wall to splinters. A top-down western shooter for up to four players online or on one screen: quick duels where everything wooden breaks, 2 vs 2 raids on the powder store and two co-op campaigns with 20 chapters.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5705170/2b0e45c01781c2e16d1730f01ba6f58c7a6fe04e/ss_2b0e45c01781c2e16d1730f01ba6f58c7a6fe04e.1920x1080.jpg?t=1797118858",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5695640,
-      "name": "CARROM ADALAM",
-      "description": "Line it up and let it fly. Indian street carrom with real disc physics: cut, bank and double-pot against the AI, play online, duel a friend on one PC, or crack the trick shots. A power arc shows the window that pots your aimed shot.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695640/225f3d8b97de31916e99ad4cf1d53492ca14d9c2/ss_225f3d8b97de31916e99ad4cf1d53492ca14d9c2.1920x1080.jpg?t=1796869230",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5688550,
-      "name": "Candy Mountain",
-      "description": "Eat a mountain. All of it. Start with one Chompling, end with over a hundred of them chewing through gumballs, toffee and popping candy to the Sugar Core. Then a star portal opens onto the next mountain. An idle game that runs on your second monitor.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5688550/bf0fb59539731da185eb0c86cc2da7116f81ce93/ss_bf0fb59539731da185eb0c86cc2da7116f81ce93.1920x1080.jpg?t=1796840624",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5687670,
-      "name": "Bailey The Bounty Hunter",
-      "description": "Play as a raging alcoholic that has just ran out of booze money! Needing some quick cash, Bailey takes on the deadly world of bounty hunting. Take on dangerous outlaws, battle hordes of ruthless enemies, and survive increasingly chaotic encounters as you fight your way across a lawless frontier.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5687670/38728217be28914b25657971297cbeecabe44fc3/ss_38728217be28914b25657971297cbeecabe44fc3.1920x1080.jpg?t=1797440023",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5686550,
-      "name": "Unstapled",
-      "description": "██████ staples... Procurement wants them back. A hands-on incremental comedy about satisfying repetitive work, increasingly unreasonable office equipment, and earning the right to go to lunch. Play on desktop or in VR.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686550/3b26a13faf9682e3f3c2e74bf37da87b447d996e/ss_3b26a13faf9682e3f3c2e74bf37da87b447d996e.1920x1080.jpg?t=1796841358",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5685040,
-      "name": "Sweet Roll Matching Simulator",
-      "description": "Pick a man and a woman, then watch where their romance leads, in a pixel-art game of quiet observation. From a school club to a corner of the big city, the wider the world grows, the more the way love blossoms changes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685040/add2d1ee99615e8b95675ac5ad17d048fd29bcf8/ss_add2d1ee99615e8b95675ac5ad17d048fd29bcf8.1920x1080.jpg?t=1796904037",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5667250,
-      "name": "Double R: Red Roulette",
-      "description": "The bass shakes the ceiling as the party rages on upstairs. In the basement, a revolver passes from hand to hand around the makeshift table. And across the dark web, bets keep pouring in. Join us in playing Russian roulette under the busiest club in town. Sick beats, sicker games.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667250/b8529d47948f4c7676fe28c59574cd3f1ed07de8/ss_b8529d47948f4c7676fe28c59574cd3f1ed07de8.1920x1080.jpg?t=1797182440",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "party",
-      "score": 6
     }
   ]
 }
