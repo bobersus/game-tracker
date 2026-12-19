@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T18:53:37.476Z",
+  "checkedAt": "2026-12-19T21:58:37.287Z",
   "games": [
     {
       "id": 5657150,
@@ -9,6 +9,24 @@
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "physics",
       "score": 10
+    },
+    {
+      "id": 5680780,
+      "name": "Shall We Run?",
+      "description": "An online marathon party game where you only finish 1st by knocking your friends over. Up to 16 players run together, shoving, hitting and blocking each other's way. Every CP you step on spins the roulette, and the standings can flip in an instant. There's also Running Mode, solo or together.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680780/8b0d78a4f07813cdd25707cfb40f1a6e248bb165/ss_8b0d78a4f07813cdd25707cfb40f1a6e248bb165.1920x1080.jpg?t=1797606593",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5666300,
+      "name": "Spider Feast",
+      "description": "Play as tiny spiders in chaotic 6-player co-op action! Hunt, trap, and cocoon humans using your webs, then feed them to your Spider King. Grow stronger, expand your territory, and face deadly threats. How big can your Spider King grow?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666300/1c1e0246b3bfa5070aae64dab599a47bd9350691/ss_1c1e0246b3bfa5070aae64dab599a47bd9350691.1920x1080.jpg?t=1796916605",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 9
     },
     {
       "id": 5659710,
@@ -45,6 +63,87 @@
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "simulator",
       "score": 9
+    },
+    {
+      "id": 5683870,
+      "name": "Cryptid Craze",
+      "description": "Lead a Bureau of six anime hunters in a gothic, cosmic-horror incremental game: aim the Sigil to reap swarms of cryptids, spend the haul to grow absurdly powerful, and topple towering bosses. The night is endless. So is your power.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5683870/0a00c85c5c34c58034286fe7ee8805f7199a597c/ss_0a00c85c5c34c58034286fe7ee8805f7199a597c.1920x1080.jpg?t=1796916080",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5681650,
+      "name": "Tetherbore",
+      "description": "Cut the ground free and reel it in. Fly a drill on a tether, carve round huge blocks of rock, loop them and haul them home. Spend the spoils on a better rig and push out through ice, lava, spore caves and charged crystal to the four lords at the ends of the world.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/202037b5e1c9736513251062ea4b5634b64a6d05/ss_202037b5e1c9736513251062ea4b5634b64a6d05.1920x1080.jpg?t=1796904087",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5681290,
+      "name": "Marble Impact",
+      "description": "An army of plastic toy soldiers, an arsenal of marbles and a world of toys gone to war. Deploy your troops turn by turn, take cover, fire and pull off the move nobody sees coming. Play a nostalgic story mode and prove who the best strategist is in online competitive play.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681290/0b0a68d3cc36a2e9cd67fcfce19dc7a6ad826733/ss_0b0a68d3cc36a2e9cd67fcfce19dc7a6ad826733.1920x1080.jpg?t=1796873492",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5678680,
+      "name": "Spellwright",
+      "description": "Draw magic circles pixel by pixel and sell them as spell scrolls to the adventurers of a town built around a vast, unmapped Labyrinth. How cleanly you draw sets a scroll's quality, the paper, ink and quill you craft set its power, and your fame decides who comes to your counter.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678680/3e4afb9c5bbdde2da19d7ccef71ba904230a31f7/ss_3e4afb9c5bbdde2da19d7ccef71ba904230a31f7.1920x1080.jpg?t=1797712282",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5677620,
+      "name": "Squeeze It Out",
+      "description": "&quot;Doc, I've got a few on my back... could you squeeze them out?&quot; One very patient customer, covered from head to toe. Grab up to 3 friends, put your gloves on and get to work. Gross, funny, and strangely satisfying.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677620/81500334b189bb07a368bee7706b65b2d25f82ef/ss_81500334b189bb07a368bee7706b65b2d25f82ef.1920x1080.jpg?t=1796916190",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5674150,
+      "name": "American Craps",
+      "description": "Start with 800 chips and a kitchen table. Earn your way aboard a Mississippi riverboat and into the private room. Master the odds, unlock custom dice and play at online tables for up to 12 players in this American craps simulator. No real money required.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5674150/384edae3e018f3195b0175b2a1cc0b2f786f3dae/ss_384edae3e018f3195b0175b2a1cc0b2f786f3dae.1920x1080.jpg?t=1797610658",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5672320,
+      "name": "Mine Puncher",
+      "description": "You fall into a mine and the rope snaps. All you have left is your fists. Smash the rock cube by cube, vacuum up the rubble, sell it and upgrade: pickaxes, dynamite, C4, a nuke and a serum that turns you into a beast. Find the seven miners and open the way out.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672320/9d2014f87ea0fca06ec114bc8138cbb1af26b6ad/ss_9d2014f87ea0fca06ec114bc8138cbb1af26b6ad.1920x1080.jpg?t=1796898206",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5667880,
+      "name": "We Are Da Police!",
+      "description": "Take the law into your own hands in this co-op police comedy for up to 4 players. Roll out from the station, question witnesses, chase shoplifters and bust bank robbers. Keep an eye on your suspects and lock the patrol car, or you might have to arrest the same crook twice.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667880/70521c3a4ca335bc6135656e053b40215c5cf5f2/ss_70521c3a4ca335bc6135656e053b40215c5cf5f2.1920x1080.jpg?t=1796901382",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5667750,
+      "name": "Doomscrolling Inc.",
+      "description": "Scroll. Earn. Scroll faster. An incremental game about doomscrolling: every video you swipe pays Scrolls. Hire Scrollers to scroll for you, fill a dark office with glowing screens, take your feed worldwide, then let the Algorithm swallow it all and scroll again. Blinking is optional.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667750/80de2379a0d2626cf95ab0b7356d807a8d17d77a/ss_80de2379a0d2626cf95ab0b7356d807a8d17d77a.1920x1080.jpg?t=1796918500",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
     },
     {
       "id": 5663980,
@@ -119,15 +218,6 @@
       "score": 8
     },
     {
-      "id": 5569790,
-      "name": "Bricks And Dynamite",
-      "description": "Bricks And Dynamite is a classic brick breaker arcade action game. Don't let the ball fall through the floor, while collecting power-ups and avoiding poison items. Break all the bricks, explode them, shoot them, burn them. Clear all the levels and win the game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569790/663cc60d0ece41bce3f505d79131cd2cc15724d3/ss_663cc60d0ece41bce3f505d79131cd2cc15724d3.1920x1080.jpg?t=1797264332",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
       "id": 5567800,
       "name": "Truck Parking",
       "description": "Take the wheel of a powerful truck and master 50 challenging parking levels! Customize your vehicle, upgrade its performance, and prove your precision.",
@@ -155,15 +245,6 @@
       "score": 8
     },
     {
-      "id": 5482790,
-      "name": "Smith & Tales",
-      "description": "They fight the battles. You forge their fate. Run your own blacksmith shop in a medieval fantasy world. Design and craft weapons piece by piece, experiment with materials, and master the art of blacksmithing. Equip adventurers for their quests, build your reputation, and grow your business.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482790/b2dbab1ff8ad78b08249bdad2e444ce511aebf5b/ss_b2dbab1ff8ad78b08249bdad2e444ce511aebf5b.1920x1080.jpg?t=1797024570",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5477830,
       "name": "A Malatang Shop in Ancient China",
       "description": "You've landed in Tang-dynasty China, and the plan is simple: sell malatang. Shop the markets, simmer the broth, cook each bowl your customers pick and get it to the table hot. Count your coins, make rent, and do it all again tomorrow. Play solo or team up in online co-op.",
@@ -178,7 +259,7 @@
       "description": "A spider has moved onto your screen. It did not ask. It spins a web over your work, catches bugs, wraps them up, naps and slowly grows. The more you type and click, the faster it spins. It still won’t help you. No two webs are alike. No points, no purpose. Useless. Lovely. Yours now.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471150/d05fbb7835faa544685018268aebcc47a4919fa1/ss_d05fbb7835faa544685018268aebcc47a4919fa1.1920x1080.jpg?t=1797356122",
       "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
+      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -254,6 +335,15 @@
       "score": 8
     },
     {
+      "id": 5670830,
+      "name": "Happy Unholy-Day",
+      "description": "A first-person Christmas horror incremental game. You are the only helper of a sinister Santa. Pack one million sinister toys in seven days, buy machines to increase your chances to meet the target and try not to question where the gifts come from. Then comes the night that a child must survive.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670830/2ab0d082181a9034cf940e1874cb8600bd891df2/ss_2ab0d082181a9034cf940e1874cb8600bd891df2.1920x1080.jpg?t=1796895578",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
       "id": 5617740,
       "name": "Popaholic",
       "description": "A first-person incremental game about cargo on balloons. Pop the balloons lifting a suitcase, a van or a whole house into the sky. The higher you go, the more each pop pays, but your air is running out. Pop the last one and the cargo drops for a jackpot.",
@@ -270,6 +360,42 @@
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5683470,
+      "name": "Faded Maps",
+      "description": "A quiet daily map puzzle. Every day a map has faded, and all that's left are the journals of the expeditions that crossed it. Read them, work out where the mountains stand, and watch the land come back. Then try the Whereabouts cases, where every room is a map.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5683470/f49ff02e7dd1cd0c7dcc083f080caf65dabc8a82/ss_f49ff02e7dd1cd0c7dcc083f080caf65dabc8a82.1920x1080.jpg?t=1797645971",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5675880,
+      "name": "Dulock",
+      "description": "Explore dark regions, battle hordes of creatures, and shape your character’s progression as the clock keeps ticking.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675880/9b070baebc5a6df0c5a6419af18510db4270987f/ss_9b070baebc5a6df0c5a6419af18510db4270987f.1920x1080.jpg?t=1797025808",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5671840,
+      "name": "Super Micro Anunnaki Deluxe",
+      "description": "Breakneck anunnaki ship races across space highways, pyramids, the White House and Area 51. One camera for everyone: fall off the screen and you explode. Up to 4 players on one couch, 8 online, 300+ tracks and a built-in track editor.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671840/1e6a7e548f8a68ca90df79c9cb29e4dc23cb7c82/ss_1e6a7e548f8a68ca90df79c9cb29e4dc23cb7c82.1920x1080.jpg?t=1797525850",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5669440,
+      "name": "Antwork",
+      "description": "Send tiny ant haulers from their nests to carry colored blocks into place, keep the larder from jamming, and watch each board become a hand-made pixel mosaic. A cozy, unhurried puzzle with no timers and no ads.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669440/6701050ff76ff37d65e19e9ae72b4652536e9792/ss_6701050ff76ff37d65e19e9ae72b4652536e9792.1920x1080.jpg?t=1797032819",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5655520,
@@ -407,15 +533,6 @@
       "score": 6
     },
     {
-      "id": 4776650,
-      "name": "Module Warship",
-      "description": "In 方块战舰：Module Warship, you command the fleet and design the ships.This 2D space sandbox rejects pre-set hulls, offering extreme DIY freedom instead. Assemble dozens of functional modules to craft your ultimate warship from scratch, then lead your custom fleet to conquer the unknown depths of space.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776650/ea2117aad986e98ffba8d9023e2e094b4d670ec8/ss_ea2117aad986e98ffba8d9023e2e094b4d670ec8.1920x1080.jpg?t=1796993722",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
       "id": 5634390,
       "name": "Jobcenter Simulator - Dienst nach Vorschrift",
       "description": "Welcome to the office. You process applications, your boss counts numbers, the audit reads files, and the office plant has opinions about you. A satirical desk simulator where working strictly by the book means never being at fault, but rarely getting home on time.",
@@ -423,123 +540,6 @@
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "incremental",
       "score": 5
-    },
-    {
-      "id": 5736090,
-      "name": "HOLD IT!",
-      "description": "Grab it. Carry it. Throw it. Hold it together, or watch it all fall apart. HOLD IT! is an online co-op party game for 2 to 4 friends (up to 7 in rotation mode): stages that are each their own game, and competitive mini games in between.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5736090/85a610e3e44ebb5b9c6fc2120e1244329405c4ea/ss_85a610e3e44ebb5b9c6fc2120e1244329405c4ea.1920x1080.jpg?t=1797071286",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5683780,
-      "name": "Dune Sweepers",
-      "description": "Clean up the desert solo or in co-op for up to 16 players. Leave your shelter with a spoon, sell the sand you collect, and upgrade your tools and skills. Uncover secrets beneath the dunes and go from scooping sand by hand to automating cleanup with sweepers, factories, and cargo vehicles.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5683780/c5deb243717a87e33f30e004a386356a9cef2699/ss_c5deb243717a87e33f30e004a386356a9cef2699.1920x1080.jpg?t=1797477575",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
-      "id": 5669520,
-      "name": "I Am A Chair",
-      "description": "Become a chair 🪑 Seriously. A co-op stealth horror for 1-8 players: turn into furniture, freeze right under the seekers' noses, collect signs and escape through the portal. They can't see furniture - until your nerves crack and you tumble out at their feet.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669520/ab6c063999b5188f8fd4a76eea35ca480d6089e6/ss_ab6c063999b5188f8fd4a76eea35ca480d6089e6.1920x1080.jpg?t=1797661779",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5773980,
-      "name": "KAVRO",
-      "description": "Explore mysterious underground worlds, mine rare minerals, upgrade your tools, build your fortune and test your luck in a 2D sandbox mining adventure.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773980/8becc6376996dc0872bee346c544d81ba5a5d83f/ss_8becc6376996dc0872bee346c544d81ba5a5d83f.1920x1080.jpg?t=1797699728",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5727130,
-      "name": "London Legacy Wrestling",
-      "description": "Run a wrestling promotion in London. Sign wrestlers, book shows and title matches, build rivalries and storylines, and balance the budget while your talent heals. A deep, offline management game with over 100 wrestlers, where every decision sticks.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5727130/e4973fa11c6c30150aa8e9270e840dc5fd8ced3b/ss_e4973fa11c6c30150aa8e9270e840dc5fd8ced3b.1920x1080.jpg?t=1796860423",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5718220,
-      "name": "INKOMPETENT",
-      "description": "Take turns drawing and solve physics puzzles with 1–4 players, online or on the same PC. Ink is limited, and everyone has to pitch in. Even your friend who “knows what they’re doing.” Four brains. One terrible idea.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5718220/b4804edee09e69ae3fa82c7b67b6106ae8f701e3/ss_b4804edee09e69ae3fa82c7b67b6106ae8f701e3.1920x1080.jpg?t=1797046289",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5711360,
-      "name": "Sort The Teddies",
-      "description": "Sort up to 4,022 teddies in a two-floor toy shop, solo or in online co-op for up to 5 players. Dig into a mountain of 400 kinds, fill shelves ten at a time, earn perks at the prize machine, find legendary teddies and keep sorting in Endless mode.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711360/401d6f467f2f041418e7e9c5b0f216e9224aeb7a/ss_401d6f467f2f041418e7e9c5b0f216e9224aeb7a.1920x1080.jpg?t=1796867717",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5704030,
-      "name": "Party Party Time Super",
-      "description": "Party fun just got even more super! Popular minigames are back! Let the fun begin!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704030/d5bba5e6d55495f6e7a90f39c73b6aee877bc9c8/ss_d5bba5e6d55495f6e7a90f39c73b6aee877bc9c8.1920x1080.jpg?t=1796860640",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5696390,
-      "name": "Vacuum Everything!",
-      "description": "Biscuit the robot vacuum wakes up to 646 days of dust in this cozy incremental game. Clean every room, sell the dust, buy upgrades, then take the job from the house to the street, a museum and the Moon. Mind the cat.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5696390/581e734804aa88d0c4a9871454a2a373012d2b5a/ss_581e734804aa88d0c4a9871454a2a373012d2b5a.1920x1080.jpg?t=1797688341",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5682960,
-      "name": "Celeb Gossip Detective",
-      "description": "Tremble, showbiz! A scrapped beagle AI saves broke editor Ash to storm the industry. Text mystery: dig through chats, socials and delivery apps on a simulated PC and phone, crack five cases (time-managing idol, CP shilling, idol show, elite clique, reunion show), write the exposé that goes viral.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5682960/2e15796f9a74989d9cd4c2bf2fd08afddfa1493a/ss_2e15796f9a74989d9cd4c2bf2fd08afddfa1493a.1920x1080.jpg?t=1797072774",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5681080,
-      "name": "Prevent the Big Crunch",
-      "description": "Click to gather matter, ignite stars, and grow clusters and galaxies in a stark black-and-white universe. Once a black hole has swallowed enough matter, pass through it into the next generation of the universe. Spend gene points to evolve it, and prevent the Big Crunch.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681080/2bdfdf8e36389bd02f441e8620b5d841091330db/ss_2bdfdf8e36389bd02f441e8620b5d841091330db.1920x1080.jpg?t=1797538106",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5678620,
-      "name": "Little Boulder Gym",
-      "description": "Drag each hand and foot to climb for real in a cozy bouldering gym. Grip, balance, stamina and power moves are all physics: 953 problems across 34 city gyms and 6 real outdoor areas, from V0 warm-ups to V17 boulders in Fontainebleau and Bishop, scored like a real bouldering competition.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678620/28be94ac7444c5ff4ed1eb9df6a11c608b2aa430/ss_28be94ac7444c5ff4ed1eb9df6a11c608b2aa430.1920x1080.jpg?t=1796874767",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5676010,
-      "name": "Dados Inc.",
-      "description": "Dados Inc. is an incremental auto battler where you drop soldiers to fight for you and collect their loot. Win new soldiers in the casino, upgrade your skill tree and raise your own bosses to fight them.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676010/258a4848365ac235bafe44960fc0e73c6f844003/ss_258a4848365ac235bafe44960fc0e73c6f844003.1920x1080.jpg?t=1796852728",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 8
     }
   ]
 }
