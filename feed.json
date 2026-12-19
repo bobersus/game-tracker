@@ -1,6 +1,78 @@
 {
-  "checkedAt": "2026-12-19T02:43:04.102Z",
+  "checkedAt": "2026-12-19T08:40:21.060Z",
   "games": [
+    {
+      "id": 5084190,
+      "name": "Ciao Pizza: Cooking Chaos",
+      "description": "Run a chaotic pizza shop alone or with up to three friends. Make every pizza by hand, deal with impatient customers, keep the kitchen running, and race deliveries across town before everything gets cold, burnt, or completely out of control.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084190/b1ade61f938d1c989e64819316a96bb3bfa91fd8/ss_b1ade61f938d1c989e64819316a96bb3bfa91fd8.1920x1080.jpg?t=1797246280",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 5458130,
+      "name": "Overhaul: Video Store",
+      "description": "Put a wrecked 80s video store back together, clear the trash, scrub away grime, repair broken signs, stand fallen shelves back up and sort nearly 5,000 VHS tapes, alone or with up to 4 players online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458130/660d9e57f1618c8b1066e4c853f9916dff2d201e/ss_660d9e57f1618c8b1066e4c853f9916dff2d201e.1920x1080.jpg?t=1796922634",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5433700,
+      "name": "Anime Shop Together",
+      "description": "Run a cozy anime figure shop alone or with up to 3 friends. Order sealed blind boxes, sell them or open them for a shot at a Legendary, fill your shelves, serve customers and complete a collection of 66 figures.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433700/00060864e08479ebf6ce7a23291a80a98564a6fc/ss_00060864e08479ebf6ce7a23291a80a98564a6fc.1920x1080.jpg?t=1796921573",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5397790,
+      "name": "Gacha Shop Together",
+      "description": "Run a cozy gacha capsule shop with up to 4 friends in online co-op. Fill the capsule machines, empty their coin trays, open capsules to reveal 500 collectible figures across 20 colourful series, and grow your little shop into the best capsule store in town.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5397790/88af4599173b3264d34bcc7d641301a2876cb24a/ss_88af4599173b3264d34bcc7d641301a2876cb24a.1920x1080.jpg?t=1796921736",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5397730,
+      "name": "VPet Shop Together",
+      "description": "Run a cozy virtual pet shop with up to 4 friends in online co-op. Order stock, fill the shelves, serve customers and rip open mystery packs to reveal rare and Shiny VPets for your Collection. Then grow your little shop into the best store in town.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5397730/8e03c937e896f7313a263591d618606082dc454a/ss_8e03c937e896f7313a263591d618606082dc454a.1920x1080.jpg?t=1796921511",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5358100,
+      "name": "Roadside Burger Shack",
+      "description": "Run a cozy roadside burger shack in this first-person cooking simulator. Prep ingredients, grill patties, build burgers, manage your stock, and serve customers as the calm roadside rhythm turns into a satisfying rush.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5358100/5bb4e8976a3df0c5cc40e28443c6459b6e3043c2/ss_5bb4e8976a3df0c5cc40e28443c6459b6e3043c2.1920x1080.jpg?t=1797283259",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4937030,
+      "name": "Deskmon",
+      "description": "Catch 335 species with in-game folders in this pixel-art idle RPG. Build a party of six, take on 24 gyms across three regions, and hunt for shiny and prismatic creatures at the edge of your desktop. Send eligible finds to your Steam Inventory to trade with other players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937030/ab1e8d5ffead082e5f4227b692724ec4a4e93564/ss_ab1e8d5ffead082e5f4227b692724ec4a4e93564.1920x1080.jpg?t=1797468936",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4625860,
+      "name": "Sneak Kicks: Underground Shop Simulator",
+      "description": "Build your underground sneaker empire! Source raw materials, manufacture flawless replicas of the hottest shoes on the market, and sell them directly from your storefront. Grow your business, but keep a low profile—the cops are always watching!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4625860/1100b14cf8169d353e3abaedb01007c8ec81c082/ss_1100b14cf8169d353e3abaedb01007c8ec81c082.1920x1080.jpg?t=1796904519",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
     {
       "id": 4296640,
       "name": "Office Chaos",
@@ -38,13 +110,85 @@
       "score": 8
     },
     {
-      "id": 4293570,
-      "name": "ONE MORE ROOM",
-      "description": "2 IN 1! A 4-player PvP hide-and-seek game where you hide an item, search your friends' rooms, and use pretty much everything around you to screw them over. Hide it. Find it. Don't die doing it. Or go solo and dig through the clutter to find every hidden object on your list.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4293570/3dbd97ad73fece749eda97ea4987f3137611933d/ss_3dbd97ad73fece749eda97ea4987f3137611933d.1920x1080.jpg?t=1797591502",
+      "id": 5455150,
+      "name": "Life Warp",
+      "description": "Ascend to an alternate dimension known as The Warp and interact with its residents in mysteriously formed worlds.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5455150/063632d0bc4f08b3a502e18aa5e81806de4092a7/ss_063632d0bc4f08b3a502e18aa5e81806de4092a7.1920x1080.jpg?t=1796851911",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5445710,
+      "name": "Dropdeep",
+      "description": "An incremental blend of falling blocks and mining. Drop TNT shapes to blast through the rock, choose where your mustached crew digs, and spend each run’s haul on upgrades to drop deeper.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445710/e8ddf4472cd1aab15e0b000bb51dc6af37cc1e70/ss_e8ddf4472cd1aab15e0b000bb51dc6af37cc1e70.1920x1080.jpg?t=1797405396",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5310410,
+      "name": "Hermitap",
+      "description": "Use your mouse to single-handedly gather resources, fight creatures, build a gnome base, and explore shrines as you purchase more land! Play it in short bursts while you work, or grind it out in longer sessions.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310410/f21a1d103ed6b3a62ec04318ac36e7c37889c76b/ss_f21a1d103ed6b3a62ec04318ac36e7c37889c76b.1920x1080.jpg?t=1796901734",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5187420,
+      "name": "Merge The Kitty",
+      "description": "Merge adorable cats into increasingly bizarre creatures! Open crates, unlock upgrades, automate your cat collection, and ascend for permanent perks. Customize your cats with cosmetic skins and discover what the next merge will bring!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187420/9c2de48ef8baa7329a7964153eb40966e885f1bf/ss_9c2de48ef8baa7329a7964153eb40966e885f1bf.1920x1080.jpg?t=1797515618",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5124380,
+      "name": "Stuffbox",
+      "description": "Stuffbox is a physics sandbox where you can build anything and bring it to life. Build fast cars, engineer complex machines, and construct entire cities, all powered by realistic, high-performance physics. Mess around, test your limits, and have fun!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124380/dd1b1b85faaae22381f5111daba79e1c8667d532/ss_dd1b1b85faaae22381f5111daba79e1c8667d532.1920x1080.jpg?t=1797459471",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5030690,
+      "name": "Crooked Crumbs",
+      "description": "It's always December in a crooked little town. For 24 days until Christmas Eve, Tim keeps the bakery open, frying koblihy, Czech doughnuts, for its strange regulars, while a tall stranger lingers by the display case at dusk.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030690/4008e4265844d496beba049807e174b2fbe1accc/ss_4008e4265844d496beba049807e174b2fbe1accc.1920x1080.jpg?t=1797102215",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4989040,
+      "name": "Penguin Warfare",
+      "description": "Silly penguins, crazy warfare. A fully destructible multiplayer shooter where penguins tunnel into bases, blow craters through the map, fortify their defenses and commit war crimes with a stupid amount of weapons. Hats included.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989040/e30d3cfe50a1c1f71dc14b69d85471dd9a5253a5/ss_e30d3cfe50a1c1f71dc14b69d85471dd9a5253a5.1920x1080.jpg?t=1797555955",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "party",
-      "score": 7
+      "score": 6
+    },
+    {
+      "id": 4978700,
+      "name": "COURTYARD",
+      "description": "COURTYARD is an incremental game about building a warm community in a cold place, a tiny diorama of an apartment block that accompanies you through your day while you work or study.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4978700/81728116c68a78f374fa003dff6245d8f3e267ed/ss_81728116c68a78f374fa003dff6245d8f3e267ed.1920x1080.jpg?t=1797270252",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 4776650,
+      "name": "Module Warship",
+      "description": "In 方块战舰：Module Warship, you command the fleet and design the ships.This 2D space sandbox rejects pre-set hulls, offering extreme DIY freedom instead. Assemble dozens of functional modules to craft your ultimate warship from scratch, then lead your custom fleet to conquer the unknown depths of space.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776650/ea2117aad986e98ffba8d9023e2e094b4d670ec8/ss_ea2117aad986e98ffba8d9023e2e094b4d670ec8.1920x1080.jpg?t=1796993722",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5736090,
@@ -65,30 +209,12 @@
       "score": 9
     },
     {
-      "id": 5681590,
-      "name": "Mars Bloom",
-      "description": "Mars Bloom is a cosy co-op farming game about watering a whole planet green. Pour water on the red Martian dust, pick the fruit, sell it to Earth and upgrade from a single cup to tractors, drones and a fruit factory. Play solo or with up to 16 friends online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681590/075b2173b5b372b7d1248236bb8618b54ccca2c2/ss_075b2173b5b372b7d1248236bb8618b54ccca2c2.1920x1080.jpg?t=1796831231",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
       "id": 5669520,
       "name": "I Am A Chair",
       "description": "Become a chair 🪑 Seriously. A co-op stealth horror for 1-8 players: turn into furniture, freeze right under the seekers' noses, collect signs and escape through the portal. They can't see furniture - until your nerves crack and you tumble out at their feet.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669520/ab6c063999b5188f8fd4a76eea35ca480d6089e6/ss_ab6c063999b5188f8fd4a76eea35ca480d6089e6.1920x1080.jpg?t=1797423235",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669520/ab6c063999b5188f8fd4a76eea35ca480d6089e6/ss_ab6c063999b5188f8fd4a76eea35ca480d6089e6.1920x1080.jpg?t=1797661779",
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5650740,
-      "name": "Dear Santa & Co.",
-      "description": "Join Santa’s workshop crew! Read your own letters, hunt for toys across a festive warehouse, pack each order, and get gifts ready for delivery. Work alongside friends in a cozy Christmas co-op where every shift brings new orders and holiday chaos.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650740/2639f06637cf4caf759ed00d9dadaed802f41fd7/ss_2639f06637cf4caf759ed00d9dadaed802f41fd7.1920x1080.jpg?t=1796847028",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
       "score": 9
     },
     {
@@ -98,15 +224,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773980/32910ef555b341926821867c74fb7f8a6649f29c/ss_32910ef555b341926821867c74fb7f8a6649f29c.1920x1080.jpg?t=1797377740",
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5736870,
-      "name": "Pass the Chaos",
-      "description": "A mouse-only party board game for 2-6 players. Win one of 100 hard minigames to earn a dice roll and survive 34 event spaces. Play on one PC or host a private network game. English and Japanese supported.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5736870/875dc7287e1be71eaacb7794d70c634d7e64b3a4/ss_875dc7287e1be71eaacb7794d70c634d7e64b3a4.1920x1080.jpg?t=1796878457",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "party",
       "score": 8
     },
     {
@@ -423,123 +540,6 @@
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "party",
       "score": 6
-    },
-    {
-      "id": 5632770,
-      "name": "A Short Hunt",
-      "description": "A Short Hunt is a relaxing, casual short incremental game. Play as a little fox cowboy, travel across different lands to hunt monsters, unlock new gear, and become the greatest cowboy of all!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632770/d2af1d0c9f49aef76c126e7b467e4c3836472a3b/ss_d2af1d0c9f49aef76c126e7b467e4c3836472a3b.1920x1080.jpg?t=1796867527",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5540330,
-      "name": "Homestead Defenders",
-      "description": "You control our hero defending the Homestead and recruit Soldiers to stop the invasion. Move Soldiers to strategic positions and keep the waves of enemies from Destroying our Home.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540330/54553cd42dec48c6f3ea96b728f4025d8518aff9/ss_54553cd42dec48c6f3ea96b728f4025d8518aff9.1920x1080.jpg?t=1797322415",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5326120,
-      "name": "Traitors in Town",
-      "description": "A chaotic multiplayer social deduction shooter where nobody can be trusted. Identify the traitors, deceive your friends, set deadly traps, and turn every round into a battle of wits, bullets, and betrayal.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326120/44a6f7922732d85e415377ed6f297db29ae04c5f/ss_44a6f7922732d85e415377ed6f297db29ae04c5f.1920x1080.jpg?t=1797543749",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5112160,
-      "name": "Melt Antarctica",
-      "description": "Melt Antarctica into your own private beach in this cozy co-op incremental automation game. Plug in a hair dryer and work up to flamethrowers and sky lasers to melt the whole continent after you got scammed for a $49 flight vacation ticket❄️🏖️",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112160/7bc81149f908e93bc23adeb9f955535d29512b11/ss_7bc81149f908e93bc23adeb9f955535d29512b11.1920x1080.jpg?t=1797606977",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5004490,
-      "name": "Moonlit Curios",
-      "description": "Run a cozy occult shop in this first-person shop simulator. Stock crystals, candles, tarot, incense, and fossils, and ring up quirky customers by hand. Draw a tarot card each morning, trade with merchants who visit with the moon, assemble dinosaur bones, and refine gems in hopes of a precious stone.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5004490/a63244c04c2104f5bfc4c332d820bde0e06321d4/ss_a63244c04c2104f5bfc4c332d820bde0e06321d4.1920x1080.jpg?t=1796851942",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 4186970,
-      "name": "BLOK 200: Prologue",
-      "description": "A visual novel in the Samosbor setting. You are a student of the technical college who wakes up in a stranger's hab-cell after your own death. You must come to terms with your new grim nature and face the cruel world far from the walls of your native incubator block.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4186970/7d8b037aefbce24f59030d7e806c612fe604d129/ss_7d8b037aefbce24f59030d7e806c612fe604d129.1920x1080.jpg?t=1796839104",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 1277660,
-      "name": "VisualHacker",
-      "description": "Set in a world of Magic, Hacking and Augmentations, rescue your newborn baby from the evil clutches of the Hospital Corporation. &quot;They add additional charges to your bill knowing you can't pay&quot;. Will you pay or will you fight your way up the 4 floors of the hospital and fight to save your baby?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1277660/023c7c425e82469d73ec5dcda57644df0ab11d35/ss_023c7c425e82469d73ec5dcda57644df0ab11d35.1920x1080.jpg?t=1797024737",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5697060,
-      "name": "Life of Dotheg",
-      "description": "Hole No. 5 is where Dotheg, a mole dad, earns his wages. Read the mallet cues, climb the ladder, and meet your quota. Stay up a little longer for bonus coins, or duck before the hammer falls. After work, pick up soup ingredients on the way to the burrow, where your family is waiting.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697060/b5d4e3b95559580bd20d78e074ebc88f2970aa2e/ss_b5d4e3b95559580bd20d78e074ebc88f2970aa2e.1920x1080.jpg?t=1796864622",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5684490,
-      "name": "Roach Motel",
-      "description": "Kill roaches, get paid, buy better gear, repeat. Roach Motel is a 1-4 player co-op incremental game where every shift starts with a full building and a ticking clock. Go from a fly swat to flamethrowers, miniguns and drones, and clear millions of roaches across three infested locations.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684490/fd37c63848a25062c55527e9661a58ee35f82cfd/ss_fd37c63848a25062c55527e9661a58ee35f82cfd.1920x1080.jpg?t=1796869329",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5622640,
-      "name": "Nanjing Massacre: Evidence No. 1",
-      "description": "A narrative survival game set during the Nanjing Massacre. Keep Luo Jin's family alive in the Safety Zone for forty-nine days. If you make it far enough, secretly print and move photographs of Japanese atrocities from a photo studio. Preserve the evidence. Keep the family alive.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622640/91281d9e8b45684cf3f594a8456c888123276ca8/ss_91281d9e8b45684cf3f594a8456c888123276ca8.1920x1080.jpg?t=1796910129",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 4861640,
-      "name": "That pricing Man",
-      "description": "During a series of negotiations with the local old aristocracy, his partner is poisoned and killed. After several days of deliberation, he decides to use his remaining advantage as the caravan manager to manipulate the town’s economy and uproot every local faction that stands in his way.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861640/f636d9d0766b1de17879166d79623bb6018870ba/ss_f636d9d0766b1de17879166d79623bb6018870ba.1920x1080.jpg?t=1797429260",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5763760,
-      "name": "Brick Battle",
-      "description": "Who's the best builder? Everyone gets the same theme and the same bricks. Build your creation, then vote in the final showcase. After that, build cars and planes in Free Mode and take them for a spin, or bring your ride to the Crazy Race.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763760/93ecefc6f770392f3fbf3d5d7f52758be7ff06b9/ss_93ecefc6f770392f3fbf3d5d7f52758be7ff06b9.1920x1080.jpg?t=1797570880",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5661980,
-      "name": "DomiDomiDomino",
-      "description": "Team up with 1–4 players to stand up a domino run — then knock it ALL down together. You want to hurry, but hurry and it all comes crashing down. Earn coins, buy risky upgrades, and build chain reactions of hundreds. Playable solo, too.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661980/c084ac26e1f64a47c1ae2258ecd51487a4755b24/ss_c084ac26e1f64a47c1ae2258ecd51487a4755b24.1920x1080.jpg?t=1797488037",
-      "firstSeen": "2026-12-09T14:40:32.588Z",
-      "mechanic": "party",
-      "score": 10
     }
   ]
 }
