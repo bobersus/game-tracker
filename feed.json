@@ -1,6 +1,33 @@
 {
-  "checkedAt": "2026-12-19T14:43:46.114Z",
+  "checkedAt": "2026-12-19T18:53:37.476Z",
   "games": [
+    {
+      "id": 5657150,
+      "name": "Duck Tower",
+      "description": "Beat the world's tallest tower and yours stands on every player's island. Duck Tower is an online co-op physics game where 1-4 wobbly ducks grab blocks, stack them sky-high and slap each other off the top.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657150/40dc557918ff7dd64ed08cfcb84c98e83ddb24f3/ss_40dc557918ff7dd64ed08cfcb84c98e83ddb24f3.1920x1080.jpg?t=1796904449",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 10
+    },
+    {
+      "id": 5659710,
+      "name": "Perfectly Harmless Ball",
+      "description": "A stress-free, first-person destruction incremental game. Throw your ball to smash all kinds of things, earn currency to upgrade, and throw an even stronger ball. Smash even more. Take a break.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659710/5c0cfb47fac22dd78cbef9500bfaa552d2b185b3/ss_5c0cfb47fac22dd78cbef9500bfaa552d2b185b3.1920x1080.jpg?t=1797575712",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5658670,
+      "name": "Bump Guys: King Donut Party",
+      "description": "Bump, race, survive to win! Far above a sea of whipped cream, the dessert islands await. Bump Guys is an online party game where round little rivals charge, collide and tumble off the edge. Bump them into the cream, outlast the crumbling islands, and claim the King Donut!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658670/959c6ebb117dbbb7fa0d0bea36c91a9c78f9d82f/ss_959c6ebb117dbbb7fa0d0bea36c91a9c78f9d82f.1920x1080.jpg?t=1796892998",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 9
+    },
     {
       "id": 5484780,
       "name": "Hangar Hero Simulator",
@@ -18,6 +45,69 @@
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "simulator",
       "score": 9
+    },
+    {
+      "id": 5663980,
+      "name": "One More Cut!",
+      "description": "A cozy incremental haircutting sandbox with no pressure and no skills required. Start with nail clippers and work your way up to a chainsaw. Cut, comb, color, clean up, earn money, and unlock better tools at your own pace. Your salon, your rules. Just one more cut!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663980/11688e5a85b1ca94e7716fea8a93217e43ed3d4d/ss_11688e5a85b1ca94e7716fea8a93217e43ed3d4d.1920x1080.jpg?t=1797608189",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5655800,
+      "name": "RollerCoaster VR Universe 2",
+      "description": "Strap in for a VR roller coaster ride across wildly different worlds. Race through glowing alien planets, haunted Halloween nights, the Wild West, skies above the clouds and a futuristic city, or shrink down and zoom past giant cats and dogs at home. Every world included, no paid DLC.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655800/4f328be7cc5f328a2acd4944aa883119bd4c81c9/ss_4f328be7cc5f328a2acd4944aa883119bd4c81c9.1920x1080.jpg?t=1797282004",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5653100,
+      "name": "Apocalypse Tours",
+      "description": "Apocalypse Tours is a 1 to 4 player online co-op horror comedy. You and your friends run a travel agency at the end of the world. Your customers paid to see monsters, ghosts and lava up close. Give them the trip of a lifetime and bring them back alive. Well, most of them.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653100/e0785404b2c650543a5e4e5805d7fc86d6786b66/ss_e0785404b2c650543a5e4e5805d7fc86d6786b66.1920x1080.jpg?t=1796884443",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5641230,
+      "name": "Planet Eater",
+      "description": "Start with a rock. End with the universe. Planet Eater is a space mining incremental game where you destroy asteroids, automate extraction, discover rare minerals, research powerful technologies, and build an ever-growing industrial fleet.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641230/397404f3953b72d00a368969e1feabfe28afa1b7/ss_397404f3953b72d00a368969e1feabfe28afa1b7.1920x1080.jpg?t=1797430754",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5630140,
+      "name": "Task Overload",
+      "description": "Task Overload is a retro 90s incremental multitasking game. Juggle multiple desktop mini-games at once, buy and upgrade bots to automate your workflow, and unlock every task at an ever-increasing pace—then test your reflexes in double-speed Hard Mode.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630140/c32ec8a303d388c34d698516f0680b87c8dc91b3/ss_c32ec8a303d388c34d698516f0680b87c8dc91b3.1920x1080.jpg?t=1796900357",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5629110,
+      "name": "All About Saving Money",
+      "description": "Collect cash and gold, feed them into sorting machines, and stack them on shelves. Earn performance points and promotions to upgrade your gear. Unlock magnetic gloves, grappling hooks, drivable carts, and robots to turn a chaotic vault into an efficient operation!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629110/ee11a97184dd464ca074bf7b5fda332aa71dee9b/ss_ee11a97184dd464ca074bf7b5fda332aa71dee9b.1920x1080.jpg?t=1796915933",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5615870,
+      "name": "Ramen Haven - Prologue",
+      "description": "Turn a humble ramen cart into the shop of your dreams in this cozy cooking and management game. Prepare delicious ramen, delight customers, unlock new recipes, upgrade and decorate your space, and grow your small business into a thriving restaurant.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615870/f90fa8e59b9f3f1f4f30753aca2e9aba653a96c6/ss_f90fa8e59b9f3f1f4f30753aca2e9aba653a96c6.1920x1080.jpg?t=1796901138",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
     },
     {
       "id": 5591260,
@@ -88,7 +178,7 @@
       "description": "A spider has moved onto your screen. It did not ask. It spins a web over your work, catches bugs, wraps them up, naps and slowly grows. The more you type and click, the faster it spins. It still won’t help you. No two webs are alike. No points, no purpose. Useless. Lovely. Yours now.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471150/d05fbb7835faa544685018268aebcc47a4919fa1/ss_d05fbb7835faa544685018268aebcc47a4919fa1.1920x1080.jpg?t=1797356122",
       "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -96,15 +186,6 @@
       "name": "Overhaul: Video Store",
       "description": "Put a wrecked 80s video store back together, clear the trash, scrub away grime, repair broken signs, stand fallen shelves back up and sort nearly 5,000 VHS tapes, alone or with up to 4 players online.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458130/660d9e57f1618c8b1066e4c853f9916dff2d201e/ss_660d9e57f1618c8b1066e4c853f9916dff2d201e.1920x1080.jpg?t=1796922634",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5433700,
-      "name": "Anime Shop Together",
-      "description": "Run a cozy anime figure shop alone or with up to 3 friends. Order sealed blind boxes, sell them or open them for a shot at a Legendary, fill your shelves, serve customers and complete a collection of 66 figures.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433700/00060864e08479ebf6ce7a23291a80a98564a6fc/ss_00060864e08479ebf6ce7a23291a80a98564a6fc.1920x1080.jpg?t=1796921573",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "simulator",
       "score": 8
@@ -149,7 +230,7 @@
       "id": 3964760,
       "name": "Mancycle",
       "description": "One of you is the engine, the other is the steering wheel. A two-player co-op adventure where two muscle men on unicycles ride as one. Flex together, break together.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3964760/3bbc135e0d756ebfef58f4e2a4d68894cd69b2b2/ss_3bbc135e0d756ebfef58f4e2a4d68894cd69b2b2.1920x1080.jpg?t=1797644848",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3964760/3bbc135e0d756ebfef58f4e2a4d68894cd69b2b2/ss_3bbc135e0d756ebfef58f4e2a4d68894cd69b2b2.1920x1080.jpg?t=1797701464",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "incremental",
       "score": 8
@@ -173,6 +254,15 @@
       "score": 8
     },
     {
+      "id": 5617740,
+      "name": "Popaholic",
+      "description": "A first-person incremental game about cargo on balloons. Pop the balloons lifting a suitcase, a van or a whole house into the sky. The higher you go, the more each pop pays, but your air is running out. Pop the last one and the cargo drops for a jackpot.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617740/d556ad335f56986fbd7f6b1a03a9872668940e81/ss_d556ad335f56986fbd7f6b1a03a9872668940e81.1920x1080.jpg?t=1797074533",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
       "id": 5534110,
       "name": "Harvest Souls",
       "description": "Become a demon of death in a first-person survival and deduction game. Listen to villagers, write their names in the notebook of death to kill them, and harvest their souls to prolong your existence. Choose whom to sacrifice without upsetting the village’s balance.",
@@ -180,6 +270,24 @@
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5655520,
+      "name": "Tidy Up! Christmas Workshop",
+      "description": "Tidy Up! Christmas Workshop is a cozy, first-person Tidy Up game where you play as one of Santa's little elves. After a massive sneeze sends the workshop into chaos, it's up to you to reorganize everything and save Christmas!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655520/c2e2cbc75e6cc0eb83bdd6147cd61f649471e3fd/ss_c2e2cbc75e6cc0eb83bdd6147cd61f649471e3fd.1920x1080.jpg?t=1797700229",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5596140,
+      "name": "Olympus Suspects",
+      "description": "The river of nectar has run dry and the gods are mortal for the first time. Elect an Archon, carry the vases through the mist and pour them into the river, but one of you wants it to stay dry. A 5–12 player social deduction game with one excuse no one can disprove: &quot;It was empty.&quot;",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596140/ce64a54c1efcf2d69698fc31b098cab87d6166ec/ss_ce64a54c1efcf2d69698fc31b098cab87d6166ec.1920x1080.jpg?t=1796881385",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 6
     },
     {
       "id": 5592160,
@@ -263,15 +371,6 @@
       "score": 6
     },
     {
-      "id": 5310410,
-      "name": "Hermitap",
-      "description": "Use your mouse to single-handedly gather resources, fight creatures, build a gnome base, and explore shrines as you purchase more land! Play it in short bursts while you work, or grind it out in longer sessions.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5310410/f21a1d103ed6b3a62ec04318ac36e7c37889c76b/ss_f21a1d103ed6b3a62ec04318ac36e7c37889c76b.1920x1080.jpg?t=1796901734",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
       "id": 5187420,
       "name": "Merge The Kitty",
       "description": "Merge adorable cats into increasingly bizarre creatures! Open crates, unlock upgrades, automate your cat collection, and ascend for permanent perks. Customize your cats with cosmetic skins and discover what the next merge will bring!",
@@ -317,6 +416,15 @@
       "score": 6
     },
     {
+      "id": 5634390,
+      "name": "Jobcenter Simulator - Dienst nach Vorschrift",
+      "description": "Welcome to the office. You process applications, your boss counts numbers, the audit reads files, and the office plant has opinions about you. A satirical desk simulator where working strictly by the book means never being at fault, but rarely getting home on time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634390/03061b19fe4c554fe46a24eabee62137e8460608/ss_03061b19fe4c554fe46a24eabee62137e8460608.1920x1080.jpg?t=1797323310",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
       "id": 5736090,
       "name": "HOLD IT!",
       "description": "Grab it. Carry it. Throw it. Hold it together, or watch it all fall apart. HOLD IT! is an online co-op party game for 2 to 4 friends (up to 7 in rotation mode): stages that are each their own game, and competitive mini games in between.",
@@ -347,7 +455,7 @@
       "id": 5773980,
       "name": "KAVRO",
       "description": "Explore mysterious underground worlds, mine rare minerals, upgrade your tools, build your fortune and test your luck in a 2D sandbox mining adventure.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773980/32910ef555b341926821867c74fb7f8a6649f29c/ss_32910ef555b341926821867c74fb7f8a6649f29c.1920x1080.jpg?t=1797377740",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773980/8becc6376996dc0872bee346c544d81ba5a5d83f/ss_8becc6376996dc0872bee346c544d81ba5a5d83f.1920x1080.jpg?t=1797699728",
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "simulator",
       "score": 8
@@ -431,114 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676010/258a4848365ac235bafe44960fc0e73c6f844003/ss_258a4848365ac235bafe44960fc0e73c6f844003.1920x1080.jpg?t=1796852728",
       "firstSeen": "2026-12-10T05:18:23.342Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5619310,
-      "name": "We the Gamblers",
-      "description": "You have $1,000, a mountain of debt and one brilliant plan: beat the most ridiculous casino in Washington before the people in suits come for you. Bring up to five friends. We the Gamblers is a co-op comedy about getting rich the only honest way left. Pure satire.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619310/9826b4f949678f0c3c9a1563ee0e845d30a16ba7/ss_9826b4f949678f0c3c9a1563ee0e845d30a16ba7.1920x1080.jpg?t=1796857588",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5618850,
-      "name": "Glitch in the Hay",
-      "description": "A cozy co-op wobbly physics adventure where you wobble, climb, and tumble through Haystack Hollow and beyond as a scarecrow magically brought to life. Search, build, automate, and tidy up to achieve your goal to save the town while battling pests and exploring solo or with friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618850/180ef8b2d44e17442efcb1abf874c5b40df90b33/ss_180ef8b2d44e17442efcb1abf874c5b40df90b33.1920x1080.jpg?t=1797625286",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5617640,
-      "name": "Monster Konbini: Tidy-Up",
-      "description": "Bring order to monster chaos! In Monster Konbini: Tidy-Up, you tidy up a shop for monsters, sort quirky goods and stock the right shelves. Enjoy a relaxing tidying and sorting game with a spookily charming selection of products.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617640/3ff9cbb230b3836ffc87773d731afc4f09ad54bb/ss_3ff9cbb230b3836ffc87773d731afc4f09ad54bb.1920x1080.jpg?t=1797066256",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5604600,
-      "name": "Deep Blue Haven",
-      "description": "Bring a living deep-sea aquarium to your Windows desktop. Follow a goblin shark into a trench, drift with jellyfish, or let a documentary camera catch a hunt across four regions. Keep your everyday files close in collapsible desktop groups.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604600/578679f33b33c8f1b32dfceba22a3e5646d7fd62/ss_578679f33b33c8f1b32dfceba22a3e5646d7fd62.1920x1080.jpg?t=1797691287",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5535400,
-      "name": "Mountain Miner",
-      "description": "The mountain never did anything to you. Break it anyway. Click it apart block by block, build a village of miners, archers and witches to smash it for you, then dig out its glowing heart and ascend to an even bigger one.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535400/908d6bebefaa91fc0e8cee52c8428f06db1100a3/ss_908d6bebefaa91fc0e8cee52c8428f06db1100a3.1920x1080.jpg?t=1797084573",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5401270,
-      "name": "Sorta High",
-      "description": "A cozy first-person tidying game set in a trashed cannabis store. Sort over a thousand buds, edibles, pre-rolls and glass pieces into their exact homes, and take a hit from a finished tray for a high that makes the strain you're hunting glow through the mess.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401270/e2ce13637b7db9d36ce739dd2e9a52a8f695a3fb/ss_e2ce13637b7db9d36ce739dd2e9a52a8f695a3fb.1920x1080.jpg?t=1796844560",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5122580,
-      "name": "Catering Nightmare: Tip Tycoon",
-      "description": "An incremental tycoon where numbers go up one catering gig at a time. Earn tips, reinvest them in upgrades, automation, recipes and crew, and watch every purchase make the next gig bigger and more profitable, until your grandmother's shuttered kitchen becomes a catering franchise.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122580/22b532637de5a651624f00291dfbc3eb8d816b99/ss_22b532637de5a651624f00291dfbc3eb8d816b99.1920x1080.jpg?t=1797061704",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5102690,
-      "name": "Fun, Cool, Sexy City Life",
-      "description": "Work as a part-time server in a futuristic portal restaurant! In this typing-driven simulation game, test your speed and accuracy to take customer orders, balance your health against high tips, and uncover seven unique store stories in Dome City.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102690/cb6e4d1ef55e7c5d15232dcaf15bc99ff5504af8/ss_cb6e4d1ef55e7c5d15232dcaf15bc99ff5504af8.1920x1080.jpg?t=1796869423",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5044040,
-      "name": "The Stakes Get Higher",
-      "description": "A satisfying casino incremental where you rig the games in your favor. Start off broke, upgrade games to build synergies, and amass towering riches. How far can you tilt the odds in your favor?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044040/b870e5205c928034b869670c81fc87267ac663a9/ss_b870e5205c928034b869670c81fc87267ac663a9.1920x1080.jpg?t=1797236590",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5023160,
-      "name": "Mergeopolis",
-      "description": "Merge matching buildings to grow a tiny island into a thriving city. Plan residential, commercial, industrial, and civic districts, reinvest their income, unlock more land, and build at your own pace in this relaxing incremental city builder.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023160/4c9f797e4bd1cbe6dd27ffbf15658824da9a48d3/ss_4c9f797e4bd1cbe6dd27ffbf15658824da9a48d3.1920x1080.jpg?t=1796877778",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4839010,
-      "name": "A Difficult Tidy Up Game About Smoking",
-      "description": "The rules are simple: sort cigarettes, smoke, avoid mistakes, don't jump from a tower that's twenty-five times taller than you are, don't die. Well, the last one is optional. Casual mode included.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4839010/cad1c1799835c30197f1b417fce5c5668df71a50/ss_cad1c1799835c30197f1b417fce5c5668df71a50.1920x1080.jpg?t=1797513317",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 3961000,
-      "name": "Flaunt",
-      "description": "Pour, stir, shake and layer real liquids in a 2D fluid simulation. Serve more than 160 classic cocktails, beers and mocktails to impatient guests, keep your bar spotless, pay the rent and win over the hidden critics whose awards make your bar famous.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3961000/4bf7d1883b6e064a2d80d85103267f3a8d46507e/ss_4bf7d1883b6e064a2d80d85103267f3a8d46507e.1920x1080.jpg?t=1797458306",
-      "firstSeen": "2026-12-10T05:18:23.342Z",
-      "mechanic": "simulator",
       "score": 8
     }
   ]
