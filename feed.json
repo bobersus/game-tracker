@@ -1,6 +1,24 @@
 {
-  "checkedAt": "2026-12-19T21:58:37.287Z",
+  "checkedAt": "2026-12-20T00:42:06.325Z",
   "games": [
+    {
+      "id": 5712070,
+      "name": "Booby Prize",
+      "description": "A chaotic co-op roguelike on the deadliest game show of the 1970s, for 1 to 4 players. Pick a door, strap on the prize and fight off the crew. Shove stagehands into trapdoors and hobs, dance for the ratings, dodge the audience's tomatoes and survive nine rounds to face a wheel nobody has beaten.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5712070/a97a626dc68de29dbdd2b71d3f82ea412ee832b5/ss_a97a626dc68de29dbdd2b71d3f82ea412ee832b5.1920x1080.jpg?t=1796924156",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5707780,
+      "name": "Eat First",
+      "description": "Take on giant meals alone or with up to 3 friends in this playful first-person eating game. Upgrade your utensils and stomach, earn money with every feast, and build a workshop of machines and drones. Just leave room for a toilet break!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707780/c619f9491328f8185469dbaf42b3a811c795f688/ss_c619f9491328f8185469dbaf42b3a811c795f688.1920x1080.jpg?t=1797231754",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 5657150,
       "name": "Duck Tower",
@@ -9,6 +27,15 @@
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "physics",
       "score": 10
+    },
+    {
+      "id": 5706910,
+      "name": "Scrap Magnet",
+      "description": "A pixel art incremental game to play at your own pace. It all starts with a magnet and a pile of rusty scrap. Collect it, sell it, upgrade your magnet and collect even more. The junkyard keeps getting bigger, and it hides a few surprises.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5706910/6b888f56cd963f3fcf4eac7eff550bcf1db89890/ss_6b888f56cd963f3fcf4eac7eff550bcf1db89890.1920x1080.jpg?t=1797679892",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 9
     },
     {
       "id": 5680780,
@@ -63,6 +90,96 @@
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "simulator",
       "score": 9
+    },
+    {
+      "id": 5732970,
+      "name": "Scrap Squad",
+      "description": "Drop a squad of autonomous salvage bots into hazardous scrap pits, smash industrial Monolith bosses, and extract the loot! Unlock 250 radial constellation upgrades, socket 20 build-defining Overclock Chips, and trigger Factory Overhaul prestige runs.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732970/68c66fd0bd352608fe7032a5ed18b51f4e06d9f0/ss_68c66fd0bd352608fe7032a5ed18b51f4e06d9f0.1920x1080.jpg?t=1796905820",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5732820,
+      "name": "Melt the Belt",
+      "description": "Break asteroids, haul ore back to base, and upgrade your ship in this pixel-art incremental space mining game. Make every drop of fuel count, set off chain reactions, and jump into deeper asteroid belts.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732820/ee4c9f30db645b1dcc9ee8d61689daf1d3fdbd15/ss_ee4c9f30db645b1dcc9ee8d61689daf1d3fdbd15.1920x1080.jpg?t=1796948753",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5732180,
+      "name": "Health & Sabotage",
+      "description": "A game of betrayal between coworkers, for 3 to 8 players online. The whole factory is working hard to ship today's order… except one, who's on the competition's payroll. Got a doubt? Pull the alarm. But accuse the wrong coworker, and you're the one going home.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732180/775aa18c943eddb4c8bb1f21d8cd2942e12f94ec/ss_775aa18c943eddb4c8bb1f21d8cd2942e12f94ec.1920x1080.jpg?t=1797609554",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5722820,
+      "name": "Mutanten Park",
+      "description": "Build an island park for monsters of your own design. Extract DNA from mystery specimens, sculpt a body and see how it moves on the limbs you give it. Bring visitors close enough for a good look, and keep a ranger jeep handy in case a fence gives way.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5722820/defb1638241139658e0574394c19d83917784dae/ss_defb1638241139658e0574394c19d83917784dae.1920x1080.jpg?t=1796921105",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5707390,
+      "name": "Lily Land",
+      "description": "A cozy farming game where a tiny farm grows into a whole town. Hire helpers who plant, harvest and haul for you, then cook, fish and raise animals while the village across the river grows with every crop you send.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707390/d0a3532cc87b02c23f68c6437d8a304853a594ce/ss_d0a3532cc87b02c23f68c6437d8a304853a594ce.1920x1080.jpg?t=1797284962",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5699290,
+      "name": "Plastic Ocean",
+      "description": "A first-person incremental cleanup game. Fish plastic out of the sea by hand, sell it to the recycler and work up to cast nets, skimmer boats, drones and gulls in work vests. Dive for what sank, ride the whale home and watch the reefs come back. One very good dog helps.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5699290/e87d883cf6036fcabc37c2457e03529c4a05f12d/ss_e87d883cf6036fcabc37c2457e03529c4a05f12d.1920x1080.jpg?t=1797267439",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5697890,
+      "name": "Move a Mountain",
+      "description": "You have a spoon and a mountain of dirt. Dig it up, sell it, and spend the money on better tools, excavators, and conveyor belts. Find gold, fossils, and gems along the way, then keep upgrading until the machines do the digging for you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697890/88c2da3c49f3c716ec245df30a3d6652524b2799/ss_88c2da3c49f3c716ec245df30a3d6652524b2799.1920x1080.jpg?t=1797252629",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5697880,
+      "name": "Don't Let Them Land Inc.",
+      "description": "Help a cat hold the line! A tight active incremental shooter across 4 battlefields—from moonlit banks to deep mines. Blast stacking slimes into clinking coins, spend your pay on the upgrade tree, bigger guns, and coworkers on shift, and end up firing a planet-buster cannon at a god!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697880/db0c207ac6a1a611a3846258e29ffe16b41bd1d2/ss_db0c207ac6a1a611a3846258e29ffe16b41bd1d2.1920x1080.jpg?t=1797512088",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5695690,
+      "name": "Pluck 'Em! Desktop Birds",
+      "description": "Turn your everyday clicks into baby birds! Raise a flock of pixel birds right above your taskbar while you work, study or play. Hatch eggs, discover rare variants, collect feathers and occasionally watch a bird fly face-first into your monitor. A cozy idle game that lives on your desktop.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695690/d7082ae63a697a55f6d6253d1c5ee69794db4bdb/ss_d7082ae63a697a55f6d6253d1c5ee69794db4bdb.1920x1080.jpg?t=1797664984",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5688120,
+      "name": "Clean Up Your Space: Zero-G Tidy Up",
+      "description": "Gravity's off on a dino-cloning space station, and everything is floating. Grab the clutter, throw it and watch it snap onto its shelf. Restore the power, solve little puzzles, float three baby dinos home and tidy every room before the crew docks. No timers, no fail states.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5688120/1cd437b42fcb372e3e093638316e3148fe69de7b/ss_1cd437b42fcb372e3e093638316e3148fe69de7b.1920x1080.jpg?t=1797581478",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5683870,
@@ -125,15 +242,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672320/9d2014f87ea0fca06ec114bc8138cbb1af26b6ad/ss_9d2014f87ea0fca06ec114bc8138cbb1af26b6ad.1920x1080.jpg?t=1796898206",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5667880,
-      "name": "We Are Da Police!",
-      "description": "Take the law into your own hands in this co-op police comedy for up to 4 players. Roll out from the station, question witnesses, chase shoplifters and bust bank robbers. Keep an eye on your suspects and lock the patrol car, or you might have to arrest the same crook twice.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667880/70521c3a4ca335bc6135656e053b40215c5cf5f2/ss_70521c3a4ca335bc6135656e053b40215c5cf5f2.1920x1080.jpg?t=1796901382",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
       "score": 8
     },
     {
@@ -259,7 +367,7 @@
       "description": "A spider has moved onto your screen. It did not ask. It spins a web over your work, catches bugs, wraps them up, naps and slowly grows. The more you type and click, the faster it spins. It still won’t help you. No two webs are alike. No points, no purpose. Useless. Lovely. Yours now.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471150/d05fbb7835faa544685018268aebcc47a4919fa1/ss_d05fbb7835faa544685018268aebcc47a4919fa1.1920x1080.jpg?t=1797356122",
       "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -275,7 +383,7 @@
       "id": 5358100,
       "name": "Roadside Burger Shack",
       "description": "Run a cozy roadside burger shack in this first-person cooking simulator. Prep ingredients, grill patties, build burgers, manage your stock, and serve customers as the calm roadside rhythm turns into a satisfying rush.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5358100/5bb4e8976a3df0c5cc40e28443c6459b6e3043c2/ss_5bb4e8976a3df0c5cc40e28443c6459b6e3043c2.1920x1080.jpg?t=1797283259",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5358100/5bb4e8976a3df0c5cc40e28443c6459b6e3043c2/ss_5bb4e8976a3df0c5cc40e28443c6459b6e3043c2.1920x1080.jpg?t=1797720281",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "incremental",
       "score": 8
@@ -295,7 +403,7 @@
       "description": "Build your underground sneaker empire! Source raw materials, manufacture flawless replicas of the hottest shoes on the market, and sell them directly from your storefront. Grow your business, but keep a low profile—the cops are always watching!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4625860/1100b14cf8169d353e3abaedb01007c8ec81c082/ss_1100b14cf8169d353e3abaedb01007c8ec81c082.1920x1080.jpg?t=1796904519",
       "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
+      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -362,10 +470,19 @@
       "score": 7
     },
     {
-      "id": 5683470,
-      "name": "Faded Maps",
-      "description": "A quiet daily map puzzle. Every day a map has faded, and all that's left are the journals of the expeditions that crossed it. Read them, work out where the mountains stand, and watch the land come back. Then try the Whereabouts cases, where every room is a map.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5683470/f49ff02e7dd1cd0c7dcc083f080caf65dabc8a82/ss_f49ff02e7dd1cd0c7dcc083f080caf65dabc8a82.1920x1080.jpg?t=1797645971",
+      "id": 5731250,
+      "name": "Spark Chamber",
+      "description": "40 complete incremental games in one collection: slice fruit, hold castle walls, wire up factories, breed dinosaurs, tame reactors. Every game brings its own twist mechanics, neo-pixel world, music and prestige tree – 6 to 10 hours of content each.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5731250/3d43b04acf4819116d8f7a66ae3f851a89338149/ss_3d43b04acf4819116d8f7a66ae3f851a89338149.1920x1080.jpg?t=1797308390",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5695310,
+      "name": "Mugkeeper: Tidy Up the Grand Mug Hall!",
+      "description": "Turn 6,000 scattered mugs into a collection to be proud of! A cozy first-person sorting game with playful physics, magical upgrades and hidden notes. Match the little symbols, fill your tray, and bring order to a warm two-story hall, one satisfying shelf at a time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695310/8c3fea9617a6cdbc336380f515b98bd5441b60a8/ss_8c3fea9617a6cdbc336380f515b98bd5441b60a8.1920x1080.jpg?t=1797257619",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "physics",
       "score": 6
@@ -407,19 +524,10 @@
       "score": 6
     },
     {
-      "id": 5596140,
-      "name": "Olympus Suspects",
-      "description": "The river of nectar has run dry and the gods are mortal for the first time. Elect an Archon, carry the vases through the mist and pour them into the river, but one of you wants it to stay dry. A 5–12 player social deduction game with one excuse no one can disprove: &quot;It was empty.&quot;",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596140/ce64a54c1efcf2d69698fc31b098cab87d6166ec/ss_ce64a54c1efcf2d69698fc31b098cab87d6166ec.1920x1080.jpg?t=1796881385",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
       "id": 5592160,
       "name": "Murim Inn Simulator",
       "description": "Run your own inn (with up to 3 friends) in a wuxia inspired fantasy martial arts crossroad. Cook delicious meals like mapo tofu, beef noodles and dumplings from scratch for hungry swordsmen and merchants. Drop-kick the troublemakers out the door before they can steal your ingredients!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592160/af89ceb7a28e795c8e221256cd1d7c6b918d11c5/ss_af89ceb7a28e795c8e221256cd1d7c6b918d11c5.1920x1080.jpg?t=1797386855",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592160/9e1ef3c3e12cece701c39d23b9d423e02548e85a/ss_9e1ef3c3e12cece701c39d23b9d423e02548e85a.1920x1080.jpg?t=1797724517",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "incremental",
       "score": 6
@@ -432,114 +540,6 @@
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "party",
       "score": 6
-    },
-    {
-      "id": 5584530,
-      "name": "The Loot Institute",
-      "description": "Welcome to the academy for young pirates! Sail, gather, build and plunder your way across a sunny archipelago in real time, on your own or with up to three friends on one screen. Use questionable weapons and voodoo magic, and try not to fail your Practical Exam.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584530/1744e969cb1bd5bdceddc6332691d53acc607a92/ss_1744e969cb1bd5bdceddc6332691d53acc607a92.1920x1080.jpg?t=1797632437",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5574890,
-      "name": "ROTATOR",
-      "description": "One arrow. One ring. Thirty rounds. An arcade game about rhythm and reaction where a miss costs blood and a precise hit deals damage. Read the moment, strike the colored sectors and turn perfect timing into damage.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5574890/986d97ff71fd50c01e01afe84a1b0d0a4327178a/ss_986d97ff71fd50c01e01afe84a1b0d0a4327178a.1920x1080.jpg?t=1796906343",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5553400,
-      "name": "Hivekeeper",
-      "description": "Hold a dying meadow against endless swarms. Your bees fight for you: you choose where to stand, plant hives with the honey from every kill, and wall the swarm out with wax. Alone or with a friend on one screen, last ten minutes and the meadow lives.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553400/93cb9b3ec764361b3e54288af3d6d7c967156162/ss_93cb9b3ec764361b3e54288af3d6d7c967156162.1920x1080.jpg?t=1797380141",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5534330,
-      "name": "MIRROR MANNEQUINS",
-      "description": "You're invisible. Except in mirrors. One Inspector with a two-shell shotgun hunts porcelain mannequins through a grand hotel, a department store and an ocean liner. Crawl on the ceiling, fake your reflection, shove him, and never stand still.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534330/148127c653c87d1665f003cebcf4c0d76884600a/ss_148127c653c87d1665f003cebcf4c0d76884600a.1920x1080.jpg?t=1797034963",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5515080,
-      "name": "INCREdiBALLS",
-      "description": "An incremental arkanoid where the balls fly on their own and you are the one aiming. Break blocks, invest in upgrades and watch your damage and income snowball from run to run.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5515080/1300f112c833ef976a3bbcb407ed1ed988a2883f/ss_1300f112c833ef976a3bbcb407ed1ed988a2883f.1920x1080.jpg?t=1796906346",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5455150,
-      "name": "Life Warp",
-      "description": "Ascend to an alternate dimension known as The Warp and interact with its residents in mysteriously formed worlds.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5455150/063632d0bc4f08b3a502e18aa5e81806de4092a7/ss_063632d0bc4f08b3a502e18aa5e81806de4092a7.1920x1080.jpg?t=1796851911",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5445710,
-      "name": "Dropdeep",
-      "description": "An incremental blend of falling blocks and mining. Drop TNT shapes to blast through the rock, choose where your mustached crew digs, and spend each run’s haul on upgrades to drop deeper.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445710/e8ddf4472cd1aab15e0b000bb51dc6af37cc1e70/ss_e8ddf4472cd1aab15e0b000bb51dc6af37cc1e70.1920x1080.jpg?t=1797405396",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5187420,
-      "name": "Merge The Kitty",
-      "description": "Merge adorable cats into increasingly bizarre creatures! Open crates, unlock upgrades, automate your cat collection, and ascend for permanent perks. Customize your cats with cosmetic skins and discover what the next merge will bring!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187420/9c2de48ef8baa7329a7964153eb40966e885f1bf/ss_9c2de48ef8baa7329a7964153eb40966e885f1bf.1920x1080.jpg?t=1797515618",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5124380,
-      "name": "Stuffbox",
-      "description": "Stuffbox is a physics sandbox where you can build anything and bring it to life. Build fast cars, engineer complex machines, and construct entire cities, all powered by realistic, high-performance physics. Mess around, test your limits, and have fun!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124380/dd1b1b85faaae22381f5111daba79e1c8667d532/ss_dd1b1b85faaae22381f5111daba79e1c8667d532.1920x1080.jpg?t=1797459471",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5030690,
-      "name": "Crooked Crumbs",
-      "description": "It's always December in a crooked little town. For 24 days until Christmas Eve, Tim keeps the bakery open, frying koblihy, Czech doughnuts, for its strange regulars, while a tall stranger lingers by the display case at dusk.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030690/4008e4265844d496beba049807e174b2fbe1accc/ss_4008e4265844d496beba049807e174b2fbe1accc.1920x1080.jpg?t=1797102215",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4978700,
-      "name": "COURTYARD",
-      "description": "COURTYARD is an incremental game about building a warm community in a cold place, a tiny diorama of an apartment block that accompanies you through your day while you work or study.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4978700/81728116c68a78f374fa003dff6245d8f3e267ed/ss_81728116c68a78f374fa003dff6245d8f3e267ed.1920x1080.jpg?t=1797270252",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5634390,
-      "name": "Jobcenter Simulator - Dienst nach Vorschrift",
-      "description": "Welcome to the office. You process applications, your boss counts numbers, the audit reads files, and the office plant has opinions about you. A satirical desk simulator where working strictly by the book means never being at fault, but rarely getting home on time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634390/03061b19fe4c554fe46a24eabee62137e8460608/ss_03061b19fe4c554fe46a24eabee62137e8460608.1920x1080.jpg?t=1797323310",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 5
     }
   ]
 }
