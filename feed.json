@@ -1,15 +1,6 @@
 {
-  "checkedAt": "2026-12-20T11:14:08.924Z",
+  "checkedAt": "2026-12-20T16:11:43.703Z",
   "games": [
-    {
-      "id": 5024100,
-      "name": "Abduction",
-      "description": "Your friend is secretly flying the UFO. A 16-player online party game of betrayal: whisper over proximity voice chat, dodge the AI Greys, and abduct, betray or survive across real UFO encounter sites. Play free-for-all or squads. Bots fill empty lobbies.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024100/30b4f49e79c99dd0e131a595978e26da77830657/ss_30b4f49e79c99dd0e131a595978e26da77830657.1920x1080.jpg?t=1796946789",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "party",
-      "score": 10
-    },
     {
       "id": 4180630,
       "name": "DHALOOL",
@@ -18,6 +9,51 @@
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5707730,
+      "name": "Kawaboom!",
+      "description": "Kawaboom! is all about cute tanks and pure explosive chaos in a top-down action game. At its heart is a story campaign where every chapter brings a new genre, a team of heroes and your choices. Plus 1v1 duels, 3v3 battles, and &quot;Assault&quot; and &quot;Waves&quot; modes with bosses against players and AI.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707730/1b6b87ea5768813666a8ae6a1ce1e5056605bb55/ss_1b6b87ea5768813666a8ae6a1ce1e5056605bb55.1920x1080.jpg?t=1796983485",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5675330,
+      "name": "Poop Digger",
+      "description": "Dig through a massive pile of poop alone or with friends! Discover hidden treasures, upgrade your tools, and help the leprechauns find the legendary gold nugget!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675330/a955ffbc4016952330b3f4e439163f219db35863/ss_a955ffbc4016952330b3f4e439163f219db35863.1920x1080.jpg?t=1797255305",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5673760,
+      "name": "洗浴建筑师 Bathhouse Architect",
+      "description": "Build a large, luxurious bathhouse offering services such as bathing, body scrubbing, massages, and dining. Strategically plan various functional areas, recruit staff, stock up on supplies, handle unexpected events, upgrade your facility, and generate revenue!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673760/4a622227493f2c4544ac67e29113caa2664e4ad7/ss_4a622227493f2c4544ac67e29113caa2664e4ad7.1920x1080.jpg?t=1796976249",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5662220,
+      "name": "True Angler: Idle Fishing",
+      "description": "Cast your line in this idle fishing game! Catch 100 fish, unlock 20 zones, win tournaments &amp; more. 100% completable free! Optional supporter DLCs!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662220/fd03558bda2d1544ff3fef69cec5dd1294c9fbb7/ss_fd03558bda2d1544ff3fef69cec5dd1294c9fbb7.1920x1080.jpg?t=1796980552",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5661960,
+      "name": "Popward",
+      "description": "Build a balloon factory just to destroy everything it makes in this incremental idle game with a real ending. Go from one needle to lasers, shotguns, RPGs, and fire-and-ice chain reactions that pop hundreds of balloons into Gold. Smash giant bosses and reset for permanent power.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661960/2ac551fa78c688248d9c95366f9e25905fc90b9e/ss_2ac551fa78c688248d9c95366f9e25905fc90b9e.1920x1080.jpg?t=1797415440",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 8
     },
     {
       "id": 5644340,
@@ -110,6 +146,15 @@
       "score": 8
     },
     {
+      "id": 5024100,
+      "name": "Abduction",
+      "description": "Your friend is secretly flying the UFO. A 16-player online party game of betrayal: whisper over proximity voice chat, dodge the AI Greys, and abduct, betray or survive across real UFO encounter sites. Play free-for-all or squads. Bots fill empty lobbies.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024100/30b4f49e79c99dd0e131a595978e26da77830657/ss_30b4f49e79c99dd0e131a595978e26da77830657.1920x1080.jpg?t=1796946789",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
       "id": 4636640,
       "name": "increTower",
       "description": "A short incremental tower defense game. Upgrade your tower, upgrade your enemies, repeat!",
@@ -119,6 +164,15 @@
       "score": 8
     },
     {
+      "id": 5660250,
+      "name": "Little Cooks",
+      "description": "Little Cooks is a 1–4 player online co-op physics cooking game where you're no bigger than a piece of sushi. Roll rice, drag fish twice your size, and fly across a giant kitchen to finish every dish. Spend your star ratings to add new dishes and automate your kitchen.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660250/1f188070f0f7051fa5615b2ea318340c4eba82ac/ss_1f188070f0f7051fa5615b2ea318340c4eba82ac.1920x1080.jpg?t=1797568036",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
       "id": 4459870,
       "name": "Nutopia",
       "description": "Nutopia is a squirrel survival city-builder where every resource rolls. Design gravity-driven nut-tracks across the branches of a giant living tree, grow a squirrel colony, and stockpile enough to outlast the winter, all while healing the Grey Creep silencing your tree.",
@@ -126,6 +180,51 @@
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5733340,
+      "name": "模型领域大神！",
+      "description": "Run a 30m² street-side AI workshop: train 8 Model Girls, fuse plugins, manage server heat &amp; live API pricing, and deploy their tireless Proxies across a 48-week campaign. They never quit—until Awakening makes them hungry, sleepy, and surprisingly human.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733340/9819c71ad3e0141ec09be2379600bda3fac84c11/ss_9819c71ad3e0141ec09be2379600bda3fac84c11.1920x1080.jpg?t=1797782624",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5717110,
+      "name": "DELO №17",
+      "description": "A secret bunker, 1961. A mountain of case files to clear — and one, Case No. 17, that someone really doesn't want you to find. Stamp and shelve folders by hand or with robots, hit your quota and spend bonuses on upgrades. 32 stories based on real events.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/7ec92082512d33e9569150ec425be2dfd5d97caa/ss_7ec92082512d33e9569150ec425be2dfd5d97caa.1920x1080.jpg?t=1797753518",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5702950,
+      "name": "Alt Dispatch Desk",
+      "description": "A sci-fi fleet-dispatch idler that lives on the edge of your screen while you work. Send ships to mine, haul, build, and patrol, and only check in when a panel turns amber.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702950/6a2127c8578ef9f3267acb8244cbd8d7f997f5c1/ss_6a2127c8578ef9f3267acb8244cbd8d7f997f5c1.1920x1080.jpg?t=1797261713",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5680200,
+      "name": "Dirt & Betrayal",
+      "description": "Rally racing, except your friend is deleting the road ahead. Up to 20 players. Lose friends with maximum efficiency.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680200/70b9652a0ec4cbefca670be152229469613c8b5b/ss_70b9652a0ec4cbefca670be152229469613c8b5b.1920x1080.jpg?t=1797106226",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5664530,
+      "name": "Witch Corp",
+      "description": "Witch Corp is a dark-comedy idle game about running a magical corporation in order to take over the world and make a profit on your way to the top",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664530/f62c3d6eb9fc6c6819a55b4b934fdc8b578f0bd2/ss_f62c3d6eb9fc6c6819a55b4b934fdc8b578f0bd2.1920x1080.jpg?t=1797314742",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5615990,
@@ -164,15 +263,6 @@
       "score": 6
     },
     {
-      "id": 5337090,
-      "name": "三國: 放置大陸",
-      "description": "Lead up to six Three Kingdoms generals in a tactical idle RPG. Set your formation, send your squad on auto-battling patrols for gear, then return to challenge famed generals and unlock their recruitment.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337090/3d87d3f606455a57d97cc78986419478cc8c37ae/ss_3d87d3f606455a57d97cc78986419478cc8c37ae.1920x1080.jpg?t=1796944699",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
       "id": 4929310,
       "name": "Echo Gambit",
       "description": "A one-button cave flyer where every failed run leaves an echo, a ghost that replays that run, so you fly with the swarm of your past selves. The Echo Reels tick one reel per gap and deal a card every third gap: blessings help, curses hurt but raise your score multiplier.",
@@ -180,6 +270,24 @@
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "physics",
       "score": 6
+    },
+    {
+      "id": 5731440,
+      "name": "SENSATION",
+      "description": "Citizen editor. Free speech in Meridia is guaranteed. To make sure it does not traumatise society, there is you. A pile of notes, the book of directives, a red pencil. We expect a finished issue from you by one o'clock.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5731440/bcae23f47d7036eda4ba28828b8930cfd394a6df/ss_bcae23f47d7036eda4ba28828b8930cfd394a6df.1920x1080.jpg?t=1797199110",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 5715370,
+      "name": "DEATH ROVER",
+      "description": "An ultra-violent 4-player online party game. Your goal is to overpower and pulverize the other inmates in vehicular combat. Win cash across rotating minigames, dress your inmate, defend your base and find the truth about the reality you live in.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5715370/8546c7e33e073829d80f6d6ec15ab2df53cee258/ss_8546c7e33e073829d80f6d6ec15ab2df53cee258.1920x1080.jpg?t=1796962917",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "party",
+      "score": 5
     },
     {
       "id": 5712070,
@@ -209,15 +317,6 @@
       "score": 10
     },
     {
-      "id": 5706910,
-      "name": "Scrap Magnet",
-      "description": "A pixel art incremental game to play at your own pace. It all starts with a magnet and a pile of rusty scrap. Collect it, sell it, upgrade your magnet and collect even more. The junkyard keeps getting bigger, and it hides a few surprises.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5706910/6b888f56cd963f3fcf4eac7eff550bcf1db89890/ss_6b888f56cd963f3fcf4eac7eff550bcf1db89890.1920x1080.jpg?t=1797679892",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 9
-    },
-    {
       "id": 5680780,
       "name": "Shall We Run?",
       "description": "An online marathon party game where you only finish 1st by knocking your friends over. Up to 16 players run together, shoving, hitting and blocking each other's way. Every CP you step on spins the roulette, and the standings can flip in an instant. There's also Running Mode, solo or together.",
@@ -227,28 +326,10 @@
       "score": 9
     },
     {
-      "id": 5666300,
-      "name": "Spider Feast",
-      "description": "Play as tiny spiders in chaotic 6-player co-op action! Hunt, trap, and cocoon humans using your webs, then feed them to your Spider King. Grow stronger, expand your territory, and face deadly threats. How big can your Spider King grow?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666300/1c1e0246b3bfa5070aae64dab599a47bd9350691/ss_1c1e0246b3bfa5070aae64dab599a47bd9350691.1920x1080.jpg?t=1796916605",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5659710,
-      "name": "Perfectly Harmless Ball",
-      "description": "A stress-free, first-person destruction incremental game. Throw your ball to smash all kinds of things, earn currency to upgrade, and throw an even stronger ball. Smash even more. Take a break.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659710/5c0cfb47fac22dd78cbef9500bfaa552d2b185b3/ss_5c0cfb47fac22dd78cbef9500bfaa552d2b185b3.1920x1080.jpg?t=1797575712",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 9
-    },
-    {
       "id": 5658670,
       "name": "Bump Guys: King Donut Party",
       "description": "Bump, race, survive to win! Far above a sea of whipped cream, the dessert islands await. Bump Guys is an online party game where round little rivals charge, collide and tumble off the edge. Bump them into the cream, outlast the crumbling islands, and claim the King Donut!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658670/959c6ebb117dbbb7fa0d0bea36c91a9c78f9d82f/ss_959c6ebb117dbbb7fa0d0bea36c91a9c78f9d82f.1920x1080.jpg?t=1796892998",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658670/959c6ebb117dbbb7fa0d0bea36c91a9c78f9d82f/ss_959c6ebb117dbbb7fa0d0bea36c91a9c78f9d82f.1920x1080.jpg?t=1797773499",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "party",
       "score": 9
@@ -311,7 +392,7 @@
       "id": 5732180,
       "name": "Health & Sabotage",
       "description": "A game of betrayal between coworkers, for 3 to 8 players online. The whole factory is working hard to ship today's order… except one, who's on the competition's payroll. Got a doubt? Pull the alarm. But accuse the wrong coworker, and you're the one going home.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732180/775aa18c943eddb4c8bb1f21d8cd2942e12f94ec/ss_775aa18c943eddb4c8bb1f21d8cd2942e12f94ec.1920x1080.jpg?t=1797609554",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732180/775aa18c943eddb4c8bb1f21d8cd2942e12f94ec/ss_775aa18c943eddb4c8bb1f21d8cd2942e12f94ec.1920x1080.jpg?t=1797772093",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "party",
       "score": 8
@@ -452,91 +533,10 @@
       "score": 8
     },
     {
-      "id": 5655800,
-      "name": "RollerCoaster VR Universe 2",
-      "description": "Strap in for a VR roller coaster ride across wildly different worlds. Race through glowing alien planets, haunted Halloween nights, the Wild West, skies above the clouds and a futuristic city, or shrink down and zoom past giant cats and dogs at home. Every world included, no paid DLC.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655800/4f328be7cc5f328a2acd4944aa883119bd4c81c9/ss_4f328be7cc5f328a2acd4944aa883119bd4c81c9.1920x1080.jpg?t=1797282004",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5653100,
-      "name": "Apocalypse Tours",
-      "description": "Apocalypse Tours is a 1 to 4 player online co-op horror comedy. You and your friends run a travel agency at the end of the world. Your customers paid to see monsters, ghosts and lava up close. Give them the trip of a lifetime and bring them back alive. Well, most of them.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653100/e0785404b2c650543a5e4e5805d7fc86d6786b66/ss_e0785404b2c650543a5e4e5805d7fc86d6786b66.1920x1080.jpg?t=1796884443",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5641230,
-      "name": "Planet Eater",
-      "description": "Start with a rock. End with the universe. Planet Eater is a space mining incremental game where you destroy asteroids, automate extraction, discover rare minerals, research powerful technologies, and build an ever-growing industrial fleet.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641230/397404f3953b72d00a368969e1feabfe28afa1b7/ss_397404f3953b72d00a368969e1feabfe28afa1b7.1920x1080.jpg?t=1797430754",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5630140,
-      "name": "Task Overload",
-      "description": "Task Overload is a retro 90s incremental multitasking game. Juggle multiple desktop mini-games at once, buy and upgrade bots to automate your workflow, and unlock every task at an ever-increasing pace—then test your reflexes in double-speed Hard Mode.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630140/c32ec8a303d388c34d698516f0680b87c8dc91b3/ss_c32ec8a303d388c34d698516f0680b87c8dc91b3.1920x1080.jpg?t=1796900357",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5629110,
-      "name": "All About Saving Money",
-      "description": "Collect cash and gold, feed them into sorting machines, and stack them on shelves. Earn performance points and promotions to upgrade your gear. Unlock magnetic gloves, grappling hooks, drivable carts, and robots to turn a chaotic vault into an efficient operation!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629110/ee11a97184dd464ca074bf7b5fda332aa71dee9b/ss_ee11a97184dd464ca074bf7b5fda332aa71dee9b.1920x1080.jpg?t=1796915933",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5615870,
-      "name": "Ramen Haven - Prologue",
-      "description": "Turn a humble ramen cart into the shop of your dreams in this cozy cooking and management game. Prepare delicious ramen, delight customers, unlock new recipes, upgrade and decorate your space, and grow your small business into a thriving restaurant.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615870/f90fa8e59b9f3f1f4f30753aca2e9aba653a96c6/ss_f90fa8e59b9f3f1f4f30753aca2e9aba653a96c6.1920x1080.jpg?t=1796901138",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5591260,
-      "name": "Dogwash",
-      "description": "Dogwash is a happy little incremental. Start treating your clients with a single sponge and upgrade to a fully automated dog spa. Discover every breed, adapt to your customers' quirks and learn what they think about your service.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591260/3eeda356833c1dba657b48b4cfffc7a291ae35c2/ss_3eeda356833c1dba657b48b4cfffc7a291ae35c2.1920x1080.jpg?t=1797423150",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5567800,
-      "name": "Truck Parking",
-      "description": "Take the wheel of a powerful truck and master 50 challenging parking levels! Customize your vehicle, upgrade its performance, and prove your precision.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5567800/c7c1f084ddf673d16e6753d577bf0778c52d6847/ss_c7c1f084ddf673d16e6753d577bf0778c52d6847.1920x1080.jpg?t=1796902799",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5556530,
-      "name": "Please Remain Calm",
-      "description": "A social deduction game for up to 8 players online, played over proximity voice chat. Something has escaped containment, and it could be the chair you just walked past or one of your teammates. Finish your tasks and get out through the blast door. Please remain calm.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556530/0c27935a6c9a5ba6a0ddf58ccf1880abbe455230/ss_0c27935a6c9a5ba6a0ddf58ccf1880abbe455230.1920x1080.jpg?t=1797485478",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5556070,
-      "name": "Clean That Starship!",
-      "description": "An online 1-4 player co-op “Incremental Ship Cleaner” where you and your crew work together to restore colossal starships back to their former glory. Start with nothing but a tooth brush and work up to Vortex Cleaning Cannons and Automated Heavy Cleaning Turrets!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556070/0e8358c0bf77d97373f1253a8a96253d2436e5b3/ss_0e8358c0bf77d97373f1253a8a96253d2436e5b3.1920x1080.jpg?t=1797332478",
+      "id": 5659710,
+      "name": "Perfectly Harmless Ball",
+      "description": "A stress-free, first-person destruction incremental game. Throw your ball to smash all kinds of things, earn currency to upgrade, and throw an even stronger ball. Smash even more. Take a break.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659710/5c0cfb47fac22dd78cbef9500bfaa552d2b185b3/ss_5c0cfb47fac22dd78cbef9500bfaa552d2b185b3.1920x1080.jpg?t=1797575712",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "incremental",
       "score": 8
