@@ -1,6 +1,60 @@
 {
-  "checkedAt": "2026-12-20T00:42:06.325Z",
+  "checkedAt": "2026-12-20T05:42:34.407Z",
   "games": [
+    {
+      "id": 5024100,
+      "name": "Abduction",
+      "description": "Your friend is secretly flying the UFO. A 16-player online party game of betrayal: whisper over proximity voice chat, dodge the AI Greys, and abduct, betray or survive across real UFO encounter sites. Play free-for-all or squads. Bots fill empty lobbies.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024100/30b4f49e79c99dd0e131a595978e26da77830657/ss_30b4f49e79c99dd0e131a595978e26da77830657.1920x1080.jpg?t=1796946789",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 4180630,
+      "name": "DHALOOL",
+      "description": "A party racer where your camel spits back, with three ways to play: race up to 8 friends on routes that are never the same, play a co-op story about a cyborg searching for his robot camel, or fight for the crown in the Gauntlet, a party of mini-games. Online, or 4 on one screen.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180630/ec653d35ed8a9b0bb4f623bd47de870c22423b66/ss_ec653d35ed8a9b0bb4f623bd47de870c22423b66.1920x1080.jpg?t=1797389382",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5143690,
+      "name": "Chemistry Lab",
+      "description": "Chemistry Lab is a single-player simulator with 125 experiments, from dissolving salt to liquid chromatography. Click or drag reagents and tools, watch colors change and crystals form, then choose what you observed. Practice selected school lab exam tasks at your own pace.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143690/4482e3b40701ca23c69dd0ebce0f4feb4817f478/ss_4482e3b40701ca23c69dd0ebce0f4feb4817f478.1920x1080.jpg?t=1796974342",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4636640,
+      "name": "increTower",
+      "description": "A short incremental tower defense game. Upgrade your tower, upgrade your enemies, repeat!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4636640/885a0f459a5840d5d27bf7b8a3556d9ca3216776/ss_885a0f459a5840d5d27bf7b8a3556d9ca3216776.1920x1080.jpg?t=1796975776",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4459870,
+      "name": "Nutopia",
+      "description": "Nutopia is a squirrel survival city-builder where every resource rolls. Design gravity-driven nut-tracks across the branches of a giant living tree, grow a squirrel colony, and stockpile enough to outlast the winter, all while healing the Grey Creep silencing your tree.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459870/c4d80066c7917cfaa832d6c76aea5dd42b7ce3d2/ss_c4d80066c7917cfaa832d6c76aea5dd42b7ce3d2.1920x1080.jpg?t=1796975010",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 4929310,
+      "name": "Echo Gambit",
+      "description": "A one-button cave flyer where every failed run leaves an echo, a ghost that replays that run, so you fly with the swarm of your past selves. The Echo Reels tick one reel per gap and deal a card every third gap: blessings help, curses hurt but raise your score multiplier.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929310/42a683ca0fdeb283f0fa2cccacefa5c213bee795/ss_42a683ca0fdeb283f0fa2cccacefa5c213bee795.1920x1080.jpg?t=1796967765",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 6
+    },
     {
       "id": 5712070,
       "name": "Booby Prize",
@@ -92,10 +146,37 @@
       "score": 9
     },
     {
-      "id": 5732970,
-      "name": "Scrap Squad",
-      "description": "Drop a squad of autonomous salvage bots into hazardous scrap pits, smash industrial Monolith bosses, and extract the loot! Unlock 250 radial constellation upgrades, socket 20 build-defining Overclock Chips, and trigger Factory Overhaul prestige runs.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732970/68c66fd0bd352608fe7032a5ed18b51f4e06d9f0/ss_68c66fd0bd352608fe7032a5ed18b51f4e06d9f0.1920x1080.jpg?t=1796905820",
+      "id": 5822850,
+      "name": "Little Masons",
+      "description": "A tiny medieval building site lives at the edge of your screen. Hire masons, grow the village and watch a Gothic cathedral rise stone by stone while you work. Then take on the Great Wall of China. A calm idle game that never gets in your way.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822850/94f16b6c53223a5ea3835898c2f85f091928f7ab/ss_94f16b6c53223a5ea3835898c2f85f091928f7ab.1920x1080.jpg?t=1796970289",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5766230,
+      "name": "IWA Fishing Apo Adventure",
+      "description": "A relaxing post-apocalyptic fishing adventure. Sail Iwa's boat across 18 overgrown lakes, catch 80+ strange and mutated species, salvage scrap, build devices on the water and upgrade your village. Calm, cosy and alive – every lake reacts to you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766230/ace4fa473e0ab740775aee5305a974ed2772f87d/ss_ace4fa473e0ab740775aee5305a974ed2772f87d.1920x1080.jpg?t=1797685051",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5764780,
+      "name": "Fearground: Monster Carnival Tycoon",
+      "description": "Build a horror carnival where the monsters are real. Lay out coasters and Ferris wheels with riders you can click, keep caged monsters fed and calm, scare your guests just enough, and hold the gates when the Blood Moon rises and the dead walk up the road.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5764780/8fe867597b6c086a214a6344cbd9b01d9aa53ea5/ss_8fe867597b6c086a214a6344cbd9b01d9aa53ea5.1920x1080.jpg?t=1797707515",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5733720,
+      "name": "Mountain Mover",
+      "description": "Can you move a mountain with a spoon? Mountain Mover is a first-person digging sim where you dig, haul dirt, and find easier ways to get the job done. Every so often, take a few steps back and see how much of the mountain you’ve moved.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/938a062f2c1a81e182dc8c86e34f7417fb70d129/ss_938a062f2c1a81e182dc8c86e34f7417fb70d129.1920x1080.jpg?t=1796948367",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "simulator",
       "score": 8
@@ -125,15 +206,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5722820/defb1638241139658e0574394c19d83917784dae/ss_defb1638241139658e0574394c19d83917784dae.1920x1080.jpg?t=1796921105",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5707390,
-      "name": "Lily Land",
-      "description": "A cozy farming game where a tiny farm grows into a whole town. Hire helpers who plant, harvest and haul for you, then cook, fish and raise animals while the village across the river grows with every crop you send.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707390/d0a3532cc87b02c23f68c6437d8a304853a594ce/ss_d0a3532cc87b02c23f68c6437d8a304853a594ce.1920x1080.jpg?t=1797284962",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -443,6 +515,15 @@
       "score": 8
     },
     {
+      "id": 5764160,
+      "name": "Last Delivery",
+      "description": "Drive a growing train of parcels through tight city streets. Collect matching shapes, line up the trailer and reach the right bay before the shift ends. Take on 100 delivery jobs across 50 routes. Earn new vehicles and equipment as you go.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5764160/6a704da51cac054642cbd7fbf866815c2b7c7109/ss_6a704da51cac054642cbd7fbf866815c2b7c7109.1920x1080.jpg?t=1796928946",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
       "id": 5670830,
       "name": "Happy Unholy-Day",
       "description": "A first-person Christmas horror incremental game. You are the only helper of a sinister Santa. Pack one million sinister toys in seven days, buy machines to increase your chances to meet the target and try not to question where the gifts come from. Then comes the night that a child must survive.",
@@ -459,87 +540,6 @@
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "incremental",
       "score": 7
-    },
-    {
-      "id": 5534110,
-      "name": "Harvest Souls",
-      "description": "Become a demon of death in a first-person survival and deduction game. Listen to villagers, write their names in the notebook of death to kill them, and harvest their souls to prolong your existence. Choose whom to sacrifice without upsetting the village’s balance.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534110/59b76866f86602a80a178270138d1455546a8170/ss_59b76866f86602a80a178270138d1455546a8170.1920x1080.jpg?t=1796908340",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5731250,
-      "name": "Spark Chamber",
-      "description": "40 complete incremental games in one collection: slice fruit, hold castle walls, wire up factories, breed dinosaurs, tame reactors. Every game brings its own twist mechanics, neo-pixel world, music and prestige tree – 6 to 10 hours of content each.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5731250/3d43b04acf4819116d8f7a66ae3f851a89338149/ss_3d43b04acf4819116d8f7a66ae3f851a89338149.1920x1080.jpg?t=1797308390",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5695310,
-      "name": "Mugkeeper: Tidy Up the Grand Mug Hall!",
-      "description": "Turn 6,000 scattered mugs into a collection to be proud of! A cozy first-person sorting game with playful physics, magical upgrades and hidden notes. Match the little symbols, fill your tray, and bring order to a warm two-story hall, one satisfying shelf at a time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695310/8c3fea9617a6cdbc336380f515b98bd5441b60a8/ss_8c3fea9617a6cdbc336380f515b98bd5441b60a8.1920x1080.jpg?t=1797257619",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5675880,
-      "name": "Dulock",
-      "description": "Explore dark regions, battle hordes of creatures, and shape your character’s progression as the clock keeps ticking.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675880/9b070baebc5a6df0c5a6419af18510db4270987f/ss_9b070baebc5a6df0c5a6419af18510db4270987f.1920x1080.jpg?t=1797025808",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5671840,
-      "name": "Super Micro Anunnaki Deluxe",
-      "description": "Breakneck anunnaki ship races across space highways, pyramids, the White House and Area 51. One camera for everyone: fall off the screen and you explode. Up to 4 players on one couch, 8 online, 300+ tracks and a built-in track editor.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671840/1e6a7e548f8a68ca90df79c9cb29e4dc23cb7c82/ss_1e6a7e548f8a68ca90df79c9cb29e4dc23cb7c82.1920x1080.jpg?t=1797525850",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5669440,
-      "name": "Antwork",
-      "description": "Send tiny ant haulers from their nests to carry colored blocks into place, keep the larder from jamming, and watch each board become a hand-made pixel mosaic. A cozy, unhurried puzzle with no timers and no ads.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669440/6701050ff76ff37d65e19e9ae72b4652536e9792/ss_6701050ff76ff37d65e19e9ae72b4652536e9792.1920x1080.jpg?t=1797032819",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5655520,
-      "name": "Tidy Up! Christmas Workshop",
-      "description": "Tidy Up! Christmas Workshop is a cozy, first-person Tidy Up game where you play as one of Santa's little elves. After a massive sneeze sends the workshop into chaos, it's up to you to reorganize everything and save Christmas!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655520/c2e2cbc75e6cc0eb83bdd6147cd61f649471e3fd/ss_c2e2cbc75e6cc0eb83bdd6147cd61f649471e3fd.1920x1080.jpg?t=1797700229",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5592160,
-      "name": "Murim Inn Simulator",
-      "description": "Run your own inn (with up to 3 friends) in a wuxia inspired fantasy martial arts crossroad. Cook delicious meals like mapo tofu, beef noodles and dumplings from scratch for hungry swordsmen and merchants. Drop-kick the troublemakers out the door before they can steal your ingredients!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592160/9e1ef3c3e12cece701c39d23b9d423e02548e85a/ss_9e1ef3c3e12cece701c39d23b9d423e02548e85a.1920x1080.jpg?t=1797724517",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5589530,
-      "name": "KANKERI - Kick the Can Online",
-      "description": "Relive those after-school days. Get hooked once again on &quot;kick the can,&quot; the game you loved as a kid. Win with speed, or win by hiding your presence: it's up to you. Customize your character and take on the match! Teamwork matters too, so don't forget to practice your gestures.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589530/90b32825de643396deb96898493f885a1a9ff29d/ss_90b32825de643396deb96898493f885a1a9ff29d.1920x1080.jpg?t=1797451410",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 6
     }
   ]
 }
