@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T05:42:34.407Z",
+  "checkedAt": "2026-12-20T11:14:08.924Z",
   "games": [
     {
       "id": 5024100,
@@ -18,6 +18,87 @@
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5644340,
+      "name": "Duskwalk",
+      "description": "Only the castle is safe in a land where time repeats. Patrol the lands, slay monsters and collect loot. Place buildings to trigger combos, unlock new heroes, and rebuild your kingdom until you break the curse.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644340/12163cbd37530ee96f24dd7ff9f3d37acc5a7bcc/ss_12163cbd37530ee96f24dd7ff9f3d37acc5a7bcc.1920x1080.jpg?t=1797394118",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5641140,
+      "name": "Default Cube",
+      "description": "You deleted the default cube. The studio took it badly. Click it back into existence, stack modifiers on it until it stops being a cube, hire automation that works while you sleep, and keep going long past the point anyone would call this reasonable.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641140/c5b1d08412bf9ce104a803cf59e849f5475febdb/ss_c5b1d08412bf9ce104a803cf59e849f5475febdb.1920x1080.jpg?t=1796952560",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5605370,
+      "name": "Mohole",
+      "description": "Dig to the center of a real-scale Earth with a workforce of tens of thousands: dwarves, dynamiters, animals and coal-burning machines.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605370/7196d35b9cb27c14d4b56029cb23090812f5b0c3/ss_7196d35b9cb27c14d4b56029cb23090812f5b0c3.1920x1080.jpg?t=1796986986",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5600460,
+      "name": "Dirt Works",
+      "description": "Dig, move and dump dirt as you craft the terrain in this real time dirt-physics sandbox. Transform the ground solo or with a friend in 2 player split-screen co-op. Develop your skills doing work for the locals and grow your operation.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600460/a8d1755fd83db7d5c44fe4003c3df164d03847db/ss_a8d1755fd83db7d5c44fe4003c3df164d03847db.1920x1080.jpg?t=1797403853",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5591860,
+      "name": "Factoji",
+      "description": "Factoji is an emoji factory design game. Belts carry mixed items and every machine picks its own recipe, so what you put on each belt decides what you make. Turn a blank 😐 into feelings, sell them, and rebuild a bigger factory with every new emotion.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591860/03431c1b60130f5c4e115485e8199c20e2e246a2/ss_03431c1b60130f5c4e115485e8199c20e2e246a2.1920x1080.jpg?t=1796981388",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5546870,
+      "name": "Cold Storage: Lab Sorting Simulator",
+      "description": "Cozy first-person sorting sim. Gather thousands of loose lab vials, balance the centrifuge, rack them by cap color and number, and fill each fridge until it certifies green. No timers, no fail states. The paperwork says the vials are worthless. The longer you sort, the less you believe it.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546870/e460dd5ad590812d68d781d9027674d65c535b4c/ss_e460dd5ad590812d68d781d9027674d65c535b4c.1920x1080.jpg?t=1797559142",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5545420,
+      "name": "Selling Bro Simulator",
+      "description": "Stuck in a 12-hour job, you start reselling second-hand clothes from your flat. Buy lots, iron, photograph, haggle and sell on Tinted, Julapop and Tedop. From dodgy photos on your bed to your own warehouse with staff.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545420/9ff2a11b14ca3f0642a876a9f00a3e87cc670d2b/ss_9ff2a11b14ca3f0642a876a9f00a3e87cc670d2b.1920x1080.jpg?t=1797324625",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5513410,
+      "name": "加油站模拟器",
+      "description": "Return to the new millennium and build your gas station from scratch! Serve customers, create a unique convenience store, hire staff, and automate your business. Follow the news, trade oil, seize opportunities, meet fascinating characters, uncover their stories, and even find romance!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513410/b59ac28461263ab9eeb9447fd18e93e12135bdd3/ss_b59ac28461263ab9eeb9447fd18e93e12135bdd3.1920x1080.jpg?t=1797211774",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5254300,
+      "name": "Do NOT Drop It!",
+      "description": "Do NOT Drop It! is a chaotic physics-based co-op game for 2–4 players. Use your heads, pass the ball, and dash through obstacle-filled worlds to reach the finish line without letting it touch the ground. One bad touch can ruin everything.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5254300/16fb503ba07535f32927e8fd93b7cae1905d7e1f/ss_16fb503ba07535f32927e8fd93b7cae1905d7e1f.1920x1080.jpg?t=1797009331",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 8
     },
     {
       "id": 5143690,
@@ -45,6 +126,51 @@
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5615990,
+      "name": "nya2d",
+      "description": "You are a cat.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615990/10266e13da3784a644fde3ff46568dc1b745d0ae/ss_10266e13da3784a644fde3ff46568dc1b745d0ae.1920x1080.jpg?t=1797218014",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5500460,
+      "name": "Zombies on My Desktop",
+      "description": "A tiny post-apocalyptic settlement that lives above your taskbar and keeps running while you work. An idle game: no game over, no timers, nothing that needs you right now. Glance down, move a building, staff a station, and watch the preparation pay off when the zombie horde arrives.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500460/c6cd4b7d97cefed340b817854b925ffcc60a70e4/ss_c6cd4b7d97cefed340b817854b925ffcc60a70e4.1920x1080.jpg?t=1796975358",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5478440,
+      "name": "Clover Hunt",
+      "description": "Find four-leaf clovers among the three-leaf ones and drop them into your glass bottle! A party game for up to 12 players, online or LAN. In Hide &amp; Sprout, you are the four-leaf clover hiding while seekers hunt you down. Golden clovers, lucky gusts, and snakes, frogs and butterflies in the grass!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478440/7220cd02220caad0691b6aacbc8ebcdd32a1bc14/ss_7220cd02220caad0691b6aacbc8ebcdd32a1bc14.1920x1080.jpg?t=1797350026",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5454790,
+      "name": "That Drawing Thing",
+      "description": "A prompt becomes a drawing, the drawing becomes words, and the words become a drawing again. A drawing party game for 2–8 players, with modes including Telephone, Guess the Drawing, and Describe &amp; Draw.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454790/948bf8657c7c487f0f04f96933dd5b9bd2c115d4/ss_948bf8657c7c487f0f04f96933dd5b9bd2c115d4.1920x1080.jpg?t=1796947144",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5337090,
+      "name": "三國: 放置大陸",
+      "description": "Lead up to six Three Kingdoms generals in a tactical idle RPG. Set your formation, send your squad on auto-battling patrols for gear, then return to challenge famed generals and unlock their recruitment.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337090/3d87d3f606455a57d97cc78986419478cc8c37ae/ss_3d87d3f606455a57d97cc78986419478cc8c37ae.1920x1080.jpg?t=1796944699",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 4929310,
@@ -132,15 +258,6 @@
       "name": "Hangar Hero Simulator",
       "description": "Run a general-aviation workshop in a mountain valley. Wash aircraft down to the rivet, hunt the fault, fix it by hand, fuel it and test-fly what you repaired. Take contracts, buy your hangar and build the business — alone, or with friends in drop-in co-op.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484780/bddb945e2381280589db1a9c05e859a29d43d3d1/ss_bddb945e2381280589db1a9c05e859a29d43d3d1.1920x1080.jpg?t=1797601351",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
-      "id": 5084190,
-      "name": "Ciao Pizza: Cooking Chaos",
-      "description": "Run a chaotic pizza shop alone or with up to three friends. Make every pizza by hand, deal with impatient customers, keep the kitchen running, and race deliveries across town before everything gets cold, burnt, or completely out of control.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084190/b1ade61f938d1c989e64819316a96bb3bfa91fd8/ss_b1ade61f938d1c989e64819316a96bb3bfa91fd8.1920x1080.jpg?t=1797246280",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "simulator",
       "score": 9
@@ -284,7 +401,7 @@
       "id": 5678680,
       "name": "Spellwright",
       "description": "Draw magic circles pixel by pixel and sell them as spell scrolls to the adventurers of a town built around a vast, unmapped Labyrinth. How cleanly you draw sets a scroll's quality, the paper, ink and quill you craft set its power, and your fame decides who comes to your counter.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678680/3e4afb9c5bbdde2da19d7ccef71ba904230a31f7/ss_3e4afb9c5bbdde2da19d7ccef71ba904230a31f7.1920x1080.jpg?t=1797712282",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678680/3e4afb9c5bbdde2da19d7ccef71ba904230a31f7/ss_3e4afb9c5bbdde2da19d7ccef71ba904230a31f7.1920x1080.jpg?t=1797753315",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "physics",
       "score": 8
@@ -403,7 +520,7 @@
       "description": "Take the wheel of a powerful truck and master 50 challenging parking levels! Customize your vehicle, upgrade its performance, and prove your precision.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5567800/c7c1f084ddf673d16e6753d577bf0778c52d6847/ss_c7c1f084ddf673d16e6753d577bf0778c52d6847.1920x1080.jpg?t=1796902799",
       "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
+      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -423,123 +540,6 @@
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "incremental",
       "score": 8
-    },
-    {
-      "id": 5477830,
-      "name": "A Malatang Shop in Ancient China",
-      "description": "You've landed in Tang-dynasty China, and the plan is simple: sell malatang. Shop the markets, simmer the broth, cook each bowl your customers pick and get it to the table hot. Count your coins, make rent, and do it all again tomorrow. Play solo or team up in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5477830/9dc7101e39b84d37319edf721ade730269576244/ss_9dc7101e39b84d37319edf721ade730269576244.1920x1080.jpg?t=1797313921",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5471150,
-      "name": "Useless Spider Idle Simulator",
-      "description": "A spider has moved onto your screen. It did not ask. It spins a web over your work, catches bugs, wraps them up, naps and slowly grows. The more you type and click, the faster it spins. It still won’t help you. No two webs are alike. No points, no purpose. Useless. Lovely. Yours now.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5471150/d05fbb7835faa544685018268aebcc47a4919fa1/ss_d05fbb7835faa544685018268aebcc47a4919fa1.1920x1080.jpg?t=1797356122",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5458130,
-      "name": "Overhaul: Video Store",
-      "description": "Put a wrecked 80s video store back together, clear the trash, scrub away grime, repair broken signs, stand fallen shelves back up and sort nearly 5,000 VHS tapes, alone or with up to 4 players online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458130/660d9e57f1618c8b1066e4c853f9916dff2d201e/ss_660d9e57f1618c8b1066e4c853f9916dff2d201e.1920x1080.jpg?t=1796922634",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5358100,
-      "name": "Roadside Burger Shack",
-      "description": "Run a cozy roadside burger shack in this first-person cooking simulator. Prep ingredients, grill patties, build burgers, manage your stock, and serve customers as the calm roadside rhythm turns into a satisfying rush.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5358100/5bb4e8976a3df0c5cc40e28443c6459b6e3043c2/ss_5bb4e8976a3df0c5cc40e28443c6459b6e3043c2.1920x1080.jpg?t=1797720281",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4937030,
-      "name": "Deskmon",
-      "description": "Catch 335 species with in-game folders in this pixel-art idle RPG. Build a party of six, take on 24 gyms across three regions, and hunt for shiny and prismatic creatures at the edge of your desktop. Send eligible finds to your Steam Inventory to trade with other players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4937030/ab1e8d5ffead082e5f4227b692724ec4a4e93564/ss_ab1e8d5ffead082e5f4227b692724ec4a4e93564.1920x1080.jpg?t=1797468936",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4625860,
-      "name": "Sneak Kicks: Underground Shop Simulator",
-      "description": "Build your underground sneaker empire! Source raw materials, manufacture flawless replicas of the hottest shoes on the market, and sell them directly from your storefront. Grow your business, but keep a low profile—the cops are always watching!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4625860/1100b14cf8169d353e3abaedb01007c8ec81c082/ss_1100b14cf8169d353e3abaedb01007c8ec81c082.1920x1080.jpg?t=1796904519",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 4296640,
-      "name": "Office Chaos",
-      "description": "Co-op office chaos for 1-4 players. Chase loose chickens, wrestle crabs and put out fires before the 8-minute workday ends, while the Deputy CEO sabotages your climb from Intern to CEO. Every mistake starts the next disaster.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4296640/d4f0885ee264ad361158d4e6bf29b72bc9ce98a3/ss_d4f0885ee264ad361158d4e6bf29b72bc9ce98a3.1920x1080.jpg?t=1797266401",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 3964760,
-      "name": "Mancycle",
-      "description": "One of you is the engine, the other is the steering wheel. A two-player co-op adventure where two muscle men on unicycles ride as one. Flex together, break together.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3964760/3bbc135e0d756ebfef58f4e2a4d68894cd69b2b2/ss_3bbc135e0d756ebfef58f4e2a4d68894cd69b2b2.1920x1080.jpg?t=1797701464",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 3089860,
-      "name": "Food Delivery Simulator 2027",
-      "description": "Take orders on your phone, pick up meals from restaurants serving world cuisines and deliver them across a living city on foot, by bike, scooter or car. Grow from your first delivery to your own delivery business!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3089860/5196c389e85f40c0160762d53f379fa54cfaaea7/ss_5196c389e85f40c0160762d53f379fa54cfaaea7.1920x1080.jpg?t=1796901162",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 2007800,
-      "name": "Ninja Cat Ascent Complete Edition",
-      "description": "A pixel-art vertical arcade action game. As a tiny ninja cat, wall-kick, slash and throw shuriken through six worlds, from bamboo forests to a moon base, and ride the Ninja Boost. The Complete Edition adds four giant bosses, Boss Rush, new music and costumes. Gamepad support, 9 languages.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2007800/bdea239ddcb07b7ffb84ab45ab74c92891c29301/ss_bdea239ddcb07b7ffb84ab45ab74c92891c29301.1920x1080.jpg?t=1796889029",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5764160,
-      "name": "Last Delivery",
-      "description": "Drive a growing train of parcels through tight city streets. Collect matching shapes, line up the trailer and reach the right bay before the shift ends. Take on 100 delivery jobs across 50 routes. Earn new vehicles and equipment as you go.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5764160/6a704da51cac054642cbd7fbf866815c2b7c7109/ss_6a704da51cac054642cbd7fbf866815c2b7c7109.1920x1080.jpg?t=1796928946",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5670830,
-      "name": "Happy Unholy-Day",
-      "description": "A first-person Christmas horror incremental game. You are the only helper of a sinister Santa. Pack one million sinister toys in seven days, buy machines to increase your chances to meet the target and try not to question where the gifts come from. Then comes the night that a child must survive.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670830/2ab0d082181a9034cf940e1874cb8600bd891df2/ss_2ab0d082181a9034cf940e1874cb8600bd891df2.1920x1080.jpg?t=1796895578",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5617740,
-      "name": "Popaholic",
-      "description": "A first-person incremental game about cargo on balloons. Pop the balloons lifting a suitcase, a van or a whole house into the sky. The higher you go, the more each pop pays, but your air is running out. Pop the last one and the cargo drops for a jackpot.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617740/d556ad335f56986fbd7f6b1a03a9872668940e81/ss_d556ad335f56986fbd7f6b1a03a9872668940e81.1920x1080.jpg?t=1797074533",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 7
     }
   ]
 }
