@@ -1,6 +1,105 @@
 {
-  "checkedAt": "2026-12-20T20:08:31.791Z",
+  "checkedAt": "2026-12-20T23:39:19.953Z",
   "games": [
+    {
+      "id": 4763760,
+      "name": "Goblins Gone Wild",
+      "description": "Beat up, blow up, and throw your friends around in Goblins Gone Wild, a chaotic, physics based, co-op party game for up to 10 players. Get up to all sorts of shenanigans across an assortment of game modes in quick rounds of fun.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763760/54950366242f867c0094af860746bdfd565c4ca6/ss_54950366242f867c0094af860746bdfd565c4ca6.1920x1080.jpg?t=1796990616",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 10
+    },
+    {
+      "id": 4998040,
+      "name": "BonkLab",
+      "description": "A first-person voxel physics destruction sandbox. Shoot, ignite, blast, and crush test subjects apart voxel by voxel. Fire spreads on its own — one barrel can take the whole lab with it. You pull the trigger, physics does the rest.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998040/f7791904aceef7285066e73776fa028eb3477001/ss_f7791904aceef7285066e73776fa028eb3477001.1920x1080.jpg?t=1797033475",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4928220,
+      "name": "Deliver Lingo",
+      "description": "Receive orders in a foreign language! Then explore the city to find and deliver the required items! This is language immersion for beginners! Voiced by native speaking humans. This game contains no AI generated images, music or voice.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928220/1bc7e3a8078f04838290154f0306d1741fc2d2ad/ss_1bc7e3a8078f04838290154f0306d1741fc2d2ad.1920x1080.jpg?t=1797763690",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4770630,
+      "name": "Shelf Preservation",
+      "description": "Shelf Preservation is a first-person laboratory organizing game. Sort 6,760 specimen jars, petri dishes, and varioues pieces of laboratory equipment, then unlock upgrades and experimental abilities to bring order to a very unusual mess.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770630/42729d769ed8792f58ca0cbab4bce542b2df6701/ss_42729d769ed8792f58ca0cbab4bce542b2df6701.1920x1080.jpg?t=1797620181",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4512580,
+      "name": "The Fire Must Be Fed",
+      "description": "A short incremental game about feeding a mysterious fire. Harvest the forest around you and bring it resources, the more you sacrifice, the more power you gain. Unlock devastating fire powers and uncover what the fire really wants.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4512580/db5f7444985505b4866943fadcf24eb81b20145a/ss_db5f7444985505b4866943fadcf24eb81b20145a.1920x1080.jpg?t=1797035899",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4300200,
+      "name": "MineRover: Space Idle",
+      "description": "One small rover, one rocket and a whole lot of space. Mine resources, ship them to Earth, grow your fleet and spread to new worlds. A cozy, relaxing space idle game that quietly runs in the corner of your screen while you do other things.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4300200/888d32446daf77b8683ea263df0fc261712d8c8a/ss_888d32446daf77b8683ea263df0fc261712d8c8a.1920x1080.jpg?t=1797445507",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4026950,
+      "name": "Wacky Drivers",
+      "description": "A chaotic top-down racer where drifting, boosting, and power-ups turn every race into pure madness! Compete in Grand Prix, Arcade, and Time Attack modes across 16 wild stages. Collect cars, use power-ups, and master every track in this fast, fun, and unpredictable arcade racer!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4026950/21b4ba1b92edd50aac464f6f766153e341e2b29b/ss_21b4ba1b92edd50aac464f6f766153e341e2b29b.1920x1080.jpg?t=1797554391",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 3617240,
+      "name": "CursorKisses",
+      "description": "CursorKisses lives in your system tray. Invite a friend and you'll see each other's cursors whenever you both hover over its icon. Touch cursor tips and hearts burst across your screen. Just the two of you, however far apart.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3617240/d5d1101d47546c103cb44a3416c7a176bfef4061/ss_d5d1101d47546c103cb44a3416c7a176bfef4061.1920x1080.jpg?t=1797029201",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5124930,
+      "name": "Tin Box Mobsters",
+      "description": "A game about a gang of criminals that uses an old sedan and commits crimes, fends off cops, works the black market, gets upgrades and builds up criminal power",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124930/566be8024688e197d1a5d4841ce1f8f11f37ebb1/ss_566be8024688e197d1a5d4841ce1f8f11f37ebb1.1920x1080.jpg?t=1797720118",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5073970,
+      "name": "TACTIC-TOE",
+      "description": "Battle 1-5+ friends online in this souped-up version of tic-tac-toe! Use wacky tiles to form devastating combos, and rack up points to claim your victory. Build and publish custom levels to torture your friends, and personalize your player piece to your heart's content.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073970/d1b443b42b1e0202ce7154135e7956e81c4f11a3/ss_d1b443b42b1e0202ce7154135e7956e81c4f11a3.1920x1080.jpg?t=1797038434",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 4618940,
+      "name": "It's A Flop",
+      "description": "Fish-flopping physics meet party-game chaos! Customize your fighter and flop through zany modes with up to 8 friends locally or online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618940/398d2aa06b430a04717c318a70161cfd6eb5b282/ss_398d2aa06b430a04717c318a70161cfd6eb5b282.1920x1080.jpg?t=1797547241",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 6
+    },
     {
       "id": 5024100,
       "name": "Abduction",
@@ -20,21 +119,48 @@
       "score": 10
     },
     {
+      "id": 5794800,
+      "name": "Fursuit Maker",
+      "description": "A cozy workshop game about making fursuits by hand. Sketch a character, carve the foam head, grow the fur, stitch paws and a tail, and hand the suit to the person who asked for it. VRM avatar features included.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794800/7731fab8f71aa90201f8d22fb364b088c3487548/ss_7731fab8f71aa90201f8d22fb364b088c3487548.1920x1080.jpg?t=1796951453",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5773380,
+      "name": "Eggverest",
+      "description": "Five million surprise eggs, buried in a snowy valley, and now the mountain is yours. Open every egg by hand, collect over 300 tiny toys and dig up its secrets, alone or with friends on one screen or online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773380/e722db5f32bdd62155eff4c042df2d7ca669ca99/ss_e722db5f32bdd62155eff4c042df2d7ca669ca99.1920x1080.jpg?t=1797697869",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5772680,
+      "name": "Diecast Collector: Tidy Up",
+      "description": "A cozy first-person tidy-up game for diecast fans. Dig through a loft buried in 2,000 pocket cars, hold every find up close, sort series into display cases, toss the junk, sell the dupes and hunt three legendary cars. Solo or co-op with friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772680/dc182bd07bd4f5c7e68af5d58985629e660e6e9f/ss_dc182bd07bd4f5c7e68af5d58985629e660e6e9f.1920x1080.jpg?t=1797795471",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5770990,
+      "name": "Dad Lost His Keys",
+      "description": "Dad Lost his Keys is a cozy incremental where you slowly dig up a sandpit, playground and ballpit in search for Dads lost keys. Find lost toys and items along the way to earn some extra pocket money. Upgrade and level your toys as you return everything to their rightful owners.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770990/f82f1e568b84c3df69d73b7d8001830cc7f1283a/ss_f82f1e568b84c3df69d73b7d8001830cc7f1283a.1920x1080.jpg?t=1796954320",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
       "id": 5768640,
       "name": "Sorted & Sent",
       "description": "Take over the little post office of Lindental – solo or with up to three friends. Weigh parcels, count out change, sort by hand, build conveyors and diverters and grow from a village post office into a logistics hub with its own railway. Cozy, no game over",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768640/32e7bce8a6c0351c18857a3d595c5d43879e3c5b/ss_32e7bce8a6c0351c18857a3d595c5d43879e3c5b.1920x1080.jpg?t=1796972536",
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5766000,
-      "name": "Gooooolf!",
-      "description": "Gooooolf! is a small top-down golf game in 16-bit pixel style. Hold the ball, drag backwards, release to swing. It might drop into a bunker, slide out onto the ice, smash into a plank that's doomed to break, or roll into the void, where there's nothing under your feet.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766000/5e9cf6af3c7cac264531820f6234b5ffe29e3f75/ss_5e9cf6af3c7cac264531820f6234b5ffe29e3f75.1920x1080.jpg?t=1796980452",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -173,15 +299,6 @@
       "score": 8
     },
     {
-      "id": 5600460,
-      "name": "Dirt Works",
-      "description": "Dig, move and dump dirt as you craft the terrain in this real time dirt-physics sandbox. Transform the ground solo or with a friend in 2 player split-screen co-op. Develop your skills doing work for the locals and grow your operation.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600460/a8d1755fd83db7d5c44fe4003c3df164d03847db/ss_a8d1755fd83db7d5c44fe4003c3df164d03847db.1920x1080.jpg?t=1797403853",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
       "id": 5591860,
       "name": "Factoji",
       "description": "Factoji is an emoji factory design game. Belts carry mixed items and every machine picks its own recipe, so what you put on each belt decides what you make. Turn a blank 😐 into feelings, sell them, and rebuild a bigger factory with every new emotion.",
@@ -245,6 +362,15 @@
       "score": 8
     },
     {
+      "id": 5777430,
+      "name": "Clunker Courier",
+      "description": "Clunker Courier is a 2D physics delivery game: bolt a ridiculous machine around cargo that refuses to be carried, hit Start, and pray. 20 stages, no correct answers, instant retries. A flawless run and a flaming wreck count the same, as long as the cargo reaches the goal.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777430/bc8ed79d82fa04e9d473195f3198ef96a1cdb943/ss_bc8ed79d82fa04e9d473195f3198ef96a1cdb943.1920x1080.jpg?t=1797031077",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 7
+    },
+    {
       "id": 5766250,
       "name": "RE:BORN — Star of Seoul",
       "description": "Three keys, a tiny practice room in Seoul, and 104 weeks. As the head of a small agency, plan training, rest and work for three 15-year-old trainees, Seo Ian, Kang Sia and Yun Narin, and grow your company from their first stage to their last. An idol-raising sim with a clear beginning and end.",
@@ -263,6 +389,15 @@
       "score": 7
     },
     {
+      "id": 5600460,
+      "name": "Dirt Works",
+      "description": "Dig, move and dump dirt as you craft the terrain in this real time dirt-physics sandbox. Transform the ground solo or with a friend in 2 player split-screen co-op. Develop your skills doing work for the locals and grow your operation.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600460/a8d1755fd83db7d5c44fe4003c3df164d03847db/ss_a8d1755fd83db7d5c44fe4003c3df164d03847db.1920x1080.jpg?t=1797403853",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 7
+    },
+    {
       "id": 4459870,
       "name": "Nutopia",
       "description": "Nutopia is a squirrel survival city-builder where every resource rolls. Design gravity-driven nut-tracks across the branches of a giant living tree, grow a squirrel colony, and stockpile enough to outlast the winter, all while healing the Grey Creep silencing your tree.",
@@ -270,6 +405,15 @@
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5777530,
+      "name": "Ddakji Grand Slam",
+      "description": "Peel stickers at the stationery shop, spin the Title Gacha, and take your patched-up ddakji from the School Tournament to the National Championship. Win, and your rival's ddakji is yours! Play solo, or online in co-op and 4v4 team battles.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777530/fb9c25c942942b5ea82d31d90b8a0b1f71130269/ss_fb9c25c942942b5ea82d31d90b8a0b1f71130269.1920x1080.jpg?t=1796957052",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "party",
+      "score": 6
     },
     {
       "id": 5769420,
@@ -396,150 +540,6 @@
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "party",
       "score": 5
-    },
-    {
-      "id": 5712070,
-      "name": "Booby Prize",
-      "description": "A chaotic co-op roguelike on the deadliest game show of the 1970s, for 1 to 4 players. Pick a door, strap on the prize and fight off the crew. Shove stagehands into trapdoors and hobs, dance for the ratings, dodge the audience's tomatoes and survive nine rounds to face a wheel nobody has beaten.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5712070/a97a626dc68de29dbdd2b71d3f82ea412ee832b5/ss_a97a626dc68de29dbdd2b71d3f82ea412ee832b5.1920x1080.jpg?t=1796924156",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5707780,
-      "name": "Eat First",
-      "description": "Take on giant meals alone or with up to 3 friends in this playful first-person eating game. Upgrade your utensils and stomach, earn money with every feast, and build a workshop of machines and drones. Just leave room for a toilet break!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707780/c619f9491328f8185469dbaf42b3a811c795f688/ss_c619f9491328f8185469dbaf42b3a811c795f688.1920x1080.jpg?t=1797231754",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5657150,
-      "name": "Duck Tower",
-      "description": "Beat the world's tallest tower and yours stands on every player's island. Duck Tower is an online co-op physics game where 1-4 wobbly ducks grab blocks, stack them sky-high and slap each other off the top.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657150/40dc557918ff7dd64ed08cfcb84c98e83ddb24f3/ss_40dc557918ff7dd64ed08cfcb84c98e83ddb24f3.1920x1080.jpg?t=1796904449",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
-      "id": 5680780,
-      "name": "Shall We Run?",
-      "description": "An online marathon party game where you only finish 1st by knocking your friends over. Up to 16 players run together, shoving, hitting and blocking each other's way. Every CP you step on spins the roulette, and the standings can flip in an instant. There's also Running Mode, solo or together.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680780/8b0d78a4f07813cdd25707cfb40f1a6e248bb165/ss_8b0d78a4f07813cdd25707cfb40f1a6e248bb165.1920x1080.jpg?t=1797606593",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5659710,
-      "name": "Perfectly Harmless Ball",
-      "description": "A stress-free, first-person destruction incremental game. Throw your ball to smash all kinds of things, earn currency to upgrade, and throw an even stronger ball. Smash even more. Take a break.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659710/5c0cfb47fac22dd78cbef9500bfaa552d2b185b3/ss_5c0cfb47fac22dd78cbef9500bfaa552d2b185b3.1920x1080.jpg?t=1797575712",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 9
-    },
-    {
-      "id": 5658670,
-      "name": "Bump Guys: King Donut Party",
-      "description": "Bump, race, survive to win! Far above a sea of whipped cream, the dessert islands await. Bump Guys is an online party game where round little rivals charge, collide and tumble off the edge. Bump them into the cream, outlast the crumbling islands, and claim the King Donut!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658670/959c6ebb117dbbb7fa0d0bea36c91a9c78f9d82f/ss_959c6ebb117dbbb7fa0d0bea36c91a9c78f9d82f.1920x1080.jpg?t=1797773499",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5484780,
-      "name": "Hangar Hero Simulator",
-      "description": "Run a general-aviation workshop in a mountain valley. Wash aircraft down to the rivet, hunt the fault, fix it by hand, fuel it and test-fly what you repaired. Take contracts, buy your hangar and build the business — alone, or with friends in drop-in co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484780/bddb945e2381280589db1a9c05e859a29d43d3d1/ss_bddb945e2381280589db1a9c05e859a29d43d3d1.1920x1080.jpg?t=1797601351",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
-      "id": 5822850,
-      "name": "Little Masons",
-      "description": "A tiny medieval building site lives at the edge of your screen. Hire masons, grow the village and watch a Gothic cathedral rise stone by stone while you work. Then take on the Great Wall of China. A calm idle game that never gets in your way.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822850/94f16b6c53223a5ea3835898c2f85f091928f7ab/ss_94f16b6c53223a5ea3835898c2f85f091928f7ab.1920x1080.jpg?t=1796970289",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5766230,
-      "name": "IWA Fishing Apo Adventure",
-      "description": "A relaxing post-apocalyptic fishing adventure. Sail Iwa's boat across 18 overgrown lakes, catch 80+ strange and mutated species, salvage scrap, build devices on the water and upgrade your village. Calm, cosy and alive – every lake reacts to you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766230/ace4fa473e0ab740775aee5305a974ed2772f87d/ss_ace4fa473e0ab740775aee5305a974ed2772f87d.1920x1080.jpg?t=1797685051",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5764780,
-      "name": "Fearground: Monster Carnival Tycoon",
-      "description": "Build a horror carnival where the monsters are real. Lay out coasters and Ferris wheels with riders you can click, keep caged monsters fed and calm, scare your guests just enough, and hold the gates when the Blood Moon rises and the dead walk up the road.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5764780/8fe867597b6c086a214a6344cbd9b01d9aa53ea5/ss_8fe867597b6c086a214a6344cbd9b01d9aa53ea5.1920x1080.jpg?t=1797707515",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5733720,
-      "name": "Mountain Mover",
-      "description": "One spoon. One mountain to move. Sell dirt, buy a pickaxe and hire a crew in this first-person digging sim. Ride the conveyor back, upgrade your wooden sword or join the helicopter squadron to level the peak. Remember that spoon? In Infinite Evolution, upgrade it to blast holes in the mountain.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/a37ced0fff1652bd00ebf2269ef5b0c11213a539/ss_a37ced0fff1652bd00ebf2269ef5b0c11213a539.1920x1080.jpg?t=1797796660",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5732820,
-      "name": "Melt the Belt",
-      "description": "Break asteroids, haul ore back to base, and upgrade your ship in this pixel-art incremental space mining game. Make every drop of fuel count, set off chain reactions, and jump into deeper asteroid belts.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732820/ee4c9f30db645b1dcc9ee8d61689daf1d3fdbd15/ss_ee4c9f30db645b1dcc9ee8d61689daf1d3fdbd15.1920x1080.jpg?t=1796948753",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5732180,
-      "name": "Health & Sabotage",
-      "description": "A game of betrayal between coworkers, for 3 to 8 players online. The whole factory is working hard to ship today's order… except one, who's on the competition's payroll. Got a doubt? Pull the alarm. But accuse the wrong coworker, and you're the one going home.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732180/775aa18c943eddb4c8bb1f21d8cd2942e12f94ec/ss_775aa18c943eddb4c8bb1f21d8cd2942e12f94ec.1920x1080.jpg?t=1797772093",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5722820,
-      "name": "Mutanten Park",
-      "description": "Build an island park for monsters of your own design. Extract DNA from mystery specimens, sculpt a body and see how it moves on the limbs you give it. Bring visitors close enough for a good look, and keep a ranger jeep handy in case a fence gives way.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5722820/defb1638241139658e0574394c19d83917784dae/ss_defb1638241139658e0574394c19d83917784dae.1920x1080.jpg?t=1796921105",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5699290,
-      "name": "Plastic Ocean",
-      "description": "A first-person incremental cleanup game. Fish plastic out of the sea by hand, sell it to the recycler and work up to cast nets, skimmer boats, drones and gulls in work vests. Dive for what sank, ride the whale home and watch the reefs come back. One very good dog helps.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5699290/e87d883cf6036fcabc37c2457e03529c4a05f12d/ss_e87d883cf6036fcabc37c2457e03529c4a05f12d.1920x1080.jpg?t=1797267439",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5697890,
-      "name": "Move a Mountain",
-      "description": "You have a spoon and a mountain of dirt. Dig it up, sell it, and spend the money on better tools, excavators, and conveyor belts. Find gold, fossils, and gems along the way, then keep upgrading until the machines do the digging for you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697890/88c2da3c49f3c716ec245df30a3d6652524b2799/ss_88c2da3c49f3c716ec245df30a3d6652524b2799.1920x1080.jpg?t=1797252629",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
     }
   ]
 }
