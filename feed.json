@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2026-12-20T16:11:43.703Z",
+  "checkedAt": "2026-12-20T20:08:31.791Z",
   "games": [
+    {
+      "id": 5024100,
+      "name": "Abduction",
+      "description": "Your friend is secretly flying the UFO. A 16-player online party game of betrayal: whisper over proximity voice chat, dodge the AI Greys, and abduct, betray or survive across real UFO encounter sites. Play free-for-all or squads. Bots fill empty lobbies.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024100/30b4f49e79c99dd0e131a595978e26da77830657/ss_30b4f49e79c99dd0e131a595978e26da77830657.1920x1080.jpg?t=1796946789",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 4180630,
       "name": "DHALOOL",
@@ -11,12 +20,93 @@
       "score": 10
     },
     {
-      "id": 5707730,
-      "name": "Kawaboom!",
-      "description": "Kawaboom! is all about cute tanks and pure explosive chaos in a top-down action game. At its heart is a story campaign where every chapter brings a new genre, a team of heroes and your choices. Plus 1v1 duels, 3v3 battles, and &quot;Assault&quot; and &quot;Waves&quot; modes with bosses against players and AI.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707730/1b6b87ea5768813666a8ae6a1ce1e5056605bb55/ss_1b6b87ea5768813666a8ae6a1ce1e5056605bb55.1920x1080.jpg?t=1796983485",
+      "id": 5768640,
+      "name": "Sorted & Sent",
+      "description": "Take over the little post office of Lindental – solo or with up to three friends. Weigh parcels, count out change, sort by hand, build conveyors and diverters and grow from a village post office into a logistics hub with its own railway. Cozy, no game over",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768640/32e7bce8a6c0351c18857a3d595c5d43879e3c5b/ss_32e7bce8a6c0351c18857a3d595c5d43879e3c5b.1920x1080.jpg?t=1796972536",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5766000,
+      "name": "Gooooolf!",
+      "description": "Gooooolf! is a small top-down golf game in 16-bit pixel style. Hold the ball, drag backwards, release to swing. It might drop into a bunker, slide out onto the ice, smash into a plank that's doomed to break, or roll into the void, where there's nothing under your feet.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766000/5e9cf6af3c7cac264531820f6234b5ffe29e3f75/ss_5e9cf6af3c7cac264531820f6234b5ffe29e3f75.1920x1080.jpg?t=1796980452",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5763220,
+      "name": "Just Fuck My Shit Up",
+      "description": "A comedy barbershop sim with scissors, clippers, a chainsaw, a blowtorch and absolutely no qualifications. Cut real simulated hair for weddings, job interviews and live TV, run the front desk, then face the mirror. Alone, or with up to three friends in online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763220/c47000ad2178dcf4a46462cf27164a385732237a/ss_c47000ad2178dcf4a46462cf27164a385732237a.1920x1080.jpg?t=1797278250",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5763160,
+      "name": "Dig Through Earth",
+      "description": "A whole planet to dig through. One shovel to start with. Team up with up to 8 players, sell what you dig up, and find out what's on the other side. The Earth is 1:1 scale, 41,804,463 feet straight through.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763160/d24731585821e0c68ab6d08d7ce1c71dc635bc86/ss_d24731585821e0c68ab6d08d7ce1c71dc635bc86.1920x1080.jpg?t=1797058347",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5762920,
+      "name": "Claw Debt",
+      "description": "Claw Debt is a physics-based incremental game about up to four inmates, four cranes, and 2,500 feet of trash. Play solo or with up to three friends online or on the couch. Swing junk into furnaces for cash, upgrade your claws, and empty the pit to earn your freedom.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762920/8b4270c591a349bab4d01bf6a8224fdfe79a3297/ss_8b4270c591a349bab4d01bf6a8224fdfe79a3297.1920x1080.jpg?t=1797047593",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5761510,
+      "name": "Retro Arcade - Arcade Store Simulator",
+      "description": "Run your own 90s arcade! Start with a few cabinets, a claw machine and basketball hoops, then grow into pizza, event nights, laser tag and bumper cars. Serve customers, keep the coins flowing, and play every attraction together.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5761510/bbe6e4755ebe1c06a97fd39dd5ae167cbeeb9767/ss_bbe6e4755ebe1c06a97fd39dd5ae167cbeeb9767.1920x1080.jpg?t=1797525701",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5745190,
+      "name": "Red-Handed",
+      "description": "One mall cop. Dozens of shoppers. Some of them are players, and they're robbing the place. Blend into the crowd, lift the goods and sell to the fence, or play the cop and figure out who's faking it before the thieves make their quota. Online social deduction for up to 12 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5745190/3af6d2bebaa7ecd60030cc878b91b0ff438be4fb/ss_3af6d2bebaa7ecd60030cc878b91b0ff438be4fb.1920x1080.jpg?t=1797559577",
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5741940,
+      "name": "Hooked on Rhythm",
+      "description": "Half a beat late and dinner swims away! Hooked on Rhythm is a solo rhythm game with 100 stages. Tap Space in time with four pelicans to land a fish. Before you know it, you’re an otter tossing shrimp in a wok, then a pufferfish playing jazz trumpet.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5741940/d178c6d0d54686ecb2bf5576b606f27807ce728f/ss_d178c6d0d54686ecb2bf5576b606f27807ce728f.1920x1080.jpg?t=1797579444",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5738520,
+      "name": "Little Gauge: Desktop Railway",
+      "description": "A cozy miniature railway that runs quietly along the bottom of your desktop while you work or relax. Grow your fleet, customize locomotives, and watch lanterns glow in rain and snow!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5738520/ed49fca39759a3c66a37707900f02473aaf5dc55/ss_ed49fca39759a3c66a37707900f02473aaf5dc55.1920x1080.jpg?t=1796963543",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5737360,
+      "name": "LIEDOKU",
+      "description": "A detective logic puzzle about lies and evidence. Compare the statements, catch whoever is lying and work out who was where when it happened. Over 300 cases, from petty neighbour feuds to murder. Try to find the right solution!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5737360/6e0d3455d0e2a1be651f7aa264874d7e07180651/ss_6e0d3455d0e2a1be651f7aa264874d7e07180651.1920x1080.jpg?t=1797704655",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -146,15 +236,6 @@
       "score": 8
     },
     {
-      "id": 5024100,
-      "name": "Abduction",
-      "description": "Your friend is secretly flying the UFO. A 16-player online party game of betrayal: whisper over proximity voice chat, dodge the AI Greys, and abduct, betray or survive across real UFO encounter sites. Play free-for-all or squads. Bots fill empty lobbies.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024100/30b4f49e79c99dd0e131a595978e26da77830657/ss_30b4f49e79c99dd0e131a595978e26da77830657.1920x1080.jpg?t=1796946789",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
       "id": 4636640,
       "name": "increTower",
       "description": "A short incremental tower defense game. Upgrade your tower, upgrade your enemies, repeat!",
@@ -162,6 +243,15 @@
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "incremental",
       "score": 8
+    },
+    {
+      "id": 5766250,
+      "name": "RE:BORN — Star of Seoul",
+      "description": "Three keys, a tiny practice room in Seoul, and 104 weeks. As the head of a small agency, plan training, rest and work for three 15-year-old trainees, Seo Ian, Kang Sia and Yun Narin, and grow your company from their first stage to their last. An idol-raising sim with a clear beginning and end.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766250/c8b90c682127ad0538a8feadc57e0703bda85eee/ss_c8b90c682127ad0538a8feadc57e0703bda85eee.1920x1080.jpg?t=1796985707",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 7
     },
     {
       "id": 5660250,
@@ -180,6 +270,24 @@
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5769420,
+      "name": "The Sitting Immortal",
+      "description": "An idle xianxia incremental about a sitting immortal in a painting. Gather Qi, break through realms, reincarnate and tear through your reality.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769420/a6b86fce4f4e122758d78ad7a09d622ae6c0c115/ss_a6b86fce4f4e122758d78ad7a09d622ae6c0c115.1920x1080.jpg?t=1797686816",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5767550,
+      "name": "Pirate Dynasty",
+      "description": "Build a settlement, command your crew, and establish a pirate dynasty. Construct ships, manage citizens, establish trade routes, raid enemy vessels, and defend your territory in a deep pirate strategy sandbox where your decisions shape the future of your maritime empire.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767550/41e2447a19f039ec1c12312d5b3fed48b5fec68e/ss_41e2447a19f039ec1c12312d5b3fed48b5fec68e.1920x1080.jpg?t=1796946813",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5733340,
@@ -326,6 +434,15 @@
       "score": 9
     },
     {
+      "id": 5659710,
+      "name": "Perfectly Harmless Ball",
+      "description": "A stress-free, first-person destruction incremental game. Throw your ball to smash all kinds of things, earn currency to upgrade, and throw an even stronger ball. Smash even more. Take a break.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659710/5c0cfb47fac22dd78cbef9500bfaa552d2b185b3/ss_5c0cfb47fac22dd78cbef9500bfaa552d2b185b3.1920x1080.jpg?t=1797575712",
+      "firstSeen": "2026-12-10T20:58:58.804Z",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
       "id": 5658670,
       "name": "Bump Guys: King Donut Party",
       "description": "Bump, race, survive to win! Far above a sea of whipped cream, the dessert islands await. Bump Guys is an online party game where round little rivals charge, collide and tumble off the edge. Bump them into the cream, outlast the crumbling islands, and claim the King Donut!",
@@ -373,8 +490,8 @@
     {
       "id": 5733720,
       "name": "Mountain Mover",
-      "description": "Can you move a mountain with a spoon? Mountain Mover is a first-person digging sim where you dig, haul dirt, and find easier ways to get the job done. Every so often, take a few steps back and see how much of the mountain you’ve moved.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/938a062f2c1a81e182dc8c86e34f7417fb70d129/ss_938a062f2c1a81e182dc8c86e34f7417fb70d129.1920x1080.jpg?t=1796948367",
+      "description": "One spoon. One mountain to move. Sell dirt, buy a pickaxe and hire a crew in this first-person digging sim. Ride the conveyor back, upgrade your wooden sword or join the helicopter squadron to level the peak. Remember that spoon? In Infinite Evolution, upgrade it to blast holes in the mountain.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733720/a37ced0fff1652bd00ebf2269ef5b0c11213a539/ss_a37ced0fff1652bd00ebf2269ef5b0c11213a539.1920x1080.jpg?t=1797796660",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "simulator",
       "score": 8
@@ -422,123 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697890/88c2da3c49f3c716ec245df30a3d6652524b2799/ss_88c2da3c49f3c716ec245df30a3d6652524b2799.1920x1080.jpg?t=1797252629",
       "firstSeen": "2026-12-10T20:58:58.804Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5697880,
-      "name": "Don't Let Them Land Inc.",
-      "description": "Help a cat hold the line! A tight active incremental shooter across 4 battlefields—from moonlit banks to deep mines. Blast stacking slimes into clinking coins, spend your pay on the upgrade tree, bigger guns, and coworkers on shift, and end up firing a planet-buster cannon at a god!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697880/db0c207ac6a1a611a3846258e29ffe16b41bd1d2/ss_db0c207ac6a1a611a3846258e29ffe16b41bd1d2.1920x1080.jpg?t=1797512088",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5695690,
-      "name": "Pluck 'Em! Desktop Birds",
-      "description": "Turn your everyday clicks into baby birds! Raise a flock of pixel birds right above your taskbar while you work, study or play. Hatch eggs, discover rare variants, collect feathers and occasionally watch a bird fly face-first into your monitor. A cozy idle game that lives on your desktop.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695690/d7082ae63a697a55f6d6253d1c5ee69794db4bdb/ss_d7082ae63a697a55f6d6253d1c5ee69794db4bdb.1920x1080.jpg?t=1797664984",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5688120,
-      "name": "Clean Up Your Space: Zero-G Tidy Up",
-      "description": "Gravity's off on a dino-cloning space station, and everything is floating. Grab the clutter, throw it and watch it snap onto its shelf. Restore the power, solve little puzzles, float three baby dinos home and tidy every room before the crew docks. No timers, no fail states.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5688120/1cd437b42fcb372e3e093638316e3148fe69de7b/ss_1cd437b42fcb372e3e093638316e3148fe69de7b.1920x1080.jpg?t=1797581478",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5683870,
-      "name": "Cryptid Craze",
-      "description": "Lead a Bureau of six anime hunters in a gothic, cosmic-horror incremental game: aim the Sigil to reap swarms of cryptids, spend the haul to grow absurdly powerful, and topple towering bosses. The night is endless. So is your power.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5683870/0a00c85c5c34c58034286fe7ee8805f7199a597c/ss_0a00c85c5c34c58034286fe7ee8805f7199a597c.1920x1080.jpg?t=1796916080",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5681650,
-      "name": "Tetherbore",
-      "description": "Cut the ground free and reel it in. Fly a drill on a tether, carve round huge blocks of rock, loop them and haul them home. Spend the spoils on a better rig and push out through ice, lava, spore caves and charged crystal to the four lords at the ends of the world.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681650/202037b5e1c9736513251062ea4b5634b64a6d05/ss_202037b5e1c9736513251062ea4b5634b64a6d05.1920x1080.jpg?t=1796904087",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5681290,
-      "name": "Marble Impact",
-      "description": "An army of plastic toy soldiers, an arsenal of marbles and a world of toys gone to war. Deploy your troops turn by turn, take cover, fire and pull off the move nobody sees coming. Play a nostalgic story mode and prove who the best strategist is in online competitive play.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681290/0b0a68d3cc36a2e9cd67fcfce19dc7a6ad826733/ss_0b0a68d3cc36a2e9cd67fcfce19dc7a6ad826733.1920x1080.jpg?t=1796873492",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5678680,
-      "name": "Spellwright",
-      "description": "Draw magic circles pixel by pixel and sell them as spell scrolls to the adventurers of a town built around a vast, unmapped Labyrinth. How cleanly you draw sets a scroll's quality, the paper, ink and quill you craft set its power, and your fame decides who comes to your counter.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678680/3e4afb9c5bbdde2da19d7ccef71ba904230a31f7/ss_3e4afb9c5bbdde2da19d7ccef71ba904230a31f7.1920x1080.jpg?t=1797753315",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5677620,
-      "name": "Squeeze It Out",
-      "description": "&quot;Doc, I've got a few on my back... could you squeeze them out?&quot; One very patient customer, covered from head to toe. Grab up to 3 friends, put your gloves on and get to work. Gross, funny, and strangely satisfying.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677620/81500334b189bb07a368bee7706b65b2d25f82ef/ss_81500334b189bb07a368bee7706b65b2d25f82ef.1920x1080.jpg?t=1796916190",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5674150,
-      "name": "American Craps",
-      "description": "Start with 800 chips and a kitchen table. Earn your way aboard a Mississippi riverboat and into the private room. Master the odds, unlock custom dice and play at online tables for up to 12 players in this American craps simulator. No real money required.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5674150/384edae3e018f3195b0175b2a1cc0b2f786f3dae/ss_384edae3e018f3195b0175b2a1cc0b2f786f3dae.1920x1080.jpg?t=1797610658",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5672320,
-      "name": "Mine Puncher",
-      "description": "You fall into a mine and the rope snaps. All you have left is your fists. Smash the rock cube by cube, vacuum up the rubble, sell it and upgrade: pickaxes, dynamite, C4, a nuke and a serum that turns you into a beast. Find the seven miners and open the way out.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672320/9d2014f87ea0fca06ec114bc8138cbb1af26b6ad/ss_9d2014f87ea0fca06ec114bc8138cbb1af26b6ad.1920x1080.jpg?t=1796898206",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5667750,
-      "name": "Doomscrolling Inc.",
-      "description": "Scroll. Earn. Scroll faster. An incremental game about doomscrolling: every video you swipe pays Scrolls. Hire Scrollers to scroll for you, fill a dark office with glowing screens, take your feed worldwide, then let the Algorithm swallow it all and scroll again. Blinking is optional.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667750/80de2379a0d2626cf95ab0b7356d807a8d17d77a/ss_80de2379a0d2626cf95ab0b7356d807a8d17d77a.1920x1080.jpg?t=1796918500",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5663980,
-      "name": "One More Cut!",
-      "description": "A cozy incremental haircutting sandbox with no pressure and no skills required. Start with nail clippers and work your way up to a chainsaw. Cut, comb, color, clean up, earn money, and unlock better tools at your own pace. Your salon, your rules. Just one more cut!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663980/11688e5a85b1ca94e7716fea8a93217e43ed3d4d/ss_11688e5a85b1ca94e7716fea8a93217e43ed3d4d.1920x1080.jpg?t=1797608189",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5659710,
-      "name": "Perfectly Harmless Ball",
-      "description": "A stress-free, first-person destruction incremental game. Throw your ball to smash all kinds of things, earn currency to upgrade, and throw an even stronger ball. Smash even more. Take a break.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659710/5c0cfb47fac22dd78cbef9500bfaa552d2b185b3/ss_5c0cfb47fac22dd78cbef9500bfaa552d2b185b3.1920x1080.jpg?t=1797575712",
-      "firstSeen": "2026-12-10T20:58:58.804Z",
-      "mechanic": "incremental",
       "score": 8
     }
   ]
