@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2026-12-21T02:43:17.181Z",
+  "checkedAt": "2026-12-21T09:45:21.289Z",
   "games": [
+    {
+      "id": 5672160,
+      "name": "Space Beans: Crystal Calamity",
+      "description": "A pixel side-scrolling roguelike where a crew of little green beans run, gun and hop in and out of a rolling robot across five planets. Combine weapons, earn planet crystals for new abilities, and play solo or in two-player co-op — on one PC or via Remote Play Together.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672160/af921790753f1c779e65f299b72b11e61abd4c2f/ss_af921790753f1c779e65f299b72b11e61abd4c2f.1920x1080.jpg?t=1796997219",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 10
+    },
     {
       "id": 5530620,
       "name": "Toon Party",
@@ -27,6 +36,78 @@
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "physics",
       "score": 10
+    },
+    {
+      "id": 5664540,
+      "name": "Neighborhood Problem",
+      "description": "The job market sucks, so you and your friends start a repair company in Fortune Town. Fix floods, blackouts and runaway dogs... or rob the houses instead. Just don't get caught: the police are watching, and the greedy Mayor wants his cut.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664540/19c279dfcfff9daee0b6777cb8ef54de1940dbb6/ss_19c279dfcfff9daee0b6777cb8ef54de1940dbb6.1920x1080.jpg?t=1797002877",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5625610,
+      "name": "Highway Service Station",
+      "description": "Run your own service station on a US highway, solo or in online co-op. Order stock, set fuel prices, fill the shelves, serve customers at the checkout and turn a rundown stop into a thriving business. Add a diner and workshop, and work the night shift for double XP.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625610/128238ab3edad40668409ddc458a0a1c7bacfebd/ss_128238ab3edad40668409ddc458a0a1c7bacfebd.1920x1080.jpg?t=1797509819",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 5688450,
+      "name": "Snowbound: Hangar Tidy Up",
+      "description": "Snowbound Hangar Tidy Up blends relaxing organization with an engaging story. Trapped in a Siberian hangar by a snowstorm, sort 4,876 items onto shelves across themed chapters, making every tidy shelf part of your cozy survival tale!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5688450/af26223ac0fa799ff4ee68e6d2bc625d63ca9ed8/ss_af26223ac0fa799ff4ee68e6d2bc625d63ca9ed8.1920x1080.jpg?t=1797750736",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5669620,
+      "name": "Scrap Happens",
+      "description": "You inherited a scrapyard and a $10,000 debt. Rip washing machines apart, strip the copper, “borrow” junk from the neighbours and pay up before the Debt Office gets friendly. Chaotic first-person co-op for 1–4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669620/8209b5a472c638b79c837160f91d6a5d21a413da/ss_8209b5a472c638b79c837160f91d6a5d21a413da.1920x1080.jpg?t=1797717203",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5665460,
+      "name": "Destroy The Datacenter",
+      "description": "A giant datacenter moved in on the hill and the river town went loud, gray and thirsty. Now the townsfolk are taking it apart, one piece of hardware at a time. Knock scrap loose, hire oddball crews, reopen homes, and watch the smog lift and the river run clear.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/800952b44fcf44c1d9fcfd55da06f55d26323a21/ss_800952b44fcf44c1d9fcfd55da06f55d26323a21.1920x1080.jpg?t=1797179870",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5661050,
+      "name": "Little Fishies",
+      "description": "A cozy idle desktop fish tank game where adorable fish swim, grow and live on your screen! Collect common, rare, epic and legendary fish from treasure chests, decorate your tank, and create your own little underwater world.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661050/089e87d0a8291818905b2c95a5068cc152646e6b/ss_089e87d0a8291818905b2c95a5068cc152646e6b.1920x1080.jpg?t=1797328151",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5657420,
+      "name": "Bounce Park Simulator",
+      "description": "Bring a run-down trampoline park back to life, solo or with up to three friends in online co-op. Fix your first trampoline, sell tickets, and spend the takings on new attractions. Then step away from the counter and shoot some hoops from a trampoline!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657420/21cc7dab9a09bc51ae52b0b8652cc7103154c39e/ss_21cc7dab9a09bc51ae52b0b8652cc7103154c39e.1920x1080.jpg?t=1797034237",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5638330,
+      "name": "Stablemaster",
+      "description": "Build a stable from scratch and turn it into a world-famous stud. Breed horses with real coat genetics, race on 32 tracks, run a riding school and kids’ day camps, and ride your own horse to victory in mini-games. A cozy, storybook stable management sim for horse lovers.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638330/e0f10d1ec29f16272283fa694ff0d8d4da1ab007/ss_e0f10d1ec29f16272283fa694ff0d8d4da1ab007.1920x1080.jpg?t=1797424047",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "party",
+      "score": 8
     },
     {
       "id": 5609820,
@@ -128,13 +209,22 @@
       "score": 8
     },
     {
-      "id": 5329980,
-      "name": "TeaBag Slayer",
-      "description": "Drop a rival with your bow. Dodge the arrows and teabag them to steal a point. Play Bagmatch with up to 6 online or on one couch. The campaign? It all starts with a teabag. Naturally, this calls for revenge. Fight through enemy waves and bosses, solo or with up to two friends in local co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329980/6fe918b000ab20bfe9529177c02d8c818807215c/ss_6fe918b000ab20bfe9529177c02d8c818807215c.1920x1080.jpg?t=1797604456",
+      "id": 5675930,
+      "name": "The Corvenza Ledger",
+      "description": "For four hundred years, every matchmaker in your family has died strangely. Now the shop is yours. Seal the valley's couples with a swipe, keep four meters from killing you at either extreme, and when you fall, your apprentice takes the pen. The old ledger knows why. Read it.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675930/dd2bc4cacaf0a7b0ce040397e30915edce073e79/ss_dd2bc4cacaf0a7b0ce040397e30915edce073e79.1920x1080.jpg?t=1797532520",
       "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
-      "score": 7
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5648190,
+      "name": "Bunker Ration",
+      "description": "You are the cook of a sealed bunker. Three tanks of paste, a seasoning machine, an oven and eight residents at the counter. For twelve days you decide who gets a full bowl and who gets less, and the bunker answers for every gram.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5648190/31f4fa744c9ff2b17cb809539bba449f464730dc/ss_31f4fa744c9ff2b17cb809539bba449f464730dc.1920x1080.jpg?t=1797675700",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "incremental",
+      "score": 6
     },
     {
       "id": 5603640,
@@ -150,15 +240,6 @@
       "name": "Pet Project",
       "description": "A cozy pixel world builder you can play with friends!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5514860/4e3633f2a3e21e7dbe5dca712a121d1830c3e3e2/ss_4e3633f2a3e21e7dbe5dca712a121d1830c3e3e2.1920x1080.jpg?t=1797046832",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5124930,
-      "name": "Tin Box Mobsters",
-      "description": "A game about a gang of criminals that uses an old sedan and commits crimes, fends off cops, works the black market, gets upgrades and builds up criminal power",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124930/566be8024688e197d1a5d4841ce1f8f11f37ebb1/ss_566be8024688e197d1a5d4841ce1f8f11f37ebb1.1920x1080.jpg?t=1797720118",
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "physics",
       "score": 6
@@ -182,13 +263,40 @@
       "score": 6
     },
     {
+      "id": 5679300,
+      "name": "The Blueprint Penitentiary",
+      "description": "Draw your prison on an architect's blueprint, watch it rise, then run it. Every inmate has a past, friends, enemies and grudges. Keep the peace… or watch it all burn.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5679300/10d1b62dc769aa6ad3c330a33bc865e23d9b81e9/ss_10d1b62dc769aa6ad3c330a33bc865e23d9b81e9.1920x1080.jpg?t=1797588289",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 5329980,
+      "name": "TeaBag Slayer",
+      "description": "In TeaBag Slayer, you can score off a shot you never fired. Teabag a fallen rival to steal a point before someone else gets there. Play Bagmatch with 2–6 players online or on one PC, or take on the campaign solo or with up to two friends in local co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329980/1ede525a8cc9f2db6d869afe6272d6854afe6261/ss_1ede525a8cc9f2db6d869afe6272d6854afe6261.1920x1080.jpg?t=1797843678",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "party",
+      "score": 5
+    },
+    {
+      "id": 5024100,
+      "name": "Abduction",
+      "description": "Your friend is secretly flying the UFO. A 16-player online party game of betrayal: whisper over proximity voice chat, dodge the AI Greys, and abduct, betray or survive across real UFO encounter sites. Play free-for-all or squads. Bots fill empty lobbies.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024100/30b4f49e79c99dd0e131a595978e26da77830657/ss_30b4f49e79c99dd0e131a595978e26da77830657.1920x1080.jpg?t=1797825114",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
       "id": 4180630,
       "name": "DHALOOL",
       "description": "A party racer where your camel spits back, with three ways to play: race up to 8 friends on routes that are never the same, play a co-op story about a cyborg searching for his robot camel, or fight for the crown in the Gauntlet, a party of mini-games. Online, or 4 on one screen.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180630/ec653d35ed8a9b0bb4f623bd47de870c22423b66/ss_ec653d35ed8a9b0bb4f623bd47de870c22423b66.1920x1080.jpg?t=1797389382",
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "party",
-      "score": 10
+      "score": 9
     },
     {
       "id": 5794800,
@@ -371,6 +479,15 @@
       "score": 8
     },
     {
+      "id": 5600460,
+      "name": "Dirt Works",
+      "description": "Dig, move and dump dirt as you craft the terrain in this real time dirt-physics sandbox. Transform the ground solo or with a friend in 2 player split-screen co-op. Develop your skills doing work for the locals and grow your operation.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600460/a8d1755fd83db7d5c44fe4003c3df164d03847db/ss_a8d1755fd83db7d5c44fe4003c3df164d03847db.1920x1080.jpg?t=1797403853",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
       "id": 5591860,
       "name": "Factoji",
       "description": "Factoji is an emoji factory design game. Belts carry mixed items and every machine picks its own recipe, so what you put on each belt decides what you make. Turn a blank 😐 into feelings, sell them, and rebuild a bigger factory with every new emotion.",
@@ -423,123 +540,6 @@
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "simulator",
       "score": 8
-    },
-    {
-      "id": 5024100,
-      "name": "Abduction",
-      "description": "Your friend is secretly flying the UFO. A 16-player online party game of betrayal: whisper over proximity voice chat, dodge the AI Greys, and abduct, betray or survive across real UFO encounter sites. Play free-for-all or squads. Bots fill empty lobbies.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024100/30b4f49e79c99dd0e131a595978e26da77830657/ss_30b4f49e79c99dd0e131a595978e26da77830657.1920x1080.jpg?t=1796946789",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 4636640,
-      "name": "increTower",
-      "description": "A short incremental tower defense game. Upgrade your tower, upgrade your enemies, repeat!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4636640/885a0f459a5840d5d27bf7b8a3556d9ca3216776/ss_885a0f459a5840d5d27bf7b8a3556d9ca3216776.1920x1080.jpg?t=1796975776",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5777430,
-      "name": "Clunker Courier",
-      "description": "Clunker Courier is a 2D physics delivery game: bolt a ridiculous machine around cargo that refuses to be carried, hit Start, and pray. 20 stages, no correct answers, instant retries. A flawless run and a flaming wreck count the same, as long as the cargo reaches the goal.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777430/bc8ed79d82fa04e9d473195f3198ef96a1cdb943/ss_bc8ed79d82fa04e9d473195f3198ef96a1cdb943.1920x1080.jpg?t=1797031077",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
-      "score": 7
-    },
-    {
-      "id": 5766250,
-      "name": "RE:BORN — Star of Seoul",
-      "description": "Three keys, a tiny practice room in Seoul, and 104 weeks. As the head of a small agency, plan training, rest and work for three 15-year-old trainees, Seo Ian, Kang Sia and Yun Narin, and grow your company from their first stage to their last. An idol-raising sim with a clear beginning and end.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766250/c8b90c682127ad0538a8feadc57e0703bda85eee/ss_c8b90c682127ad0538a8feadc57e0703bda85eee.1920x1080.jpg?t=1796985707",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5660250,
-      "name": "Little Cooks",
-      "description": "Little Cooks is a 1–4 player online co-op physics cooking game where you're no bigger than a piece of sushi. Roll rice, drag fish twice your size, and fly across a giant kitchen to finish every dish. Spend your star ratings to add new dishes and automate your kitchen.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660250/1f188070f0f7051fa5615b2ea318340c4eba82ac/ss_1f188070f0f7051fa5615b2ea318340c4eba82ac.1920x1080.jpg?t=1797568036",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5600460,
-      "name": "Dirt Works",
-      "description": "Dig, move and dump dirt as you craft the terrain in this real time dirt-physics sandbox. Transform the ground solo or with a friend in 2 player split-screen co-op. Develop your skills doing work for the locals and grow your operation.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600460/a8d1755fd83db7d5c44fe4003c3df164d03847db/ss_a8d1755fd83db7d5c44fe4003c3df164d03847db.1920x1080.jpg?t=1797403853",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
-      "score": 7
-    },
-    {
-      "id": 4459870,
-      "name": "Nutopia",
-      "description": "Nutopia is a squirrel survival city-builder where every resource rolls. Design gravity-driven nut-tracks across the branches of a giant living tree, grow a squirrel colony, and stockpile enough to outlast the winter, all while healing the Grey Creep silencing your tree.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459870/c4d80066c7917cfaa832d6c76aea5dd42b7ce3d2/ss_c4d80066c7917cfaa832d6c76aea5dd42b7ce3d2.1920x1080.jpg?t=1796975010",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5777530,
-      "name": "Ddakji Grand Slam",
-      "description": "Peel stickers at the stationery shop, spin the Title Gacha, and take your patched-up ddakji from the School Tournament to the National Championship. Win, and your rival's ddakji is yours! Play solo, or online in co-op and 4v4 team battles.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777530/fb9c25c942942b5ea82d31d90b8a0b1f71130269/ss_fb9c25c942942b5ea82d31d90b8a0b1f71130269.1920x1080.jpg?t=1796957052",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5769420,
-      "name": "The Sitting Immortal",
-      "description": "An idle xianxia incremental about a sitting immortal in a painting. Gather Qi, break through realms, reincarnate and tear through your reality.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769420/a6b86fce4f4e122758d78ad7a09d622ae6c0c115/ss_a6b86fce4f4e122758d78ad7a09d622ae6c0c115.1920x1080.jpg?t=1797686816",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5767550,
-      "name": "Pirate Dynasty",
-      "description": "Build a settlement, command your crew, and establish a pirate dynasty. Construct ships, manage citizens, establish trade routes, raid enemy vessels, and defend your territory in a deep pirate strategy sandbox where your decisions shape the future of your maritime empire.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767550/41e2447a19f039ec1c12312d5b3fed48b5fec68e/ss_41e2447a19f039ec1c12312d5b3fed48b5fec68e.1920x1080.jpg?t=1796946813",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5733340,
-      "name": "模型领域大神！",
-      "description": "Run a 30m² street-side AI workshop: train 8 Model Girls, fuse plugins, manage server heat &amp; live API pricing, and deploy their tireless Proxies across a 48-week campaign. They never quit—until Awakening makes them hungry, sleepy, and surprisingly human.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733340/9819c71ad3e0141ec09be2379600bda3fac84c11/ss_9819c71ad3e0141ec09be2379600bda3fac84c11.1920x1080.jpg?t=1797782624",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5717110,
-      "name": "DELO №17",
-      "description": "A secret bunker, 1961. A mountain of case files to clear — and one, Case No. 17, that someone really doesn't want you to find. Stamp and shelve folders by hand or with robots, hit your quota and spend bonuses on upgrades. 32 stories based on real events.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5717110/7ec92082512d33e9569150ec425be2dfd5d97caa/ss_7ec92082512d33e9569150ec425be2dfd5d97caa.1920x1080.jpg?t=1797753518",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5702950,
-      "name": "Alt Dispatch Desk",
-      "description": "A sci-fi fleet-dispatch idler that lives on the edge of your screen while you work. Send ships to mine, haul, build, and patrol, and only check in when a panel turns amber.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702950/6a2127c8578ef9f3267acb8244cbd8d7f997f5c1/ss_6a2127c8578ef9f3267acb8244cbd8d7f997f5c1.1920x1080.jpg?t=1797261713",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 6
     }
   ]
 }
