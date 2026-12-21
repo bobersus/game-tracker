@@ -1,6 +1,24 @@
 {
-  "checkedAt": "2026-12-20T23:39:19.953Z",
+  "checkedAt": "2026-12-21T02:43:17.181Z",
   "games": [
+    {
+      "id": 5530620,
+      "name": "Toon Party",
+      "description": "Toon Party is a violent cartoon party game for 2-6 players. Throw a giant die across town, crush your friends and compete for cash in 50+ deadly minigames. Play together on one screen or online!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530620/2fc9dc91e46180b37f6a144848ba0a4b844102a8/ss_2fc9dc91e46180b37f6a144848ba0a4b844102a8.1920x1080.jpg?t=1797106421",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5472010,
+      "name": "Dawn Ground",
+      "description": "Dawn Ground is a first-person co-op game for up to five players in an underground hangout. Earn cash at the computer, haul in furniture, and toss your friends around. A slot machine would look good in that corner, right? Wait. Was that the couch money?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472010/d44587034f77d804e3e3624108e47cc42cc65e7a/ss_d44587034f77d804e3e3624108e47cc42cc65e7a.1920x1080.jpg?t=1797386015",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 4763760,
       "name": "Goblins Gone Wild",
@@ -9,6 +27,42 @@
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "physics",
       "score": 10
+    },
+    {
+      "id": 5609820,
+      "name": "Filthy Rich: Click Click Clean!",
+      "description": "Get your hands dirty - get Filthy Rich! Click, drill, and scrub grime off shady finds at night. Upgrade your gear, uncover compromising material, leave the city buried in trash, and come back stronger with an even scummier identity.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609820/190604595477cb253a7bf5b32389ae5a4d5d00a9/ss_190604595477cb253a7bf5b32389ae5a4d5d00a9.1920x1080.jpg?t=1797631338",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5543460,
+      "name": "BladeSplit",
+      "description": "Throw knives, split the land, and claim your opponents' territory in a competitive game inspired by a classic street game. Play with friends locally and online or challenge rivals in single-player tournaments across different countries.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5543460/66eb923f751e389f489ccd18d98ba07eb13a8643/ss_66eb923f751e389f489ccd18d98ba07eb13a8643.1920x1080.jpg?t=1797536815",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5516860,
+      "name": "Physics Ball",
+      "description": "Physics Ball is a physics-based 2D platformer where every jump counts! Roll, bounce, and climb your way to the top as you overcome dangerous obstacles and challenging platforms, either solo or in co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5516860/00544cd632b353bcfa5d148eacf48757c7be5ddf/ss_00544cd632b353bcfa5d148eacf48757c7be5ddf.1920x1080.jpg?t=1797001377",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5373840,
+      "name": "Bouncery",
+      "description": "Bouncery is an incremental game where you smash grumpy geometric shapes. Fill the board with balls and lasers, drill through giants made of bricks, ascend in both zones and beat Chaos Mode, or shrink it to a corner of your desktop while you work.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373840/995421538589e103f644fbc88bf1eaa939b9a5dc/ss_995421538589e103f644fbc88bf1eaa939b9a5dc.1920x1080.jpg?t=1797069753",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "incremental",
+      "score": 8
     },
     {
       "id": 4998040,
@@ -74,6 +128,33 @@
       "score": 8
     },
     {
+      "id": 5329980,
+      "name": "TeaBag Slayer",
+      "description": "Drop a rival with your bow. Dodge the arrows and teabag them to steal a point. Play Bagmatch with up to 6 online or on one couch. The campaign? It all starts with a teabag. Naturally, this calls for revenge. Fight through enemy waves and bosses, solo or with up to two friends in local co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329980/6fe918b000ab20bfe9529177c02d8c818807215c/ss_6fe918b000ab20bfe9529177c02d8c818807215c.1920x1080.jpg?t=1797604456",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5603640,
+      "name": "Pawn Shop",
+      "description": "Run a pawn shop in a city that never stops selling. Haggle with hustlers, spot fakes, fence stolen goods and pick sides between the police, the Syndicate and a ruthless developer. Make rent every week, or buy the shop and own the block. Pixel-art shopkeeping sim with 7 endings.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603640/f224a87f6a9be5514d253c9807d330b32d49e619/ss_f224a87f6a9be5514d253c9807d330b32d49e619.1920x1080.jpg?t=1797059319",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5514860,
+      "name": "Pet Project",
+      "description": "A cozy pixel world builder you can play with friends!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5514860/4e3633f2a3e21e7dbe5dca712a121d1830c3e3e2/ss_4e3633f2a3e21e7dbe5dca712a121d1830c3e3e2.1920x1080.jpg?t=1797046832",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
       "id": 5124930,
       "name": "Tin Box Mobsters",
       "description": "A game about a gang of criminals that uses an old sedan and commits crimes, fends off cops, works the black market, gets upgrades and builds up criminal power",
@@ -99,15 +180,6 @@
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "physics",
       "score": 6
-    },
-    {
-      "id": 5024100,
-      "name": "Abduction",
-      "description": "Your friend is secretly flying the UFO. A 16-player online party game of betrayal: whisper over proximity voice chat, dodge the AI Greys, and abduct, betray or survive across real UFO encounter sites. Play free-for-all or squads. Bots fill empty lobbies.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024100/30b4f49e79c99dd0e131a595978e26da77830657/ss_30b4f49e79c99dd0e131a595978e26da77830657.1920x1080.jpg?t=1796946789",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "party",
-      "score": 10
     },
     {
       "id": 4180630,
@@ -160,7 +232,7 @@
       "description": "Take over the little post office of Lindental – solo or with up to three friends. Weigh parcels, count out change, sort by hand, build conveyors and diverters and grow from a village post office into a logistics hub with its own railway. Cozy, no game over",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768640/32e7bce8a6c0351c18857a3d595c5d43879e3c5b/ss_32e7bce8a6c0351c18857a3d595c5d43879e3c5b.1920x1080.jpg?t=1796972536",
       "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "simulator",
+      "mechanic": "incremental",
       "score": 8
     },
     {
@@ -353,6 +425,15 @@
       "score": 8
     },
     {
+      "id": 5024100,
+      "name": "Abduction",
+      "description": "Your friend is secretly flying the UFO. A 16-player online party game of betrayal: whisper over proximity voice chat, dodge the AI Greys, and abduct, betray or survive across real UFO encounter sites. Play free-for-all or squads. Bots fill empty lobbies.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024100/30b4f49e79c99dd0e131a595978e26da77830657/ss_30b4f49e79c99dd0e131a595978e26da77830657.1920x1080.jpg?t=1796946789",
+      "firstSeen": "2026-12-11T10:51:08.302Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
       "id": 4636640,
       "name": "increTower",
       "description": "A short incremental tower defense game. Upgrade your tower, upgrade your enemies, repeat!",
@@ -459,87 +540,6 @@
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "incremental",
       "score": 6
-    },
-    {
-      "id": 5680200,
-      "name": "Dirt & Betrayal",
-      "description": "Rally racing, except your friend is deleting the road ahead. Up to 20 players. Lose friends with maximum efficiency.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5680200/70b9652a0ec4cbefca670be152229469613c8b5b/ss_70b9652a0ec4cbefca670be152229469613c8b5b.1920x1080.jpg?t=1797106226",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5664530,
-      "name": "Witch Corp",
-      "description": "Witch Corp is a dark-comedy idle game about running a magical corporation in order to take over the world and make a profit on your way to the top",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664530/f62c3d6eb9fc6c6819a55b4b934fdc8b578f0bd2/ss_f62c3d6eb9fc6c6819a55b4b934fdc8b578f0bd2.1920x1080.jpg?t=1797314742",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5615990,
-      "name": "nya2d",
-      "description": "You are a cat.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615990/10266e13da3784a644fde3ff46568dc1b745d0ae/ss_10266e13da3784a644fde3ff46568dc1b745d0ae.1920x1080.jpg?t=1797218014",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5500460,
-      "name": "Zombies on My Desktop",
-      "description": "A tiny post-apocalyptic settlement that lives above your taskbar and keeps running while you work. An idle game: no game over, no timers, nothing that needs you right now. Glance down, move a building, staff a station, and watch the preparation pay off when the zombie horde arrives.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500460/c6cd4b7d97cefed340b817854b925ffcc60a70e4/ss_c6cd4b7d97cefed340b817854b925ffcc60a70e4.1920x1080.jpg?t=1796975358",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5478440,
-      "name": "Clover Hunt",
-      "description": "Find four-leaf clovers among the three-leaf ones and drop them into your glass bottle! A party game for up to 12 players, online or LAN. In Hide &amp; Sprout, you are the four-leaf clover hiding while seekers hunt you down. Golden clovers, lucky gusts, and snakes, frogs and butterflies in the grass!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478440/7220cd02220caad0691b6aacbc8ebcdd32a1bc14/ss_7220cd02220caad0691b6aacbc8ebcdd32a1bc14.1920x1080.jpg?t=1797350026",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5454790,
-      "name": "That Drawing Thing",
-      "description": "A prompt becomes a drawing, the drawing becomes words, and the words become a drawing again. A drawing party game for 2–8 players, with modes including Telephone, Guess the Drawing, and Describe &amp; Draw.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454790/948bf8657c7c487f0f04f96933dd5b9bd2c115d4/ss_948bf8657c7c487f0f04f96933dd5b9bd2c115d4.1920x1080.jpg?t=1796947144",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 4929310,
-      "name": "Echo Gambit",
-      "description": "A one-button cave flyer where every failed run leaves an echo, a ghost that replays that run, so you fly with the swarm of your past selves. The Echo Reels tick one reel per gap and deal a card every third gap: blessings help, curses hurt but raise your score multiplier.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929310/42a683ca0fdeb283f0fa2cccacefa5c213bee795/ss_42a683ca0fdeb283f0fa2cccacefa5c213bee795.1920x1080.jpg?t=1796967765",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5731440,
-      "name": "SENSATION",
-      "description": "Citizen editor. Free speech in Meridia is guaranteed. To make sure it does not traumatise society, there is you. A pile of notes, the book of directives, a red pencil. We expect a finished issue from you by one o'clock.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5731440/bcae23f47d7036eda4ba28828b8930cfd394a6df/ss_bcae23f47d7036eda4ba28828b8930cfd394a6df.1920x1080.jpg?t=1797199110",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5715370,
-      "name": "DEATH ROVER",
-      "description": "An ultra-violent 4-player online party game. Your goal is to overpower and pulverize the other inmates in vehicular combat. Win cash across rotating minigames, dress your inmate, defend your base and find the truth about the reality you live in.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5715370/8546c7e33e073829d80f6d6ec15ab2df53cee258/ss_8546c7e33e073829d80f6d6ec15ab2df53cee258.1920x1080.jpg?t=1796962917",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "party",
-      "score": 5
     }
   ]
 }
