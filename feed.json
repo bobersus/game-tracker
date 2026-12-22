@@ -1,6 +1,96 @@
 {
-  "checkedAt": "2026-12-22T07:59:52.555Z",
+  "checkedAt": "2026-12-22T15:45:06.810Z",
   "games": [
+    {
+      "id": 3844050,
+      "name": "Keycap Rogue",
+      "description": "Keycap Rogue is a casual side-scrolling roguelite where you power up your keyboard with keycaps. Type words to defeat swarming enemies, level up, and collect keycaps to upgrade your keyboard. Then take your upgraded keyboard into battle and clear even more stages.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844050/e9d51dc4d9cf2ad2d2248f8952c44715ce079ec0/ss_e9d51dc4d9cf2ad2d2248f8952c44715ce079ec0.1920x1080.jpg?t=1797138945",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5810640,
+      "name": "Baby Go Boom Boom!!!",
+      "description": "Baby Go Boom Boom!!! is a 1-4 player co-op platformer where the baby is a bomb! Pass it, catch it and get it to the flag before it gets too fussy. If it touches anything but hands, BOOM! Race through 16+ courses, beat a giant duck and blame your friends. Solo? The Sitter's got you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810640/28d7ab63f7b0febf66f97e39000141eb687fc159/ss_28d7ab63f7b0febf66f97e39000141eb687fc159.1920x1080.jpg?t=1797829354",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5782270,
+      "name": "Big Meteor Problem",
+      "description": "A 1,000,000 m³ meteor crashed into the desert. The company sent you to clean it up. All they gave you was a hammer. Dig solo or in online co-op for up to 4 players, sell the rocks, build your robot army and call in air strikes. So what’s inside the meteor?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782270/9725e8ad8d39619352995ed3b02c79fc011a8ee7/ss_9725e8ad8d39619352995ed3b02c79fc011a8ee7.1920x1080.jpg?t=1797509235",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5686430,
+      "name": "Leprechaun Heist",
+      "description": "A third-person co-op brawler heist. It's a quiet day at Kestrel Park mall, until you and your leprechaun friends get an anonymous text: &quot;Get the asset from the mall safe. NOW. Paid in gold.&quot; Smash the mall, fight security, cast spells and escape through portals. Solo or up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686430/570cae36a39f460750b57f8a9b038b27f3489c67/ss_570cae36a39f460750b57f8a9b038b27f3489c67.1920x1080.jpg?t=1797064372",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5779910,
+      "name": "Larp It",
+      "description": "Give a talk on a subject you learned about three minutes ago, while your friends throw tomatoes at you. One of you is the larper: no research, just a hack console and a lot of confidence. An improv social deduction game for 3 to 8 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5779910/c8f2bcdfcc8c9f8f903245e053a0a25e7f6619a1/ss_c8f2bcdfcc8c9f8f903245e053a0a25e7f6619a1.1920x1080.jpg?t=1797891503",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5786020,
+      "name": "Duck Factory",
+      "description": "An incremental cleanup game, tedious until it isn't. A storm flooded the world's biggest rubber duck factory, leaving five million ducks behind. Start with two ducks at a time, upgrade your equipment, buy robots, vacuums and cannons, and discover why this factory isn't quite what it seems.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786020/59ccd656c3ca92514020179125230be2bbdc7027/ss_59ccd656c3ca92514020179125230be2bbdc7027.1920x1080.jpg?t=1797953905",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5768010,
+      "name": "28800 Ducks",
+      "description": "In January 1992, a cargo container spilled 28,800 bath toys into the Pacific. In this first-person incremental, every one of them is a duck, and every one is yours. Scoop them up, sell them at the dock, buy a bigger boat, and watch the counter climb to 28,800.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768010/618c1ddd03bd70fc3dbc570ab1704a2bb3a06159/ss_618c1ddd03bd70fc3dbc570ab1704a2bb3a06159.1920x1080.jpg?t=1797506945",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5765420,
+      "name": "WillowLeaf Apothecary",
+      "description": "Run a village infirmary in a cozy fantasy management sim. Gather rare ingredients on Arcane Gathering journeys, craft remedies in hands-on minigames, treat townsfolk, and hire helpers. Grow beyond the infirmary to open a spa, a tavern and inn, and the Moonlight Tea House.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5765420/df3506c7bdecf5589c3e10094424cb6f30addb8d/ss_df3506c7bdecf5589c3e10094424cb6f30addb8d.1920x1080.jpg?t=1797538042",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5734640,
+      "name": "Nostalgia 90s Room: Cozy Tidy Up",
+      "description": "Step back into the 90s in a cozy, nostalgic tidying and sorting game. Clean messy rooms, organize retro belongings, discover forgotten childhood treasures and enjoy the satisfying feeling of turning cluttered spaces into cozy little havens. Relax, unwind and relive the nostalgia!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734640/4e8f840a2cb1f313d437fe5b934ab043dbda3d1a/ss_4e8f840a2cb1f313d437fe5b934ab043dbda3d1a.1920x1080.jpg?t=1797938839",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5714580,
+      "name": "Polar Peril",
+      "description": "Polar Peril is a block pushing puzzle adventure that taps into the nostalgic appeal of the Game Boy Color. After a perilous snow storm, you must push, slide &amp; dive your way through arctic mazes so you can mail a very important letter.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5714580/31217d3027de1146e39c5938271b0d50f1244e26/ss_31217d3027de1146e39c5938271b0d50f1244e26.1920x1080.jpg?t=1797099669",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "physics",
+      "score": 8
+    },
     {
       "id": 5675490,
       "name": "Woolhearth",
@@ -101,6 +191,33 @@
       "score": 7
     },
     {
+      "id": 5786220,
+      "name": "DRAGGABLE",
+      "description": "Muffin would move the world for Mimi. Help him find a way in Draggable, a charming 2D puzzle-platformer where the interface itself becomes part of the challenge. Drag objects, rethink familiar computer controls, and discover how a little ingenuity can bring two hearts closer.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786220/88e5ecb9e1ad59983842cf2be193e2010639232c/ss_88e5ecb9e1ad59983842cf2be193e2010639232c.1920x1080.jpg?t=1797697031",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5772870,
+      "name": "Pocket Lives",
+      "description": "Move to a village that grows with you: build your home, make friends, fall in love, start a family and play on through the generations. A cosy life sim in pixel art with gardening, careers, a business of your own and more than 30 villagers, each with a story of their own to tell.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772870/1e9786984af78c5e16dbcc239a3fd2470747e49d/ss_1e9786984af78c5e16dbcc239a3fd2470747e49d.1920x1080.jpg?t=1797783606",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5689450,
+      "name": "Goof Show",
+      "description": "Four contestants, one TV game show, zero dignity. A party board game for 1-4 players: roll across six wild sets, scrap through 115+ minigames, ambush rivals with Cream Pies and Suspicious Bananas, and chase the Ratings that win the Golden Goof. On the couch, online or against CPUs.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689450/0d4a6a0ea7194069b3962bf07610b43abe66d04f/ss_0d4a6a0ea7194069b3962bf07610b43abe66d04f.1920x1080.jpg?t=1797486604",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
       "id": 5681040,
       "name": "Deal or Dismember",
       "description": "An online horror card game for 2 to 6 friends on voice chat, or solo against bots. Draw one card too many, or play it too safe, and the machine takes its cut: an arm, an eye, an ear… then your head. Every wound changes what you see and hear. And the dead come back to rig the deck.",
@@ -191,12 +308,12 @@
       "score": 10
     },
     {
-      "id": 5625610,
-      "name": "Highway Service Station",
-      "description": "Run your own service station on a US highway, solo or in online co-op. Order stock, set fuel prices, fill the shelves, serve customers at the checkout and turn a rundown stop into a thriving business. Add a diner and workshop, and work the night shift for double XP.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625610/128238ab3edad40668409ddc458a0a1c7bacfebd/ss_128238ab3edad40668409ddc458a0a1c7bacfebd.1920x1080.jpg?t=1797509819",
+      "id": 5770780,
+      "name": "Steal a Billion Coins",
+      "description": "Steal a Billion Coins is a first-person incremental game for 1–4 players where you dig through a mountain of gold in a fantasy castle. Choose one of six paths, from Elf to Goblin, find pets, repair ancient artifacts, and don’t forget to steal a billion coins!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770780/2c4c5bd9488604ca90da655d5320cfbbf27abe38/ss_2c4c5bd9488604ca90da655d5320cfbbf27abe38.1920x1080.jpg?t=1797583751",
       "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
+      "mechanic": "incremental",
       "score": 9
     },
     {
@@ -277,16 +394,7 @@
       "description": "Your castle is a giant stone golem. By day it walks the land while your workers gather wood and stone; by night it digs in against the monsters. Absorb ancient ruins and grow it into a great castle that runs itself.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772410/f6c495f484628713327ef9e267343f8f74d520b2/ss_f6c495f484628713327ef9e267343f8f74d520b2.1920x1080.jpg?t=1797026886",
       "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5770780,
-      "name": "Steal a Billion Coins",
-      "description": "Steal a Billion Coins is a first-person incremental game for 1–4 players where you dig through a mountain of gold in a fantasy castle. Choose one of six paths, from Elf to Goblin, find pets, repair ancient artifacts, and don’t forget to steal a billion coins!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770780/2c4c5bd9488604ca90da655d5320cfbbf27abe38/ss_2c4c5bd9488604ca90da655d5320cfbbf27abe38.1920x1080.jpg?t=1797583751",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "incremental",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -296,24 +404,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766840/ac2c59e6dbf9ddd4594853c97e8cfa42ae5077e2/ss_ac2c59e6dbf9ddd4594853c97e8cfa42ae5077e2.1920x1080.jpg?t=1797492832",
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5763210,
-      "name": "Fish to Fortune",
-      "description": "Run a fish farm at your own pace. Raise orange carp, sweep a net through your pond, and sell the catch at your waterside stall. Spend your earnings on a wider net, stock up on rainbow trout, or buy the next stretch of water.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763210/e6c5b5b94d5bf371c67f4399868a810daa0c47a8/ss_e6c5b5b94d5bf371c67f4399868a810daa0c47a8.1920x1080.jpg?t=1797007832",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5745050,
-      "name": "Kill Bugs With Friends",
-      "description": "Cockroaches have dreams, families, and a remarkable will to live. Unfortunately, you have free time. Enjoy a perfectly legal killing spree in a delightfully twisted game about exterminating your six legged roommates. It's not personal. It's pest control.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5745050/3866e98121412f175ba9d336cf1cb441d0e1799c/ss_3866e98121412f175ba9d336cf1cb441d0e1799c.1920x1080.jpg?t=1797673027",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
       "score": 8
     },
     {
@@ -365,7 +455,7 @@
       "id": 5609820,
       "name": "Filthy Rich: Click Click Clean!",
       "description": "Get your hands dirty - get Filthy Rich! Click, drill, and scrub grime off shady finds at night. Upgrade your gear, uncover compromising material, leave the city buried in trash, and come back stronger with an even scummier identity.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609820/190604595477cb253a7bf5b32389ae5a4d5d00a9/ss_190604595477cb253a7bf5b32389ae5a4d5d00a9.1920x1080.jpg?t=1797631338",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609820/f47c8db48be4d9f142abf278ffcc40b758fe3532/ss_f47c8db48be4d9f142abf278ffcc40b758fe3532.1920x1080.jpg?t=1797942848",
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "simulator",
       "score": 8
@@ -450,96 +540,6 @@
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "physics",
       "score": 8
-    },
-    {
-      "id": 3617240,
-      "name": "CursorKisses",
-      "description": "CursorKisses lives in your system tray. Invite a friend and you'll see each other's cursors whenever you both hover over its icon. Touch cursor tips and hearts burst across your screen. Just the two of you, however far apart.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3617240/d5d1101d47546c103cb44a3416c7a176bfef4061/ss_d5d1101d47546c103cb44a3416c7a176bfef4061.1920x1080.jpg?t=1797889848",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5822120,
-      "name": "Wok Battle",
-      "description": "A first-person wok cooking battle game for 1-4 players. Cook 20 takeout classics by hand, sabotage rivals, gain the bosses approval, play cooking minigames and gamble to up your gold. Most of all, cook to survive. solo or online with friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822120/1c1e98fe188d1a8d110f0e487ef437aa89e8d19a/ss_1c1e98fe188d1a8d110f0e487ef437aa89e8d19a.1920x1080.jpg?t=1797060407",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5783770,
-      "name": "Age of Iteration",
-      "description": "Start with one campfire and a few trees. Set up a few routes, and your workers, carts and trains haul everything for you while your camp grows into a town, a city, and one day a launch site for a starship. It keeps going while you're away. No enemies, no way to lose.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783770/d94fb7c0aacce51bbd8bb0f5164bdd64c8c2744c/ss_d94fb7c0aacce51bbd8bb0f5164bdd64c8c2744c.1920x1080.jpg?t=1797877938",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5675930,
-      "name": "The Corvenza Ledger",
-      "description": "For four hundred years, every matchmaker in your family has died strangely. Now the shop is yours. Seal the valley's couples with a swipe, keep four meters from killing you at either extreme, and when you fall, your apprentice takes the pen. The old ledger knows why. Read it.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675930/dd2bc4cacaf0a7b0ce040397e30915edce073e79/ss_dd2bc4cacaf0a7b0ce040397e30915edce073e79.1920x1080.jpg?t=1797872711",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5648190,
-      "name": "Bunker Ration",
-      "description": "You are the cook of a sealed bunker. Three tanks of paste, a seasoning machine, an oven and eight residents at the counter. For twelve days you decide who gets a full bowl and who gets less, and the bunker answers for every gram.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5648190/31f4fa744c9ff2b17cb809539bba449f464730dc/ss_31f4fa744c9ff2b17cb809539bba449f464730dc.1920x1080.jpg?t=1797675700",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5603640,
-      "name": "Pawn Shop",
-      "description": "Run a pawn shop in a city that never stops selling. Haggle with hustlers, spot fakes, fence stolen goods and pick sides between the police, the Syndicate and a ruthless developer. Make rent every week, or buy the shop and own the block. Pixel-art shopkeeping sim with 7 endings.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603640/f224a87f6a9be5514d253c9807d330b32d49e619/ss_f224a87f6a9be5514d253c9807d330b32d49e619.1920x1080.jpg?t=1797847657",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4618940,
-      "name": "It's A Flop",
-      "description": "Fish-flopping physics meet party-game chaos! Customize your fighter and flop through zany modes with up to 8 friends locally or online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4618940/398d2aa06b430a04717c318a70161cfd6eb5b282/ss_398d2aa06b430a04717c318a70161cfd6eb5b282.1920x1080.jpg?t=1797547241",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5736200,
-      "name": "Creedlands",
-      "description": "A competitive multiplayer god game. Two to four rival gods fight over one island as the sea rises to take it. Win belief through terror or kindness — and the faith you gather becomes the army that decides the match.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5736200/b604321468271394f7df7e0b8b69ff948845f0d4/ss_b604321468271394f7df7e0b8b69ff948845f0d4.1920x1080.jpg?t=1797325578",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5679300,
-      "name": "The Blueprint Penitentiary",
-      "description": "Draw your prison on an architect's blueprint, watch it rise, then run it. Every inmate has a past, friends, enemies and grudges. Keep the peace… or watch it all burn.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5679300/10d1b62dc769aa6ad3c330a33bc865e23d9b81e9/ss_10d1b62dc769aa6ad3c330a33bc865e23d9b81e9.1920x1080.jpg?t=1797588289",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5329980,
-      "name": "TeaBag Slayer",
-      "description": "In TeaBag Slayer, you can score off a shot you never fired. Teabag a fallen rival to steal a point before someone else gets there. Play Bagmatch with 2–6 players online or on one PC, or take on the campaign solo or with up to two friends in local co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329980/1ede525a8cc9f2db6d869afe6272d6854afe6261/ss_1ede525a8cc9f2db6d869afe6272d6854afe6261.1920x1080.jpg?t=1797843678",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
-      "score": 5
     }
   ]
 }
