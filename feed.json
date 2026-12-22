@@ -1,6 +1,33 @@
 {
-  "checkedAt": "2026-12-21T19:29:55.442Z",
+  "checkedAt": "2026-12-22T01:46:47.801Z",
   "games": [
+    {
+      "id": 4181980,
+      "name": "Mega Raiders",
+      "description": "Fight thousands of enemies alongside your friends, grow stronger together, and unlock new characters and weapons. Craft powerful ultimates to destroy bosses or save a fallen friend. Customize your skill tree to match your playstyle, and survive endless hordes with countless build combinations.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181980/49db4654cdf8e8c87c16ab7c60729af30201bf77/ss_49db4654cdf8e8c87c16ab7c60729af30201bf77.1920x1080.jpg?t=1797010141",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5167380,
+      "name": "SakuSaku Witch",
+      "description": "A sharp-tongued, slightly clumsy little witch sets off on a big adventure to rescue her kidnapped sister! &quot;Easy to pick up, satisfying to master!&quot; Enjoy varied gameplay and tight, responsive controls in this cute, bunny-filled classic 2D platformer packed with tributes to SNES classics!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167380/76e7065aee0066136b058a42586f528e2a1e3b62/ss_76e7065aee0066136b058a42586f528e2a1e3b62.1920x1080.jpg?t=1797161402",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 3059810,
+      "name": "Plant These Trees",
+      "description": "A dried-up oasis in the desert. Plant grass, bushes, trees and palms until the sand turns green, blast canals with TNT to bring water to the farms, and call the rain at the old Temple. A calm incremental game, alone or in online co-op with up to 8 friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059810/fa2a390e207a5eee8f11bbb5cbbf34a785339029/ss_fa2a390e207a5eee8f11bbb5cbbf34a785339029.1920x1080.jpg?t=1797100724",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
     {
       "id": 5710780,
       "name": "BAAAD Sheep",
@@ -63,6 +90,69 @@
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "simulator",
       "score": 9
+    },
+    {
+      "id": 5805040,
+      "name": "NOT THIS TIME: Horde Survivors",
+      "description": "A 3D survivors-like roguelite. Mow down huge hordes with auto-firing weapons, evolve them into devastating new forms, stack upgrades and relics, take down bosses and carry your build across three realms.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805040/77e8c22bf9dffaaea63e909bbd7537617211232d/ss_77e8c22bf9dffaaea63e909bbd7537617211232d.1920x1080.jpg?t=1797216749",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5792110,
+      "name": "MELT.exe",
+      "description": "An AI company is out of cooling water. You have a box of matches and an entire glacier. Melt the ice, collect and sell the runoff, and put your earnings into better tools and Mochi drones in this incremental physics sandbox.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792110/a9bcb41d1237681a28d88c3b8bf794520bef6d57/ss_a9bcb41d1237681a28d88c3b8bf794520bef6d57.1920x1080.jpg?t=1797599330",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5790540,
+      "name": "Museum Curator",
+      "description": "Sort artifacts in a museum outside time. Every item has a hand-written description, with jokes, references, and clues tucked throughout the collection. Read the labels to crack locker codes and piece together the history of a world that fell apart.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5790540/bbfee2d177953e5255d246bc57d0bdbee72846fb/ss_bbfee2d177953e5255d246bc57d0bdbee72846fb.1920x1080.jpg?t=1797028924",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5789180,
+      "name": "Cyclops Rig",
+      "description": "Build a factory on the back of a walking beast. Tap your machines, feed their scrap to the furnace in its mouth, push everything into Overdrive, and cross the wastes toward the sea.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789180/360288f3ab8b20c299cb7eca4d37fde95c31c929/ss_360288f3ab8b20c299cb7eca4d37fde95c31c929.1920x1080.jpg?t=1797694895",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5788790,
+      "name": "Dig Me Out",
+      "description": "Your buddy is in prison. You have a spoon. Buy a building in town, dig a tunnel all the way under the prison walls and bring him home, without the neighbours, the city inspector or the guards noticing. Dig alone, or with a Steam friend in online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788790/72ce78b0ea24f197df8da45209f5494c9682927e/ss_72ce78b0ea24f197df8da45209f5494c9682927e.1920x1080.jpg?t=1797016381",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5787260,
+      "name": "Do the Dishes - Tidy Up the Restaurant",
+      "description": "Clean 100,000 dishes and you can go home. Scrub, sort and shelve your way through a huge messy restaurant, alone or with up to 3 friends in online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787260/f3d4f57aba3e39018c1bd798c02ea659e100221f/ss_f3d4f57aba3e39018c1bd798c02ea659e100221f.1920x1080.jpg?t=1797759481",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5784420,
+      "name": "That Mini Putt Game",
+      "description": "A cozy mini golf game where every course is different. Putt through freshly built holes full of loops, ramps, water and silly obstacles, play with friends online, earn coins, spin the prize wheel and dress up your golfer.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5784420/7926654d8be0c6afd6a0db7254dffa08be26ce0f/ss_7926654d8be0c6afd6a0db7254dffa08be26ce0f.1920x1080.jpg?t=1797373995",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "party",
+      "score": 8
     },
     {
       "id": 5779330,
@@ -128,19 +218,10 @@
       "score": 8
     },
     {
-      "id": 5688450,
-      "name": "Snowbound: Hangar Tidy Up",
-      "description": "Snowbound Hangar Tidy Up blends relaxing organization with an engaging story. Trapped in a Siberian hangar by a snowstorm, sort 4,876 items onto shelves across themed chapters, making every tidy shelf part of your cozy survival tale!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5688450/af26223ac0fa799ff4ee68e6d2bc625d63ca9ed8/ss_af26223ac0fa799ff4ee68e6d2bc625d63ca9ed8.1920x1080.jpg?t=1797750736",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5669620,
       "name": "Scrap Happens",
       "description": "Uncle Leo left you a scrapyard, $10,000 in debt and two washing machines. Strip appliances for copper, haul wrecks back from Millbrook and take cars apart piece by piece. Run the yard solo or share the tools and the takings in first-person online co-op for up to four.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669620/8209b5a472c638b79c837160f91d6a5d21a413da/ss_8209b5a472c638b79c837160f91d6a5d21a413da.1920x1080.jpg?t=1797881056",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669620/f85841b46c3aafc3d60bd01595930f0a7be36846/ss_f85841b46c3aafc3d60bd01595930f0a7be36846.1920x1080.jpg?t=1797893503",
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "party",
       "score": 8
@@ -149,18 +230,9 @@
       "id": 5665460,
       "name": "Destroy The Datacenter",
       "description": "A giant datacenter moved in on the hill and the river town went loud, gray and thirsty. Now the townsfolk are taking it apart, one piece of hardware at a time. Knock scrap loose, hire oddball crews, reopen homes, and watch the smog lift and the river run clear.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/800952b44fcf44c1d9fcfd55da06f55d26323a21/ss_800952b44fcf44c1d9fcfd55da06f55d26323a21.1920x1080.jpg?t=1797179870",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/800952b44fcf44c1d9fcfd55da06f55d26323a21/ss_800952b44fcf44c1d9fcfd55da06f55d26323a21.1920x1080.jpg?t=1797903439",
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5661050,
-      "name": "Little Fishies",
-      "description": "A cozy idle desktop fish tank game where adorable fish swim, grow and live on your screen! Collect common, rare, epic and legendary fish from treasure chests, decorate your tank, and create your own little underwater world.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661050/089e87d0a8291818905b2c95a5068cc152646e6b/ss_089e87d0a8291818905b2c95a5068cc152646e6b.1920x1080.jpg?t=1797328151",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -230,7 +302,7 @@
       "id": 4928220,
       "name": "Deliver Lingo",
       "description": "Receive orders in a foreign language! Then explore the city to find and deliver the required items! This is language immersion for beginners! Voiced by native speaking humans. This game contains no AI generated images, music or voice.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928220/1bc7e3a8078f04838290154f0306d1741fc2d2ad/ss_1bc7e3a8078f04838290154f0306d1741fc2d2ad.1920x1080.jpg?t=1797872151",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928220/1bc7e3a8078f04838290154f0306d1741fc2d2ad/ss_1bc7e3a8078f04838290154f0306d1741fc2d2ad.1920x1080.jpg?t=1797893896",
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "physics",
       "score": 8
@@ -275,10 +347,28 @@
       "id": 3617240,
       "name": "CursorKisses",
       "description": "CursorKisses lives in your system tray. Invite a friend and you'll see each other's cursors whenever you both hover over its icon. Touch cursor tips and hearts burst across your screen. Just the two of you, however far apart.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3617240/d5d1101d47546c103cb44a3416c7a176bfef4061/ss_d5d1101d47546c103cb44a3416c7a176bfef4061.1920x1080.jpg?t=1797029201",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3617240/d5d1101d47546c103cb44a3416c7a176bfef4061/ss_d5d1101d47546c103cb44a3416c7a176bfef4061.1920x1080.jpg?t=1797889848",
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "physics",
       "score": 8
+    },
+    {
+      "id": 5822120,
+      "name": "Wok Battle",
+      "description": "A first-person wok cooking battle game for 1-4 players. Cook 20 takeout classics by hand, sabotage rivals, gain the bosses approval, play cooking minigames and gamble to up your gold. Most of all, cook to survive. solo or online with friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822120/1c1e98fe188d1a8d110f0e487ef437aa89e8d19a/ss_1c1e98fe188d1a8d110f0e487ef437aa89e8d19a.1920x1080.jpg?t=1797060407",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5823920,
+      "name": "Piecefolk: Entrusted Canvas",
+      "description": "Lively illustrated scenes have fallen to pieces. Put them back together at your own pace and watch each little world come alive again. 60 scenes across six themes.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823920/3980dda29b08f2bcd0bd2b95896c97a054a7a9fc/ss_3980dda29b08f2bcd0bd2b95896c97a054a7a9fc.1920x1080.jpg?t=1797185896",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5783770,
@@ -314,15 +404,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603640/f224a87f6a9be5514d253c9807d330b32d49e619/ss_f224a87f6a9be5514d253c9807d330b32d49e619.1920x1080.jpg?t=1797847657",
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5073970,
-      "name": "TACTIC-TOE",
-      "description": "Battle 1-5+ friends online in this souped-up version of tic-tac-toe! Use wacky tiles to form devastating combos, and rack up points to claim your victory. Build and publish custom levels to torture your friends, and personalize your player piece to your heart's content.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073970/d1b443b42b1e0202ce7154135e7956e81c4f11a3/ss_d1b443b42b1e0202ce7154135e7956e81c4f11a3.1920x1080.jpg?t=1797038434",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
       "score": 6
     },
     {
@@ -398,15 +479,6 @@
       "score": 8
     },
     {
-      "id": 5772680,
-      "name": "Diecast Collector: Tidy Up",
-      "description": "A cozy first-person tidy-up game for diecast fans. Dig through a loft buried in 2,000 pocket cars, hold every find up close, sort series into display cases, toss the junk, sell the dupes and hunt three legendary cars. Solo or co-op with friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772680/dc182bd07bd4f5c7e68af5d58985629e660e6e9f/ss_dc182bd07bd4f5c7e68af5d58985629e660e6e9f.1920x1080.jpg?t=1797795471",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5770990,
       "name": "Dad Lost His Keys",
       "description": "Dad Lost his Keys is a cozy incremental where you slowly dig up a sandpit, playground and ballpit in search for Dads lost keys. Find lost toys and items along the way to earn some extra pocket money. Upgrade and level your toys as you return everything to their rightful owners.",
@@ -421,7 +493,7 @@
       "description": "Take over the little post office of Lindental – solo or with up to three friends. Weigh parcels, count out change, sort by hand, build conveyors and diverters and grow from a village post office into a logistics hub with its own railway. Cozy, no game over",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768640/32e7bce8a6c0351c18857a3d595c5d43879e3c5b/ss_32e7bce8a6c0351c18857a3d595c5d43879e3c5b.1920x1080.jpg?t=1796972536",
       "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "simulator",
+      "mechanic": "incremental",
       "score": 8
     },
     {
@@ -467,78 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5745190/3af6d2bebaa7ecd60030cc878b91b0ff438be4fb/ss_3af6d2bebaa7ecd60030cc878b91b0ff438be4fb.1920x1080.jpg?t=1797559577",
       "firstSeen": "2026-12-11T10:51:08.302Z",
       "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5741940,
-      "name": "Hooked on Rhythm",
-      "description": "Half a beat late and dinner swims away! Hooked on Rhythm is a solo rhythm game with 100 stages. Tap Space in time with four pelicans to land a fish. Before you know it, you’re an otter tossing shrimp in a wok, then a pufferfish playing jazz trumpet.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5741940/d178c6d0d54686ecb2bf5576b606f27807ce728f/ss_d178c6d0d54686ecb2bf5576b606f27807ce728f.1920x1080.jpg?t=1797579444",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5738520,
-      "name": "Little Gauge: Desktop Railway",
-      "description": "A cozy miniature railway that runs quietly along the bottom of your desktop while you work or relax. Grow your fleet, customize locomotives, and watch lanterns glow in rain and snow!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5738520/ed49fca39759a3c66a37707900f02473aaf5dc55/ss_ed49fca39759a3c66a37707900f02473aaf5dc55.1920x1080.jpg?t=1796963543",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5737360,
-      "name": "LIEDOKU",
-      "description": "A detective logic puzzle about lies and evidence. Compare the statements, catch whoever is lying and work out who was where when it happened. Over 300 cases, from petty neighbour feuds to murder. Try to find the right solution!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5737360/6e0d3455d0e2a1be651f7aa264874d7e07180651/ss_6e0d3455d0e2a1be651f7aa264874d7e07180651.1920x1080.jpg?t=1797704655",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5675330,
-      "name": "Poop Digger",
-      "description": "Dig through a massive pile of poop alone or with friends! Discover hidden treasures, upgrade your tools, and help the leprechauns find the legendary gold nugget!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675330/a955ffbc4016952330b3f4e439163f219db35863/ss_a955ffbc4016952330b3f4e439163f219db35863.1920x1080.jpg?t=1797255305",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5673760,
-      "name": "洗浴建筑师 Bathhouse Architect",
-      "description": "Build a large, luxurious bathhouse offering services such as bathing, body scrubbing, massages, and dining. Strategically plan various functional areas, recruit staff, stock up on supplies, handle unexpected events, upgrade your facility, and generate revenue!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673760/4a622227493f2c4544ac67e29113caa2664e4ad7/ss_4a622227493f2c4544ac67e29113caa2664e4ad7.1920x1080.jpg?t=1796976249",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5662220,
-      "name": "True Angler: Idle Fishing",
-      "description": "Cast your line in this idle fishing game! Catch 100 fish, unlock 20 zones, win tournaments &amp; more. 100% completable free! Optional supporter DLCs!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662220/fd03558bda2d1544ff3fef69cec5dd1294c9fbb7/ss_fd03558bda2d1544ff3fef69cec5dd1294c9fbb7.1920x1080.jpg?t=1796980552",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5661960,
-      "name": "Popward",
-      "description": "Build a balloon factory just to destroy everything it makes in this incremental idle game with a real ending. Go from one needle to lasers, shotguns, RPGs, and fire-and-ice chain reactions that pop hundreds of balloons into Gold. Smash giant bosses and reset for permanent power.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661960/2ac551fa78c688248d9c95366f9e25905fc90b9e/ss_2ac551fa78c688248d9c95366f9e25905fc90b9e.1920x1080.jpg?t=1797415440",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5644340,
-      "name": "Duskwalk",
-      "description": "Only the castle is safe in a land where time repeats. Patrol the lands, slay monsters and collect loot. Place buildings to trigger combos, unlock new heroes, and rebuild your kingdom until you break the curse.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644340/12163cbd37530ee96f24dd7ff9f3d37acc5a7bcc/ss_12163cbd37530ee96f24dd7ff9f3d37acc5a7bcc.1920x1080.jpg?t=1797850202",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "physics",
       "score": 8
     }
   ]
