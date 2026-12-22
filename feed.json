@@ -1,6 +1,78 @@
 {
-  "checkedAt": "2026-12-22T01:46:47.801Z",
+  "checkedAt": "2026-12-22T07:59:52.555Z",
   "games": [
+    {
+      "id": 5675490,
+      "name": "Woolhearth",
+      "description": "Raise fluffy sheep, wash and spin their wool, dye it in soft pastel colors and knit cozy sweaters – then sell everything in a little yarn shop you decorate yourself. A gentle, no-stress game about handmade wool, from the first fleece to the Wool Festival.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675490/7a3c524e154fae47e3e7b27f4c3e9eb5a718d2a7/ss_7a3c524e154fae47e3e7b27f4c3e9eb5a718d2a7.1920x1080.jpg?t=1797868939",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5651500,
+      "name": "Nightmare’s Merchant",
+      "description": "Run The Far Corners, a curio shop in Runeport where Investigators and Cultists both come to buy. Stock the shelves, set prices, make change by hand and keep rivals apart. Every sale tips the balance, and five endings show whose shop you became.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651500/072fee3e766d5952fe90d1ea663707afe153ab70/ss_072fee3e766d5952fe90d1ea663707afe153ab70.1920x1080.jpg?t=1797092797",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5630500,
+      "name": "Clap, Slap, Slash!",
+      "description": "Clap, Slap, Slash! is a fast-paced roguelike played entirely with the mouse, where every move of your cursor is a strike, a block or a dodge. Comes with chunky pixel art straight out of 90s Saturday-morning cartoons and early Flash games.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630500/35cdaad0f3f6130a1c62bf7fe718ae9d18979ece/ss_35cdaad0f3f6130a1c62bf7fe718ae9d18979ece.1920x1080.jpg?t=1797010765",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5618090,
+      "name": "Barely Roadworthy",
+      "description": "Run your own shop in an underground station. Order supplies, stock shelves and serve customers passing through. Expand your business, furnish the shop and hire robot workers. Beyond the counter, drones move through the tunnels. Not all stock needs to be ordered.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618090/5dbd685b3d4eeb5911bc274e05fedc903bb6b6f3/ss_5dbd685b3d4eeb5911bc274e05fedc903bb6b6f3.1920x1080.jpg?t=1797796615",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5615610,
+      "name": "Good Enough Mining Co.",
+      "description": "Dig into a mountain of millions of stone cubes, haul them to the smasher and grow a hand-dug pit into a roaring factory of belts, washers, smelters and trucks. Physics-driven chaos for 1 to 4 players in co-op. Twenty gems are hidden somewhere in the rock. Find them all.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615610/4c71139d06eb39a6bc313c8d5cafb1dc8b60a47f/ss_4c71139d06eb39a6bc313c8d5cafb1dc8b60a47f.1920x1080.jpg?t=1797198257",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5600000,
+      "name": "Idle Locker",
+      "description": "An idle storage-auction game: bid on abandoned lockers, cut the lock and see what's inside. Flip the finds and hire a crew that keeps bidding and selling offline, up to 18 hours with upgrades. Fill a 707-piece collection, from garden gnomes to doubloons. Pay once: no ads, no microtransactions.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600000/86ff474abceee38e270b6386b879d0406a839af6/ss_86ff474abceee38e270b6386b879d0406a839af6.1920x1080.jpg?t=1797776063",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5439850,
+      "name": "Cotton plantation",
+      "description": "Start with a pair of gloves in this first-person incremental game. Pick cotton, sell it by the bucket, and spend your earnings on talents. Unlock curious machines and mysterious tools as you pick field after field clean. Your goal: harvest 10 million cotton plants!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439850/87a87f3a6dd77809d818380e7ea5bcc92afd6acb/ss_87a87f3a6dd77809d818380e7ea5bcc92afd6acb.1920x1080.jpg?t=1797232265",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5298060,
+      "name": "Cheongwol: Paranormal Archives",
+      "description": "In Cheongwol, where spirits live among humans, a struggling photographer strikes a dangerous bargain with an eight-tailed fox seeking her ninth tail. Capture the uncanny and grow closer to Jang Sehee in this modern fantasy romance visual novel.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5298060/d5c4491437e709b4bd0c28252f34ca6087a20440/ss_d5c4491437e709b4bd0c28252f34ca6087a20440.1920x1080.jpg?t=1797923590",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
     {
       "id": 4181980,
       "name": "Mega Raiders",
@@ -11,12 +83,48 @@
       "score": 8
     },
     {
-      "id": 5167380,
-      "name": "SakuSaku Witch",
-      "description": "A sharp-tongued, slightly clumsy little witch sets off on a big adventure to rescue her kidnapped sister! &quot;Easy to pick up, satisfying to master!&quot; Enjoy varied gameplay and tight, responsive controls in this cute, bunny-filled classic 2D platformer packed with tributes to SNES classics!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167380/76e7065aee0066136b058a42586f528e2a1e3b62/ss_76e7065aee0066136b058a42586f528e2a1e3b62.1920x1080.jpg?t=1797161402",
+      "id": 5630530,
+      "name": "Kitty Royale",
+      "description": "Kitty Royale is a chaotic online party game for 4 players. As a cat, you hunt mice, trade them for victory points and buy items. Above all, you swat the other cats: whoever carries mice is a target. And whoever is in the lead gets chased by Granny and her broom.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630530/0309a5728849a6cfdbcb917dcc9c696899d158f7/ss_0309a5728849a6cfdbcb917dcc9c696899d158f7.1920x1080.jpg?t=1797072295",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5630010,
+      "name": "Garage to Factory: Manufacturing Simulator",
+      "description": "Start with one 3D printer in your garage and grow it into a real manufacturing business. Take customer orders, print, laser and mill parts, pack and ship them. Move to a backyard workshop and an industrial hall, set up a CNC mill – every machine needs only a few simple steps.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630010/674dc2c694c51be35606445023531dbfdd23443e/ss_674dc2c694c51be35606445023531dbfdd23443e.1920x1080.jpg?t=1797090547",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5681040,
+      "name": "Deal or Dismember",
+      "description": "An online horror card game for 2 to 6 friends on voice chat, or solo against bots. Draw one card too many, or play it too safe, and the machine takes its cut: an arm, an eye, an ear… then your head. Every wound changes what you see and hear. And the dead come back to rig the deck.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681040/cc5f12e9cf6617308d4d845af8078bb3f70deb61/ss_cc5f12e9cf6617308d4d845af8078bb3f70deb61.1920x1080.jpg?t=1797862386",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5671020,
+      "name": "Kodoko",
+      "description": "A cozy idle companion for the corner of your screen. Manage Kodoko's tiny farm, customize the island your way, and structure your work and break sessions with a built-in Pomodoro timer.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671020/b3f7aa799c8119f32c05ce83d8bd2e9053ae3ce1/ss_b3f7aa799c8119f32c05ce83d8bd2e9053ae3ce1.1920x1080.jpg?t=1797087782",
       "firstSeen": "2026-12-12T18:58:45.767Z",
       "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5304870,
+      "name": "A Little Perspective",
+      "description": "How big is it, really? Resize silhouettes beside familiar objects, lock in your guess, and watch the true scale appear. Play solo or join a private online room for up to 8 players in a visual guessing game full of surprising comparisons.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304870/b47408d829f41246b6436b6a5204622aa53f1310/ss_b47408d829f41246b6436b6a5204622aa53f1310.1920x1080.jpg?t=1797099670",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "party",
       "score": 6
     },
     {
@@ -27,6 +135,15 @@
       "firstSeen": "2026-12-12T18:58:45.767Z",
       "mechanic": "incremental",
       "score": 6
+    },
+    {
+      "id": 5678270,
+      "name": "PacketFord: Datacenter & Hacking Sim",
+      "description": "A first-person datacenter and hacking sim. Rack servers, run every cable by hand, keep power and cooling under control and your clients online. Then sit down at your workstation and choose: paid penetration tester, or dark-web hacker one trace away from a police raid.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678270/177d3b9c23b769a85522365bc99a3e0757567a15/ss_177d3b9c23b769a85522365bc99a3e0757567a15.1920x1080.jpg?t=1797559987",
+      "firstSeen": "2026-12-12T18:58:45.767Z",
+      "mechanic": "incremental",
+      "score": 5
     },
     {
       "id": 5710780,
@@ -72,15 +189,6 @@
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "physics",
       "score": 10
-    },
-    {
-      "id": 5770780,
-      "name": "Steal a Billion Coins",
-      "description": "Steal a Billion Coins is a first-person incremental game for 1–4 players where you dig through a mountain of gold in a fantasy castle. Choose one of six paths, from Elf to Goblin, find pets, repair ancient artifacts, and don’t forget to steal a billion coins!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770780/2c4c5bd9488604ca90da655d5320cfbbf27abe38/ss_2c4c5bd9488604ca90da655d5320cfbbf27abe38.1920x1080.jpg?t=1797583751",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "incremental",
-      "score": 9
     },
     {
       "id": 5625610,
@@ -169,7 +277,16 @@
       "description": "Your castle is a giant stone golem. By day it walks the land while your workers gather wood and stone; by night it digs in against the monsters. Absorb ancient ruins and grow it into a great castle that runs itself.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772410/f6c495f484628713327ef9e267343f8f74d520b2/ss_f6c495f484628713327ef9e267343f8f74d520b2.1920x1080.jpg?t=1797026886",
       "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5770780,
+      "name": "Steal a Billion Coins",
+      "description": "Steal a Billion Coins is a first-person incremental game for 1–4 players where you dig through a mountain of gold in a fantasy castle. Choose one of six paths, from Elf to Goblin, find pets, repair ancient artifacts, and don’t forget to steal a billion coins!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770780/2c4c5bd9488604ca90da655d5320cfbbf27abe38/ss_2c4c5bd9488604ca90da655d5320cfbbf27abe38.1920x1080.jpg?t=1797583751",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "incremental",
       "score": 8
     },
     {
@@ -224,15 +341,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669620/f85841b46c3aafc3d60bd01595930f0a7be36846/ss_f85841b46c3aafc3d60bd01595930f0a7be36846.1920x1080.jpg?t=1797893503",
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5665460,
-      "name": "Destroy The Datacenter",
-      "description": "A giant datacenter moved in on the hill and the river town went loud, gray and thirsty. Now the townsfolk are taking it apart, one piece of hardware at a time. Knock scrap loose, hire oddball crews, reopen homes, and watch the smog lift and the river run clear.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665460/800952b44fcf44c1d9fcfd55da06f55d26323a21/ss_800952b44fcf44c1d9fcfd55da06f55d26323a21.1920x1080.jpg?t=1797903439",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -362,15 +470,6 @@
       "score": 7
     },
     {
-      "id": 5823920,
-      "name": "Piecefolk: Entrusted Canvas",
-      "description": "Lively illustrated scenes have fallen to pieces. Put them back together at your own pace and watch each little world come alive again. 60 scenes across six themes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823920/3980dda29b08f2bcd0bd2b95896c97a054a7a9fc/ss_3980dda29b08f2bcd0bd2b95896c97a054a7a9fc.1920x1080.jpg?t=1797185896",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
       "id": 5783770,
       "name": "Age of Iteration",
       "description": "Start with one campfire and a few trees. Set up a few routes, and your workers, carts and trains haul everything for you while your camp grows into a town, a city, and one day a launch site for a starship. It keeps going while you're away. No enemies, no way to lose.",
@@ -441,105 +540,6 @@
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "party",
       "score": 5
-    },
-    {
-      "id": 5024100,
-      "name": "Abduction",
-      "description": "Your friend is secretly flying the UFO. A 16-player online party game of betrayal: whisper over proximity voice chat, dodge the AI Greys, and abduct, betray or survive across real UFO encounter sites. Play free-for-all or squads. Bots fill empty lobbies.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024100/30b4f49e79c99dd0e131a595978e26da77830657/ss_30b4f49e79c99dd0e131a595978e26da77830657.1920x1080.jpg?t=1797860207",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 4180630,
-      "name": "DHALOOL",
-      "description": "A party racer where your camel spits back, with three ways to play: race up to 8 friends on routes that are never the same, play a co-op story about a cyborg searching for his robot camel, or fight for the crown in the Gauntlet, a party of mini-games. Online, or 4 on one screen.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180630/ec653d35ed8a9b0bb4f623bd47de870c22423b66/ss_ec653d35ed8a9b0bb4f623bd47de870c22423b66.1920x1080.jpg?t=1797389382",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5794800,
-      "name": "Fursuit Maker",
-      "description": "A cozy workshop game about making fursuits by hand. Sketch a character, carve the foam head, grow the fur, stitch paws and a tail, and hand the suit to the person who asked for it. VRM avatar features included.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794800/7731fab8f71aa90201f8d22fb364b088c3487548/ss_7731fab8f71aa90201f8d22fb364b088c3487548.1920x1080.jpg?t=1796951453",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5773380,
-      "name": "Eggverest",
-      "description": "Five million surprise eggs, buried in a snowy valley, and now the mountain is yours. Open every egg by hand, collect over 300 tiny toys and dig up its secrets, alone or with friends on one screen or online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773380/e722db5f32bdd62155eff4c042df2d7ca669ca99/ss_e722db5f32bdd62155eff4c042df2d7ca669ca99.1920x1080.jpg?t=1797697869",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5770990,
-      "name": "Dad Lost His Keys",
-      "description": "Dad Lost his Keys is a cozy incremental where you slowly dig up a sandpit, playground and ballpit in search for Dads lost keys. Find lost toys and items along the way to earn some extra pocket money. Upgrade and level your toys as you return everything to their rightful owners.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770990/f82f1e568b84c3df69d73b7d8001830cc7f1283a/ss_f82f1e568b84c3df69d73b7d8001830cc7f1283a.1920x1080.jpg?t=1796954320",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5768640,
-      "name": "Sorted & Sent",
-      "description": "Take over the little post office of Lindental – solo or with up to three friends. Weigh parcels, count out change, sort by hand, build conveyors and diverters and grow from a village post office into a logistics hub with its own railway. Cozy, no game over",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768640/32e7bce8a6c0351c18857a3d595c5d43879e3c5b/ss_32e7bce8a6c0351c18857a3d595c5d43879e3c5b.1920x1080.jpg?t=1796972536",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5763220,
-      "name": "Just Fuck My Shit Up",
-      "description": "A comedy barbershop sim with scissors, clippers, a chainsaw, a blowtorch and absolutely no qualifications. Cut real simulated hair for weddings, job interviews and live TV, run the front desk, then face the mirror. Alone, or with up to three friends in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763220/c47000ad2178dcf4a46462cf27164a385732237a/ss_c47000ad2178dcf4a46462cf27164a385732237a.1920x1080.jpg?t=1797278250",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5763160,
-      "name": "Dig Through Earth",
-      "description": "A whole planet to dig through. One shovel to start with. Team up with up to 8 players, sell what you dig up, and find out what's on the other side. The Earth is 1:1 scale, 41,804,463 feet straight through.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763160/d24731585821e0c68ab6d08d7ce1c71dc635bc86/ss_d24731585821e0c68ab6d08d7ce1c71dc635bc86.1920x1080.jpg?t=1797058347",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5762920,
-      "name": "Claw Debt",
-      "description": "Claw Debt is a physics-based incremental game about up to four inmates, four cranes, and 2,500 feet of trash. Play solo or with up to three friends online or on the couch. Swing junk into furnaces for cash, upgrade your claws, and empty the pit to earn your freedom.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762920/8b4270c591a349bab4d01bf6a8224fdfe79a3297/ss_8b4270c591a349bab4d01bf6a8224fdfe79a3297.1920x1080.jpg?t=1797047593",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5761510,
-      "name": "Retro Arcade - Arcade Store Simulator",
-      "description": "Run your own 90s arcade! Start with a few cabinets, a claw machine and basketball hoops, then grow into pizza, event nights, laser tag and bumper cars. Serve customers, keep the coins flowing, and play every attraction together.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5761510/bbe6e4755ebe1c06a97fd39dd5ae167cbeeb9767/ss_bbe6e4755ebe1c06a97fd39dd5ae167cbeeb9767.1920x1080.jpg?t=1797525701",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5745190,
-      "name": "Red-Handed",
-      "description": "One mall cop. Dozens of shoppers. Some of them are players, and they're robbing the place. Blend into the crowd, lift the goods and sell to the fence, or play the cop and figure out who's faking it before the thieves make their quota. Online social deduction for up to 12 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5745190/3af6d2bebaa7ecd60030cc878b91b0ff438be4fb/ss_3af6d2bebaa7ecd60030cc878b91b0ff438be4fb.1920x1080.jpg?t=1797559577",
-      "firstSeen": "2026-12-11T10:51:08.302Z",
-      "mechanic": "party",
-      "score": 8
     }
   ]
 }
