@@ -1,6 +1,105 @@
 {
-  "checkedAt": "2026-12-22T15:45:06.810Z",
+  "checkedAt": "2026-12-22T21:04:38.161Z",
   "games": [
+    {
+      "id": 5736850,
+      "name": "Bad Soil",
+      "description": "You and your friends are stranded on a remote island in this first-person co-op adventure. Make every plot count, grow crops and trade with the locals to earn cash, unlock new gear and uncover the island’s secrets. Oh, and make sure you’re ready for a fight come harvest time. Your crops will be.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5736850/06be84d3279453dec0b7142d418fe416fd1c2500/ss_06be84d3279453dec0b7142d418fe416fd1c2500.1920x1080.jpg?t=1797269977",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5699300,
+      "name": "Not Addicted",
+      "description": "A satirical casino sim where the slot machines use real odds and the house always wins. Collect your daily paycheck, spin slots with friends online, chase the jackpot, buy a house you can't afford, and prove you're definitely not addicted.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5699300/68c07841150969e21c7d6ae61f38397274da6647/ss_68c07841150969e21c7d6ae61f38397274da6647.1920x1080.jpg?t=1797638650",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5659690,
+      "name": "We Have a Penguin Problem",
+      "description": "Every penguin in the colony has slid off its shelf and the ice rink is a mess. Catch them, carry them home and put each one back in its own spot, alone or with up to three friends. 2,246 penguins, a few silly tools and a lot of fish. A cosy tidy-up game on ice.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659690/6946add503d3163f6e00c15e853146466163cb80/ss_6946add503d3163f6e00c15e853146466163cb80.1920x1080.jpg?t=1797130281",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 4243030,
+      "name": "Cook No Evil!",
+      "description": "The Chef sees only outlines. The Apprentice can’t make out a word. The Cashier’s mouth is zipped shut. In this online co-op cooking game for exactly three players, solve each order from two clues, pass it on with hand signals and serve up burgers. Try to keep the pickles on the bun.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4243030/5d75fc19f7eb48768cb24f92abe167f56d22ab36/ss_5d75fc19f7eb48768cb24f92abe167f56d22ab36.1920x1080.jpg?t=1797809938",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5763580,
+      "name": "SILO",
+      "description": "A monochrome pixel-art sci-fi incremental clicker. Smash a giant meteor, automate your mining base with workers and tech, and build a rocket off-world.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763580/18bf92abae67c53b01e26af8df89a34225a7b469/ss_18bf92abae67c53b01e26af8df89a34225a7b469.1920x1080.jpg?t=1797864176",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5687620,
+      "name": "CampingSim",
+      "description": "Turn Grandpa’s meadow into your own campsite, solo or with up to three friends in online co-op. Welcome campers, build by the lake and hire a crew. Restore the old farm, bring in the harvest and race your friends on a go-kart track you designed yourself!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5687620/8bf6f1acfcf52694eafef7d27d86e8426008959e/ss_8bf6f1acfcf52694eafef7d27d86e8426008959e.1920x1080.jpg?t=1797543318",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5630970,
+      "name": "TCG Gamer Life",
+      "description": "Work, eat, sleep... and go pro. Live a cozy pixel life in Shufflebrook while you rip booster packs, build decks and duel your way from Wednesday Shop Night to the Shufflebrook Championship. Collect every card, make friends, find love and become a Legend.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630970/9763801d7a02bcf6f670f41214fb9068955e1960/ss_9763801d7a02bcf6f670f41214fb9068955e1960.1920x1080.jpg?t=1797602226",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5496430,
+      "name": "PENGULP",
+      "description": "You split into a penguin team and a seal team and play freeze tag. Up to 20 players can join one room, and even after a seal eats you, you can keep talking from inside its belly.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496430/812ea4494c3ce1b5701f5e94dc85ed38aa83b897/ss_812ea4494c3ce1b5701f5e94dc85ed38aa83b897.1920x1080.jpg?t=1797918370",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5386460,
+      "name": "Together in Paradise",
+      "description": "A simulator and adult visual novel where you cohabitate a shanty house with Sandra (name changeable). Grow closer together in your relationship and make ends meet by managing time, money, and the household.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386460/c78332679861a7e6c49e1df9a32f01097eac1c2c/ss_c78332679861a7e6c49e1df9a32f01097eac1c2c.1920x1080.jpg?t=1797119005",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5194270,
+      "name": "Heterogeneous Life",
+      "description": "Heterogeneous Life is a top-down roguelite where you draw your own character on a canvas. As you explore, collect nodes and cells with unique abilities and link them together to create powerful combinations that let you venture further… and ultimately reach the end.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194270/03a4dbe6a836e5d10c935091251d5b97a980c3f4/ss_03a4dbe6a836e5d10c935091251d5b97a980c3f4.1920x1080.jpg?t=1797671106",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4773510,
+      "name": "BoQiong: Warlords Vie for the Realm",
+      "description": "BoQiong: Warlords Vie for the Realm is a light online strategy game for 2–4 players set in the Three Kingdoms. Recruit officers and items, negotiate, trade, ally or betray, and roll ancient BoQiong dice to turn the tide and unite the realm.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773510/395d62284db653ddb011d3573ab4ec8b99942b84/ss_395d62284db653ddb011d3573ab4ec8b99942b84.1920x1080.jpg?t=1797132969",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "party",
+      "score": 8
+    },
     {
       "id": 3844050,
       "name": "Keycap Rogue",
@@ -9,6 +108,51 @@
       "firstSeen": "2026-12-13T07:55:46.165Z",
       "mechanic": "physics",
       "score": 8
+    },
+    {
+      "id": 5576820,
+      "name": "Illness",
+      "description": "Illness is an experimental first-person game set in a strange hospital. Choose one of a hundred real diseases and test your immune system solo. Or team up with other patients in 1–4 player co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5576820/1488a82dcd18b8433d9e8a7293ab65bc855aa036/ss_1488a82dcd18b8433d9e8a7293ab65bc855aa036.1920x1080.jpg?t=1797858207",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5095820,
+      "name": "Definitely Not A Chameleon",
+      "description": "Definitely Not A Chameleon is a chaotic 2-10 player hide-and-seek game where sneaky Chameleons blend in and disguise themselves while hungry Snakes hunt them down. Hide smart, chase hard, and trust absolutely nothing with eyes.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095820/762678f1d510296ac90ca42612197ae4bcd3032a/ss_762678f1d510296ac90ca42612197ae4bcd3032a.1920x1080.jpg?t=1797109339",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 4336800,
+      "name": "Data Center Tycoon",
+      "description": "Sell your first server before you own a rack. Build a hosting company from a garage workbench in this top-down management sim. Set your prices, ship servers, and expand into halls you have to power, cool, and keep online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4336800/f8a3adb6152dc431f8ac995f6f3c560762336034/ss_f8a3adb6152dc431f8ac995f6f3c560762336034.1920x1080.jpg?t=1797529605",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5575760,
+      "name": "Santa's Helpers",
+      "description": "Santa's Helpers is where you and 4 of your friends try to move the presents from the Santa's Sleigh to under the Christmas Tree without getting caught by the sleep walkers or late night snackers. Running while carrying the presents is not an easy task for an elf but, its needed to save Christmas!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575760/ca84c93700722e28491e0db8124556a47de4683a/ss_ca84c93700722e28491e0db8124556a47de4683a.1920x1080.jpg?t=1797483001",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5677220,
+      "name": "Cult Compound",
+      "description": "You are the beloved leader of a wonderful cult, but you're wanted by the feds for counterfeiting, drug trafficking and other nasty accusations. When the feds show up to raid your compound, your disciples are ready to die for the cause. Only you can guide them to victory.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677220/aa21d033481bf69b025e0ea83979d463cbbae855/ss_aa21d033481bf69b025e0ea83979d463cbbae855.1920x1080.jpg?t=1797128317",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "incremental",
+      "score": 5
     },
     {
       "id": 5810640,
@@ -50,7 +194,7 @@
       "id": 5786020,
       "name": "Duck Factory",
       "description": "An incremental cleanup game, tedious until it isn't. A storm flooded the world's biggest rubber duck factory, leaving five million ducks behind. Start with two ducks at a time, upgrade your equipment, buy robots, vacuums and cannons, and discover why this factory isn't quite what it seems.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786020/59ccd656c3ca92514020179125230be2bbdc7027/ss_59ccd656c3ca92514020179125230be2bbdc7027.1920x1080.jpg?t=1797953905",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786020/59ccd656c3ca92514020179125230be2bbdc7027/ss_59ccd656c3ca92514020179125230be2bbdc7027.1920x1080.jpg?t=1797956136",
       "firstSeen": "2026-12-12T18:58:45.767Z",
       "mechanic": "incremental",
       "score": 8
@@ -110,15 +254,6 @@
       "score": 8
     },
     {
-      "id": 5630500,
-      "name": "Clap, Slap, Slash!",
-      "description": "Clap, Slap, Slash! is a fast-paced roguelike played entirely with the mouse, where every move of your cursor is a strike, a block or a dodge. Comes with chunky pixel art straight out of 90s Saturday-morning cartoons and early Flash games.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630500/35cdaad0f3f6130a1c62bf7fe718ae9d18979ece/ss_35cdaad0f3f6130a1c62bf7fe718ae9d18979ece.1920x1080.jpg?t=1797010765",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
       "id": 5618090,
       "name": "Barely Roadworthy",
       "description": "Run your own shop in an underground station. Order supplies, stock shelves and serve customers passing through. Expand your business, furnish the shop and hire robot workers. Beyond the counter, drones move through the tunnels. Not all stock needs to be ordered.",
@@ -140,7 +275,7 @@
       "id": 5600000,
       "name": "Idle Locker",
       "description": "An idle storage-auction game: bid on abandoned lockers, cut the lock and see what's inside. Flip the finds and hire a crew that keeps bidding and selling offline, up to 18 hours with upgrades. Fill a 707-piece collection, from garden gnomes to doubloons. Pay once: no ads, no microtransactions.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600000/86ff474abceee38e270b6386b879d0406a839af6/ss_86ff474abceee38e270b6386b879d0406a839af6.1920x1080.jpg?t=1797776063",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600000/86ff474abceee38e270b6386b879d0406a839af6/ss_86ff474abceee38e270b6386b879d0406a839af6.1920x1080.jpg?t=1797968558",
       "firstSeen": "2026-12-12T18:58:45.767Z",
       "mechanic": "simulator",
       "score": 8
@@ -263,15 +398,6 @@
       "score": 5
     },
     {
-      "id": 5710780,
-      "name": "BAAAD Sheep",
-      "description": "Lead your flock across 13 silly farms and get them home before sunset. But some of your sheep are BAAAD. They look exactly like the others, and the moment you turn your back they shove, bowl, conga and balloon their friends into trouble. Catch them, or play as one.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5710780/e0ca72b88a1a05eebc3b12cccb946edab14502c9/ss_e0ca72b88a1a05eebc3b12cccb946edab14502c9.1920x1080.jpg?t=1797032056",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
       "id": 5672160,
       "name": "Space Beans: Crystal Calamity",
       "description": "A pixel side-scrolling roguelike where a crew of little green beans run, gun and hop in and out of a rolling robot across five planets. Combine weapons, earn planet crystals for new abilities, and play solo or in two-player co-op — on one PC or via Remote Play Together.",
@@ -314,6 +440,15 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770780/2c4c5bd9488604ca90da655d5320cfbbf27abe38/ss_2c4c5bd9488604ca90da655d5320cfbbf27abe38.1920x1080.jpg?t=1797583751",
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5710780,
+      "name": "BAAAD Sheep",
+      "description": "Lead your flock across 13 silly farms and get them home before sunset. But some of your sheep are BAAAD. They look exactly like the others, and the moment you turn your back they shove, bowl, conga and balloon their friends into trouble. Catch them, or play as one.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5710780/e0ca72b88a1a05eebc3b12cccb946edab14502c9/ss_e0ca72b88a1a05eebc3b12cccb946edab14502c9.1920x1080.jpg?t=1797032056",
+      "firstSeen": "2026-12-12T03:47:34.185Z",
+      "mechanic": "party",
       "score": 9
     },
     {
@@ -404,141 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766840/ac2c59e6dbf9ddd4594853c97e8cfa42ae5077e2/ss_ac2c59e6dbf9ddd4594853c97e8cfa42ae5077e2.1920x1080.jpg?t=1797492832",
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5699730,
-      "name": "Cut the Broadcast!",
-      "description": "Run a live TV studio with your friends in this chaotic online co-op sim. Switch cameras, scramble backstage, and roll ridiculous commercials when the show goes sideways. Smile. You're still live. 🔴",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5699730/761b5d3a81eaadc88b02c583435f48c654d12b86/ss_761b5d3a81eaadc88b02c583435f48c654d12b86.1920x1080.jpg?t=1797034126",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5695940,
-      "name": "Solaru Idle",
-      "description": "Click, hunt and roll your way through themed maps ruled by menacing bosses. Chase gear across nine rarities, shape builds for every goal, and let the auto-clicker keep fighting while you're away. An idle clicker that keeps growing with new maps in every major update.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695940/49e74dc1eb4e9a35bc7f16bb3094fb6bbea1c85f/ss_49e74dc1eb4e9a35bc7f16bb3094fb6bbea1c85f.1920x1080.jpg?t=1797182390",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5669620,
-      "name": "Scrap Happens",
-      "description": "Uncle Leo left you a scrapyard, $10,000 in debt and two washing machines. Strip appliances for copper, haul wrecks back from Millbrook and take cars apart piece by piece. Run the yard solo or share the tools and the takings in first-person online co-op for up to four.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669620/f85841b46c3aafc3d60bd01595930f0a7be36846/ss_f85841b46c3aafc3d60bd01595930f0a7be36846.1920x1080.jpg?t=1797893503",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5657420,
-      "name": "Bounce Park Simulator",
-      "description": "Bring a run-down trampoline park back to life, solo or with up to three friends in online co-op. Fix your first trampoline, sell tickets, and spend the takings on new attractions. Then step away from the counter and shoot some hoops from a trampoline!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657420/21cc7dab9a09bc51ae52b0b8652cc7103154c39e/ss_21cc7dab9a09bc51ae52b0b8652cc7103154c39e.1920x1080.jpg?t=1797034237",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5638330,
-      "name": "Stablemaster",
-      "description": "Build a stable from scratch and turn it into a world-famous stud. Breed horses with real coat genetics, race on 32 tracks, run a riding school and kids’ day camps, and ride your own horse to victory in mini-games. A cozy, storybook stable management sim for horse lovers.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638330/e0f10d1ec29f16272283fa694ff0d8d4da1ab007/ss_e0f10d1ec29f16272283fa694ff0d8d4da1ab007.1920x1080.jpg?t=1797424047",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5609820,
-      "name": "Filthy Rich: Click Click Clean!",
-      "description": "Get your hands dirty - get Filthy Rich! Click, drill, and scrub grime off shady finds at night. Upgrade your gear, uncover compromising material, leave the city buried in trash, and come back stronger with an even scummier identity.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609820/f47c8db48be4d9f142abf278ffcc40b758fe3532/ss_f47c8db48be4d9f142abf278ffcc40b758fe3532.1920x1080.jpg?t=1797942848",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5543460,
-      "name": "BladeSplit",
-      "description": "Throw knives, split the land, and claim your opponents' territory in a competitive game inspired by a classic street game. Play with friends locally and online or challenge rivals in single-player tournaments across different countries.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5543460/66eb923f751e389f489ccd18d98ba07eb13a8643/ss_66eb923f751e389f489ccd18d98ba07eb13a8643.1920x1080.jpg?t=1797536815",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5516860,
-      "name": "Physics Ball",
-      "description": "Physics Ball is a physics-based 2D platformer where every jump counts! Roll, bounce, and climb your way to the top as you overcome dangerous obstacles and challenging platforms, either solo or in co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5516860/00544cd632b353bcfa5d148eacf48757c7be5ddf/ss_00544cd632b353bcfa5d148eacf48757c7be5ddf.1920x1080.jpg?t=1797001377",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5373840,
-      "name": "Bouncery",
-      "description": "Bouncery is an incremental game where you smash grumpy geometric shapes. Fill the board with balls and lasers, drill through giants made of bricks, ascend in both zones and beat Chaos Mode, or shrink it to a corner of your desktop while you work.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373840/995421538589e103f644fbc88bf1eaa939b9a5dc/ss_995421538589e103f644fbc88bf1eaa939b9a5dc.1920x1080.jpg?t=1797069753",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4998040,
-      "name": "BonkLab",
-      "description": "A first-person voxel physics destruction sandbox. Shoot, ignite, blast, and crush test subjects apart voxel by voxel. Fire spreads on its own — one barrel can take the whole lab with it. You pull the trigger, physics does the rest.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998040/f7791904aceef7285066e73776fa028eb3477001/ss_f7791904aceef7285066e73776fa028eb3477001.1920x1080.jpg?t=1797033475",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4928220,
-      "name": "Deliver Lingo",
-      "description": "Receive orders in a foreign language! Then explore the city to find and deliver the required items! This is language immersion for beginners! Voiced by native speaking humans. This game contains no AI generated images, music or voice.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4928220/1bc7e3a8078f04838290154f0306d1741fc2d2ad/ss_1bc7e3a8078f04838290154f0306d1741fc2d2ad.1920x1080.jpg?t=1797893896",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4770630,
-      "name": "Shelf Preservation",
-      "description": "Shelf Preservation is a first-person laboratory organizing game. Sort 6,760 specimen jars, petri dishes, and varioues pieces of laboratory equipment, then unlock upgrades and experimental abilities to bring order to a very unusual mess.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770630/42729d769ed8792f58ca0cbab4bce542b2df6701/ss_42729d769ed8792f58ca0cbab4bce542b2df6701.1920x1080.jpg?t=1797620181",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 4512580,
-      "name": "The Fire Must Be Fed",
-      "description": "A short incremental game about feeding a mysterious fire. Harvest the forest around you and bring it resources, the more you sacrifice, the more power you gain. Unlock devastating fire powers and uncover what the fire really wants.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4512580/db5f7444985505b4866943fadcf24eb81b20145a/ss_db5f7444985505b4866943fadcf24eb81b20145a.1920x1080.jpg?t=1797035899",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4300200,
-      "name": "MineRover: Space Idle",
-      "description": "Start on the Moon with a single rocket, build a fleet of rovers and ship what they mine back to Earth. Expand your base, upgrade your rockets and reach new planets. A cozy space mining idle game that plays itself in the corner of your screen.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4300200/5f657cb30f242d8821b11cd24a18bc26d6b3ebcb/ss_5f657cb30f242d8821b11cd24a18bc26d6b3ebcb.1920x1080.jpg?t=1797875217",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 4026950,
-      "name": "Wacky Drivers",
-      "description": "A chaotic top-down racer where drifting, boosting, and power-ups turn every race into pure madness! Compete in Grand Prix, Arcade, and Time Attack modes across 16 wild stages. Collect cars, use power-ups, and master every track in this fast, fun, and unpredictable arcade racer!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4026950/21b4ba1b92edd50aac464f6f766153e341e2b29b/ss_21b4ba1b92edd50aac464f6f766153e341e2b29b.1920x1080.jpg?t=1797554391",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
       "score": 8
     }
   ]
