@@ -1,13 +1,22 @@
 {
-  "checkedAt": "2026-12-23T01:14:54.709Z",
+  "checkedAt": "2026-12-23T07:18:50.722Z",
   "games": [
+    {
+      "id": 5492430,
+      "name": "Breaking Weather",
+      "description": "Use weather-controlling powers to destroy entire cities to track down the hiders in this chaotic multiplayer hide-and-seek game! Survive, find tokens and conquer areas before time runs out or the weather gets you! The map is fully destructible and no place is safe!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492430/c3b171d65e2af05e67da9fc91abe48dbee7e567f/ss_c3b171d65e2af05e67da9fc91abe48dbee7e567f.1920x1080.jpg?t=1797250121",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 5115510,
       "name": "Gold Defenders",
       "description": "Gather all of the gold in this chaotic dungeon crawler party game! Work solo or as a team to gather up all the gold and store it all in your minecart. Collect, discover, and fight your way through Gold Defenders!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115510/2b3b396dbb6402d5e0fa577508468325a449a8e8/ss_2b3b396dbb6402d5e0fa577508468325a449a8e8.1920x1080.jpg?t=1797454957",
       "firstSeen": "2026-12-13T23:41:20.504Z",
-      "mechanic": "party",
+      "mechanic": "physics",
       "score": 10
     },
     {
@@ -20,6 +29,78 @@
       "score": 10
     },
     {
+      "id": 5478930,
+      "name": "Mutant Farm",
+      "description": "Mutant Farm is a chaotic farming and survival game for 1–4 players. Grow vegetables, build your defenses, turn your crops into mutants and send them to attack your friends. Farm by day, fight by night. Will your farm be the last one standing?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478930/11bd0f1d60355f69e98a357f0c6469b5874581cb/ss_11bd0f1d60355f69e98a357f0c6469b5874581cb.1920x1080.jpg?t=1797425834",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5227190,
+      "name": "The Hero's Road",
+      "description": "Did that tree just take a step? In this online party race for 2–5, one friend hides as a tree. Everyone else dodges traps, baits a swing and bolts for the finish. Swap sides for a rematch, race all seven courses solo or take on the CPU in either role.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5227190/b057922464fe836ea428923b1acf4f18d5d1faae/ss_b057922464fe836ea428923b1acf4f18d5d1faae.1920x1080.jpg?t=1797524239",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5710800,
+      "name": "Jetsam",
+      "description": "Descend into the depths. Loot abandoned stations. Make it back alive. JETSAM is a co-op horror game where your crew salvages wrecks long claimed by the ocean.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5710800/fef18813c572a143227614676583e8f85e6b7307/ss_fef18813c572a143227614676583e8f85e6b7307.1920x1080.jpg?t=1797167096",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5695060,
+      "name": "No More BzZz",
+      "description": "One mosquito ruined your night. The other trillions are about to pay. Go from swatting mosquitoes by hand to blasting massive swarms with ridiculous weapons and building automated death traps. Wipe out every mosquito on Earth in this first-person incremental game for 1–4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695060/b2b9aa1730bf86561c3127ab093bf24c93e50854/ss_b2b9aa1730bf86561c3127ab093bf24c93e50854.1920x1080.jpg?t=1797877940",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5655080,
+      "name": "Space Warehouse: Tidy Up",
+      "description": "Thousands of objects are floating in zero gravity! Catch, sort, and organize everything from futuristic gadgets to adorable aliens. Fill the shelves, clear the chaos, and turn a messy space warehouse into a perfectly organized paradise!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655080/3b1f3bb3d48968db04ae73f2195b11f593ff35ea/ss_3b1f3bb3d48968db04ae73f2195b11f593ff35ea.1920x1080.jpg?t=1797958089",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5647430,
+      "name": "Growing Mr. Lumber",
+      "description": "Grow Mr. Lumber from a tiny sapling into a giant in this incremental game! Spin your axe through the forest, unlock bigger blades and new upgrades, and hire little helpers to chop, farm and research for you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647430/579105698352adcfa5fa667d134890442e03c81a/ss_579105698352adcfa5fa667d134890442e03c81a.1920x1080.jpg?t=1797704660",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5640500,
+      "name": "SPLATTERFIELD",
+      "description": "Shotgun gators. Slice raptors. Hammer-dive a T-Rex. You're a frog, the waves never stop, and after every one you pick cards that make your build stranger and stronger. Play solo or online with up to 3 friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640500/b39f829bf6f6032d201a792c82344138d22adad7/ss_b39f829bf6f6032d201a792c82344138d22adad7.1920x1080.jpg?t=1797635379",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5605150,
+      "name": "Don't Break It",
+      "description": "Control a clumsy elephant one foot at a time across wild, trap-filled maps. Break something or slip up, and you start over! Go solo, or jump into chaotic 4-player online Races and Capture the Flag, complete with proximity voice chat so you can hear your friends scream as you shove them into traps.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605150/832a9737de1094ddc77d02f8ad597be5ce3a47a0/ss_832a9737de1094ddc77d02f8ad597be5ce3a47a0.1920x1080.jpg?t=1797862364",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
       "id": 4827750,
       "name": "Incremensaw",
       "description": "Incremensaw is a relaxing incremental game about mining asteroids. Collect fragments, sell them, buy upgrades, and become even stronger.",
@@ -29,6 +110,15 @@
       "score": 8
     },
     {
+      "id": 5431490,
+      "name": "Chicken Paradise",
+      "description": "Come home for a few days. Stay for the chickens. Start with a flock of 12 in a Korean mountain village, sweep up eggs in a single drag, and decide which to sell and which to hatch. Grow one little coop into a thriving farm across four seasons in this single-player management sim.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5431490/9b13b396659dca44223f68a465ef5980b3fc14ae/ss_9b13b396659dca44223f68a465ef5980b3fc14ae.1920x1080.jpg?t=1797156207",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
       "id": 4547100,
       "name": "Natural Causes",
       "description": "Take a hike with your friends through America's National Forests. Outsmart the wildlife, make camp before dark, and drag each other out of trouble. A cooperative online camping trip for 1–8 players.",
@@ -36,6 +126,15 @@
       "firstSeen": "2026-12-13T23:41:20.504Z",
       "mechanic": "party",
       "score": 7
+    },
+    {
+      "id": 5250610,
+      "name": "Gamble With Your Wife",
+      "description": "You've lost everything but your wife. Scratch lottery tickets and pay off a mysterious loan shark. Better skip the casino: you've got nothing left to bet. Almost nothing.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250610/18a3437676f507a81c4af49af8d8499eb04abb5e/ss_18a3437676f507a81c4af49af8d8499eb04abb5e.1920x1080.jpg?t=1797966058",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5190360,
@@ -326,15 +425,6 @@
       "score": 10
     },
     {
-      "id": 5686430,
-      "name": "Leprechaun Heist",
-      "description": "A third-person co-op brawler heist. It's a quiet day at Kestrel Park mall, until you and your leprechaun friends get an anonymous text: &quot;Get the asset from the mall safe. NOW. Paid in gold.&quot; Smash the mall, fight security, cast spells and escape through portals. Solo or up to 4 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686430/570cae36a39f460750b57f8a9b038b27f3489c67/ss_570cae36a39f460750b57f8a9b038b27f3489c67.1920x1080.jpg?t=1797064372",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
       "id": 5779910,
       "name": "Larp It",
       "description": "Give a talk on a subject you learned about three minutes ago, while your friends throw tomatoes at you. One of you is the larper: no research, just a hack console and a lot of confidence. An improv social deduction game for 3 to 8 players.",
@@ -450,96 +540,6 @@
       "firstSeen": "2026-12-12T18:58:45.767Z",
       "mechanic": "simulator",
       "score": 8
-    },
-    {
-      "id": 4181980,
-      "name": "Mega Raiders",
-      "description": "Fight thousands of enemies alongside your friends, grow stronger together, and unlock new characters and weapons. Craft powerful ultimates to destroy bosses or save a fallen friend. Customize your skill tree to match your playstyle, and survive endless hordes with countless build combinations.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181980/49db4654cdf8e8c87c16ab7c60729af30201bf77/ss_49db4654cdf8e8c87c16ab7c60729af30201bf77.1920x1080.jpg?t=1797010141",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5630530,
-      "name": "Kitty Royale",
-      "description": "Kitty Royale is a chaotic online party game for 4 players. As a cat, you hunt mice, trade them for victory points and buy items. Above all, you swat the other cats: whoever carries mice is a target. And whoever is in the lead gets chased by Granny and her broom.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630530/0309a5728849a6cfdbcb917dcc9c696899d158f7/ss_0309a5728849a6cfdbcb917dcc9c696899d158f7.1920x1080.jpg?t=1797072295",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5630010,
-      "name": "Garage to Factory: Manufacturing Simulator",
-      "description": "Start with one 3D printer in your garage and grow it into a real manufacturing business. Take customer orders, print, laser and mill parts, pack and ship them. Move to a backyard workshop and an industrial hall, set up a CNC mill – every machine needs only a few simple steps.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630010/674dc2c694c51be35606445023531dbfdd23443e/ss_674dc2c694c51be35606445023531dbfdd23443e.1920x1080.jpg?t=1797090547",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5786220,
-      "name": "DRAGGABLE",
-      "description": "Muffin would move the world for Mimi. Help him find a way in Draggable, a charming 2D puzzle-platformer where the interface itself becomes part of the challenge. Drag objects, rethink familiar computer controls, and discover how a little ingenuity can bring two hearts closer.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786220/88e5ecb9e1ad59983842cf2be193e2010639232c/ss_88e5ecb9e1ad59983842cf2be193e2010639232c.1920x1080.jpg?t=1797697031",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5681040,
-      "name": "Deal or Dismember",
-      "description": "An online horror card game for 2 to 6 friends on voice chat, or solo against bots. Draw one card too many, or play it too safe, and the machine takes its cut: an arm, an eye, an ear… then your head. Every wound changes what you see and hear. And the dead come back to rig the deck.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681040/cc5f12e9cf6617308d4d845af8078bb3f70deb61/ss_cc5f12e9cf6617308d4d845af8078bb3f70deb61.1920x1080.jpg?t=1797862386",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5671020,
-      "name": "Kodoko",
-      "description": "A cozy idle companion for the corner of your screen. Manage Kodoko's tiny farm, customize the island your way, and structure your work and break sessions with a built-in Pomodoro timer.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671020/b3f7aa799c8119f32c05ce83d8bd2e9053ae3ce1/ss_b3f7aa799c8119f32c05ce83d8bd2e9053ae3ce1.1920x1080.jpg?t=1797087782",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5304870,
-      "name": "A Little Perspective",
-      "description": "How big is it, really? Resize silhouettes beside familiar objects, lock in your guess, and watch the true scale appear. Play solo or join a private online room for up to 8 players in a visual guessing game full of surprising comparisons.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304870/b47408d829f41246b6436b6a5204622aa53f1310/ss_b47408d829f41246b6436b6a5204622aa53f1310.1920x1080.jpg?t=1797099670",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 3059810,
-      "name": "Plant These Trees",
-      "description": "A dried-up oasis in the desert. Plant grass, bushes, trees and palms until the sand turns green, blast canals with TNT to bring water to the farms, and call the rain at the old Temple. A calm incremental game, alone or in online co-op with up to 8 friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3059810/fa2a390e207a5eee8f11bbb5cbbf34a785339029/ss_fa2a390e207a5eee8f11bbb5cbbf34a785339029.1920x1080.jpg?t=1797100724",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5678270,
-      "name": "PacketFord: Datacenter & Hacking Sim",
-      "description": "A first-person datacenter and hacking sim. Rack servers, run every cable by hand, keep power and cooling under control and your clients online. Then sit down at your workstation and choose: paid penetration tester, or dark-web hacker one trace away from a police raid.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678270/177d3b9c23b769a85522365bc99a3e0757567a15/ss_177d3b9c23b769a85522365bc99a3e0757567a15.1920x1080.jpg?t=1797559987",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5710780,
-      "name": "BAAAD Sheep",
-      "description": "Lead your flock across 13 silly farms and get them home before sunset. But some of your sheep are BAAAD. They look exactly like the others, and the moment you turn your back they shove, bowl, conga and balloon their friends into trouble. Catch them, or play as one.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5710780/e0ca72b88a1a05eebc3b12cccb946edab14502c9/ss_e0ca72b88a1a05eebc3b12cccb946edab14502c9.1920x1080.jpg?t=1797032056",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
-      "score": 10
     }
   ]
 }
