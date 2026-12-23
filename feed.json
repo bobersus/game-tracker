@@ -1,6 +1,42 @@
 {
-  "checkedAt": "2026-12-23T07:18:50.722Z",
+  "checkedAt": "2026-12-23T14:58:21.948Z",
   "games": [
+    {
+      "id": 4745340,
+      "name": "Hi Planet Save The Earth",
+      "description": "Team up in 2-player co-op and smash through robot swarms in a top-down pixel action RPG. Choose from ten heroes, grow stronger after every stage, and take down a boss at the end of each comic-book chapter.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745340/0a71bcea5153d1fb472d7df70447055caf47a944/ss_0a71bcea5153d1fb472d7df70447055caf47a944.1920x1080.jpg?t=1797229675",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4255870,
+      "name": "What Happened to Penelope Rose?",
+      "description": "Explore an abandoned mansion, solve puzzles, find secrets, and discover what happened to Penelope Rose in this 2D mystery adventure.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4255870/40fbf8f43de0133a2dd27a26486862801345273d/ss_40fbf8f43de0133a2dd27a26486862801345273d.1920x1080.jpg?t=1797222974",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4062840,
+      "name": "Pigmarines",
+      "description": "Pigmarines is a 2–10 player online social deduction game where players blend in among the passengers aboard the same submarine, sabotage, hunt down traitors, and decide who to trust or betray before the ship sinks.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4062840/8e77dd1105301ba1b41cbb47e646e71af07feff7/ss_8e77dd1105301ba1b41cbb47e646e71af07feff7.1920x1080.jpg?t=1797245975",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 3774220,
+      "name": "Goldrot",
+      "description": "A roguelite tower defense where every shot costs resources. Build production chains, manage your settlement, and keep your defenses supplied to survive increasingly dangerous Viking raids.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3774220/ce01c7af9427e6d36958663eb844dec9b91b3217/ss_ce01c7af9427e6d36958663eb844dec9b91b3217.1920x1080.jpg?t=1797701381",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
     {
       "id": 5492430,
       "name": "Breaking Weather",
@@ -29,6 +65,15 @@
       "score": 10
     },
     {
+      "id": 5796680,
+      "name": "Goat Buffet",
+      "description": "Goat Buffet is a cozy-chaotic incremental game about a herd of hungry goats. Let your goats loose on an island and watch them eat everything, from grass and fences to ships and rockets! Sharpen their teeth, grow the herd, then turn them into absurd machines of destruction!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796680/a406994cc31bc4bbac4d2a9bd89941a4bf6efed2/ss_a406994cc31bc4bbac4d2a9bd89941a4bf6efed2.1920x1080.jpg?t=1797347343",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
       "id": 5478930,
       "name": "Mutant Farm",
       "description": "Mutant Farm is a chaotic farming and survival game for 1–4 players. Grow vegetables, build your defenses, turn your crops into mutants and send them to attack your friends. Farm by day, fight by night. Will your farm be the last one standing?",
@@ -45,6 +90,42 @@
       "firstSeen": "2026-12-13T23:41:20.504Z",
       "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5833100,
+      "name": "Money Making Milkers",
+      "description": "Run an incremental milk farm with your own personal cowgirl Anna. Play with her boobs to watch her lactate and collect milk. The more your farm grows the more her boobs grow! Watch Anna grow to planetary scale!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833100/cfb7cb87235a6e16e5d873c5320d794199b9c2c1/ss_cfb7cb87235a6e16e5d873c5320d794199b9c2c1.1920x1080.jpg?t=1798026127",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5796990,
+      "name": "Pup Nook",
+      "description": "Pup Nook is a cozy little nook with a pup, right on your desktop. Pet your fluffy friend, play with toys and earn hearts just by spending time together, then decorate the room with rugs, lamps, wallpapers and more!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796990/64ed453941f7b5b4ba73507591cb725116719814/ss_64ed453941f7b5b4ba73507591cb725116719814.1920x1080.jpg?t=1797525859",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5796290,
+      "name": "Handle With Karma",
+      "description": "50,000 parcels, one belt, one scanner. Work through the pile in the store, scan in the hall, load the lorries at the ramp, and turn your depot into a machine one upgrade at a time. What you do with the special parcels decides how it ends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796290/ab216f03436cdd3c82152c36ca801de79ce6a77a/ss_ab216f03436cdd3c82152c36ca801de79ce6a77a.1920x1080.jpg?t=1797178980",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5771710,
+      "name": "Digging A Hole In A Sandbox",
+      "description": "Locked in a park at night with a shovel, you dig down through the sandbox, sell what you haul up to a shady cat in a red van, and buy upgrades and dynamite to go deeper. At the bottom, the hole will humble you, or you will humble it.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771710/63f322c79c635023b97916422ad684aa6aa0de57/ss_63f322c79c635023b97916422ad684aa6aa0de57.1920x1080.jpg?t=1797158675",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5710800,
@@ -126,6 +207,24 @@
       "firstSeen": "2026-12-13T23:41:20.504Z",
       "mechanic": "party",
       "score": 7
+    },
+    {
+      "id": 5786890,
+      "name": "Tidevand: A Cozy Fishing Adventure",
+      "description": "Inherit Grandma's old pier and fish your way across a cozy pixel-art world. Cast, fight and toss fish into the air for combos, sail out to the deep sea, dive for treasure, take a submarine into the abyss – and uncover the secret of the north.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786890/9d61590466839dc796285c43e2ec983352c078fe/ss_9d61590466839dc796285c43e2ec983352c078fe.1920x1080.jpg?t=1797935632",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5736580,
+      "name": "NEON BLOOM: Desk Terrarium",
+      "description": "A pixel-art diorama of a drowned neon city that lives above your taskbar. Real-time skies, rain and seasonal events, residents with daily routines, plants that take days to bloom, neon signs you write yourself, a focus lantern and a lofi radio that writes its songs as it plays.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5736580/d62b70d5a176deb0ad60d3eaffcf7a6cb00d2977/ss_d62b70d5a176deb0ad60d3eaffcf7a6cb00d2977.1920x1080.jpg?t=1797588708",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5250610,
@@ -258,15 +357,6 @@
       "name": "Sort Them Sheep",
       "description": "You're a Border Collie and your job is to sort 10,000 colorful sheep. Yep, 10,000! Explore a cozy world, guide huge flocks of sheep back to their pens, learn some cool new tricks and enjoy watching all that chaos slowly turn into order.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786700/421b1eb3ac46605f7dbce178cf5b0e81ce0eef04/ss_421b1eb3ac46605f7dbce178cf5b0e81ce0eef04.1920x1080.jpg?t=1797775513",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5785070,
-      "name": "Loon Air: The Rescue Team",
-      "description": "Take the controls of a little red-and-white seaplane and join Loon Air, a tiny air service on a quiet Canadian lake. Deliver the mail, drop supplies, put out forest fires and bring everyone home. No crashes, no fails — just cozy flying around the world.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785070/f0efe5c55fe8727c2917dcb6170bcce3b6540883/ss_f0efe5c55fe8727c2917dcb6170bcce3b6540883.1920x1080.jpg?t=1797057280",
       "firstSeen": "2026-12-13T07:55:46.165Z",
       "mechanic": "simulator",
       "score": 8
@@ -419,7 +509,7 @@
       "id": 5782270,
       "name": "Big Meteor Problem",
       "description": "A 1,000,000 m³ meteor crashed into the desert. The company sent you to clean it up. All they gave you was a hammer. Dig solo or in online co-op for up to 4 players, sell the rocks, build your robot army and call in air strikes. So what’s inside the meteor?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782270/9725e8ad8d39619352995ed3b02c79fc011a8ee7/ss_9725e8ad8d39619352995ed3b02c79fc011a8ee7.1920x1080.jpg?t=1797509235",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782270/9725e8ad8d39619352995ed3b02c79fc011a8ee7/ss_9725e8ad8d39619352995ed3b02c79fc011a8ee7.1920x1080.jpg?t=1798029059",
       "firstSeen": "2026-12-12T18:58:45.767Z",
       "mechanic": "party",
       "score": 10
@@ -449,96 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768010/618c1ddd03bd70fc3dbc570ab1704a2bb3a06159/ss_618c1ddd03bd70fc3dbc570ab1704a2bb3a06159.1920x1080.jpg?t=1797506945",
       "firstSeen": "2026-12-12T18:58:45.767Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5765420,
-      "name": "WillowLeaf Apothecary",
-      "description": "Run a village infirmary in a cozy fantasy management sim. Gather rare ingredients on Arcane Gathering journeys, craft remedies in hands-on minigames, treat townsfolk, and hire helpers. Grow beyond the infirmary to open a spa, a tavern and inn, and the Moonlight Tea House.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5765420/df3506c7bdecf5589c3e10094424cb6f30addb8d/ss_df3506c7bdecf5589c3e10094424cb6f30addb8d.1920x1080.jpg?t=1797538042",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5734640,
-      "name": "Nostalgia 90s Room: Cozy Tidy Up",
-      "description": "Step back into the 90s in a cozy, nostalgic tidying and sorting game. Clean messy rooms, organize retro belongings, discover forgotten childhood treasures and enjoy the satisfying feeling of turning cluttered spaces into cozy little havens. Relax, unwind and relive the nostalgia!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734640/4e8f840a2cb1f313d437fe5b934ab043dbda3d1a/ss_4e8f840a2cb1f313d437fe5b934ab043dbda3d1a.1920x1080.jpg?t=1797938839",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5714580,
-      "name": "Polar Peril",
-      "description": "Polar Peril is a block pushing puzzle adventure that taps into the nostalgic appeal of the Game Boy Color. After a perilous snow storm, you must push, slide &amp; dive your way through arctic mazes so you can mail a very important letter.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5714580/31217d3027de1146e39c5938271b0d50f1244e26/ss_31217d3027de1146e39c5938271b0d50f1244e26.1920x1080.jpg?t=1797099669",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5675490,
-      "name": "Woolhearth",
-      "description": "Raise fluffy sheep, wash and spin their wool, dye it in soft pastel colors and knit cozy sweaters – then sell everything in a little yarn shop you decorate yourself. A gentle, no-stress game about handmade wool, from the first fleece to the Wool Festival.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675490/7a3c524e154fae47e3e7b27f4c3e9eb5a718d2a7/ss_7a3c524e154fae47e3e7b27f4c3e9eb5a718d2a7.1920x1080.jpg?t=1797868939",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5651500,
-      "name": "Nightmare’s Merchant",
-      "description": "Run The Far Corners, a curio shop in Runeport where Investigators and Cultists both come to buy. Stock the shelves, set prices, make change by hand and keep rivals apart. Every sale tips the balance, and five endings show whose shop you became.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651500/072fee3e766d5952fe90d1ea663707afe153ab70/ss_072fee3e766d5952fe90d1ea663707afe153ab70.1920x1080.jpg?t=1797092797",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5618090,
-      "name": "Barely Roadworthy",
-      "description": "Run your own shop in an underground station. Order supplies, stock shelves and serve customers passing through. Expand your business, furnish the shop and hire robot workers. Beyond the counter, drones move through the tunnels. Not all stock needs to be ordered.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618090/5dbd685b3d4eeb5911bc274e05fedc903bb6b6f3/ss_5dbd685b3d4eeb5911bc274e05fedc903bb6b6f3.1920x1080.jpg?t=1797796615",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5615610,
-      "name": "Good Enough Mining Co.",
-      "description": "Dig into a mountain of millions of stone cubes, haul them to the smasher and grow a hand-dug pit into a roaring factory of belts, washers, smelters and trucks. Physics-driven chaos for 1 to 4 players in co-op. Twenty gems are hidden somewhere in the rock. Find them all.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615610/4c71139d06eb39a6bc313c8d5cafb1dc8b60a47f/ss_4c71139d06eb39a6bc313c8d5cafb1dc8b60a47f.1920x1080.jpg?t=1797198257",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5600000,
-      "name": "Idle Locker",
-      "description": "An idle storage-auction game: bid on abandoned lockers, cut the lock and see what's inside. Flip the finds and hire a crew that keeps bidding and selling offline, up to 18 hours with upgrades. Fill a 707-piece collection, from garden gnomes to doubloons. Pay once: no ads, no microtransactions.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600000/86ff474abceee38e270b6386b879d0406a839af6/ss_86ff474abceee38e270b6386b879d0406a839af6.1920x1080.jpg?t=1797968558",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5439850,
-      "name": "Cotton plantation",
-      "description": "Start with a pair of gloves in this first-person incremental game. Pick cotton, sell it by the bucket, and spend your earnings on talents. Unlock curious machines and mysterious tools as you pick field after field clean. Your goal: harvest 10 million cotton plants!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439850/87a87f3a6dd77809d818380e7ea5bcc92afd6acb/ss_87a87f3a6dd77809d818380e7ea5bcc92afd6acb.1920x1080.jpg?t=1797232265",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5298060,
-      "name": "Cheongwol: Paranormal Archives",
-      "description": "In Cheongwol, where spirits live among humans, a struggling photographer strikes a dangerous bargain with an eight-tailed fox seeking her ninth tail. Capture the uncanny and grow closer to Jang Sehee in this modern fantasy romance visual novel.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5298060/d5c4491437e709b4bd0c28252f34ca6087a20440/ss_d5c4491437e709b4bd0c28252f34ca6087a20440.1920x1080.jpg?t=1797923590",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "simulator",
       "score": 8
     }
   ]
