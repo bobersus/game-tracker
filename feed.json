@@ -1,6 +1,78 @@
 {
-  "checkedAt": "2026-12-23T14:58:21.948Z",
+  "checkedAt": "2026-12-23T20:33:11.029Z",
   "games": [
+    {
+      "id": 5587700,
+      "name": "Squeeze the Day",
+      "description": "Run a juice shop where the fruit fights back! Hunt fruit monsters, haul the pieces to the blender and serve customers before they lose patience. Kick out thieves and take down giant fruit. Play solo or team up with up to three friends, online or on one PC.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587700/4de31523c9f96b46623f9c001118826d6116418a/ss_4de31523c9f96b46623f9c001118826d6116418a.1920x1080.jpg?t=1797233654",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "incremental",
+      "score": 10
+    },
+    {
+      "id": 5573100,
+      "name": "After Party Tidy Up",
+      "description": "There’s a car in the pool and a horse on the roof. The party is over and the villa is wrecked. Pick up, sort and put back over 6,000 items, at your own pace, with no timer. Just chaos slowly turning into order.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573100/3bb478e14178d8adebaf12a4f0569936f3d2e6e4/ss_3bb478e14178d8adebaf12a4f0569936f3d2e6e4.1920x1080.jpg?t=1797929380",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 5270330,
+      "name": "SNATCH & BETRAY",
+      "description": "One step from base. Your friend shoves you into a crocodile's jaws and steals your coin. That's Snatch &amp; Betray! A turn-based board game for 2–4 players. Reveal tiles, dodge traps, steal gold and haul it back to base. Remember: it's not who finds the gold that wins, it's who gets away with it!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270330/4b2aace2a9e646d89e0e3d6c6db8df862eb1b0a7/ss_4b2aace2a9e646d89e0e3d6c6db8df862eb1b0a7.1920x1080.jpg?t=1798024650",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5775190,
+      "name": "Hop Shop",
+      "description": "A cozy first-person sorting game where the stock won't sit still. Tip out a crate of hat-wearing critters, shelve them by kind and colour before they hop away, keep the customers happy, and take your little shop from a high street to the open sea. Solo, or online co-op for up to 4.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5775190/deab63b4f3db399698a71b0707e7caaff53846e6/ss_deab63b4f3db399698a71b0707e7caaff53846e6.1920x1080.jpg?t=1797230594",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5596320,
+      "name": "Till the Field",
+      "description": "A cozy game based on an old fable: dig up a field, first with a teaspoon, later with oxen and a farm full of helpers. No time pressure, no way to lose. Just flowers to the horizon, headstrong animals and a father who tells stories on the bench at dusk.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596320/01122a5282a1618924b9c5f6c94dbf53f885276f/ss_01122a5282a1618924b9c5f6c94dbf53f885276f.1920x1080.jpg?t=1797750490",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5536010,
+      "name": "Prove Him Wrong",
+      "description": "You bought an old house with your last money... and you made a bet with a friend that you would turn this house into a GOLDEN HOUSE in a short time. Buy items at the flea market. Put them up for auction. Use the money you earn to buy a golden toilet and other furniture. Prove your friend wrong.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536010/4a584672ef500638d4029765aaf3fff7b666c9e0/ss_4a584672ef500638d4029765aaf3fff7b666c9e0.1920x1080.jpg?t=1797240224",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5483580,
+      "name": "Magical Potion Shop",
+      "description": "Manage a cozy shop, craft potions, grow ingredients, buy upgrades, serve customers.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483580/88aa6cf87aa10cdd894693aee3a618e82712d8c8/ss_88aa6cf87aa10cdd894693aee3a618e82712d8c8.1920x1080.jpg?t=1797209030",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5453400,
+      "name": "Sheep Farm Desktop Companion",
+      "description": "An desktop companion game about owning and running your own sheep farm. Typing and mouse presses grow grass that allows sheep to grow wool",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453400/fb237925f1238fd166a0a97e4ad2156cc8c69ee5/ss_fb237925f1238fd166a0a97e4ad2156cc8c69ee5.1920x1080.jpg?t=1797735129",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
     {
       "id": 4745340,
       "name": "Hi Planet Save The Earth",
@@ -9,6 +81,51 @@
       "firstSeen": "2026-12-14T11:00:31.447Z",
       "mechanic": "physics",
       "score": 8
+    },
+    {
+      "id": 4062840,
+      "name": "Pigmarines",
+      "description": "Pigmarines is a 2–10 player online social deduction game where players blend in among the passengers aboard the same submarine, sabotage, hunt down traitors, and decide who to trust or betray before the ship sinks.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4062840/8e77dd1105301ba1b41cbb47e646e71af07feff7/ss_8e77dd1105301ba1b41cbb47e646e71af07feff7.1920x1080.jpg?t=1797245975",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5716200,
+      "name": "Speckling",
+      "description": "A cozy desktop companion: a Speckling is a pet in a terrarium above your taskbar. Every particle is simulated, so shape its world however you like. Pour seeds, fill ponds, build homes, watch it play and visit other players' terrariums. It grows as you use your computer, without getting in your way.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5716200/952631eb55aa399c253f4f73cafd4747b93073de/ss_952631eb55aa399c253f4f73cafd4747b93073de.1920x1080.jpg?t=1797989528",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5669400,
+      "name": "Quietbloom Flowers",
+      "description": "Become the owner of a small flower shop. Buy materials, choose and arrange each piece, then wrap bouquets with paper and ribbon for customers. Check the newsletter for trending flowers and create your shop's signature products. As your shop rating rises, new materials and stories unlock.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669400/a0c340bdf5dbb8934e7473fa5b07b97f8e3a23aa/ss_a0c340bdf5dbb8934e7473fa5b07b97f8e3a23aa.1920x1080.jpg?t=1797236002",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5391330,
+      "name": "Grave Odds",
+      "description": "Roll dice, buy game changing relics and create mind bending synergies to twist the grave odds in your favour. Trapped in endless torment, the only way to escape is to defeat a gauntlet of cursed enemies and break free from the casino.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391330/6800a6402560237804c032a1223f364c220c4543/ss_6800a6402560237804c032a1223f364c220c4543.1920x1080.jpg?t=1797520938",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5282060,
+      "name": "Fashion Mall Story",
+      "description": "A stylish fashion mall management simulator.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282060/e1afb8b302302cb14e2a4d47859ac76a0b6df433/ss_e1afb8b302302cb14e2a4d47859ac76a0b6df433.1920x1080.jpg?t=1797222394",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 4255870,
@@ -20,13 +137,13 @@
       "score": 6
     },
     {
-      "id": 4062840,
-      "name": "Pigmarines",
-      "description": "Pigmarines is a 2–10 player online social deduction game where players blend in among the passengers aboard the same submarine, sabotage, hunt down traitors, and decide who to trust or betray before the ship sinks.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4062840/8e77dd1105301ba1b41cbb47e646e71af07feff7/ss_8e77dd1105301ba1b41cbb47e646e71af07feff7.1920x1080.jpg?t=1797245975",
+      "id": 5683420,
+      "name": "Cyberdeck: Runtime",
+      "description": "An incremental cyberpunk hacking game. Your programs break corporate ICE on their own while you decide what to overclock and when to jack out with the take. Something moved into your deck before you did, and it has plans for the corps.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5683420/3d8933debeae52e1a69e487d69ec7002d23470bc/ss_3d8933debeae52e1a69e487d69ec7002d23470bc.1920x1080.jpg?t=1797713897",
       "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "party",
-      "score": 6
+      "mechanic": "incremental",
+      "score": 5
     },
     {
       "id": 3774220,
@@ -230,7 +347,7 @@
       "id": 5250610,
       "name": "Gamble With Your Wife",
       "description": "You've lost everything but your wife. Scratch lottery tickets and pay off a mysterious loan shark. Better skip the casino: you've got nothing left to bet. Almost nothing.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250610/18a3437676f507a81c4af49af8d8499eb04abb5e/ss_18a3437676f507a81c4af49af8d8499eb04abb5e.1920x1080.jpg?t=1797966058",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250610/18a3437676f507a81c4af49af8d8499eb04abb5e/ss_18a3437676f507a81c4af49af8d8499eb04abb5e.1920x1080.jpg?t=1798047701",
       "firstSeen": "2026-12-13T23:41:20.504Z",
       "mechanic": "physics",
       "score": 6
@@ -392,7 +509,7 @@
       "id": 5630970,
       "name": "TCG Gamer Life",
       "description": "Work, eat, sleep... and go pro. Live a cozy pixel life in Shufflebrook while you rip booster packs, build decks and duel your way from Wednesday Shop Night to the Shufflebrook Championship. Collect every card, make friends, find love and become a Legend.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630970/9763801d7a02bcf6f670f41214fb9068955e1960/ss_9763801d7a02bcf6f670f41214fb9068955e1960.1920x1080.jpg?t=1797602226",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630970/9763801d7a02bcf6f670f41214fb9068955e1960/ss_9763801d7a02bcf6f670f41214fb9068955e1960.1920x1080.jpg?t=1798038938",
       "firstSeen": "2026-12-13T07:55:46.165Z",
       "mechanic": "physics",
       "score": 8
@@ -422,123 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194270/03a4dbe6a836e5d10c935091251d5b97a980c3f4/ss_03a4dbe6a836e5d10c935091251d5b97a980c3f4.1920x1080.jpg?t=1797671106",
       "firstSeen": "2026-12-13T07:55:46.165Z",
       "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4773510,
-      "name": "BoQiong: Warlords Vie for the Realm",
-      "description": "BoQiong: Warlords Vie for the Realm is a light online strategy game for 2–4 players set in the Three Kingdoms. Recruit officers and items, negotiate, trade, ally or betray, and roll ancient BoQiong dice to turn the tide and unite the realm.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773510/395d62284db653ddb011d3573ab4ec8b99942b84/ss_395d62284db653ddb011d3573ab4ec8b99942b84.1920x1080.jpg?t=1797132969",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 3844050,
-      "name": "Keycap Rogue",
-      "description": "Keycap Rogue is a casual side-scrolling roguelite where you power up your keyboard with keycaps. Type words to defeat swarming enemies, level up, and collect keycaps to upgrade your keyboard. Then take your upgraded keyboard into battle and clear even more stages.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844050/e9d51dc4d9cf2ad2d2248f8952c44715ce079ec0/ss_e9d51dc4d9cf2ad2d2248f8952c44715ce079ec0.1920x1080.jpg?t=1797138945",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5576820,
-      "name": "Illness",
-      "description": "Illness is an experimental first-person game set in a strange hospital. Choose one of a hundred real diseases and test your immune system solo. Or team up with other patients in 1–4 player co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5576820/1488a82dcd18b8433d9e8a7293ab65bc855aa036/ss_1488a82dcd18b8433d9e8a7293ab65bc855aa036.1920x1080.jpg?t=1797858207",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5095820,
-      "name": "Definitely Not A Chameleon",
-      "description": "Definitely Not A Chameleon is a chaotic 2-10 player hide-and-seek game where sneaky Chameleons blend in and disguise themselves while hungry Snakes hunt them down. Hide smart, chase hard, and trust absolutely nothing with eyes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095820/762678f1d510296ac90ca42612197ae4bcd3032a/ss_762678f1d510296ac90ca42612197ae4bcd3032a.1920x1080.jpg?t=1797109339",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 4336800,
-      "name": "Data Center Tycoon",
-      "description": "Sell your first server before you own a rack. Build a hosting company from a garage workbench in this top-down management sim. Set your prices, ship servers, and expand into halls you have to power, cool, and keep online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4336800/f8a3adb6152dc431f8ac995f6f3c560762336034/ss_f8a3adb6152dc431f8ac995f6f3c560762336034.1920x1080.jpg?t=1797529605",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5792360,
-      "name": "Don't Lowball My Art",
-      "description": "You have 3 minutes to draw today's theme. Then AI customers try to lowball your art. Haggle in your own words, typed or spoken: critics, misers and collectors all want to hear different things. Pay off the loan shark before the interest piles up. All AI runs on your PC.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792360/4cdb8d07aa7d1ba7195b7ade241886d89bc859ef/ss_4cdb8d07aa7d1ba7195b7ade241886d89bc859ef.1920x1080.jpg?t=1797468235",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5789270,
-      "name": "Hamstrr: Run & Roam",
-      "description": "A cosy hamster life sim. Adopt a hamster and care for it in real time, play 81 mini-games together, roll through 50 floors of Super Squeak Ball, and build a hutch city of tubes and towers from more than 2,000 parts. It even keeps you company on your desktop.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789270/0d7904647e0371b81c06fe6de3988388c99b79ff/ss_0d7904647e0371b81c06fe6de3988388c99b79ff.1920x1080.jpg?t=1797407144",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5677220,
-      "name": "Cult Compound",
-      "description": "You are the beloved leader of a wonderful cult, but you're wanted by the feds for counterfeiting, drug trafficking and other nasty accusations. When the feds show up to raid your compound, your disciples are ready to die for the cause. Only you can guide them to victory.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677220/aa21d033481bf69b025e0ea83979d463cbbae855/ss_aa21d033481bf69b025e0ea83979d463cbbae855.1920x1080.jpg?t=1797128317",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5810640,
-      "name": "Baby Go Boom Boom!!!",
-      "description": "Baby Go Boom Boom!!! is a 1-4 player co-op platformer where the baby is a bomb! Pass it, catch it and get it to the flag before it gets too fussy. If it touches anything but hands, BOOM! Race through 16+ courses, beat a giant duck and blame your friends. Solo? The Sitter's got you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810640/28d7ab63f7b0febf66f97e39000141eb687fc159/ss_28d7ab63f7b0febf66f97e39000141eb687fc159.1920x1080.jpg?t=1797829354",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5782270,
-      "name": "Big Meteor Problem",
-      "description": "A 1,000,000 m³ meteor crashed into the desert. The company sent you to clean it up. All they gave you was a hammer. Dig solo or in online co-op for up to 4 players, sell the rocks, build your robot army and call in air strikes. So what’s inside the meteor?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782270/9725e8ad8d39619352995ed3b02c79fc011a8ee7/ss_9725e8ad8d39619352995ed3b02c79fc011a8ee7.1920x1080.jpg?t=1798029059",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5779910,
-      "name": "Larp It",
-      "description": "Give a talk on a subject you learned about three minutes ago, while your friends throw tomatoes at you. One of you is the larper: no research, just a hack console and a lot of confidence. An improv social deduction game for 3 to 8 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5779910/c8f2bcdfcc8c9f8f903245e053a0a25e7f6619a1/ss_c8f2bcdfcc8c9f8f903245e053a0a25e7f6619a1.1920x1080.jpg?t=1797891503",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5786020,
-      "name": "Duck Factory",
-      "description": "An incremental cleanup game, tedious until it isn't. A storm flooded the world's biggest rubber duck factory, leaving five million ducks behind. Start with two ducks at a time, upgrade your equipment, buy robots, vacuums and cannons, and discover why this factory isn't quite what it seems.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786020/59ccd656c3ca92514020179125230be2bbdc7027/ss_59ccd656c3ca92514020179125230be2bbdc7027.1920x1080.jpg?t=1797956136",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5768010,
-      "name": "28800 Ducks",
-      "description": "In January 1992, a cargo container spilled 28,800 bath toys into the Pacific. In this first-person incremental, every one of them is a duck, and every one is yours. Scoop them up, sell them at the dock, buy a bigger boat, and watch the counter climb to 28,800.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5768010/618c1ddd03bd70fc3dbc570ab1704a2bb3a06159/ss_618c1ddd03bd70fc3dbc570ab1704a2bb3a06159.1920x1080.jpg?t=1797506945",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "incremental",
       "score": 8
     }
   ]
