@@ -1,6 +1,87 @@
 {
-  "checkedAt": "2026-12-22T21:04:38.161Z",
+  "checkedAt": "2026-12-23T01:14:54.709Z",
   "games": [
+    {
+      "id": 5115510,
+      "name": "Gold Defenders",
+      "description": "Gather all of the gold in this chaotic dungeon crawler party game! Work solo or as a team to gather up all the gold and store it all in your minecart. Collect, discover, and fight your way through Gold Defenders!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115510/2b3b396dbb6402d5e0fa577508468325a449a8e8/ss_2b3b396dbb6402d5e0fa577508468325a449a8e8.1920x1080.jpg?t=1797454957",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 4944050,
+      "name": "UPWASH",
+      "description": "You've been hired to wash the windows of a resort hotel. One small detail: it's 10,000 floors tall. Start with nothing but a dish sponge, team up with up to 3 friends, upgrade your tools and skills, and turn a boring job into absolute chaos by strapping C4 to your coworker's back.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944050/3ea212e17a46a09acefe2be9ca0a52df0f0c44bf/ss_3ea212e17a46a09acefe2be9ca0a52df0f0c44bf.1920x1080.jpg?t=1797584727",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 4827750,
+      "name": "Incremensaw",
+      "description": "Incremensaw is a relaxing incremental game about mining asteroids. Collect fragments, sell them, buy upgrades, and become even stronger.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4827750/410645317431a310a1ac2b2087f78835eea1601e/ss_410645317431a310a1ac2b2087f78835eea1601e.1920x1080.jpg?t=1797556227",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4547100,
+      "name": "Natural Causes",
+      "description": "Take a hike with your friends through America's National Forests. Outsmart the wildlife, make camp before dark, and drag each other out of trouble. A cooperative online camping trip for 1–8 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4547100/3fdf087f375cd8f3ee08ab4c62383574280585c7/ss_3fdf087f375cd8f3ee08ab4c62383574280585c7.1920x1080.jpg?t=1797215627",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5190360,
+      "name": "Anima PlayDEX",
+      "description": "Create your own Animas in the Lab or draw them by hand, build your Dex and play with them in 60+ minigames and nine Big Games: racing, mech fights, board parties, sports, adventures and more. Solo, with up to 4 players on one screen, or online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/2ba15ff64ec06e767517fb5933bf8960541be23b/ss_2ba15ff64ec06e767517fb5933bf8960541be23b.1920x1080.jpg?t=1797167051",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5127480,
+      "name": "Blue Water Builders",
+      "description": "Blue Water Builders is a shipyard management and shipbuilding game set during the golden age of industry. Design, build, launch and manage your own fleet as you take a small shipyard from its humble beginnings to a major force in the world of shipbuilding. So, how far will you take your shipyard?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127480/8e2ee451a58b18fa780f4ccab821a1cb2a49b101/ss_8e2ee451a58b18fa780f4ccab821a1cb2a49b101.1920x1080.jpg?t=1797408660",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 4163100,
+      "name": "Temple Loot: Egypt 1943",
+      "description": "Cooperative extraction FPS playable with up to 4 players. Work together to loot ancient tombs guarded by the German army, then betray your allies if necessary to make it out alive.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4163100/3a8b845eca8436e6f96bae489d2eb05ce88fef4f/ss_3a8b845eca8436e6f96bae489d2eb05ce88fef4f.1920x1080.jpg?t=1797195736",
+      "firstSeen": "2026-12-13T23:41:20.504Z",
+      "mechanic": "party",
+      "score": 5
+    },
+    {
+      "id": 5788800,
+      "name": "Crane Operator",
+      "description": "You are the crane operator. The scale must not tip. The ingots are getting heavier. The truck is late. Steer a swinging load into the right bucket, stack 100 buildings with a magnet, and smash them with a wrecking ball when nobody's looking. Health and safety would not approve.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788800/3254ee119536cbac0ffa78964dec097daf14b043/ss_3254ee119536cbac0ffa78964dec097daf14b043.1920x1080.jpg?t=1797365370",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "physics",
+      "score": 10
+    },
+    {
+      "id": 5781860,
+      "name": "Shhh! Babanne's Junkyard",
+      "description": "Babanne is asleep on top of a mountain of junk worth a fortune. Sneak in with up to 4 friends, dig for treasure, build ridiculous contraptions and sell everything… just DON'T wake her up. If she catches you, you're going on the clothesline.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/4ec43f3dc4cfd39796cc5d8eb2058e7ee082690c/ss_4ec43f3dc4cfd39796cc5d8eb2058e7ee082690c.1920x1080.jpg?t=1797163030",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 5736850,
       "name": "Bad Soil",
@@ -35,7 +116,79 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4243030/5d75fc19f7eb48768cb24f92abe167f56d22ab36/ss_5d75fc19f7eb48768cb24f92abe167f56d22ab36.1920x1080.jpg?t=1797809938",
       "firstSeen": "2026-12-13T07:55:46.165Z",
       "mechanic": "incremental",
-      "score": 9
+      "score": 10
+    },
+    {
+      "id": 5823570,
+      "name": "Survival Tidy Up",
+      "description": "Sort supplies and rebuild furniture in a first-person game set in a firehouse shelter. Search eight rooms across two floors for 262 scattered parts. Put 31 pieces of furniture back together, from a 15-part sofa to a workbench, as you clear the floors and fill the shelves.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823570/87f687388bced8a8870d5968c3fca30a5accb78b/ss_87f687388bced8a8870d5968c3fca30a5accb78b.1920x1080.jpg?t=1797479833",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5813440,
+      "name": "Gnome Gnomeson's Shenanigans",
+      "description": "The shelves are empty, over 5,000 gnomes are on the loose, and chaos is everywhere! Gnome Gnomeson's Shenanigans blends cozy organizing with playful mayhem as you catch mischievous little gnomes and find a proper home for each of them. Embrace the chaos and tidy up at your own pace.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5813440/55bc2babce1bfaf69b2e45801338ff744eef24ae/ss_55bc2babce1bfaf69b2e45801338ff744eef24ae.1920x1080.jpg?t=1797115645",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5790520,
+      "name": "Desktop Dig",
+      "description": "Tiny archeologists camp on your real desktop wallpaper and dig down through six layers of history while you work. Free 479 hand-drawn finds, build a museum and a village from the bricks you dig up, and come back to see what your crew found.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5790520/ae285390d3109ca32e01b328f2e6c7b978d3d635/ss_ae285390d3109ca32e01b328f2e6c7b978d3d635.1920x1080.jpg?t=1797110817",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5788310,
+      "name": "Santa’s Candy Factory Rampage",
+      "description": "At the North Pole, you have to catch your candy first! The reindeer just dropped off a sleighload of magical piñatas, and they’re running wild on the factory floor. Play as Santa, knock the candy out of them, and pack it into Christmas gifts for the kids.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788310/65904406e579bd57d36f3206bf67d11bcf4769e4/ss_65904406e579bd57d36f3206bf67d11bcf4769e4.1920x1080.jpg?t=1797849994",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5786700,
+      "name": "Sort Them Sheep",
+      "description": "You're a Border Collie and your job is to sort 10,000 colorful sheep. Yep, 10,000! Explore a cozy world, guide huge flocks of sheep back to their pens, learn some cool new tricks and enjoy watching all that chaos slowly turn into order.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786700/421b1eb3ac46605f7dbce178cf5b0e81ce0eef04/ss_421b1eb3ac46605f7dbce178cf5b0e81ce0eef04.1920x1080.jpg?t=1797775513",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5785070,
+      "name": "Loon Air: The Rescue Team",
+      "description": "Take the controls of a little red-and-white seaplane and join Loon Air, a tiny air service on a quiet Canadian lake. Deliver the mail, drop supplies, put out forest fires and bring everyone home. No crashes, no fails — just cozy flying around the world.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785070/f0efe5c55fe8727c2917dcb6170bcce3b6540883/ss_f0efe5c55fe8727c2917dcb6170bcce3b6540883.1920x1080.jpg?t=1797057280",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5782790,
+      "name": "Mini Golf Park",
+      "description": "Build a mini golf course, and watch your visitors play it. Start with a pickup truck of junk on a back lot behind a diner and work your way to hosting the County Open. Meet unique characters who help you on your way.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782790/2a682dc4741f80f982c6604e0a1255000894f17d/ss_2a682dc4741f80f982c6604e0a1255000894f17d.1920x1080.jpg?t=1797713313",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5776550,
+      "name": "Petit Cactus",
+      "description": "Play as a cute little cactus on a wholesome desert adventure! Collect water buckets, solve cozy platforming puzzles across 40 levels, and help thirsty desert plants bloom while unlocking fun, real-world plant facts.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776550/4850b4611713733450bb7a5e8a2593ce1ebd33c3/ss_4850b4611713733450bb7a5e8a2593ce1ebd33c3.1920x1080.jpg?t=1797800179",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "physics",
+      "score": 8
     },
     {
       "id": 5763580,
@@ -44,15 +197,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763580/18bf92abae67c53b01e26af8df89a34225a7b469/ss_18bf92abae67c53b01e26af8df89a34225a7b469.1920x1080.jpg?t=1797864176",
       "firstSeen": "2026-12-13T07:55:46.165Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5687620,
-      "name": "CampingSim",
-      "description": "Turn Grandpa’s meadow into your own campsite, solo or with up to three friends in online co-op. Welcome campers, build by the lake and hire a crew. Restore the old farm, bring in the harvest and race your friends on a go-kart track you designed yourself!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5687620/8bf6f1acfcf52694eafef7d27d86e8426008959e/ss_8bf6f1acfcf52694eafef7d27d86e8426008959e.1920x1080.jpg?t=1797543318",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -137,10 +281,19 @@
       "score": 7
     },
     {
-      "id": 5575760,
-      "name": "Santa's Helpers",
-      "description": "Santa's Helpers is where you and 4 of your friends try to move the presents from the Santa's Sleigh to under the Christmas Tree without getting caught by the sleep walkers or late night snackers. Running while carrying the presents is not an easy task for an elf but, its needed to save Christmas!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575760/ca84c93700722e28491e0db8124556a47de4683a/ss_ca84c93700722e28491e0db8124556a47de4683a.1920x1080.jpg?t=1797483001",
+      "id": 5792360,
+      "name": "Don't Lowball My Art",
+      "description": "You have 3 minutes to draw today's theme. Then AI customers try to lowball your art. Haggle in your own words, typed or spoken: critics, misers and collectors all want to hear different things. Pay off the loan shark before the interest piles up. All AI runs on your PC.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792360/4cdb8d07aa7d1ba7195b7ade241886d89bc859ef/ss_4cdb8d07aa7d1ba7195b7ade241886d89bc859ef.1920x1080.jpg?t=1797468235",
+      "firstSeen": "2026-12-13T07:55:46.165Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5789270,
+      "name": "Hamstrr: Run & Roam",
+      "description": "A cosy hamster life sim. Adopt a hamster and care for it in real time, play 81 mini-games together, roll through 50 floors of Super Squeak Ball, and build a hutch city of tubes and towers from more than 2,000 parts. It even keeps you company on your desktop.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789270/0d7904647e0371b81c06fe6de3988388c99b79ff/ss_0d7904647e0371b81c06fe6de3988388c99b79ff.1920x1080.jpg?t=1797407144",
       "firstSeen": "2026-12-13T07:55:46.165Z",
       "mechanic": "party",
       "score": 6
@@ -335,24 +488,6 @@
       "score": 6
     },
     {
-      "id": 5772870,
-      "name": "Pocket Lives",
-      "description": "Move to a village that grows with you: build your home, make friends, fall in love, start a family and play on through the generations. A cosy life sim in pixel art with gardening, careers, a business of your own and more than 30 villagers, each with a story of their own to tell.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772870/1e9786984af78c5e16dbcc239a3fd2470747e49d/ss_1e9786984af78c5e16dbcc239a3fd2470747e49d.1920x1080.jpg?t=1797783606",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5689450,
-      "name": "Goof Show",
-      "description": "Four contestants, one TV game show, zero dignity. A party board game for 1-4 players: roll across six wild sets, scrap through 115+ minigames, ambush rivals with Cream Pies and Suspicious Bananas, and chase the Ratings that win the Golden Goof. On the couch, online or against CPUs.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689450/0d4a6a0ea7194069b3962bf07610b43abe66d04f/ss_0d4a6a0ea7194069b3962bf07610b43abe66d04f.1920x1080.jpg?t=1797486604",
-      "firstSeen": "2026-12-12T18:58:45.767Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
       "id": 5681040,
       "name": "Deal or Dismember",
       "description": "An online horror card game for 2 to 6 friends on voice chat, or solo against bots. Draw one card too many, or play it too safe, and the machine takes its cut: an arm, an eye, an ear… then your head. Every wound changes what you see and hear. And the dead come back to rig the deck.",
@@ -398,148 +533,13 @@
       "score": 5
     },
     {
-      "id": 5672160,
-      "name": "Space Beans: Crystal Calamity",
-      "description": "A pixel side-scrolling roguelike where a crew of little green beans run, gun and hop in and out of a rolling robot across five planets. Combine weapons, earn planet crystals for new abilities, and play solo or in two-player co-op — on one PC or via Remote Play Together.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672160/af921790753f1c779e65f299b72b11e61abd4c2f/ss_af921790753f1c779e65f299b72b11e61abd4c2f.1920x1080.jpg?t=1796997219",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
-      "id": 5530620,
-      "name": "Toon Party",
-      "description": "Toon Party is a violent cartoon party game for 2-6 players. Throw a giant die across town, crush your friends and compete for cash in 50+ deadly minigames. Play together on one screen or online!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530620/2fc9dc91e46180b37f6a144848ba0a4b844102a8/ss_2fc9dc91e46180b37f6a144848ba0a4b844102a8.1920x1080.jpg?t=1797106421",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5472010,
-      "name": "Dawn Ground",
-      "description": "Dawn Ground is a first-person co-op game for up to five players in an underground hangout. Earn cash at the computer, haul in furniture, and toss your friends around. A slot machine would look good in that corner, right? Wait. Was that the couch money?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472010/d44587034f77d804e3e3624108e47cc42cc65e7a/ss_d44587034f77d804e3e3624108e47cc42cc65e7a.1920x1080.jpg?t=1797386015",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 4763760,
-      "name": "Goblins Gone Wild",
-      "description": "Beat up, blow up, and throw your friends around in Goblins Gone Wild, a chaotic, physics based, co-op party game for up to 10 players. Get up to all sorts of shenanigans across an assortment of game modes in quick rounds of fun.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4763760/54950366242f867c0094af860746bdfd565c4ca6/ss_54950366242f867c0094af860746bdfd565c4ca6.1920x1080.jpg?t=1796990616",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
-      "id": 5770780,
-      "name": "Steal a Billion Coins",
-      "description": "Steal a Billion Coins is a first-person incremental game for 1–4 players where you dig through a mountain of gold in a fantasy castle. Choose one of six paths, from Elf to Goblin, find pets, repair ancient artifacts, and don’t forget to steal a billion coins!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770780/2c4c5bd9488604ca90da655d5320cfbbf27abe38/ss_2c4c5bd9488604ca90da655d5320cfbbf27abe38.1920x1080.jpg?t=1797583751",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "incremental",
-      "score": 9
-    },
-    {
       "id": 5710780,
       "name": "BAAAD Sheep",
       "description": "Lead your flock across 13 silly farms and get them home before sunset. But some of your sheep are BAAAD. They look exactly like the others, and the moment you turn your back they shove, bowl, conga and balloon their friends into trouble. Catch them, or play as one.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5710780/e0ca72b88a1a05eebc3b12cccb946edab14502c9/ss_e0ca72b88a1a05eebc3b12cccb946edab14502c9.1920x1080.jpg?t=1797032056",
       "firstSeen": "2026-12-12T03:47:34.185Z",
       "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5805040,
-      "name": "NOT THIS TIME: Horde Survivors",
-      "description": "A 3D survivors-like roguelite. Mow down huge hordes with auto-firing weapons, evolve them into devastating new forms, stack upgrades and relics, take down bosses and carry your build across three realms.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805040/77e8c22bf9dffaaea63e909bbd7537617211232d/ss_77e8c22bf9dffaaea63e909bbd7537617211232d.1920x1080.jpg?t=1797216749",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5792110,
-      "name": "MELT.exe",
-      "description": "An AI company is out of cooling water. You have a box of matches and an entire glacier. Melt the ice, collect and sell the runoff, and put your earnings into better tools and Mochi drones in this incremental physics sandbox.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792110/a9bcb41d1237681a28d88c3b8bf794520bef6d57/ss_a9bcb41d1237681a28d88c3b8bf794520bef6d57.1920x1080.jpg?t=1797599330",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5790540,
-      "name": "Museum Curator",
-      "description": "Sort artifacts in a museum outside time. Every item has a hand-written description, with jokes, references, and clues tucked throughout the collection. Read the labels to crack locker codes and piece together the history of a world that fell apart.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5790540/bbfee2d177953e5255d246bc57d0bdbee72846fb/ss_bbfee2d177953e5255d246bc57d0bdbee72846fb.1920x1080.jpg?t=1797028924",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5789180,
-      "name": "Cyclops Rig",
-      "description": "Build a factory on the back of a walking beast. Tap your machines, feed their scrap to the furnace in its mouth, push everything into Overdrive, and cross the wastes toward the sea.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789180/360288f3ab8b20c299cb7eca4d37fde95c31c929/ss_360288f3ab8b20c299cb7eca4d37fde95c31c929.1920x1080.jpg?t=1797694895",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5788790,
-      "name": "Dig Me Out",
-      "description": "Your buddy is in prison. You have a spoon. Buy a building in town, dig a tunnel all the way under the prison walls and bring him home, without the neighbours, the city inspector or the guards noticing. Dig alone, or with a Steam friend in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788790/72ce78b0ea24f197df8da45209f5494c9682927e/ss_72ce78b0ea24f197df8da45209f5494c9682927e.1920x1080.jpg?t=1797016381",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5787260,
-      "name": "Do the Dishes - Tidy Up the Restaurant",
-      "description": "Clean 100,000 dishes and you can go home. Scrub, sort and shelve your way through a huge messy restaurant, alone or with up to 3 friends in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787260/f3d4f57aba3e39018c1bd798c02ea659e100221f/ss_f3d4f57aba3e39018c1bd798c02ea659e100221f.1920x1080.jpg?t=1797759481",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5784420,
-      "name": "That Mini Putt Game",
-      "description": "A cozy mini golf game where every course is different. Putt through freshly built holes full of loops, ramps, water and silly obstacles, play with friends online, earn coins, spin the prize wheel and dress up your golfer.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5784420/7926654d8be0c6afd6a0db7254dffa08be26ce0f/ss_7926654d8be0c6afd6a0db7254dffa08be26ce0f.1920x1080.jpg?t=1797373995",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5779330,
-      "name": "Under Glass",
-      "description": "Build living terrariums from 230 real plants and small animals like dart frogs, isopods and an axolotl. Shape the ground, stack rocks and branches, then play a day at a time and watch it grow. Keep it for yourself, or run a little terrarium shop and build to order.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5779330/451d63183a7ceb8b94111982836da0e32eb0bbc9/ss_451d63183a7ceb8b94111982836da0e32eb0bbc9.1920x1080.jpg?t=1797493061",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5772410,
-      "name": "Castle Golem",
-      "description": "Your castle is a giant stone golem. By day it walks the land while your workers gather wood and stone; by night it digs in against the monsters. Absorb ancient ruins and grow it into a great castle that runs itself.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772410/f6c495f484628713327ef9e267343f8f74d520b2/ss_f6c495f484628713327ef9e267343f8f74d520b2.1920x1080.jpg?t=1797026886",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5766840,
-      "name": "Where Water Goes",
-      "description": "Shape a small floating island and decide where its water goes. Dig a channel from a spring and the water follows it, and grass and trees grow up along the wet banks. Families move in by the river and build their own village, with a mill wherever the water runs fast.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766840/ac2c59e6dbf9ddd4594853c97e8cfa42ae5077e2/ss_ac2c59e6dbf9ddd4594853c97e8cfa42ae5077e2.1920x1080.jpg?t=1797492832",
-      "firstSeen": "2026-12-12T03:47:34.185Z",
-      "mechanic": "simulator",
-      "score": 8
+      "score": 10
     }
   ]
 }
