@@ -1,6 +1,69 @@
 {
-  "checkedAt": "2026-12-23T20:33:11.029Z",
+  "checkedAt": "2026-12-24T00:42:57.802Z",
   "games": [
+    {
+      "id": 3950480,
+      "name": "Odd Eggs",
+      "description": "Build a bustling island with hundreds of hardworking cats in this cozy automation and management sim. Set up production chains, meet quirky residents, and enjoy fishing, flowers, and cooking. Play at your own pace, or visit friends and help their islands grow.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950480/5eed8e9d8843827c69d05d1d397c9632b83bc5c2/ss_5eed8e9d8843827c69d05d1d397c9632b83bc5c2.1920x1080.jpg?t=1797475883",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 4772590,
+      "name": "Phaser",
+      "description": "Phaser is an experimental physics-based 2D platformer in which you will use momentum, careful timing, and the unique abilites of the three states of matter to complete handcrafted levels.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4772590/97e901b6f4799257adf2d09defc8b4f4b9218650/ss_97e901b6f4799257adf2d09defc8b4f4b9218650.1920x1080.jpg?t=1797303865",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4555310,
+      "name": "Fenestra: my focus, her future",
+      "description": "Fenestra awakens inside your PC knowing only her name. Work, study, and create with her in this Princess Maker-inspired raising-sim adventure with focus tools. Your focus time fuels her growth; the stats you raise and words you choose shape her personality, appearance, your bond, and her future.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4555310/0b9df7250d4881fc67f88284fac99239f3ded260/ss_0b9df7250d4881fc67f88284fac99239f3ded260.1920x1080.jpg?t=1797328286",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 4298630,
+      "name": "The Producer",
+      "description": "The Producers is a single-player music-label management game about making songs and working with the people behind them. Build your studio, bring musicians together, and turn a client's brief into a finished release. Your assistant Alice helps you find your feet and your sound.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298630/42209cdd329a95238a168b8573980bc6131ab8dc/ss_42209cdd329a95238a168b8573980bc6131ab8dc.1920x1080.jpg?t=1797293655",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 3722680,
+      "name": "Slotrunner",
+      "description": "Gamble live from a crusty old PC in this roguelite about a degen streamer. Install casino games, rig them with boons, and hit the bounty before time runs out. Once you're out, experience some community-based minigames to hang out with fellow degens!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3722680/eca4cb1fb5756dbdfa7831fa6843321838c2565c/ss_eca4cb1fb5756dbdfa7831fa6843321838c2565c.1920x1080.jpg?t=1798061646",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 2838070,
+      "name": "Bong Wizard",
+      "description": "A psychedelic rhythm game that will grab you by the bong! ~~~~~~~~~~ GET RIPPED!!!! ~~~~~~~~~~",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2838070/e0bfd016594c3a80f27880e8946e72d6d2b8c437/ss_e0bfd016594c3a80f27880e8946e72d6d2b8c437.1920x1080.jpg?t=1797664346",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 1972750,
+      "name": "Deepwater Ledger",
+      "description": "Cast off into a relaxed pixel-art fishing adventure. Explore eight coastal regions, discover 133 aquatic species, help harbor communities, and build a living aquarium. Follow the Story Voyage or fish freely with every region and tool unlocked.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972750/b7d3fd13a15f9236c50c9e9309cd1fbadfe2549f/ss_b7d3fd13a15f9236c50c9e9309cd1fbadfe2549f.1920x1080.jpg?t=1797301014",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 6
+    },
     {
       "id": 5587700,
       "name": "Squeeze the Day",
@@ -29,6 +92,42 @@
       "score": 9
     },
     {
+      "id": 5797490,
+      "name": "CATSKTOP",
+      "description": "Cute 3D cats live on your desktop while you work, study or play. They walk, groom, loaf, nap and throw cat punches. Drag them around, pick their fur, invite up to 12 at once, and let one grow as tall as your screen to wake you with meows.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797490/f1d620e2d9755168b227a68ddc7e6cc770863a3b/ss_f1d620e2d9755168b227a68ddc7e6cc770863a3b.1920x1080.jpg?t=1797184780",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5792940,
+      "name": "Purple Tape",
+      "description": "Inspect ships, catch smugglers and take bribes in ancient Carthage. Forge a fortune, sabotage your rivals and keep the Tribunal off your back. If they crucify you, your cousin gets the job.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792940/27fb8358a257c2fb053440634925f90b202fc6e8/ss_27fb8358a257c2fb053440634925f90b202fc6e8.1920x1080.jpg?t=1798003970",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5777980,
+      "name": "Snakasso",
+      "description": "That same snake, only now it’s drawing. Collect paints, mix colors, and recreate pixel art cell by cell. A calm puzzle game without death or timers for those who love retro and a leisurely pace.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777980/6f312e73291cd461ae1a9359d5a10d5c51fb2f9e/ss_6f312e73291cd461ae1a9359d5a10d5c51fb2f9e.1920x1080.jpg?t=1797233826",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5777210,
+      "name": "Pixel Drive: Christmas",
+      "description": "Explore a nostalgic, snow-covered world in this cozy winter driving adventure. Help local residents, collect and upgrade cars, customize your garage, enjoy fun mini-games, and bring Christmas spirit to the town. Take on challenges or simply enjoy the road.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777210/bcc2ee8b18f18d9b997a8bbd93dd5782d4d9e35b/ss_bcc2ee8b18f18d9b997a8bbd93dd5782d4d9e35b.1920x1080.jpg?t=1797861292",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
       "id": 5775190,
       "name": "Hop Shop",
       "description": "A cozy first-person sorting game where the stock won't sit still. Tip out a crate of hat-wearing critters, shelve them by kind and colour before they hop away, keep the customers happy, and take your little shop from a high street to the open sea. Solo, or online co-op for up to 4.",
@@ -50,7 +149,7 @@
       "id": 5536010,
       "name": "Prove Him Wrong",
       "description": "You bought an old house with your last money... and you made a bet with a friend that you would turn this house into a GOLDEN HOUSE in a short time. Buy items at the flea market. Put them up for auction. Use the money you earn to buy a golden toilet and other furniture. Prove your friend wrong.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536010/4a584672ef500638d4029765aaf3fff7b666c9e0/ss_4a584672ef500638d4029765aaf3fff7b666c9e0.1920x1080.jpg?t=1797240224",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536010/4a584672ef500638d4029765aaf3fff7b666c9e0/ss_4a584672ef500638d4029765aaf3fff7b666c9e0.1920x1080.jpg?t=1798070850",
       "firstSeen": "2026-12-14T11:00:31.447Z",
       "mechanic": "simulator",
       "score": 8
@@ -90,6 +189,24 @@
       "firstSeen": "2026-12-14T11:00:31.447Z",
       "mechanic": "party",
       "score": 8
+    },
+    {
+      "id": 5787900,
+      "name": "BOXLESS",
+      "description": "BOXLESS is a simple and challenging arcade game featuring hand-drawn artwork and compositions. Plan, memorize, survive, and speed through each of the four game modes.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787900/2289b6bfb98cd21b092c437753db14f3df4bb11b/ss_2289b6bfb98cd21b092c437753db14f3df4bb11b.1920x1080.jpg?t=1797891787",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5778670,
+      "name": "Carl the Captain",
+      "description": "Build your own small freighter cell by cell, hire a crew and keep them fed and rested, and take cargo and passenger jobs across a quiet galaxy. A calm space transport sim: no combat, no timers, just fun running a space freighter.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5778670/582903e6cac2342866da4cca7ebe4e8cec3c19a1/ss_582903e6cac2342866da4cca7ebe4e8cec3c19a1.1920x1080.jpg?t=1797241997",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "incremental",
+      "score": 6
     },
     {
       "id": 5716200,
@@ -257,7 +374,7 @@
       "id": 5695060,
       "name": "No More BzZz",
       "description": "One mosquito ruined your night. The other trillions are about to pay. Go from swatting mosquitoes by hand to blasting massive swarms with ridiculous weapons and building automated death traps. Wipe out every mosquito on Earth in this first-person incremental game for 1–4 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695060/b2b9aa1730bf86561c3127ab093bf24c93e50854/ss_b2b9aa1730bf86561c3127ab093bf24c93e50854.1920x1080.jpg?t=1797877940",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695060/b2b9aa1730bf86561c3127ab093bf24c93e50854/ss_b2b9aa1730bf86561c3127ab093bf24c93e50854.1920x1080.jpg?t=1798060649",
       "firstSeen": "2026-12-13T23:41:20.504Z",
       "mechanic": "incremental",
       "score": 8
@@ -385,14 +502,14 @@
       "description": "You are the crane operator. The scale must not tip. The ingots are getting heavier. The truck is late. Steer a swinging load into the right bucket, stack 100 buildings with a magnet, and smash them with a wrecking ball when nobody's looking. Health and safety would not approve.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788800/3254ee119536cbac0ffa78964dec097daf14b043/ss_3254ee119536cbac0ffa78964dec097daf14b043.1920x1080.jpg?t=1797365370",
       "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "physics",
+      "mechanic": "party",
       "score": 10
     },
     {
       "id": 5781860,
       "name": "Shhh! Babanne's Junkyard",
-      "description": "Babanne is asleep on top of a mountain of junk worth a fortune. Sneak in with up to 4 friends, dig for treasure, build ridiculous contraptions and sell everything… just DON'T wake her up. If she catches you, you're going on the clothesline.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/4ec43f3dc4cfd39796cc5d8eb2058e7ee082690c/ss_4ec43f3dc4cfd39796cc5d8eb2058e7ee082690c.1920x1080.jpg?t=1797163030",
+      "description": "Clean up Grandma’s junkyard with your friends, but DON’T wake her. Dig for treasure, launch your cousins from a catapult and build a rocket out of scrap. One sneeze and she’s awake, and whoever she catches gets pegged to the clothesline. 1–4 player co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/075daebe180e10ff2e2fa0f0107c9555e6524785/ss_075daebe180e10ff2e2fa0f0107c9555e6524785.1920x1080.jpg?t=1798065544",
       "firstSeen": "2026-12-13T07:55:46.165Z",
       "mechanic": "party",
       "score": 10
@@ -423,123 +540,6 @@
       "firstSeen": "2026-12-13T07:55:46.165Z",
       "mechanic": "party",
       "score": 10
-    },
-    {
-      "id": 4243030,
-      "name": "Cook No Evil!",
-      "description": "The Chef sees only outlines. The Apprentice can’t make out a word. The Cashier’s mouth is zipped shut. In this online co-op cooking game for exactly three players, solve each order from two clues, pass it on with hand signals and serve up burgers. Try to keep the pickles on the bun.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4243030/5d75fc19f7eb48768cb24f92abe167f56d22ab36/ss_5d75fc19f7eb48768cb24f92abe167f56d22ab36.1920x1080.jpg?t=1797809938",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "incremental",
-      "score": 10
-    },
-    {
-      "id": 5823570,
-      "name": "Survival Tidy Up",
-      "description": "Sort supplies and rebuild furniture in a first-person game set in a firehouse shelter. Search eight rooms across two floors for 262 scattered parts. Put 31 pieces of furniture back together, from a 15-part sofa to a workbench, as you clear the floors and fill the shelves.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823570/87f687388bced8a8870d5968c3fca30a5accb78b/ss_87f687388bced8a8870d5968c3fca30a5accb78b.1920x1080.jpg?t=1797479833",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5813440,
-      "name": "Gnome Gnomeson's Shenanigans",
-      "description": "The shelves are empty, over 5,000 gnomes are on the loose, and chaos is everywhere! Gnome Gnomeson's Shenanigans blends cozy organizing with playful mayhem as you catch mischievous little gnomes and find a proper home for each of them. Embrace the chaos and tidy up at your own pace.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5813440/55bc2babce1bfaf69b2e45801338ff744eef24ae/ss_55bc2babce1bfaf69b2e45801338ff744eef24ae.1920x1080.jpg?t=1797115645",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5790520,
-      "name": "Desktop Dig",
-      "description": "Tiny archeologists camp on your real desktop wallpaper and dig down through six layers of history while you work. Free 479 hand-drawn finds, build a museum and a village from the bricks you dig up, and come back to see what your crew found.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5790520/ae285390d3109ca32e01b328f2e6c7b978d3d635/ss_ae285390d3109ca32e01b328f2e6c7b978d3d635.1920x1080.jpg?t=1797110817",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5788310,
-      "name": "Santa’s Candy Factory Rampage",
-      "description": "At the North Pole, you have to catch your candy first! The reindeer just dropped off a sleighload of magical piñatas, and they’re running wild on the factory floor. Play as Santa, knock the candy out of them, and pack it into Christmas gifts for the kids.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788310/65904406e579bd57d36f3206bf67d11bcf4769e4/ss_65904406e579bd57d36f3206bf67d11bcf4769e4.1920x1080.jpg?t=1797849994",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5786700,
-      "name": "Sort Them Sheep",
-      "description": "You're a Border Collie and your job is to sort 10,000 colorful sheep. Yep, 10,000! Explore a cozy world, guide huge flocks of sheep back to their pens, learn some cool new tricks and enjoy watching all that chaos slowly turn into order.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786700/421b1eb3ac46605f7dbce178cf5b0e81ce0eef04/ss_421b1eb3ac46605f7dbce178cf5b0e81ce0eef04.1920x1080.jpg?t=1797775513",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5782790,
-      "name": "Mini Golf Park",
-      "description": "Build a mini golf course, and watch your visitors play it. Start with a pickup truck of junk on a back lot behind a diner and work your way to hosting the County Open. Meet unique characters who help you on your way.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782790/2a682dc4741f80f982c6604e0a1255000894f17d/ss_2a682dc4741f80f982c6604e0a1255000894f17d.1920x1080.jpg?t=1797713313",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5776550,
-      "name": "Petit Cactus",
-      "description": "Play as a cute little cactus on a wholesome desert adventure! Collect water buckets, solve cozy platforming puzzles across 40 levels, and help thirsty desert plants bloom while unlocking fun, real-world plant facts.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776550/4850b4611713733450bb7a5e8a2593ce1ebd33c3/ss_4850b4611713733450bb7a5e8a2593ce1ebd33c3.1920x1080.jpg?t=1797800179",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5763580,
-      "name": "SILO",
-      "description": "A monochrome pixel-art sci-fi incremental clicker. Smash a giant meteor, automate your mining base with workers and tech, and build a rocket off-world.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763580/18bf92abae67c53b01e26af8df89a34225a7b469/ss_18bf92abae67c53b01e26af8df89a34225a7b469.1920x1080.jpg?t=1797864176",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5630970,
-      "name": "TCG Gamer Life",
-      "description": "Work, eat, sleep... and go pro. Live a cozy pixel life in Shufflebrook while you rip booster packs, build decks and duel your way from Wednesday Shop Night to the Shufflebrook Championship. Collect every card, make friends, find love and become a Legend.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630970/9763801d7a02bcf6f670f41214fb9068955e1960/ss_9763801d7a02bcf6f670f41214fb9068955e1960.1920x1080.jpg?t=1798038938",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5496430,
-      "name": "PENGULP",
-      "description": "You split into a penguin team and a seal team and play freeze tag. Up to 20 players can join one room, and even after a seal eats you, you can keep talking from inside its belly.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496430/812ea4494c3ce1b5701f5e94dc85ed38aa83b897/ss_812ea4494c3ce1b5701f5e94dc85ed38aa83b897.1920x1080.jpg?t=1797918370",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5386460,
-      "name": "Together in Paradise",
-      "description": "A simulator and adult visual novel where you cohabitate a shanty house with Sandra (name changeable). Grow closer together in your relationship and make ends meet by managing time, money, and the household.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386460/c78332679861a7e6c49e1df9a32f01097eac1c2c/ss_c78332679861a7e6c49e1df9a32f01097eac1c2c.1920x1080.jpg?t=1797119005",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5194270,
-      "name": "Heterogeneous Life",
-      "description": "Heterogeneous Life is a top-down roguelite where you draw your own character on a canvas. As you explore, collect nodes and cells with unique abilities and link them together to create powerful combinations that let you venture further… and ultimately reach the end.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194270/03a4dbe6a836e5d10c935091251d5b97a980c3f4/ss_03a4dbe6a836e5d10c935091251d5b97a980c3f4.1920x1080.jpg?t=1797671106",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "physics",
-      "score": 8
     }
   ]
 }
