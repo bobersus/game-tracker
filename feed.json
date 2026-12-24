@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T14:26:46.486Z",
+  "checkedAt": "2026-12-24T20:11:44.231Z",
   "games": [
     {
       "id": 5661250,
@@ -45,6 +45,87 @@
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "simulator",
       "score": 9
+    },
+    {
+      "id": 5708590,
+      "name": "Who Built the Trojan Horse",
+      "description": "Someone had to build the Trojan Horse. Chop logs, hew beams, nail planks and raise the legendary horse piece by piece, then build Odysseus's ship. Play solo or in online co-op for up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5708590/93eac6979962831f24867767456e43a8f85f1fd8/ss_93eac6979962831f24867767456e43a8f85f1fd8.1920x1080.jpg?t=1797271977",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5705860,
+      "name": "Breakyard",
+      "description": "A first-person electronics smashing and recycling game. Smash wagonloads of old electronics with your fists and recycle the scrap by burning it in the furnace. Buy better tools, keep your shift going until the last wagon, and uncover the secret your father left on his phone.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5705860/4ee2a4bdfe83195757a2acc2cb921b48428627fa/ss_4ee2a4bdfe83195757a2acc2cb921b48428627fa.1920x1080.jpg?t=1797262831",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5705110,
+      "name": "Akviyo",
+      "description": "Build your dream aquarium, collect and breed 34 fish species, go fishing in four spots and race your friends in the Open Sea. A free-to-play online aquarium game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5705110/de0c88f52d2d90782549a7547f961e76f27cc6f7/ss_de0c88f52d2d90782549a7547f961e76f27cc6f7.1920x1080.jpg?t=1797708614",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5704950,
+      "name": "Bottle Flip Master",
+      "description": "A physics-based casual bottle-flipping game. Master your throwing power and angle, flip bottles through the air, and stick the perfect landing. Easy to learn but hard to master, every throw is a new challenge. Sharpen your skills and become the ultimate Bottle Flip Master!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704950/cf5c5e3a4e43f45ecab7e868db0355190bd6a74b/ss_cf5c5e3a4e43f45ecab7e868db0355190bd6a74b.1920x1080.jpg?t=1797300253",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5698280,
+      "name": "Frontier Carnage",
+      "description": "One hero against the whole horde. Choose from 11 heroes, survive 18 minutes in 5 deadly arenas, stack 17 weapons into screen-filling builds and bring down 17 bosses. A fast pixel-art horde survivor where the enemy leaps, burrows and ambushes.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698280/e2b32335129c02e87dc14dabc2dfcd8c75031900/ss_e2b32335129c02e87dc14dabc2dfcd8c75031900.1920x1080.jpg?t=1797721123",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5695220,
+      "name": "Baseball Inc",
+      "description": "Turn your desktop into a living baseball pinball machine in this incremental arcade game. Time your swings or let Auto take over, stack card synergies and coin multipliers, and cash out to unlock new stadiums and bat finishes.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695220/4a48f7379d846d9a7d6cca6afc802ac47b1cd494/ss_4a48f7379d846d9a7d6cca6afc802ac47b1cd494.1920x1080.jpg?t=1797340745",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5686710,
+      "name": "Smash Slime",
+      "description": "To save up a hundred million for retirement, you'll have to punch slimes into goo, one hit at a time, sell their raw ooze, leveling up your muscles, unlock more skills, and then build assembly lines to make more and more money.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686710/a5fd3de345f1f521b1c46e66f7a71251978a0def/ss_a5fd3de345f1f521b1c46e66f7a71251978a0def.1920x1080.jpg?t=1798079847",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5678290,
+      "name": "小动物烘焙坊",
+      "description": "Grow a little bakery with your puppy crew in this cozy incremental game. Click to gather ingredients, recruit helpers to produce and carry supplies, upgrade buildings, and bake ever-bigger cakes. Discover tasty treats and collect photos of your animal visitors along the way.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678290/e4bf8658fb31dce8695836311fcb36e3ef9e4f86/ss_e4bf8658fb31dce8695836311fcb36e3ef9e4f86.1920x1080.jpg?t=1797314174",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5673660,
+      "name": "Cozy Diamond Painting",
+      "description": "Relax, unwind, and create beautiful sparkling artworks one gem at a time! Place colorful diamonds, complete stunning pictures, upgrade your tools, and enjoy the cozy world of diamond painting.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673660/9aecfbbc66b13db02b9fa595d7f5b58b28c6757d/ss_9aecfbbc66b13db02b9fa595d7f5b58b28c6757d.1920x1080.jpg?t=1797256506",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5645750,
@@ -182,6 +263,42 @@
       "score": 7
     },
     {
+      "id": 5693580,
+      "name": "Spin & Delve",
+      "description": "A dark fantasy idle dungeon crawler where a slot machine is your armoury. Spin for gear, watch your hero fight 210 floors of monsters and giant bosses, then retire to reshape the dungeon. Dock it as a slim strip on your desktop and it delves while you work.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5693580/51ed7a873708c0adbb1b03fec79d28f14f54ecd0/ss_51ed7a873708c0adbb1b03fec79d28f14f54ecd0.1920x1080.jpg?t=1798012588",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5692520,
+      "name": "SK:Frenemy",
+      "description": "Who's on your side? Nobody will tell you. 5-player cards with hidden partners.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692520/a50a776b45208b89eef474fccc25efd38c715048/ss_a50a776b45208b89eef474fccc25efd38c715048.1920x1080.jpg?t=1797698977",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5676500,
+      "name": "Crunky's Critter Collector",
+      "description": "A cozy idle/incremental farming game about raising snack-loving critters called &quot;crunkoids&quot;. Fill their pen with tasty snacks, train them up in quick minigames, battle your way to the top, and pass on your farm to future generations.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676500/f9f7779845c15bbf1b69f1a91cfc555ad712cf29/ss_f9f7779845c15bbf1b69f1a91cfc555ad712cf29.1920x1080.jpg?t=1797305164",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5673620,
+      "name": "Little Fishing Haven",
+      "description": "Cast your line in a cozy pixel-art fishing game. Explore new fishing spots, watch for bites, and reel in big catches by managing line tension. Fill your fishing journal with new species, and make a wish if you hook a golden fish.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673620/a9fd4fa9314820d3986600d082742f1b3e7d4e22/ss_a9fd4fa9314820d3986600d082742f1b3e7d4e22.1920x1080.jpg?t=1797257106",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
       "id": 5642550,
       "name": "Augmented Alkagi",
       "description": "Flick your stones and knock your rivals off the board! Augmented Alkagi is a physics party game for 1-4 players. Draft wild augments during each match - motherships, curses, ice, chess pieces - and twist the classic Korean tabletop game of alkagi into a new kind of showdown.",
@@ -317,15 +434,6 @@
       "score": 10
     },
     {
-      "id": 5573100,
-      "name": "After Party Tidy Up",
-      "description": "There’s a car in the pool and a horse on the roof. The party is over and the villa is wrecked. Pick up, sort and put back over 6,000 items, at your own pace, with no timer. Just chaos slowly turning into order.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5573100/3bb478e14178d8adebaf12a4f0569936f3d2e6e4/ss_3bb478e14178d8adebaf12a4f0569936f3d2e6e4.1920x1080.jpg?t=1797929380",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
       "id": 5270330,
       "name": "SNATCH & BETRAY",
       "description": "One step from base. Your friend shoves you into a crocodile's jaws and steals your coin. That's Snatch &amp; Betray! A turn-based board game for 2–4 players. Reveal tiles, dodge traps, steal gold and haul it back to base. Remember: it's not who finds the gold that wins, it's who gets away with it!",
@@ -348,15 +456,6 @@
       "name": "Purple Tape",
       "description": "Inspect ships, catch smugglers and take bribes in ancient Carthage. Forge a fortune, sabotage your rivals and keep the Tribunal off your back. If they crucify you, your cousin gets the job.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792940/27fb8358a257c2fb053440634925f90b202fc6e8/ss_27fb8358a257c2fb053440634925f90b202fc6e8.1920x1080.jpg?t=1798003970",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5777980,
-      "name": "Snakasso",
-      "description": "That same snake, only now it’s drawing. Collect paints, mix colors, and recreate pixel art cell by cell. A calm puzzle game without death or timers for those who love retro and a leisurely pace.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777980/6f312e73291cd461ae1a9359d5a10d5c51fb2f9e/ss_6f312e73291cd461ae1a9359d5a10d5c51fb2f9e.1920x1080.jpg?t=1797233826",
       "firstSeen": "2026-12-14T11:00:31.447Z",
       "mechanic": "physics",
       "score": 8
@@ -407,15 +506,6 @@
       "score": 8
     },
     {
-      "id": 5453400,
-      "name": "Sheep Farm Desktop Companion",
-      "description": "An desktop companion game about owning and running your own sheep farm. Typing and mouse presses grow grass that allows sheep to grow wool",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453400/fb237925f1238fd166a0a97e4ad2156cc8c69ee5/ss_fb237925f1238fd166a0a97e4ad2156cc8c69ee5.1920x1080.jpg?t=1797735129",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 4745340,
       "name": "Hi Planet Save The Earth",
       "description": "Team up in 2-player co-op and smash through robot swarms in a top-down pixel action RPG. Choose from ten heroes, grow stronger after every stage, and take down a boss at the end of each comic-book chapter.",
@@ -450,96 +540,6 @@
       "firstSeen": "2026-12-14T11:00:31.447Z",
       "mechanic": "incremental",
       "score": 6
-    },
-    {
-      "id": 5716200,
-      "name": "Speckling",
-      "description": "A cozy desktop companion: a Speckling is a pet in a terrarium above your taskbar. Every particle is simulated, so shape its world however you like. Pour seeds, fill ponds, build homes, watch it play and visit other players' terrariums. It grows as you use your computer, without getting in your way.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5716200/952631eb55aa399c253f4f73cafd4747b93073de/ss_952631eb55aa399c253f4f73cafd4747b93073de.1920x1080.jpg?t=1797989528",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5669400,
-      "name": "Quietbloom Flowers",
-      "description": "Become the owner of a small flower shop. Buy materials, choose and arrange each piece, then wrap bouquets with paper and ribbon for customers. Check the newsletter for trending flowers and create your shop's signature products. As your shop rating rises, new materials and stories unlock.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669400/a0c340bdf5dbb8934e7473fa5b07b97f8e3a23aa/ss_a0c340bdf5dbb8934e7473fa5b07b97f8e3a23aa.1920x1080.jpg?t=1797236002",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5282060,
-      "name": "Fashion Mall Story",
-      "description": "A stylish fashion mall management simulator.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282060/e1afb8b302302cb14e2a4d47859ac76a0b6df433/ss_e1afb8b302302cb14e2a4d47859ac76a0b6df433.1920x1080.jpg?t=1797222394",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4255870,
-      "name": "What Happened to Penelope Rose?",
-      "description": "Explore an abandoned mansion, solve puzzles, find secrets, and discover what happened to Penelope Rose in this 2D mystery adventure.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4255870/40fbf8f43de0133a2dd27a26486862801345273d/ss_40fbf8f43de0133a2dd27a26486862801345273d.1920x1080.jpg?t=1797222974",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5683420,
-      "name": "Cyberdeck: Runtime",
-      "description": "An incremental cyberpunk hacking game. Your programs break corporate ICE on their own while you decide what to overclock and when to jack out with the take. Something moved into your deck before you did, and it has plans for the corps.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5683420/3d8933debeae52e1a69e487d69ec7002d23470bc/ss_3d8933debeae52e1a69e487d69ec7002d23470bc.1920x1080.jpg?t=1797713897",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 3774220,
-      "name": "Goldrot",
-      "description": "A roguelite tower defense where every shot costs resources. Build production chains, manage your settlement, and keep your defenses supplied to survive increasingly dangerous Viking raids.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3774220/ce01c7af9427e6d36958663eb844dec9b91b3217/ss_ce01c7af9427e6d36958663eb844dec9b91b3217.1920x1080.jpg?t=1797701381",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5492430,
-      "name": "Breaking Weather",
-      "description": "Use weather-controlling powers to destroy entire cities to track down the hiders in this chaotic multiplayer hide-and-seek game! Survive, find tokens and conquer areas before time runs out or the weather gets you! The map is fully destructible and no place is safe!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5492430/c3b171d65e2af05e67da9fc91abe48dbee7e567f/ss_c3b171d65e2af05e67da9fc91abe48dbee7e567f.1920x1080.jpg?t=1797250121",
-      "firstSeen": "2026-12-13T23:41:20.504Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5115510,
-      "name": "Gold Defenders",
-      "description": "Gather all of the gold in this chaotic dungeon crawler party game! Work solo or as a team to gather up all the gold and store it all in your minecart. Collect, discover, and fight your way through Gold Defenders!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115510/2b3b396dbb6402d5e0fa577508468325a449a8e8/ss_2b3b396dbb6402d5e0fa577508468325a449a8e8.1920x1080.jpg?t=1797454957",
-      "firstSeen": "2026-12-13T23:41:20.504Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
-      "id": 4944050,
-      "name": "UPWASH",
-      "description": "You've been hired to wash the windows of a resort hotel. One small detail: it's 10,000 floors tall. Start with nothing but a dish sponge, team up with up to 3 friends, upgrade your tools and skills, and turn a boring job into absolute chaos by strapping C4 to your coworker's back.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944050/3ea212e17a46a09acefe2be9ca0a52df0f0c44bf/ss_3ea212e17a46a09acefe2be9ca0a52df0f0c44bf.1920x1080.jpg?t=1797584727",
-      "firstSeen": "2026-12-13T23:41:20.504Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5796680,
-      "name": "Goat Buffet",
-      "description": "Goat Buffet is a cozy-chaotic incremental game about a herd of hungry goats. Let your goats loose on an island and watch them eat everything, from grass and fences to ships and rockets! Sharpen their teeth, grow the herd, then turn them into absurd machines of destruction!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796680/a406994cc31bc4bbac4d2a9bd89941a4bf6efed2/ss_a406994cc31bc4bbac4d2a9bd89941a4bf6efed2.1920x1080.jpg?t=1797347343",
-      "firstSeen": "2026-12-13T23:41:20.504Z",
-      "mechanic": "incremental",
-      "score": 9
     }
   ]
 }
