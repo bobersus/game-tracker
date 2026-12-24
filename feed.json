@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2026-12-24T00:42:57.802Z",
+  "checkedAt": "2026-12-24T06:48:02.683Z",
   "games": [
+    {
+      "id": 5515740,
+      "name": "WebWeb",
+      "description": "You're a tiny spider, and you're tied to your friends. Together you climb the junk falling out of a plane. Swing like a superhero, shoot webs, and pull each other up.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5515740/f114627fc8877851a853c0bc72ac37a16cd83a9d/ss_f114627fc8877851a853c0bc72ac37a16cd83a9d.1920x1080.jpg?t=1797247586",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 3950480,
       "name": "Odd Eggs",
@@ -9,6 +18,96 @@
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "simulator",
       "score": 9
+    },
+    {
+      "id": 5546380,
+      "name": "Marble Scramble ~Alien Crossing",
+      "description": "Colorful aliens have slipped into Shibuya's Scramble Crossing. Click two of the same color to match and beam them away, while crowds, cars and pushy pedestrians get in your way. Splice the DNA you collect to evolve the next wave. 72 solo stages, plus CPU battles and 2P versus with Steam friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546380/2cf22a331fb27abbc02213fb43c94744f83e3383/ss_2cf22a331fb27abbc02213fb43c94744f83e3383.1920x1080.jpg?t=1798080421",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5324820,
+      "name": "Dungeon Hustle: Brew, Loot & Boom!",
+      "description": "Turn the dungeon into a fireworks show! Blast hordes of monsters with potion bombs and explosive chain reactions, brew your haul into potions, and sell them to adventurers back in town. Invest your gold in powerful upgrades and automation. Earn big. Boom bigger!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5324820/5f2ed6cb522f86de08b046e6f961d9ffb989faed/ss_5f2ed6cb522f86de08b046e6f961d9ffb989faed.1920x1080.jpg?t=1797698163",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5127900,
+      "name": "Recurve Hollow",
+      "description": "A bows-only 4v4 first-person shooter. Lose a round and you draft a power that stacks for the rest of the match: black holes, exploding mushrooms, poison arrows, fireworks. Headshots still kill instantly. First team to five wins.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127900/962a56f1c8160cbf58c4380e2651c047d09c664f/ss_962a56f1c8160cbf58c4380e2651c047d09c664f.1920x1080.jpg?t=1797748023",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5084070,
+      "name": "Beyond the Belt",
+      "description": "Stranded with a broken engine, mine a strange planet to find a way home. Turn your damaged ship into a planet-cracking mining fleet in this space incremental game. Your escape lies at its core. Can you grow strong enough to extract it?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084070/b597dd9c6d70e98615507a590eb0692588bac804/ss_b597dd9c6d70e98615507a590eb0692588bac804.1920x1080.jpg?t=1797503761",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5134520,
+      "name": "Timber & Fortune",
+      "description": "Build a woodworking business from a humble camp. Gather timber, craft furniture, fulfill timed contracts, research new techniques, expand your workshop, trade goods, and protect your reputation as you grow from beginner to master carpenter.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134520/92ac35b002f5f9a30748175b8b9231a3f4f2ac06/ss_92ac35b002f5f9a30748175b8b9231a3f4f2ac06.1920x1080.jpg?t=1797269671",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5539080,
+      "name": "Windowflora",
+      "description": "Windowflora is a desktop gardening game with no pressure or deadlines. Take a break from work or study to sow seeds, water your plants, and discover hundreds of plants in all shapes and sizes. Mix and match pots, furniture, and window views to create a garden of your own by the window.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539080/2c0b45cb3a40b4f45e866972ce968358a2a066ce/ss_2c0b45cb3a40b4f45e866972ce968358a2a066ce.1920x1080.jpg?t=1797320994",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5478570,
+      "name": "Meccha Colors: Paint and Hide",
+      "description": "Blend in or get caught! Meccha Colors is a chaotic multiplayer hide-and-seek where hiders paint themselves to camouflage into colorful maps — while seekers hunt them down before the timer hits zero. Pick a color, strike a pose, and vanish in plain sight.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478570/7e198a3f2b5d0b25a763b0853d9b3397643ea548/ss_7e198a3f2b5d0b25a763b0853d9b3397643ea548.1920x1080.jpg?t=1797264879",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5187070,
+      "name": "Archeology Inc.",
+      "description": "Run an orc archaeology company in this idle management sim. Equip your crew, guide them through layered excavation sites, and restore the artifacts they uncover. Exhibit finds to fund expeditions or offer them at the temple to strengthen your crew. Reclaim your divine power, one relic at a time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187070/d5525b1da241fbdd7c70e0acd83b74288409bd05/ss_d5525b1da241fbdd7c70e0acd83b74288409bd05.1920x1080.jpg?t=1797812719",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5133750,
+      "name": "Guess My Mess",
+      "description": "A party game for your next game night! Everyone gets a secret word and has to build it on their smartphone using simple basic shapes. Afterward, all drawings appear anonymously on the PC screen. Who can guess which creation belongs to which word?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5133750/ba163a527e9198c5ad9dacb4c5c9e145babe690e/ss_ba163a527e9198c5ad9dacb4c5c9e145babe690e.1920x1080.jpg?t=1797282367",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 4980840,
+      "name": "Punso Patch",
+      "description": "Punso Patch is a cozy incremental strategy game where you support the Ants rebuilding their home. From a tiny square of farmland, gather resources, expand the area, and enlist the help of the growing community in restoring their once-ravaged land. Plan your upgrades well to guide their development.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980840/cdace36da47bde1e8643e6ca264e51562950e1e6/ss_cdace36da47bde1e8643e6ca264e51562950e1e6.1920x1080.jpg?t=1797263084",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 6
     },
     {
       "id": 4772590,
@@ -182,15 +281,6 @@
       "score": 8
     },
     {
-      "id": 4062840,
-      "name": "Pigmarines",
-      "description": "Pigmarines is a 2–10 player online social deduction game where players blend in among the passengers aboard the same submarine, sabotage, hunt down traitors, and decide who to trust or betray before the ship sinks.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4062840/8e77dd1105301ba1b41cbb47e646e71af07feff7/ss_8e77dd1105301ba1b41cbb47e646e71af07feff7.1920x1080.jpg?t=1797245975",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
       "id": 5787900,
       "name": "BOXLESS",
       "description": "BOXLESS is a simple and challenging arcade game featuring hand-drawn artwork and compositions. Plan, memorize, survive, and speed through each of the four game modes.",
@@ -251,6 +341,15 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4255870/40fbf8f43de0133a2dd27a26486862801345273d/ss_40fbf8f43de0133a2dd27a26486862801345273d.1920x1080.jpg?t=1797222974",
       "firstSeen": "2026-12-14T11:00:31.447Z",
       "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4062840,
+      "name": "Pigmarines",
+      "description": "Pigmarines is a 2–10 player online social deduction game where players blend in among the passengers aboard the same submarine, sabotage, hunt down traitors, and decide who to trust or betray before the ship sinks.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4062840/8e77dd1105301ba1b41cbb47e646e71af07feff7/ss_8e77dd1105301ba1b41cbb47e646e71af07feff7.1920x1080.jpg?t=1797245975",
+      "firstSeen": "2026-12-14T11:00:31.447Z",
+      "mechanic": "party",
       "score": 6
     },
     {
@@ -441,105 +540,6 @@
       "firstSeen": "2026-12-13T23:41:20.504Z",
       "mechanic": "party",
       "score": 7
-    },
-    {
-      "id": 5786890,
-      "name": "Tidevand: A Cozy Fishing Adventure",
-      "description": "Inherit Grandma's old pier and fish your way across a cozy pixel-art world. Cast, fight and toss fish into the air for combos, sail out to the deep sea, dive for treasure, take a submarine into the abyss – and uncover the secret of the north.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786890/9d61590466839dc796285c43e2ec983352c078fe/ss_9d61590466839dc796285c43e2ec983352c078fe.1920x1080.jpg?t=1797935632",
-      "firstSeen": "2026-12-13T23:41:20.504Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5736580,
-      "name": "NEON BLOOM: Desk Terrarium",
-      "description": "A pixel-art diorama of a drowned neon city that lives above your taskbar. Real-time skies, rain and seasonal events, residents with daily routines, plants that take days to bloom, neon signs you write yourself, a focus lantern and a lofi radio that writes its songs as it plays.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5736580/d62b70d5a176deb0ad60d3eaffcf7a6cb00d2977/ss_d62b70d5a176deb0ad60d3eaffcf7a6cb00d2977.1920x1080.jpg?t=1797588708",
-      "firstSeen": "2026-12-13T23:41:20.504Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5250610,
-      "name": "Gamble With Your Wife",
-      "description": "You've lost everything but your wife. Scratch lottery tickets and pay off a mysterious loan shark. Better skip the casino: you've got nothing left to bet. Almost nothing.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5250610/18a3437676f507a81c4af49af8d8499eb04abb5e/ss_18a3437676f507a81c4af49af8d8499eb04abb5e.1920x1080.jpg?t=1798047701",
-      "firstSeen": "2026-12-13T23:41:20.504Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5190360,
-      "name": "Anima PlayDEX",
-      "description": "Create your own Animas in the Lab or draw them by hand, build your Dex and play with them in 60+ minigames and nine Big Games: racing, mech fights, board parties, sports, adventures and more. Solo, with up to 4 players on one screen, or online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/2ba15ff64ec06e767517fb5933bf8960541be23b/ss_2ba15ff64ec06e767517fb5933bf8960541be23b.1920x1080.jpg?t=1797167051",
-      "firstSeen": "2026-12-13T23:41:20.504Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5127480,
-      "name": "Blue Water Builders",
-      "description": "Blue Water Builders is a shipyard management and shipbuilding game set during the golden age of industry. Design, build, launch and manage your own fleet as you take a small shipyard from its humble beginnings to a major force in the world of shipbuilding. So, how far will you take your shipyard?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127480/8e2ee451a58b18fa780f4ccab821a1cb2a49b101/ss_8e2ee451a58b18fa780f4ccab821a1cb2a49b101.1920x1080.jpg?t=1797408660",
-      "firstSeen": "2026-12-13T23:41:20.504Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 4163100,
-      "name": "Temple Loot: Egypt 1943",
-      "description": "Cooperative extraction FPS playable with up to 4 players. Work together to loot ancient tombs guarded by the German army, then betray your allies if necessary to make it out alive.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4163100/3a8b845eca8436e6f96bae489d2eb05ce88fef4f/ss_3a8b845eca8436e6f96bae489d2eb05ce88fef4f.1920x1080.jpg?t=1797195736",
-      "firstSeen": "2026-12-13T23:41:20.504Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 5788800,
-      "name": "Crane Operator",
-      "description": "You are the crane operator. The scale must not tip. The ingots are getting heavier. The truck is late. Steer a swinging load into the right bucket, stack 100 buildings with a magnet, and smash them with a wrecking ball when nobody's looking. Health and safety would not approve.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788800/3254ee119536cbac0ffa78964dec097daf14b043/ss_3254ee119536cbac0ffa78964dec097daf14b043.1920x1080.jpg?t=1797365370",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5781860,
-      "name": "Shhh! Babanne's Junkyard",
-      "description": "Clean up Grandma’s junkyard with your friends, but DON’T wake her. Dig for treasure, launch your cousins from a catapult and build a rocket out of scrap. One sneeze and she’s awake, and whoever she catches gets pegged to the clothesline. 1–4 player co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/075daebe180e10ff2e2fa0f0107c9555e6524785/ss_075daebe180e10ff2e2fa0f0107c9555e6524785.1920x1080.jpg?t=1798065544",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5736850,
-      "name": "Bad Soil",
-      "description": "You and your friends are stranded on a remote island in this first-person co-op adventure. Make every plot count, grow crops and trade with the locals to earn cash, unlock new gear and uncover the island’s secrets. Oh, and make sure you’re ready for a fight come harvest time. Your crops will be.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5736850/06be84d3279453dec0b7142d418fe416fd1c2500/ss_06be84d3279453dec0b7142d418fe416fd1c2500.1920x1080.jpg?t=1797269977",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5699300,
-      "name": "Not Addicted",
-      "description": "A satirical casino sim where the slot machines use real odds and the house always wins. Collect your daily paycheck, spin slots with friends online, chase the jackpot, buy a house you can't afford, and prove you're definitely not addicted.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5699300/68c07841150969e21c7d6ae61f38397274da6647/ss_68c07841150969e21c7d6ae61f38397274da6647.1920x1080.jpg?t=1797638650",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5659690,
-      "name": "We Have a Penguin Problem",
-      "description": "Every penguin in the colony has slid off its shelf and the ice rink is a mess. Catch them, carry them home and put each one back in its own spot, alone or with up to three friends. 2,246 penguins, a few silly tools and a lot of fish. A cosy tidy-up game on ice.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659690/6946add503d3163f6e00c15e853146466163cb80/ss_6946add503d3163f6e00c15e853146466163cb80.1920x1080.jpg?t=1797130281",
-      "firstSeen": "2026-12-13T07:55:46.165Z",
-      "mechanic": "party",
-      "score": 10
     }
   ]
 }
