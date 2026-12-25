@@ -1,6 +1,96 @@
 {
-  "checkedAt": "2026-12-25T14:13:07.878Z",
+  "checkedAt": "2026-12-25T19:55:24.584Z",
   "games": [
+    {
+      "id": 5476170,
+      "name": "Gravity Wants Me Home!",
+      "description": "Jump and speed home with sideways gravity in this physics platformer. Use the door or smash through the wall. Retry instantly. Solo or up to 6 online: bridge gaps with planks in co-op, or shove and bounce off rivals in races. Paint your walls. Chase global leaderboard records.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476170/72230242f7540bdc4e0dd1871c449a7007a2e6ba/ss_72230242f7540bdc4e0dd1871c449a7007a2e6ba.1920x1080.jpg?t=1797363730",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 9
+    },
+    {
+      "id": 5542220,
+      "name": "Mend",
+      "description": "A calm fly-fishing game on real rivers of the Canadian Rockies. Read the water, time your cast, mend your line for a drag-free drift, and photograph every fish you release as well as the birds. Fish through the seasons, tie your own flies, and upgrade your gear.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5542220/338c6b041af103e5d1003b9d9b672e70c0c7021c/ss_338c6b041af103e5d1003b9d9b672e70c0c7021c.1920x1080.jpg?t=1797348316",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5536480,
+      "name": "Sylvanus: Focus Garden",
+      "description": "Turn your focus into a force of nature! Sylvanus fosters your focus and mindfulness with productivity tools and relaxing natural scenes. While you focus, you grow and place plants in your scene. Get distracted, and your garden struggles. Grow the garden of your dreams alone or with friends!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536480/f44a5b6abdfd253038259a97344f86c337ec8f76/ss_f44a5b6abdfd253038259a97344f86c337ec8f76.1920x1080.jpg?t=1797361159",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5506400,
+      "name": "Pururun Pose Show",
+      "description": "Squeeze through for cheers, go flying for laughs: it's the Pose Show! Strike a pose and squeeze through the hole in the oncoming wall! Grab Pururun's limbs with your mouse and drag. Sync up with a friend online - you'll likely become even closer friends! 4 venues, 64 stages. Go for the win!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5506400/7b8eaf55c6dbb87d72392f5906478dcffc2252d4/ss_7b8eaf55c6dbb87d72392f5906478dcffc2252d4.1920x1080.jpg?t=1797553939",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5468130,
+      "name": "Spider Sprite",
+      "description": "A fluffy soot-ball spider now lives rent-free in the corner of your screen! Transparent, click-through, and power-saving—it catches actual bugs while you fix yours. Watch its dramatic eyes, pop cocoons for coins, collect 99 hand-drawn insects, play silk pinball, and unlock 200+ cosmetics!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5468130/ce4f20a2abf5544aa14a2aa31a8df197077c056c/ss_ce4f20a2abf5544aa14a2aa31a8df197077c056c.1920x1080.jpg?t=1797513167",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5392070,
+      "name": "Drawing Impostor",
+      "description": "Everyone draws the same prompt, like “Ninja eating a giant pizza.” The impostor sees “N____ e_____ a g____ p____” and watches you draw. Draw too clearly and they copy you. Draw too little and you look guilty. Vote them out before they eliminate you one by one. An online party game for 3–12 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392070/935274644f3d06467a82c4c6719566258e438d69/ss_935274644f3d06467a82c4c6719566258e438d69.1920x1080.jpg?t=1797934721",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5164180,
+      "name": "Round Rumble",
+      "description": "Smash your friends overboard in this couch/online party brawler! With a game-changing rule added every round, power-ups, stage hazards, and a crumbling arena, turn chaos to your advantage to be the last toy standing.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164180/2f02003c65896e5883e6fa96a215816756fc5a7f/ss_2f02003c65896e5883e6fa96a215816756fc5a7f.1920x1080.jpg?t=1797955660",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 4921500,
+      "name": "Tiny Harbor",
+      "description": "Build and automate your own fishing harbor in this cozy idle management game! Grow your fleet, discover new species, and expand your little coastal world. Run things by hand in full screen mode or let your harbor grow in the background while you work and study in desktop mode.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921500/b9d459a1867d8016401532f78632e72e8f5b7ce1/ss_b9d459a1867d8016401532f78632e72e8f5b7ce1.1920x1080.jpg?t=1797512946",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4912990,
+      "name": "The Rug Racket",
+      "description": "You've inherited a failing rug-cleaning shop and its debt to the local mob. Pick your jobs, scrub out stains you'd rather not ask about, keep up with the rent and the weekly tribute, and earn enough to buy the building outright in this dark-comedy cleaning &amp; shop sim.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912990/c07180b6abc913b99d5b68724c05a59bf5ba297a/ss_c07180b6abc913b99d5b68724c05a59bf5ba297a.1920x1080.jpg?t=1797354063",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4912810,
+      "name": "ReCollider",
+      "description": "ReCollider is an incremental game where you smash shapes into each other and earn currency to unleash bigger and bigger destruction with every run! Become the strongest player and fulfill the great plan of the God of Shapes.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912810/7d968b7b40dbdb0cc039c2c3a133e3630f88468f/ss_7d968b7b40dbdb0cc039c2c3a133e3630f88468f.1920x1080.jpg?t=1797347178",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
     {
       "id": 4716720,
       "name": "Brass Hearts",
@@ -45,6 +135,51 @@
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "incremental",
       "score": 8
+    },
+    {
+      "id": 4951920,
+      "name": "holo Is",
+      "description": "A score-attack action game featuring talents from hololive Production. Within a limited time, make the most of the talents’ abilities, rapidly changing situations, and items you collect to capture the best Capture Points possible.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951920/5345ab7974f119af76be884fe0e250a26f2b775d/ss_5345ab7974f119af76be884fe0e250a26f2b775d.1920x1080.jpg?t=1797328805",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5527910,
+      "name": "Ashford Avenue",
+      "description": "A casual street-managment desktop companion that sits at the bottom of your screen. Play as a police chief, manage the streets and keep the criminals away.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527910/3daea972a26b31d9b36d162d67d6cf94253d8b1c/ss_3daea972a26b31d9b36d162d67d6cf94253d8b1c.1920x1080.jpg?t=1797765391",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5134680,
+      "name": "Leukocyte",
+      "description": "Defend your host body against endless waves of pathogens in this &quot;Bullet Heaven&quot; action game. Mutate and evolve to survive against viruses and bacteria of ever-growing strengths. Encounter random events that shake up the bloodstream! How long can you keep your microbiome safe from certain death?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134680/191e5882e9ae9c3f1b746d3f97d94625b6d49319/ss_191e5882e9ae9c3f1b746d3f97d94625b6d49319.1920x1080.jpg?t=1797403963",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5081620,
+      "name": "Backyard Survivors",
+      "description": "A cozy bullet heaven with cute dogs. Pick a pup, defend your backyard from a night's worth of squirrels, raccoons and one very unimpressed cat, and hold out until bath time. Learn tricks, evolve them, adopt more dogs, dress them up, and pet every one of them.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081620/c7ccc21dae67166f8eee5efa04cb1dc1d6199141/ss_c7ccc21dae67166f8eee5efa04cb1dc1d6199141.1920x1080.jpg?t=1798227130",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5079720,
+      "name": "The Evertree Must Live",
+      "description": "The sacred Evertree is in danger! Nourish it and manage your resources during the day and strike down those who would see your tree destroyed during the night. Build your kingdom, purchase upgrades, make new friends and new enemies in this idle/incremental game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5079720/c6c14195a8a9c10814e66e0ccd9b5feaf4ef353e/ss_c6c14195a8a9c10814e66e0ccd9b5feaf4ef353e.1920x1080.jpg?t=1798170958",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 6
     },
     {
       "id": 4642440,
@@ -151,7 +286,7 @@
       "description": "Play solo or in a crew of up to 12. Mine ore and scavenge loot, then sell what you find to meet your sales quota and move on to the next map. The farther you venture on each map and the more runs you complete, the tougher the expedition gets.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805260/22c3b7e31dd4f6e07a11651ac3a4ecd595a41a0c/ss_22c3b7e31dd4f6e07a11651ac3a4ecd595a41a0c.1920x1080.jpg?t=1797618886",
       "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
+      "mechanic": "party",
       "score": 9
     },
     {
@@ -198,15 +333,6 @@
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "simulator",
       "score": 9
-    },
-    {
-      "id": 5835980,
-      "name": "Wrench Warrior",
-      "description": "Every car in town broke down on the same morning, and you are the only mechanic. Listen, look, test and fix your way through more than 100 breakdowns in five places, from a small town to the big city. A retro car-repair RPG where knowing beats guessing, and the town talks back.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835980/67440b2d4db191872dc9a7856883a6ddbef255b5/ss_67440b2d4db191872dc9a7856883a6ddbef255b5.1920x1080.jpg?t=1797370218",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
     },
     {
       "id": 5798390,
@@ -414,132 +540,6 @@
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "physics",
       "score": 8
-    },
-    {
-      "id": 5620890,
-      "name": "Trade Counter Simulator",
-      "description": "Run and manage a trade counter. Serve customers at the tills, find the stock in location, pick the stock, take deliveries off the lorry, set your prices against the market, hire and train staff, and grow your branch from a small store into the busiest on the estate.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620890/df3d66a985fd82a593ed861f2e599f80b04d31e0/ss_df3d66a985fd82a593ed861f2e599f80b04d31e0.1920x1080.jpg?t=1798207622",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5599780,
-      "name": "Press Start - Game Store Simulator",
-      "description": "Run your own cozy game store in the mid-2000s! Hunt down retro classics, stock the latest releases and decorate every inch in your own style as you grow from a tiny corner shop into the store of your dreams!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5599780/7175dacfc397c8058e023071933668192ae24bcd/ss_7175dacfc397c8058e023071933668192ae24bcd.1920x1080.jpg?t=1797420986",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5597770,
-      "name": "A Billion Haystacks",
-      "description": "Can you find one golden needle in 1,000,000,000 blades of hay? Dig solo or with up to three friends in this first-person co-op sim. Sift each load for treasure, sell the hay and turn a single pitchfork into a fully automated farm.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597770/a89ac7aae5558a5797b0ee1ce6e1214234b24c28/ss_a89ac7aae5558a5797b0ee1ce6e1214234b24c28.1920x1080.jpg?t=1797518005",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5586780,
-      "name": "Penguin Shop",
-      "description": "4,000 toy penguins have poured across the shop floor, and every one belongs on a shelf. Walk the aisles, match each design to its row, earn upgrades, and turn a spectacular mess into a perfectly tidy toy shop at your own pace.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586780/30af1d5a29121396b760e8eef8bb7ac64f0f7414/ss_30af1d5a29121396b760e8eef8bb7ac64f0f7414.1920x1080.jpg?t=1797801735",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5546380,
-      "name": "Marble Scramble ~Alien Crossing",
-      "description": "Colorful aliens have slipped into Shibuya's Scramble Crossing. Click two of the same color to match and beam them away, while crowds, cars and pushy pedestrians get in your way. Splice the DNA you collect to evolve the next wave. 72 solo stages, plus CPU battles and 2P versus with Steam friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546380/2cf22a331fb27abbc02213fb43c94744f83e3383/ss_2cf22a331fb27abbc02213fb43c94744f83e3383.1920x1080.jpg?t=1798195481",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5324820,
-      "name": "Dungeon Hustle: Brew, Loot & Boom!",
-      "description": "Turn the dungeon into a fireworks show! Blast hordes of monsters with potion bombs and explosive chain reactions, brew your haul into potions, and sell them to adventurers back in town. Invest your gold in powerful upgrades and automation. Earn big. Boom bigger!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5324820/5f2ed6cb522f86de08b046e6f961d9ffb989faed/ss_5f2ed6cb522f86de08b046e6f961d9ffb989faed.1920x1080.jpg?t=1797698163",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5127900,
-      "name": "Recurve Hollow",
-      "description": "A bows-only 4v4 first-person shooter. Lose a round and you draft a power that stacks for the rest of the match: black holes, exploding mushrooms, poison arrows, fireworks. Headshots still kill instantly. First team to five wins.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127900/962a56f1c8160cbf58c4380e2651c047d09c664f/ss_962a56f1c8160cbf58c4380e2651c047d09c664f.1920x1080.jpg?t=1797748023",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5084070,
-      "name": "Beyond the Belt",
-      "description": "Stranded with a broken engine, mine a strange planet to find a way home. Turn your damaged ship into a planet-cracking mining fleet in this space incremental game. Your escape lies at its core. Can you grow strong enough to extract it?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084070/b597dd9c6d70e98615507a590eb0692588bac804/ss_b597dd9c6d70e98615507a590eb0692588bac804.1920x1080.jpg?t=1797503761",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5852880,
-      "name": "Psycho Boss",
-      "description": "Your boss is hunting you. Your coworker just spent their paycheck on a duck hat. Split the workload, revive friends with pizza and survive 100 days of office chaos. Play solo, in two-player split-screen or with 2–6 online. Try the free demo now.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5852880/4516496b758039d8f17750045e6e37dd60b3da9d/ss_4516496b758039d8f17750045e6e37dd60b3da9d.1920x1080.jpg?t=1798204917",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5783190,
-      "name": "Tier List Werewolf",
-      "description": "Spot the fake tier list in this online party game for 2–10 players! Everyone makes a tier list for the same topic, but only werewolves start with half their cards locked in random spots. Place your cards wisely or make up a good excuse to convince your friends you poured your heart into your list!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783190/e5277871af8c3222db838b1e1bbd4706705d1b87/ss_e5277871af8c3222db838b1e1bbd4706705d1b87.1920x1080.jpg?t=1797740122",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5662810,
-      "name": "Sloth Sledding Extreme",
-      "description": "Shred massive mountains, land wild tricks, and battle monstrous bosses as a sloth! Control each arm to steer and fight. Ride solo, share a sled in up to 4-player co-op, or race in 16-player multiplayer. Chase faster times and bigger scores on Steam leaderboards.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662810/f46bab6f4eddb302b189a5b9001fce7f8c19213d/ss_f46bab6f4eddb302b189a5b9001fce7f8c19213d.1920x1080.jpg?t=1797274623",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5134520,
-      "name": "Timber & Fortune",
-      "description": "Build a woodworking business from a humble camp. Gather timber, craft furniture, fulfill timed contracts, research new techniques, expand your workshop, trade goods, and protect your reputation as you grow from beginner to master carpenter.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134520/92ac35b002f5f9a30748175b8b9231a3f4f2ac06/ss_92ac35b002f5f9a30748175b8b9231a3f4f2ac06.1920x1080.jpg?t=1797269671",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5835070,
-      "name": "Pico Arcade",
-      "description": "Step into a 16-color retro fantasy arcade packed with 18 playable coin-op classics. Built at native 320×240 resolution with a curved CRT shader, 60 FPS attract modes, and a custom POKEY-inspired sound chip giving every cabinet its own musical scale. Drop a virtual quarter and chase high scores!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835070/7dd0dd092c387b669706d614984de86b7af50435/ss_7dd0dd092c387b669706d614984de86b7af50435.1920x1080.jpg?t=1797906392",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5809670,
-      "name": "TASKBARRICADE: ZOMBIE DEFENSE",
-      "description": "An idle zombie defense on a thin strip above your taskbar. Your survivors fight while you work. Farm weapons and gear, shape your builds, and ride the Last Bus No. 100 to the end of the line. Steam Market trading for Transcendent, Eternal and Primordial gear opens after Valve approval.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5809670/6986770ca0fc80d6e1c1b5d3a1dabc0f6fe33dde/ss_6986770ca0fc80d6e1c1b5d3a1dabc0f6fe33dde.1920x1080.jpg?t=1797988377",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 6
     }
   ]
 }
