@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T20:11:44.231Z",
+  "checkedAt": "2026-12-25T00:19:27.421Z",
   "games": [
     {
       "id": 5661250,
@@ -18,6 +18,15 @@
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5783870,
+      "name": "ALIEN AHOY",
+      "description": "Fight off an alien invasion in the golden age of piracy. Unlock classic and alien weaponry, expand your base, dig up treasure, uncover ancient secrets and drive back the invaders.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783870/dee16ae6654a32dd8e9708c7c96131df4c41af49/ss_dee16ae6654a32dd8e9708c7c96131df4c41af49.1920x1080.jpg?t=1797300186",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "party",
+      "score": 9
     },
     {
       "id": 5662650,
@@ -45,6 +54,69 @@
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "simulator",
       "score": 9
+    },
+    {
+      "id": 5788260,
+      "name": "Flimsy Summit",
+      "description": "Build your way up a mountain of cardboard boxes in a kid's bedroom. Tape cardboard strips into wobbly bridges, tie strings, fling yourself with rubber bands and climb a new mountain every run, alone or with up to 4 friends on one screen. Try not to fall.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788260/15e83fca6b533704a63eaed15e133a78d06ed0c0/ss_15e83fca6b533704a63eaed15e133a78d06ed0c0.1920x1080.jpg?t=1797322784",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5788250,
+      "name": "Do Not Stack the Tenants",
+      "description": "Pack strange tenants into a tiny elevator, then survive the gravity flip. A deadpan puzzle game about fitting a moon, a fridge, a heavy sofa and fussy VIPs onto a 4x4 grid without stacking anyone. Plan every trip, earn medals and work through 12 shifts.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788250/25d0f1b3c7527306cd39664482931949a0425c54/ss_25d0f1b3c7527306cd39664482931949a0425c54.1920x1080.jpg?t=1797322752",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5788030,
+      "name": "Ducky Pool: Cozy Idle Tycoon",
+      "description": "Build a cozy duck pond full of surprises! Collect eggs, hatch and fuse them into 90+ duck breeds, trade feathers for rare ducks and play pachinko, fishing, duck races and more. A relaxing pixel-art idle tycoon that keeps earning while you're away.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788030/d7b3ce50fe37dbbd57492e6b941eaa41b91f0f62/ss_d7b3ce50fe37dbbd57492e6b941eaa41b91f0f62.1920x1080.jpg?t=1797637123",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5782260,
+      "name": "Ghostly Laundry",
+      "description": "Open your very own laundromat for lovable ghosts! Whip up custom detergents and get stubborn stains out of favorite clothes. Add new washers and dryers, upgrade your machines, and turn your little laundromat into the coziest spot in town!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782260/9cfdd689b59514ee214f93dae635ba437493675b/ss_9cfdd689b59514ee214f93dae635ba437493675b.1920x1080.jpg?t=1797803576",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5771070,
+      "name": "Lucky Finds",
+      "description": "Hunt bargains at yard sales, haggle with quirky neighbors, pack your bike basket, then clean, repair and flip forgotten treasures for profit. A cozy, storybook-style business sim about turning junk into a living — and paying off Grandpa's debt in Maple Hollow.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771070/fa3fb9e8712e2ef95a24836456e4ed5d4a1730d3/ss_fa3fb9e8712e2ef95a24836456e4ed5d4a1730d3.1920x1080.jpg?t=1797284585",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5735400,
+      "name": "One Giant Orange",
+      "description": "A mountain-sized orange. A tiny juice gun. Peel it, squeeze it, bottle every drop, then dig layer by layer to its beating heart. A relaxing first-person incremental game about growing a juice factory around one giant fruit.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735400/3cb05121438dbe9b79c81f4f050e2a9beb88e3bf/ss_3cb05121438dbe9b79c81f4f050e2a9beb88e3bf.1920x1080.jpg?t=1797291071",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5710900,
+      "name": "Spruce Up",
+      "description": "Bring forgotten places back to life. Smash out the old junk, scrub away years of grime, fix what's broken and fill the place with furniture you choose.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5710900/73af1381d8417d8b6cbcceed176b496eef318e18/ss_73af1381d8417d8b6cbcceed176b496eef318e18.1920x1080.jpg?t=1797460180",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5708590,
@@ -236,19 +308,19 @@
       "score": 8
     },
     {
-      "id": 5662810,
-      "name": "Sloth Sledding Extreme",
-      "description": "Shred massive mountains, land wild tricks, and battle monstrous bosses as a sloth! Control each arm to steer and fight. Ride solo, share a sled in up to 4-player co-op, or race in 16-player multiplayer. Chase faster times and bigger scores on Steam leaderboards.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662810/f46bab6f4eddb302b189a5b9001fce7f8c19213d/ss_f46bab6f4eddb302b189a5b9001fce7f8c19213d.1920x1080.jpg?t=1797274623",
+      "id": 5783190,
+      "name": "Tier List Werewolf",
+      "description": "Spot the fake tier list in this online party game for 2–10 players! Everyone makes a tier list for the same topic, but only werewolves start with half their cards locked in random spots. Place your cards wisely or make up a good excuse to convince your friends you poured your heart into your list!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783190/e5277871af8c3222db838b1e1bbd4706705d1b87/ss_e5277871af8c3222db838b1e1bbd4706705d1b87.1920x1080.jpg?t=1797740122",
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "party",
       "score": 7
     },
     {
-      "id": 5642890,
-      "name": "Bunker Dice",
-      "description": "Five dice and a lucky roll only get you so far. Pick rule-bending augments and take on the whole table in minigames to pull off your biggest plays. An online party dice game for 2–4 players, where every game gets out of hand.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642890/6ac0b7af598f5d0202417ee990088170ed5c92e9/ss_6ac0b7af598f5d0202417ee990088170ed5c92e9.1920x1080.jpg?t=1797295104",
+      "id": 5662810,
+      "name": "Sloth Sledding Extreme",
+      "description": "Shred massive mountains, land wild tricks, and battle monstrous bosses as a sloth! Control each arm to steer and fight. Ride solo, share a sled in up to 4-player co-op, or race in 16-player multiplayer. Chase faster times and bigger scores on Steam leaderboards.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662810/f46bab6f4eddb302b189a5b9001fce7f8c19213d/ss_f46bab6f4eddb302b189a5b9001fce7f8c19213d.1920x1080.jpg?t=1797274623",
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "party",
       "score": 7
@@ -263,21 +335,48 @@
       "score": 7
     },
     {
+      "id": 5782110,
+      "name": "Sink or Spin",
+      "description": "A chain-reaction slot machine incremental. When a machine wins, it passes the spin to its neighbors, and one pull can light up your whole casino. Pay off Don Fin, the loan shark, one bill at a time... or sink.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782110/68dc6cead15fafb64b78e98f42deee306dd8da5a/ss_68dc6cead15fafb64b78e98f42deee306dd8da5a.1920x1080.jpg?t=1797279565",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5781380,
+      "name": "Stretch King",
+      "description": "From a tiny street cart to Times Square! Connect the numbers in order, fill every cell, and watch cheese sticks, tteokbokki and mochi stre-e-etch into mouthwatering dishes. Pull too far and TWANG! Survive New York rush-hour emergencies and uncover Grandma's secret 1977 story. Just one more plate…",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781380/b68444b33004c741d02a695667540c98b416aa8f/ss_b68444b33004c741d02a695667540c98b416aa8f.1920x1080.jpg?t=1797319607",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5778450,
+      "name": "Cure Me Doctor",
+      "description": "You’re the new doctor on nights at a small-town ER. You’ve got six months to study for your specialty exam. It’s hard to get through a chapter when the patient you sent home an hour ago comes back in an ambulance.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5778450/a0da7319291d3e70f64f962485e728baf48c294a/ss_a0da7319291d3e70f64f962485e728baf48c294a.1920x1080.jpg?t=1797322051",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5773210,
+      "name": "DENSEWOOD",
+      "description": "You're a beaver with a chainsaw and a tank of fuel. In this pixel-art incremental game, cut a path through the forest and spend your haul at camp. Fit a bigger tank, send bark beetles into the trees, or blast a new trail with dynamite.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773210/7aad585d0d86a598fdcba66d326c5c9a22ce1ac1/ss_7aad585d0d86a598fdcba66d326c5c9a22ce1ac1.1920x1080.jpg?t=1797265650",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
       "id": 5693580,
       "name": "Spin & Delve",
       "description": "A dark fantasy idle dungeon crawler where a slot machine is your armoury. Spin for gear, watch your hero fight 210 floors of monsters and giant bosses, then retire to reshape the dungeon. Dock it as a slim strip on your desktop and it delves while you work.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5693580/51ed7a873708c0adbb1b03fec79d28f14f54ecd0/ss_51ed7a873708c0adbb1b03fec79d28f14f54ecd0.1920x1080.jpg?t=1798012588",
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5692520,
-      "name": "SK:Frenemy",
-      "description": "Who's on your side? Nobody will tell you. 5-player cards with hidden partners.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692520/a50a776b45208b89eef474fccc25efd38c715048/ss_a50a776b45208b89eef474fccc25efd38c715048.1920x1080.jpg?t=1797698977",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
       "score": 6
     },
     {
@@ -332,15 +431,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478570/7e198a3f2b5d0b25a763b0853d9b3397643ea548/ss_7e198a3f2b5d0b25a763b0853d9b3397643ea548.1920x1080.jpg?t=1797264879",
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5187070,
-      "name": "Archeology Inc.",
-      "description": "Run an orc archaeology company in this idle management sim. Equip your crew, guide them through layered excavation sites, and restore the artifacts they uncover. Exhibit finds to fund expeditions or offer them at the temple to strengthen your crew. Reclaim your divine power, one relic at a time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187070/d5525b1da241fbdd7c70e0acd83b74288409bd05/ss_d5525b1da241fbdd7c70e0acd83b74288409bd05.1920x1080.jpg?t=1797812719",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
       "score": 6
     },
     {
@@ -450,96 +540,6 @@
       "firstSeen": "2026-12-14T11:00:31.447Z",
       "mechanic": "simulator",
       "score": 8
-    },
-    {
-      "id": 5792940,
-      "name": "Purple Tape",
-      "description": "Inspect ships, catch smugglers and take bribes in ancient Carthage. Forge a fortune, sabotage your rivals and keep the Tribunal off your back. If they crucify you, your cousin gets the job.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792940/27fb8358a257c2fb053440634925f90b202fc6e8/ss_27fb8358a257c2fb053440634925f90b202fc6e8.1920x1080.jpg?t=1798003970",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5777210,
-      "name": "Pixel Drive: Christmas",
-      "description": "Explore a nostalgic, snow-covered world in this cozy winter driving adventure. Help local residents, collect and upgrade cars, customize your garage, enjoy fun mini-games, and bring Christmas spirit to the town. Take on challenges or simply enjoy the road.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777210/bcc2ee8b18f18d9b997a8bbd93dd5782d4d9e35b/ss_bcc2ee8b18f18d9b997a8bbd93dd5782d4d9e35b.1920x1080.jpg?t=1797861292",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5775190,
-      "name": "Hop Shop",
-      "description": "A cozy first-person sorting game where the stock won't sit still. Tip out a crate of hat-wearing critters, shelve them by kind and colour before they hop away, keep the customers happy, and take your little shop from a high street to the open sea. Solo, or online co-op for up to 4.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5775190/deab63b4f3db399698a71b0707e7caaff53846e6/ss_deab63b4f3db399698a71b0707e7caaff53846e6.1920x1080.jpg?t=1797230594",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5596320,
-      "name": "Till the Field",
-      "description": "A cozy game based on an old fable: dig up a field, first with a teaspoon, later with oxen and a farm full of helpers. No time pressure, no way to lose. Just flowers to the horizon, headstrong animals and a father who tells stories on the bench at dusk.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596320/3f9078c89e457648cc350538bfd708c8794750e0/ss_3f9078c89e457648cc350538bfd708c8794750e0.1920x1080.jpg?t=1798095198",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5536010,
-      "name": "Prove Him Wrong",
-      "description": "You bought an old house with your last money... and you made a bet with a friend that you would turn this house into a GOLDEN HOUSE in a short time. Buy items at the flea market. Put them up for auction. Use the money you earn to buy a golden toilet and other furniture. Prove your friend wrong.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536010/4a584672ef500638d4029765aaf3fff7b666c9e0/ss_4a584672ef500638d4029765aaf3fff7b666c9e0.1920x1080.jpg?t=1798070850",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5483580,
-      "name": "Magical Potion Shop",
-      "description": "Manage a cozy shop, craft potions, grow ingredients, buy upgrades, serve customers.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483580/88aa6cf87aa10cdd894693aee3a618e82712d8c8/ss_88aa6cf87aa10cdd894693aee3a618e82712d8c8.1920x1080.jpg?t=1797209030",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4745340,
-      "name": "Hi Planet Save The Earth",
-      "description": "Team up in 2-player co-op and smash through robot swarms in a top-down pixel action RPG. Choose from ten heroes, grow stronger after every stage, and take down a boss at the end of each comic-book chapter.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745340/0a71bcea5153d1fb472d7df70447055caf47a944/ss_0a71bcea5153d1fb472d7df70447055caf47a944.1920x1080.jpg?t=1797229675",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4062840,
-      "name": "Pigmarines",
-      "description": "Pigmarines is a 2–10 player online social deduction game where players blend in among the passengers aboard the same submarine, sabotage, hunt down traitors, and decide who to trust or betray before the ship sinks.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4062840/8e77dd1105301ba1b41cbb47e646e71af07feff7/ss_8e77dd1105301ba1b41cbb47e646e71af07feff7.1920x1080.jpg?t=1797245975",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5787900,
-      "name": "BOXLESS",
-      "description": "BOXLESS is a simple and challenging arcade game featuring hand-drawn artwork and compositions. Plan, memorize, survive, and speed through each of the four game modes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787900/2289b6bfb98cd21b092c437753db14f3df4bb11b/ss_2289b6bfb98cd21b092c437753db14f3df4bb11b.1920x1080.jpg?t=1797891787",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5778670,
-      "name": "Carl the Captain",
-      "description": "Build your own small freighter cell by cell, hire a crew and keep them fed and rested, and take cargo and passenger jobs across a quiet galaxy. A calm space transport sim: no combat, no timers, just fun running a space freighter.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5778670/582903e6cac2342866da4cca7ebe4e8cec3c19a1/ss_582903e6cac2342866da4cca7ebe4e8cec3c19a1.1920x1080.jpg?t=1797241997",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "incremental",
-      "score": 6
     }
   ]
 }
