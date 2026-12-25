@@ -1,6 +1,105 @@
 {
-  "checkedAt": "2026-12-25T06:26:39.067Z",
+  "checkedAt": "2026-12-25T14:13:07.878Z",
   "games": [
+    {
+      "id": 4716720,
+      "name": "Brass Hearts",
+      "description": "Hearts against three robots, roguelike-style. Engrave runes on your cards and install artifacts to push a rival to 100 points before the clock runs out. But the deck belongs to everyone: the rune you engrave for a rival can end up in your own trick.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4716720/670727caa49d2784ed6386fc1443bfc0e18d8cc1/ss_670727caa49d2784ed6386fc1443bfc0e18d8cc1.1920x1080.jpg?t=1797334500",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4668270,
+      "name": "Alchemental",
+      "description": "Play as a witch defending her citadel with an Alchemy Circle, reliving the last day before the Endless Night, over and over. Harvest the souls of the horde to grow your power. Forge your own path across multiple skill trees and wield powerful spells. Will you reap enough to reach tomorrow?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668270/b11163a63b90063f0eaca7aeed67ccc82a1670ff/ss_b11163a63b90063f0eaca7aeed67ccc82a1670ff.1920x1080.jpg?t=1797543193",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4193810,
+      "name": "Disorientation Arena",
+      "description": "A chaotic PvP arena for mages. Every spell breaks your enemy's controls - flip their camera upside down, swap their keys, invert their mouse. Reflect spells with a mirror, swap places, shuffle abilities. Adapt in seconds or get blasted.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4193810/6c68b82824e187ef8082439a130c49c6f1b17c05/ss_6c68b82824e187ef8082439a130c49c6f1b17c05.1920x1080.jpg?t=1797946369",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 3840210,
+      "name": "Fools Rush",
+      "description": "Escaping your boss has never been this hard! One of you becomes the boss, a flying golden head who controls the traps. The rest of you are blue fools running for the freedom chalice. Hack the traps and zap the boss with his own! For 2-5 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3840210/e03c543ea139777e4f064cf4e4100fa0f48e6525/ss_e03c543ea139777e4f064cf4e4100fa0f48e6525.1920x1080.jpg?t=1798030294",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 2713230,
+      "name": "Stardust Pebble",
+      "description": "Click a tiny pebble and watch it grow into a moon, a living planet and far beyond. A cozy pixel-art idle clicker where every stage plays differently, with branching planet paths, alien raiders and space whales.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2713230/10229d1075642cfbd0b9573a0ab320a9b2b7b979/ss_10229d1075642cfbd0b9573a0ab320a9b2b7b979.1920x1080.jpg?t=1797519347",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4642440,
+      "name": "Thrivelands",
+      "description": "A cozy minimalist citybuilder about finding the best placements.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642440/0e00e39445daeea0bc286043c87df212b0a375b4/ss_0e00e39445daeea0bc286043c87df212b0a375b4.1920x1080.jpg?t=1797630994",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4503460,
+      "name": "No Face, No Case",
+      "description": "A retirement home. A night watchman. And a gang of old folks with nothing left to lose. Pull off the worst pranks with your friends right under the watchman's nose, rack up as many points as you can, betray your buddies to come out on top… and watch out : one of you might be a snitch.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4503460/d6b5472d1123063b3bf75063e1c43c4841e7b0a7/ss_d6b5472d1123063b3bf75063e1c43c4841e7b0a7.1920x1080.jpg?t=1797685285",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 4134150,
+      "name": "Kent Kaos",
+      "description": "A 2-4 player online party card game where friendships go up in smoke. Build your city first, then bomb, nuke, assassinate and betray your way to victory. Argue with friends over voice chat, or play solo against bots that form alliances and hold grudges.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4134150/f33672246a338b1caecb1482d5fd81831d638484/ss_f33672246a338b1caecb1482d5fd81831d638484.1920x1080.jpg?t=1797946126",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 4024210,
+      "name": "Cavern Garden",
+      "description": "Cavern Garden is a cozy idle game nestled inside a tiny geode. Help the gardener homestead, scavenge for resources, and unlock decorations. All in a hidden world that sits on your desktop.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4024210/3287d2e3a7d95a3c8e996f55ba83d1bb82fc0e51/ss_3287d2e3a7d95a3c8e996f55ba83d1bb82fc0e51.1920x1080.jpg?t=1797435905",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 3845690,
+      "name": "Nomad Idle 2",
+      "description": "Lead three heroes through hordes of enemies automatically, and build each one by changing jobs, distributing stat points, unlocking augments and collecting gear. An idle RPG about growing stronger, building synergies and conquering dungeons. The sequel to Nomad Idle.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845690/ba5c3a577c06eabe258d2264b93dc5cc24b76247/ss_ba5c3a577c06eabe258d2264b93dc5cc24b76247.1920x1080.jpg?t=1798170956",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4555210,
+      "name": "Oar'some Adventures",
+      "description": "Paddles up, Hosers! OAR'SOME Adventures is a cozy/chaotic rafting and nature adventure for 1-8 players. Casually paddle your way down the river alone, or gather your friends for whitewater mischief and exploration in beautiful, yet dangerous, surroundings.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4555210/9aa2c8f9ee6545a03d0873038b36eb1c3eaf87bc/ss_9aa2c8f9ee6545a03d0873038b36eb1c3eaf87bc.1920x1080.jpg?t=1797392388",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 5
+    },
     {
       "id": 5810290,
       "name": "SnowAgain?!",
@@ -99,6 +198,15 @@
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "simulator",
       "score": 9
+    },
+    {
+      "id": 5835980,
+      "name": "Wrench Warrior",
+      "description": "Every car in town broke down on the same morning, and you are the only mechanic. Listen, look, test and fix your way through more than 100 breakdowns in five places, from a small town to the big city. A retro car-repair RPG where knowing beats guessing, and the town talks back.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835980/67440b2d4db191872dc9a7856883a6ddbef255b5/ss_67440b2d4db191872dc9a7856883a6ddbef255b5.1920x1080.jpg?t=1797370218",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5798390,
@@ -221,7 +329,7 @@
       "id": 5705860,
       "name": "Breakyard",
       "description": "A first-person electronics smashing and recycling game. Smash wagonloads of old electronics with your fists and recycle the scrap by burning it in the furnace. Buy better tools, keep your shift going until the last wagon, and uncover the secret your father left on his phone.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5705860/4ee2a4bdfe83195757a2acc2cb921b48428627fa/ss_4ee2a4bdfe83195757a2acc2cb921b48428627fa.1920x1080.jpg?t=1797262831",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5705860/4ee2a4bdfe83195757a2acc2cb921b48428627fa/ss_4ee2a4bdfe83195757a2acc2cb921b48428627fa.1920x1080.jpg?t=1798200031",
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "simulator",
       "score": 8
@@ -272,24 +380,6 @@
       "score": 8
     },
     {
-      "id": 5678290,
-      "name": "小动物烘焙坊",
-      "description": "Grow a little bakery with your puppy crew in this cozy incremental game. Click to gather ingredients, recruit helpers to produce and carry supplies, upgrade buildings, and bake ever-bigger cakes. Discover tasty treats and collect photos of your animal visitors along the way.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678290/e4bf8658fb31dce8695836311fcb36e3ef9e4f86/ss_e4bf8658fb31dce8695836311fcb36e3ef9e4f86.1920x1080.jpg?t=1797314174",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5673660,
-      "name": "Cozy Diamond Painting",
-      "description": "Relax, unwind, and create beautiful sparkling artworks one gem at a time! Place colorful diamonds, complete stunning pictures, upgrade your tools, and enjoy the cozy world of diamond painting.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673660/9aecfbbc66b13db02b9fa595d7f5b58b28c6757d/ss_9aecfbbc66b13db02b9fa595d7f5b58b28c6757d.1920x1080.jpg?t=1797256506",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5645750,
       "name": "Sprinklewick",
       "description": "Run a cozy dessert café! Blend ingredients into 63 sweet recipes, win over quirky regulars, grow from a little kiosk to a dream café, and follow the seasons all the way to a happy retirement.",
@@ -329,7 +419,7 @@
       "id": 5620890,
       "name": "Trade Counter Simulator",
       "description": "Run and manage a trade counter. Serve customers at the tills, find the stock in location, pick the stock, take deliveries off the lorry, set your prices against the market, hire and train staff, and grow your branch from a small store into the busiest on the estate.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620890/df3d66a985fd82a593ed861f2e599f80b04d31e0/ss_df3d66a985fd82a593ed861f2e599f80b04d31e0.1920x1080.jpg?t=1797422081",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620890/df3d66a985fd82a593ed861f2e599f80b04d31e0/ss_df3d66a985fd82a593ed861f2e599f80b04d31e0.1920x1080.jpg?t=1798207622",
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "simulator",
       "score": 8
@@ -365,7 +455,7 @@
       "id": 5546380,
       "name": "Marble Scramble ~Alien Crossing",
       "description": "Colorful aliens have slipped into Shibuya's Scramble Crossing. Click two of the same color to match and beam them away, while crowds, cars and pushy pedestrians get in your way. Splice the DNA you collect to evolve the next wave. 72 solo stages, plus CPU battles and 2P versus with Steam friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546380/2cf22a331fb27abbc02213fb43c94744f83e3383/ss_2cf22a331fb27abbc02213fb43c94744f83e3383.1920x1080.jpg?t=1798080421",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546380/2cf22a331fb27abbc02213fb43c94744f83e3383/ss_2cf22a331fb27abbc02213fb43c94744f83e3383.1920x1080.jpg?t=1798195481",
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "party",
       "score": 8
@@ -376,7 +466,7 @@
       "description": "Turn the dungeon into a fireworks show! Blast hordes of monsters with potion bombs and explosive chain reactions, brew your haul into potions, and sell them to adventurers back in town. Invest your gold in powerful upgrades and automation. Earn big. Boom bigger!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5324820/5f2ed6cb522f86de08b046e6f961d9ffb989faed/ss_5f2ed6cb522f86de08b046e6f961d9ffb989faed.1920x1080.jpg?t=1797698163",
       "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
+      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -396,6 +486,15 @@
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "incremental",
       "score": 8
+    },
+    {
+      "id": 5852880,
+      "name": "Psycho Boss",
+      "description": "Your boss is hunting you. Your coworker just spent their paycheck on a duck hat. Split the workload, revive friends with pizza and survive 100 days of office chaos. Play solo, in two-player split-screen or with 2–6 online. Try the free demo now.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5852880/4516496b758039d8f17750045e6e37dd60b3da9d/ss_4516496b758039d8f17750045e6e37dd60b3da9d.1920x1080.jpg?t=1798204917",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "party",
+      "score": 7
     },
     {
       "id": 5783190,
@@ -425,118 +524,19 @@
       "score": 7
     },
     {
+      "id": 5835070,
+      "name": "Pico Arcade",
+      "description": "Step into a 16-color retro fantasy arcade packed with 18 playable coin-op classics. Built at native 320×240 resolution with a curved CRT shader, 60 FPS attract modes, and a custom POKEY-inspired sound chip giving every cabinet its own musical scale. Drop a virtual quarter and chase high scores!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835070/7dd0dd092c387b669706d614984de86b7af50435/ss_7dd0dd092c387b669706d614984de86b7af50435.1920x1080.jpg?t=1797906392",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
       "id": 5809670,
       "name": "TASKBARRICADE: ZOMBIE DEFENSE",
       "description": "An idle zombie defense on a thin strip above your taskbar. Your survivors fight while you work. Farm weapons and gear, shape your builds, and ride the Last Bus No. 100 to the end of the line. Steam Market trading for Transcendent, Eternal and Primordial gear opens after Valve approval.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5809670/6986770ca0fc80d6e1c1b5d3a1dabc0f6fe33dde/ss_6986770ca0fc80d6e1c1b5d3a1dabc0f6fe33dde.1920x1080.jpg?t=1797988377",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5799670,
-      "name": "Wrong Funeral",
-      "description": "First-person horror meets document inspection in a 1987 funeral home. Check death certificates, stamp them and haul the coffins to the incinerator... but some of the dead are still alive. Listen for a heartbeat, choose who to open and survive 25 nights of anomalies.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799670/0be2de77b3f5c47a77cfc737d4784bdf04e59cfe/ss_0be2de77b3f5c47a77cfc737d4784bdf04e59cfe.1920x1080.jpg?t=1797315414",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5792960,
-      "name": "TRIBORS",
-      "description": "Build your village, gather wood and ore, and command troops against waves of enemies in this roguelite RTS defense game. Each faction has its own units and traits. Pick off enemies from behind your walls with Elven archers, or raise fallen foes to fight for you as the Undead.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792960/f05b68c41f05ff682d59950a22f8ee3887db82fd/ss_f05b68c41f05ff682d59950a22f8ee3887db82fd.1920x1080.jpg?t=1797538846",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5782110,
-      "name": "Sink or Spin",
-      "description": "A chain-reaction slot machine incremental. When a machine wins, it passes the spin to its neighbors, and one pull can light up your whole casino. Pay off Don Fin, the loan shark, one bill at a time... or sink.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782110/68dc6cead15fafb64b78e98f42deee306dd8da5a/ss_68dc6cead15fafb64b78e98f42deee306dd8da5a.1920x1080.jpg?t=1797279565",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5781380,
-      "name": "Stretch King",
-      "description": "From a tiny street cart to Times Square! Connect the numbers in order, fill every cell, and watch cheese sticks, tteokbokki and mochi stre-e-etch into mouthwatering dishes. Pull too far and TWANG! Survive New York rush-hour emergencies and uncover Grandma's secret 1977 story. Just one more plate…",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781380/b68444b33004c741d02a695667540c98b416aa8f/ss_b68444b33004c741d02a695667540c98b416aa8f.1920x1080.jpg?t=1797319607",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5778450,
-      "name": "Cure Me Doctor",
-      "description": "You’re the new doctor on nights at a small-town ER. You’ve got six months to study for your specialty exam. It’s hard to get through a chapter when the patient you sent home an hour ago comes back in an ambulance.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5778450/a0da7319291d3e70f64f962485e728baf48c294a/ss_a0da7319291d3e70f64f962485e728baf48c294a.1920x1080.jpg?t=1797322051",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5773210,
-      "name": "DENSEWOOD",
-      "description": "You're a beaver with a chainsaw and a tank of fuel. In this pixel-art incremental game, cut a path through the forest and spend your haul at camp. Fit a bigger tank, send bark beetles into the trees, or blast a new trail with dynamite.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773210/7aad585d0d86a598fdcba66d326c5c9a22ce1ac1/ss_7aad585d0d86a598fdcba66d326c5c9a22ce1ac1.1920x1080.jpg?t=1797265650",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5693580,
-      "name": "Spin & Delve",
-      "description": "A dark fantasy idle dungeon crawler where a slot machine is your armoury. Spin for gear, watch your hero fight 210 floors of monsters and giant bosses, then retire to reshape the dungeon. Dock it as a slim strip on your desktop and it delves while you work.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5693580/51ed7a873708c0adbb1b03fec79d28f14f54ecd0/ss_51ed7a873708c0adbb1b03fec79d28f14f54ecd0.1920x1080.jpg?t=1798012588",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5676500,
-      "name": "Crunky's Critter Collector",
-      "description": "A cozy idle/incremental farming game about raising snack-loving critters called &quot;crunkoids&quot;. Fill their pen with tasty snacks, train them up in quick minigames, battle your way to the top, and pass on your farm to future generations.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676500/f9f7779845c15bbf1b69f1a91cfc555ad712cf29/ss_f9f7779845c15bbf1b69f1a91cfc555ad712cf29.1920x1080.jpg?t=1797305164",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5673620,
-      "name": "Little Fishing Haven",
-      "description": "Cast your line in a cozy pixel-art fishing game. Explore new fishing spots, watch for bites, and reel in big catches by managing line tension. Fill your fishing journal with new species, and make a wish if you hook a golden fish.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673620/a9fd4fa9314820d3986600d082742f1b3e7d4e22/ss_a9fd4fa9314820d3986600d082742f1b3e7d4e22.1920x1080.jpg?t=1797257106",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5642550,
-      "name": "Augmented Alkagi",
-      "description": "Flick your stones and knock your rivals off the board! Augmented Alkagi is a physics party game for 1-4 players. Draft wild augments during each match - motherships, curses, ice, chess pieces - and twist the classic Korean tabletop game of alkagi into a new kind of showdown.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642550/185e847a0c2d1694f5a21c93f915723f97281613/ss_185e847a0c2d1694f5a21c93f915723f97281613.1920x1080.jpg?t=1797243188",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5628090,
-      "name": "Symbiont Sprint",
-      "description": "One body, 7 parts, and total chaos! Symbiont Sprint is a chaotic party game mixing co-op, racing, and sabotage across Running, Climbing, Swimming, Cycling, and Adventure. Chase records together, or secretly ruin the run as a hidden Werewolf. Trust no one!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628090/1c9a6f9af48ac9434022e266a3f0789a0f2060db/ss_1c9a6f9af48ac9434022e266a3f0789a0f2060db.1920x1080.jpg?t=1797993309",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5539080,
-      "name": "Windowflora",
-      "description": "Windowflora is a desktop gardening game with no pressure or deadlines. Take a break from work or study to sow seeds, water your plants, and discover hundreds of plants in all shapes and sizes. Mix and match pots, furniture, and window views to create a garden of your own by the window.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539080/2c0b45cb3a40b4f45e866972ce968358a2a066ce/ss_2c0b45cb3a40b4f45e866972ce968358a2a066ce.1920x1080.jpg?t=1798108994",
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "physics",
       "score": 6
