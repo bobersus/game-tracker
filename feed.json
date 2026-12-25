@@ -1,6 +1,33 @@
 {
-  "checkedAt": "2026-12-25T00:19:27.421Z",
+  "checkedAt": "2026-12-25T06:26:39.067Z",
   "games": [
+    {
+      "id": 5810290,
+      "name": "SnowAgain?!",
+      "description": "A ski resort is buried in snow, and all you have is a teaspoon. Dig, haul it to the melter, get paid, and trade up: spoon, ladle, shovel, snow blower, a team of robots. Clear the whole mountain alone or with up to 4 players in online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810290/26de5ce391de78b8fa17218f9310c62309e9c7b0/ss_26de5ce391de78b8fa17218f9310c62309e9c7b0.1920x1080.jpg?t=1797480026",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5801700,
+      "name": "Blowout Sale",
+      "description": "Everything must go! Smash an entire supermarket, all one million items, in this first-person incremental game. The more you smash, the more you earn. Upgrade from bare fists to a fire axe, an assault rifle, a flame jet, rockets and chain lightning.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5801700/2fea0cd707ecf0126e8a6c16653aca06cbce9bae/ss_2fea0cd707ecf0126e8a6c16653aca06cbce9bae.1920x1080.jpg?t=1798100593",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 10
+    },
+    {
+      "id": 5788840,
+      "name": "Tiny Cooking",
+      "description": "How do you cook dinner when you're smaller than a tomato? Grab up to 3 friends and take on human-sized kitchens around the world! Master unique gadgets, discover local recipes, and serve hungry customers in this co-op cooking adventure.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788840/26894b9cf634f4c3213f228d047e3cd2c8bfce4e/ss_26894b9cf634f4c3213f228d047e3cd2c8bfce4e.1920x1080.jpg?t=1797590917",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 10
+    },
     {
       "id": 5661250,
       "name": "Deckhands",
@@ -20,12 +47,30 @@
       "score": 10
     },
     {
-      "id": 5783870,
-      "name": "ALIEN AHOY",
-      "description": "Fight off an alien invasion in the golden age of piracy. Unlock classic and alien weaponry, expand your base, dig up treasure, uncover ancient secrets and drive back the invaders.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783870/dee16ae6654a32dd8e9708c7c96131df4c41af49/ss_dee16ae6654a32dd8e9708c7c96131df4c41af49.1920x1080.jpg?t=1797300186",
+      "id": 5805260,
+      "name": "Terra Abyss",
+      "description": "Play solo or in a crew of up to 12. Mine ore and scavenge loot, then sell what you find to meet your sales quota and move on to the next map. The farther you venture on each map and the more runs you complete, the tougher the expedition gets.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805260/22c3b7e31dd4f6e07a11651ac3a4ecd595a41a0c/ss_22c3b7e31dd4f6e07a11651ac3a4ecd595a41a0c.1920x1080.jpg?t=1797618886",
       "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5803840,
+      "name": "10 Billion Mosquitoes",
+      "description": "Ten billion mosquitoes. One pair of hands. Swat and spray your way from flip-flops to a bug nuke, hire geckos and drones, cut deeper into five rainforest zones, tip out the breeding water and face the Queen under the giant tree. A first-person incremental game where the numbers get huge.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803840/7f8db17cd25b2266537e44423fd02ec346555caa/ss_7f8db17cd25b2266537e44423fd02ec346555caa.1920x1080.jpg?t=1797959478",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5799990,
+      "name": "unpixl.",
+      "description": "Uncover pictures one pixel at a time! Turn your photos, drawings and memes into mystery .pixl files, choose how many clicks it'll take to uncover them and send them to your friends. Hide a silly surprise or ruin someone's day by making them click 10,000 times just to reveal a potato!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799990/9ddb72c82c129577a5cc69d1a9c2917e10a67329/ss_9ddb72c82c129577a5cc69d1a9c2917e10a67329.1920x1080.jpg?t=1797357665",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
       "score": 9
     },
     {
@@ -54,6 +99,60 @@
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "simulator",
       "score": 9
+    },
+    {
+      "id": 5798390,
+      "name": "Delivery Keeper",
+      "description": "Sort and deliver up to 3,000 objects in 1940s New York. Read addresses, fill district carts and load the van, then post letters into lobby mailboxes and carry parcels to apartment doors. Earn upgrades in Cozy mode or race the clock in Hardcore.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5798390/f33cb69b6e0986ef980b6f689e8f0571d9b044bf/ss_f33cb69b6e0986ef980b6f689e8f0571d9b044bf.1920x1080.jpg?t=1798053569",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5796320,
+      "name": "Gather Round",
+      "description": "A cosy hand-drawn clicker of about two to three hours. A pencil sketches a tiny planet and a cold campfire. Light the fire, and people of twelve trades come one by one. Grant their wishes, build together and watch the little planet grow into a home.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796320/e14561ee8226205db81963019d796fbd7505ebb8/ss_e14561ee8226205db81963019d796fbd7505ebb8.1920x1080.jpg?t=1797255911",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5796140,
+      "name": "Star Harvest",
+      "description": "Stand on a star and take its light. Build a fleet around it, then fly one star inward, to a hotter one, and start again. Keep going until the only star left is the black hole at the heart of the galaxy.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796140/a17ef5453d3b36d68aa27371dbb043c3c24c94bb/ss_a17ef5453d3b36d68aa27371dbb043c3c24c94bb.1920x1080.jpg?t=1797282467",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5794870,
+      "name": "Hexfolio",
+      "description": "Stack cards on an arcane astrolabe tabletop to build your own legendary magic academy! Hexfolio is a card-stacking management and strategy adventure. Craft resources, decrypt grimoires, upgrade your campus, explore 3 realms, defeat 4 bosses, and uncover multiple storylines.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794870/0515986ba1c84274ceec5a1ec980ff0411653a17/ss_0515986ba1c84274ceec5a1ec980ff0411653a17.1920x1080.jpg?t=1797297876",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5792100,
+      "name": "Blockout",
+      "description": "Blockout is an incremental game where an army of tiny stick figures smashes colorful bricks for you. Hire ninjas, robots and mages, unleash meteors and black holes, tear down castles, and rebirth to grow stronger until every map is yours.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792100/2c598387b6b0b1eccbf0a8fd335e6bf884078e52/ss_2c598387b6b0b1eccbf0a8fd335e6bf884078e52.1920x1080.jpg?t=1798169887",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5789280,
+      "name": "Sneaker Restoration Simulator",
+      "description": "Run a small sneaker restoration workshop in first person. Buy worn pairs online, brush, foam and dry them part by part, photograph them and sell them on, or restore the pairs walk-in customers bring you. Unlock better tools, explore the street and play Story or Free Play.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789280/ec36c358e5d73475b5a39b9c1c1b68f82fc29c20/ss_ec36c358e5d73475b5a39b9c1c1b68f82fc29c20.1920x1080.jpg?t=1797282639",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5788260,
@@ -89,15 +188,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782260/9cfdd689b59514ee214f93dae635ba437493675b/ss_9cfdd689b59514ee214f93dae635ba437493675b.1920x1080.jpg?t=1797803576",
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5771070,
-      "name": "Lucky Finds",
-      "description": "Hunt bargains at yard sales, haggle with quirky neighbors, pack your bike basket, then clean, repair and flip forgotten treasures for profit. A cozy, storybook-style business sim about turning junk into a living — and paying off Grandpa's debt in Maple Hollow.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771070/fa3fb9e8712e2ef95a24836456e4ed5d4a1730d3/ss_fa3fb9e8712e2ef95a24836456e4ed5d4a1730d3.1920x1080.jpg?t=1797284585",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -335,6 +425,33 @@
       "score": 7
     },
     {
+      "id": 5809670,
+      "name": "TASKBARRICADE: ZOMBIE DEFENSE",
+      "description": "An idle zombie defense on a thin strip above your taskbar. Your survivors fight while you work. Farm weapons and gear, shape your builds, and ride the Last Bus No. 100 to the end of the line. Steam Market trading for Transcendent, Eternal and Primordial gear opens after Valve approval.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5809670/6986770ca0fc80d6e1c1b5d3a1dabc0f6fe33dde/ss_6986770ca0fc80d6e1c1b5d3a1dabc0f6fe33dde.1920x1080.jpg?t=1797988377",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5799670,
+      "name": "Wrong Funeral",
+      "description": "First-person horror meets document inspection in a 1987 funeral home. Check death certificates, stamp them and haul the coffins to the incinerator... but some of the dead are still alive. Listen for a heartbeat, choose who to open and survive 25 nights of anomalies.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799670/0be2de77b3f5c47a77cfc737d4784bdf04e59cfe/ss_0be2de77b3f5c47a77cfc737d4784bdf04e59cfe.1920x1080.jpg?t=1797315414",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5792960,
+      "name": "TRIBORS",
+      "description": "Build your village, gather wood and ore, and command troops against waves of enemies in this roguelite RTS defense game. Each faction has its own units and traits. Pick off enemies from behind your walls with Elven archers, or raise fallen foes to fight for you as the Undead.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792960/f05b68c41f05ff682d59950a22f8ee3887db82fd/ss_f05b68c41f05ff682d59950a22f8ee3887db82fd.1920x1080.jpg?t=1797538846",
+      "firstSeen": "2026-12-15T08:29:50.718Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
       "id": 5782110,
       "name": "Sink or Spin",
       "description": "A chain-reaction slot machine incremental. When a machine wins, it passes the spin to its neighbors, and one pull can light up your whole casino. Pay off Don Fin, the loan shark, one bill at a time... or sink.",
@@ -423,123 +540,6 @@
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "physics",
       "score": 6
-    },
-    {
-      "id": 5478570,
-      "name": "Meccha Colors: Paint and Hide",
-      "description": "Blend in or get caught! Meccha Colors is a chaotic multiplayer hide-and-seek where hiders paint themselves to camouflage into colorful maps — while seekers hunt them down before the timer hits zero. Pick a color, strike a pose, and vanish in plain sight.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478570/7e198a3f2b5d0b25a763b0853d9b3397643ea548/ss_7e198a3f2b5d0b25a763b0853d9b3397643ea548.1920x1080.jpg?t=1797264879",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5133750,
-      "name": "Guess My Mess",
-      "description": "A party game for your next game night! Everyone gets a secret word and has to build it on their smartphone using simple basic shapes. Afterward, all drawings appear anonymously on the PC screen. Who can guess which creation belongs to which word?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5133750/ba163a527e9198c5ad9dacb4c5c9e145babe690e/ss_ba163a527e9198c5ad9dacb4c5c9e145babe690e.1920x1080.jpg?t=1797282367",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 4980840,
-      "name": "Punso Patch",
-      "description": "Punso Patch is a cozy incremental strategy game where you support the Ants rebuilding their home. From a tiny square of farmland, gather resources, expand the area, and enlist the help of the growing community in restoring their once-ravaged land. Plan your upgrades well to guide their development.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980840/cdace36da47bde1e8643e6ca264e51562950e1e6/ss_cdace36da47bde1e8643e6ca264e51562950e1e6.1920x1080.jpg?t=1797263084",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 4772590,
-      "name": "Phaser",
-      "description": "Phaser is an experimental physics-based 2D platformer in which you will use momentum, careful timing, and the unique abilites of the three states of matter to complete handcrafted levels.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4772590/97e901b6f4799257adf2d09defc8b4f4b9218650/ss_97e901b6f4799257adf2d09defc8b4f4b9218650.1920x1080.jpg?t=1797303865",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4555310,
-      "name": "Fenestra: my focus, her future",
-      "description": "Fenestra awakens inside your PC knowing only her name. Work, study, and create with her in this Princess Maker-inspired raising-sim adventure with focus tools. Your focus time fuels her growth; the stats you raise and words you choose shape her personality, appearance, your bond, and her future.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4555310/0b9df7250d4881fc67f88284fac99239f3ded260/ss_0b9df7250d4881fc67f88284fac99239f3ded260.1920x1080.jpg?t=1797328286",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 4298630,
-      "name": "The Producer",
-      "description": "The Producers is a single-player music-label management game about making songs and working with the people behind them. Build your studio, bring musicians together, and turn a client's brief into a finished release. Your assistant Alice helps you find your feet and your sound.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298630/42209cdd329a95238a168b8573980bc6131ab8dc/ss_42209cdd329a95238a168b8573980bc6131ab8dc.1920x1080.jpg?t=1797293655",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 3722680,
-      "name": "Slotrunner",
-      "description": "Gamble live from a crusty old PC in this roguelite about a degen streamer. Install casino games, rig them with boons, and hit the bounty before time runs out. Once you're out, experience some community-based minigames to hang out with fellow degens!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3722680/eca4cb1fb5756dbdfa7831fa6843321838c2565c/ss_eca4cb1fb5756dbdfa7831fa6843321838c2565c.1920x1080.jpg?t=1798061646",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 2838070,
-      "name": "Bong Wizard",
-      "description": "A psychedelic rhythm game that will grab you by the bong! ~~~~~~~~~~ GET RIPPED!!!! ~~~~~~~~~~",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2838070/e0bfd016594c3a80f27880e8946e72d6d2b8c437/ss_e0bfd016594c3a80f27880e8946e72d6d2b8c437.1920x1080.jpg?t=1797664346",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 1972750,
-      "name": "Deepwater Ledger",
-      "description": "Cast off into a relaxed pixel-art fishing adventure. Explore eight coastal regions, discover 133 aquatic species, help harbor communities, and build a living aquarium. Follow the Story Voyage or fish freely with every region and tool unlocked.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1972750/b7d3fd13a15f9236c50c9e9309cd1fbadfe2549f/ss_b7d3fd13a15f9236c50c9e9309cd1fbadfe2549f.1920x1080.jpg?t=1797301014",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5638910,
-      "name": "Village Brawl",
-      "description": "A fast platform fighter for 1 to 4 players. Pick one of 20 villagers, build up damage with quick hits, heavy swings, grabs and specials, then knock your friends out of one of 20 arenas. Climb a 20-fight solo campaign, or brawl on one PC or online with your Steam party.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638910/7f89d32cb288819e2f707c338bc214613a8113a8/ss_7f89d32cb288819e2f707c338bc214613a8113a8.1920x1080.jpg?t=1797826533",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 5587700,
-      "name": "Squeeze the Day",
-      "description": "Run a juice shop where the fruit fights back! Hunt fruit monsters, haul the pieces to the blender and serve customers before they lose patience. Kick out thieves and take down giant fruit. Play solo or team up with up to three friends, online or on one PC.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587700/4de31523c9f96b46623f9c001118826d6116418a/ss_4de31523c9f96b46623f9c001118826d6116418a.1920x1080.jpg?t=1797233654",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "incremental",
-      "score": 10
-    },
-    {
-      "id": 5270330,
-      "name": "SNATCH & BETRAY",
-      "description": "One step from base. Your friend shoves you into a crocodile's jaws and steals your coin. That's Snatch &amp; Betray! A turn-based board game for 2–4 players. Reveal tiles, dodge traps, steal gold and haul it back to base. Remember: it's not who finds the gold that wins, it's who gets away with it!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5270330/4b2aace2a9e646d89e0e3d6c6db8df862eb1b0a7/ss_4b2aace2a9e646d89e0e3d6c6db8df862eb1b0a7.1920x1080.jpg?t=1798024650",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5797490,
-      "name": "CATSKTOP",
-      "description": "Cute 3D cats live on your desktop while you work, study or play. They walk, groom, loaf, nap and throw cat punches. Drag them around, pick their fur, invite up to 12 at once, and let one grow as tall as your screen to wake you with meows.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797490/f1d620e2d9755168b227a68ddc7e6cc770863a3b/ss_f1d620e2d9755168b227a68ddc7e6cc770863a3b.1920x1080.jpg?t=1797184780",
-      "firstSeen": "2026-12-14T11:00:31.447Z",
-      "mechanic": "simulator",
-      "score": 8
     }
   ]
 }
