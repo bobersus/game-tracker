@@ -1,6 +1,24 @@
 {
-  "checkedAt": "2026-12-25T19:55:24.584Z",
+  "checkedAt": "2026-12-25T23:51:02.937Z",
   "games": [
+    {
+      "id": 5605140,
+      "name": "Grab Something!",
+      "description": "A physics brawler where everything is a weapon. Grab a chair, a stop sign or the fighter next to you, then swing it or throw it. Five game modes, from football with furniture to a ten-a-side team deathmatch. Play online, in a room with friends, or on one couch.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605140/60a62b222c941ab82d46234582e798af070ec39f/ss_60a62b222c941ab82d46234582e798af070ec39f.1920x1080.jpg?t=1797517382",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 10
+    },
+    {
+      "id": 5656820,
+      "name": "Hexshire",
+      "description": "Lay hex tiles from an old parchment map and watch a medieval countryside wake: cottages rise, smoke curls from chimneys, villagers set off to work and sheep wander the meadows. Answer what its people ask, earn special buildings, and grow a land of your own.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656820/83ee0e41e4d20e18ec8b3e50eaadd6e55f0927cc/ss_83ee0e41e4d20e18ec8b3e50eaadd6e55f0927cc.1920x1080.jpg?t=1798099511",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
     {
       "id": 5476170,
       "name": "Gravity Wants Me Home!",
@@ -9,6 +27,60 @@
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "physics",
       "score": 9
+    },
+    {
+      "id": 5664440,
+      "name": "Ducky Clicker",
+      "description": "Build your ultimate duck empire in Ducky Clicker! Collect ducks, unlock hundreds of upgrades, automate your earnings and enjoy rewarding mini games. Hatch mysterious eggs, discover treasures, manage your economy and work towards prestige!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664440/293491e72cd2e254e243295d1efd7bb503c8d5da/ss_293491e72cd2e254e243295d1efd7bb503c8d5da.1920x1080.jpg?t=1797907307",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5660350,
+      "name": "Make It Tick - Sort & Build Clocks",
+      "description": "A cozy sorting and clock-building game. An old clockmaker's shop, closed for years, lies buried under a mountain of loose parts. Sort every gear, spring and clock hand into its drawer, then build clocks from what you've sorted and wind them up, one ticking clock at a time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660350/bc505dd029fdd3c196cc66ba00f137391af36732/ss_bc505dd029fdd3c196cc66ba00f137391af36732.1920x1080.jpg?t=1797775014",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5624940,
+      "name": "Barber Simulator",
+      "description": "A first-person barbershop sim where every strand is cut for real. Blend fades with clipper guards, line up beards, shave with a straight razor – then turn an empty shop into the best on the street, solo or with up to 3 friends online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624940/0ea8de53859f89c687fd6bebae54be797d06d89c/ss_0ea8de53859f89c687fd6bebae54be797d06d89c.1920x1080.jpg?t=1797775437",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5624830,
+      "name": "Annoying Brat: Tidy Up the House",
+      "description": "Annoying Brat: Tidy Up the House is a cozy first-person tidying game. The brat has wrecked the house. Again. Find every toy, tool and tomato, carry it home and sort it until the whole house is tidy. One very annoying kid will do his best to undo it.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624830/6bf89ac11a4e0ac775dd356d59f033b618d12111/ss_6bf89ac11a4e0ac775dd356d59f033b618d12111.1920x1080.jpg?t=1797363288",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5591720,
+      "name": "Pirate Island: Tidy Up the Treasury!",
+      "description": "Pirate Island is your crew’s storehouse and the captain has been dumping loot here for years. Sort 7,630 treasures of 198 unique kind of items, unload new cargo from the ship with your crate and unlock abilities to tidy faster. An atmospheric cozy first person tidy up!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591720/6980cb1786c7a9ffb170f8fd13612207fc8b5802/ss_6980cb1786c7a9ffb170f8fd13612207fc8b5802.1920x1080.jpg?t=1797342648",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5575000,
+      "name": "GrandMaster 3000: RTS Chess Incremental",
+      "description": "Real time strategy chess short incremental run on an old OS. Move, take pieces, upgrade, automate, chat and change paradigm multiple times while becoming the next GrandMaster 3000!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575000/702a8656d068b91ee00cebcc82959b00fa952b63/ss_702a8656d068b91ee00cebcc82959b00fa952b63.1920x1080.jpg?t=1797456687",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 8
     },
     {
       "id": 5542220,
@@ -50,7 +122,7 @@
       "id": 5392070,
       "name": "Drawing Impostor",
       "description": "Everyone draws the same prompt, like “Ninja eating a giant pizza.” The impostor sees “N____ e_____ a g____ p____” and watches you draw. Draw too clearly and they copy you. Draw too little and you look guilty. Vote them out before they eliminate you one by one. An online party game for 3–12 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392070/935274644f3d06467a82c4c6719566258e438d69/ss_935274644f3d06467a82c4c6719566258e438d69.1920x1080.jpg?t=1797934721",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392070/35686474ef6790d440691d9fec045e2e9adc9280/ss_35686474ef6790d440691d9fec045e2e9adc9280.1920x1080.jpg?t=1798233098",
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "party",
       "score": 8
@@ -137,6 +209,24 @@
       "score": 8
     },
     {
+      "id": 5627360,
+      "name": "PC Store Tycoon",
+      "description": "Run your own computer repair shop. Build PCs to each customer's budget from compatible parts, hunt down faults with a multimeter and POST card, install the OS, stress test and overclock, and grow from a home garage into a busy shop on the high street.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627360/9bd943c4004357629bf42e0ffd1952c53e96919c/ss_9bd943c4004357629bf42e0ffd1952c53e96919c.1920x1080.jpg?t=1797383715",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5613740,
+      "name": "Pugs of War",
+      "description": "Classic turn-based artillery combat with an addictive incremental twist! Start as one angry pug, lose, upgrade and build an army. Unlock over 50 ridiculous weapons, battle up to 100 enemies across 30 campaign levels, destroy everything and unleash chaos in online and local multiplayer.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5613740/cbf6eb5880da80671a15fbfaacd3d5998e6a90a7/ss_cbf6eb5880da80671a15fbfaacd3d5998e6a90a7.1920x1080.jpg?t=1797356935",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
       "id": 4951920,
       "name": "holo Is",
       "description": "A score-attack action game featuring talents from hololive Production. Within a limited time, make the most of the talents’ abilities, rapidly changing situations, and items you collect to capture the best Capture Points possible.",
@@ -144,6 +234,24 @@
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5634140,
+      "name": "Cog Crew",
+      "description": "Build a cozy factory with a crew of little robots. Automate everything from gears to knitted hats, run freight trains across five biomes and let Maestro make the conveyor belts dance. Play solo or with up to seven friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634140/0c83cca992c8ec606c22f475a5104401187232f6/ss_0c83cca992c8ec606c22f475a5104401187232f6.1920x1080.jpg?t=1798136825",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5620670,
+      "name": "Desktop Homestead",
+      "description": "A cozy idle farming game you build anywhere on your desktop, in any shape you like, while you get on with your day.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620670/dbaef220a9c319e6004a64651203bfe1b34bbcc0/ss_dbaef220a9c319e6004a64651203bfe1b34bbcc0.1920x1080.jpg?t=1797681776",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5527910,
@@ -227,6 +335,15 @@
       "score": 6
     },
     {
+      "id": 5590170,
+      "name": "Eviction Notice",
+      "description": "From broke renter to ruthless property tycoon: buy apartments, cut corners on renovations, and squeeze tenants for every dollar in Mercer City. Build your empire through shady deals, intimidation, corruption and automation. Your pursuit of profit shapes the city's homelessness and crime rate.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590170/4bff0645b9b24d1f47e0a82fd3838a6c82744324/ss_4bff0645b9b24d1f47e0a82fd3838a6c82744324.1920x1080.jpg?t=1797959946",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
       "id": 4555210,
       "name": "Oar'some Adventures",
       "description": "Paddles up, Hosers! OAR'SOME Adventures is a cozy/chaotic rafting and nature adventure for 1-8 players. Casually paddle your way down the river alone, or gather your friends for whitewater mischief and exploration in beautiful, yet dangerous, surroundings.",
@@ -286,7 +403,7 @@
       "description": "Play solo or in a crew of up to 12. Mine ore and scavenge loot, then sell what you find to meet your sales quota and move on to the next map. The farther you venture on each map and the more runs you complete, the tougher the expedition gets.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805260/22c3b7e31dd4f6e07a11651ac3a4ecd595a41a0c/ss_22c3b7e31dd4f6e07a11651ac3a4ecd595a41a0c.1920x1080.jpg?t=1797618886",
       "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
+      "mechanic": "incremental",
       "score": 9
     },
     {
@@ -422,123 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782260/9cfdd689b59514ee214f93dae635ba437493675b/ss_9cfdd689b59514ee214f93dae635ba437493675b.1920x1080.jpg?t=1797803576",
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5735400,
-      "name": "One Giant Orange",
-      "description": "A mountain-sized orange. A tiny juice gun. Peel it, squeeze it, bottle every drop, then dig layer by layer to its beating heart. A relaxing first-person incremental game about growing a juice factory around one giant fruit.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735400/3cb05121438dbe9b79c81f4f050e2a9beb88e3bf/ss_3cb05121438dbe9b79c81f4f050e2a9beb88e3bf.1920x1080.jpg?t=1797291071",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5710900,
-      "name": "Spruce Up",
-      "description": "Bring forgotten places back to life. Smash out the old junk, scrub away years of grime, fix what's broken and fill the place with furniture you choose.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5710900/73af1381d8417d8b6cbcceed176b496eef318e18/ss_73af1381d8417d8b6cbcceed176b496eef318e18.1920x1080.jpg?t=1797460180",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5708590,
-      "name": "Who Built the Trojan Horse",
-      "description": "Someone had to build the Trojan Horse. Chop logs, hew beams, nail planks and raise the legendary horse piece by piece, then build Odysseus's ship. Play solo or in online co-op for up to 4 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5708590/93eac6979962831f24867767456e43a8f85f1fd8/ss_93eac6979962831f24867767456e43a8f85f1fd8.1920x1080.jpg?t=1797271977",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5705860,
-      "name": "Breakyard",
-      "description": "A first-person electronics smashing and recycling game. Smash wagonloads of old electronics with your fists and recycle the scrap by burning it in the furnace. Buy better tools, keep your shift going until the last wagon, and uncover the secret your father left on his phone.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5705860/4ee2a4bdfe83195757a2acc2cb921b48428627fa/ss_4ee2a4bdfe83195757a2acc2cb921b48428627fa.1920x1080.jpg?t=1798200031",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5705110,
-      "name": "Akviyo",
-      "description": "Build your dream aquarium, collect and breed 34 fish species, go fishing in four spots and race your friends in the Open Sea. A free-to-play online aquarium game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5705110/de0c88f52d2d90782549a7547f961e76f27cc6f7/ss_de0c88f52d2d90782549a7547f961e76f27cc6f7.1920x1080.jpg?t=1797708614",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5704950,
-      "name": "Bottle Flip Master",
-      "description": "A physics-based casual bottle-flipping game. Master your throwing power and angle, flip bottles through the air, and stick the perfect landing. Easy to learn but hard to master, every throw is a new challenge. Sharpen your skills and become the ultimate Bottle Flip Master!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704950/cf5c5e3a4e43f45ecab7e868db0355190bd6a74b/ss_cf5c5e3a4e43f45ecab7e868db0355190bd6a74b.1920x1080.jpg?t=1797300253",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5698280,
-      "name": "Frontier Carnage",
-      "description": "One hero against the whole horde. Choose from 11 heroes, survive 18 minutes in 5 deadly arenas, stack 17 weapons into screen-filling builds and bring down 17 bosses. A fast pixel-art horde survivor where the enemy leaps, burrows and ambushes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698280/e2b32335129c02e87dc14dabc2dfcd8c75031900/ss_e2b32335129c02e87dc14dabc2dfcd8c75031900.1920x1080.jpg?t=1797721123",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5695220,
-      "name": "Baseball Inc",
-      "description": "Turn your desktop into a living baseball pinball machine in this incremental arcade game. Time your swings or let Auto take over, stack card synergies and coin multipliers, and cash out to unlock new stadiums and bat finishes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695220/4a48f7379d846d9a7d6cca6afc802ac47b1cd494/ss_4a48f7379d846d9a7d6cca6afc802ac47b1cd494.1920x1080.jpg?t=1797340745",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5686710,
-      "name": "Smash Slime",
-      "description": "To save up a hundred million for retirement, you'll have to punch slimes into goo, one hit at a time, sell their raw ooze, leveling up your muscles, unlock more skills, and then build assembly lines to make more and more money.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686710/a5fd3de345f1f521b1c46e66f7a71251978a0def/ss_a5fd3de345f1f521b1c46e66f7a71251978a0def.1920x1080.jpg?t=1798079847",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5645750,
-      "name": "Sprinklewick",
-      "description": "Run a cozy dessert café! Blend ingredients into 63 sweet recipes, win over quirky regulars, grow from a little kiosk to a dream café, and follow the seasons all the way to a happy retirement.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645750/9fde2850e3b1fd9391cf5a7dc1233b5b6fe808d3/ss_9fde2850e3b1fd9391cf5a7dc1233b5b6fe808d3.1920x1080.jpg?t=1797712908",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5637940,
-      "name": "My Little Frog",
-      "description": "Turn your desktop into a lily pond with a cute frog that you'll get way too attached to! Help your froggo catch a variety of beautiful bugs while you work, play other games, or finally write that novel you've been meaning to start for years!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5637940/f2c95ea33d08931ff17bf1f6a156bf50ff0802a4/ss_f2c95ea33d08931ff17bf1f6a156bf50ff0802a4.1920x1080.jpg?t=1797878990",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5627410,
-      "name": "Licking Eggs",
-      "description": "LICKING EGGS is a satirical desktop pet featuring the german chancellor who licks eggs and monitors your productivity. Every click and keystroke keeps him busy. Work hard, collect eggs, and enjoy questionable motivational advice from your very own tiny politician.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627410/d1036a936e7d32e427244cbba9127dcba31fc9af/ss_d1036a936e7d32e427244cbba9127dcba31fc9af.1920x1080.jpg?t=1797404522",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5622290,
-      "name": "Put 'Em Down: Light Gun Havoc",
-      "description": "A pixel-art arcade light gun shooter. Grab a light gun or a mouse, bring up to three mates, and blast through street gangs, bank robbers and bosses from city streets to military bases - while not shooting the civilians. Or my nan. She's been through enough.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622290/2627cdfe7e9a0ed9983d6ff855da713588c5f6cf/ss_2627cdfe7e9a0ed9983d6ff855da713588c5f6cf.1920x1080.jpg?t=1797314161",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
       "score": 8
     }
   ]
