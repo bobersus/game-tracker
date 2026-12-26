@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2026-12-26T10:31:41.167Z",
+  "checkedAt": "2026-12-26T16:36:33.301Z",
   "games": [
+    {
+      "id": 5707720,
+      "name": "Flock it!",
+      "description": "Become a destructive baby bird and smash &amp; loot everything in sight! FLOCK IT! is a 2–4 player online co-op physics destruction &amp; looting action game. Wreck the village, take out locals in your way, load loot onto your cart, and escape the burning town—or send a friend flying!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707720/044e37877a6c3254a8c9793c72ecd03b54e05bd2/ss_044e37877a6c3254a8c9793c72ecd03b54e05bd2.1920x1080.jpg?t=1798070352",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 10
+    },
     {
       "id": 5685330,
       "name": "Grass The Planet",
@@ -45,6 +54,87 @@
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "physics",
       "score": 9
+    },
+    {
+      "id": 5820220,
+      "name": "Wallpaper Farmer",
+      "description": "A cozy idle farm that lives on your Windows desktop as your wallpaper. A farmer tends his fields, fishes, grills and plays disc golf behind your windows, all day. Tap Ctrl to step in, shop and decorate, then get back to work.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820220/7bf21d9f9145ca02eb47c8c74b8c2db25e415b85/ss_7bf21d9f9145ca02eb47c8c74b8c2db25e415b85.1920x1080.jpg?t=1797341329",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5819180,
+      "name": "Android Fuck Machine Simulator",
+      "description": "Sexy androids, strapped down in a maintenance bay and surrounded by massive mechanical arms. Choose from 17 machine tools, develop 16 body zones, tear off their clothes and push seven android girls into chain Overloads.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5819180/39fc3bcc0f6cae87d44696908a3ccf67221cd6f6/ss_39fc3bcc0f6cae87d44696908a3ccf67221cd6f6.1920x1080.jpg?t=1798079277",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5816580,
+      "name": "Woolly Loaded",
+      "description": "Run a travelling second-hand shop with a gang of masked sheep. Send them out to &quot;find&quot; stock, shake the loot out of their wool, and sell it to the very townsfolk it came from. Just hide the teapot before Lady Ashcombe walks in.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5816580/54f9567d7dbe89b4efbf86d549474c736ed7c21a/ss_54f9567d7dbe89b4efbf86d549474c736ed7c21a.1920x1080.jpg?t=1797393041",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5815040,
+      "name": "Splat Party",
+      "description": "SPLAT PARTY is a party game for 2 to 4 players. An old arcade machine randomly picks from 25 short minigames: duels, races, dodging, climbing and more. Try to score the most points in every game. The player with the highest total wins.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5815040/f4b28138ca4c5e5e7cc8cf5e78fd9bf2141833b7/ss_f4b28138ca4c5e5e7cc8cf5e78fd9bf2141833b7.1920x1080.jpg?t=1797906324",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5814040,
+      "name": "St-art",
+      "description": "Draw your own wheels, then race them! A low tunnel wants a tiny wheel, a pull-up bar wants a hook. Race up to 16 players online or bots offline, with slingshots, cannonballs and grannies throwing slippers.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814040/527e8e70a1cbdf8ad05adce1e825dd873b82d038/ss_527e8e70a1cbdf8ad05adce1e825dd873b82d038.1920x1080.jpg?t=1798099866",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5809960,
+      "name": "A Thousand Rolls To Glory",
+      "description": "1,000 rolls. How far can you go? Land the biggest hit, defeat more monsters and reach deeper than other players. Build your party from 30+ classes, upgrade their dice and take on brutal O'Lord bosses. Then roll one more time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5809960/737e5fb827bfd915bbc04d29aeee4ed7f5da4cf1/ss_737e5fb827bfd915bbc04d29aeee4ed7f5da4cf1.1920x1080.jpg?t=1797351811",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5807600,
+      "name": "Splashpoint",
+      "description": "Splashpoint is a third-person water shooter on rollerblades with visuals inspired by Y2K aesthetics. Take your aqua pack, grab some friends or face off against CPUs in this chaotic aquatic paradise!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807600/041c06e718a60f96e064c67ff8ead41580e09219/ss_041c06e718a60f96e064c67ff8ead41580e09219.1920x1080.jpg?t=1797704426",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5807350,
+      "name": "LUMA",
+      "description": "Restore the mind of a burnt-out game developer in this cosy first-person puzzle game. Explore a glowing archive, sort thousands of dream orbs back onto their shelves, cleanse the nightmares creeping in and uncover the memories he has lost. Play solo or with a friend in split-screen co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807350/fa541139279da0b9833e0265a2664edebd5edbb8/ss_fa541139279da0b9833e0265a2664edebd5edbb8.1920x1080.jpg?t=1797519517",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5804940,
+      "name": "Off the Wall!",
+      "description": "Hold the castle wall for one night. Drop rocks on the orcs climbing ladders, bounce them into combos, tip the boiling oil, and hurry to rearm before the Siege Ogre arrives. Get these orcs Off the Wall!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804940/5f8d8e97824e0dca4001d239a867d1d43839dfba/ss_5f8d8e97824e0dca4001d239a867d1d43839dfba.1920x1080.jpg?t=1798121231",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 8
     },
     {
       "id": 5794080,
@@ -170,15 +260,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709460/943a26c19d9d39c4075057a7354b2c4f8a2d908e/ss_943a26c19d9d39c4075057a7354b2c4f8a2d908e.1920x1080.jpg?t=1797324940",
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5707720,
-      "name": "Flock it!",
-      "description": "Become a destructive baby bird and smash &amp; loot everything in sight! FLOCK IT! is a 2–4 player online co-op physics destruction &amp; looting action game. Wreck the village, take out locals in your way, load loot onto your cart, and escape the burning town—or send a friend flying!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707720/044e37877a6c3254a8c9793c72ecd03b54e05bd2/ss_044e37877a6c3254a8c9793c72ecd03b54e05bd2.1920x1080.jpg?t=1798070352",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -371,6 +452,24 @@
       "score": 8
     },
     {
+      "id": 5804550,
+      "name": "Motorcycle Service Together",
+      "description": "A co-op motorcycle mechanic simulator for 1-4 players. Take over an old mountain-town garage with your friends: track down faults, strip bikes bolt by bolt, sand off the rust, mix your own paint and test-ride every bike before its owner comes back.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804550/4b9d9b680f3317f7c2bc17022b2c718aa887d889/ss_4b9d9b680f3317f7c2bc17022b2c718aa887d889.1920x1080.jpg?t=1798019314",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5803910,
+      "name": "Nobody Wins Tonight",
+      "description": "A TV game show in your living room for 2-8 players. Your screen is the set, your phones are the controllers, and your host can't stand you. Bluff, bid, pass the bomb and outguess your friends across 17 games. No app needed: scan and play.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803910/4a826b46e326eaf1fe25c979ae50c87efb670b38/ss_4a826b46e326eaf1fe25c979ae50c87efb670b38.1920x1080.jpg?t=1797708492",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
       "id": 5796000,
       "name": "Warlock Arena",
       "description": "Wizards with day jobs shove each other off trap-filled arenas in this top-down online PvP brawler for up to 8. Pick one of 16 comic classes, score a point for every knockout, and call down a giant Special that sends your friends flying toward the lava.",
@@ -416,127 +515,28 @@
       "score": 7
     },
     {
-      "id": 5797720,
-      "name": "Bottom of the Lake",
-      "description": "A cosy horror incremental game about draining a lake. Scoop it dry with your bare hands, then buy your way up to buckets, barrels, backpack tanks and a dozen pumps. Fish, mine, craft and pull sixteen odd finds out of the mud. The fish have stopped jumping, though. Probably nothing.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797720/7750a9d82a97dbcd4254664c9bfe9748d6b6db57/ss_7750a9d82a97dbcd4254664c9bfe9748d6b6db57.1920x1080.jpg?t=1798115576",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5789190,
-      "name": "Lost Count",
-      "description": "A cute 3D counting puzzle where crowds of animals never stand still. Count the penguins, crabs and dinosaurs before the lights go out, then prove it against your friends: online, on your local network or on the same couch. 9 worlds, 117 levels, more than a dozen ways to count.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789190/7e1d3fc8c37d1734362d7be79f5af13886c93f4b/ss_7e1d3fc8c37d1734362d7be79f5af13886c93f4b.1920x1080.jpg?t=1798272302",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5775490,
-      "name": "Hoard Road",
-      "description": "A free idle adventure. Your hero runs an endless road on their own; you jump for coins, forge gear you can see on them and beat the guardian of each land. Prestige for Stars and chart new worlds: crystal mines, a magma rift, a sunken reef, another planet, a citadel in the clouds and the Void.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5775490/a367fdeae81faa22ffe7f3f73f850348c37d434c/ss_a367fdeae81faa22ffe7f3f73f850348c37d434c.1920x1080.jpg?t=1797369352",
+      "id": 5815950,
+      "name": "From Rags to Riches",
+      "description": "You used to have it all. Now you only have an old cardboard box and a burning desire to get your life back. Match trash in threes, fish sandwiches out of dumpsters, and fight your way from the junkyard straight to the CEO's chair. Dorm life, cats, and a mortgage included.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5815950/8c9cde7198d091aac91bbfee7dd04a2fdfefc502/ss_8c9cde7198d091aac91bbfee7dd04a2fdfefc502.1920x1080.jpg?t=1798189004",
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "physics",
       "score": 6
     },
     {
-      "id": 5770020,
-      "name": "Implosion for Hire",
-      "description": "Run a demolition company, put every charge in the right place, time the blasts and bring down what you were hired to. Debris, physics, profit and plenty of destruction you will want to watch again.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770020/fdf03f07c6230aca132f23d3f21f38d300259028/ss_fdf03f07c6230aca132f23d3f21f38d300259028.1920x1080.jpg?t=1798252199",
+      "id": 5807740,
+      "name": "Loopcremental",
+      "description": "Control your scout to gather resources and follow the clues to find your kidnapped wife. Ask your family for help and let them join you to clear stages, defeat bosses, and advance to new areas until you're defeated and forced to Loop again, keeping your upgrades and becoming Incrementally stronger.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807740/699c3406e24c67ce4f028794683d0c55f3911275/ss_699c3406e24c67ce4f028794683d0c55f3911275.1920x1080.jpg?t=1797804756",
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "physics",
       "score": 6
     },
     {
-      "id": 5740340,
-      "name": "Until It’s Done",
-      "description": "The goal is simple: drop all the stones into the pit. Clear the pile solo or with up to three friends online. Spin the wheel of challenges and see if you can complete the task you land on. You don't leave UNTIL IT'S DONE.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5740340/d4f5e2ee45c7913759a253653503b30de9edd8db/ss_d4f5e2ee45c7913759a253653503b30de9edd8db.1920x1080.jpg?t=1797964756",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5715710,
-      "name": "Dear Sa_",
-      "description": "You're an office clerk, and you have to save Christmas! Letters to Santa got mixed up with letters to Satan, and worse, you can only make out the first letters of each name. Read every letter and pick which Sa_ to send it to. Do well and a present awaits you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5715710/8e4eb9be2d278826f1682ff3b3bf86671535889b/ss_8e4eb9be2d278826f1682ff3b3bf86671535889b.1920x1080.jpg?t=1797347438",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5689240,
-      "name": "Team Building",
-      "description": "An online horror party game for 2 to 4 players, set in the offices of a 90s corporation. Twelve deadly trials between coworkers: blend in among armed employees, escape the director and his hammer, memorize or die. Only one will be employee of the month.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689240/ba550f3c5d00c240c645867e4b58f618ff94e061/ss_ba550f3c5d00c240c645867e4b58f618ff94e061.1920x1080.jpg?t=1798066193",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5634140,
-      "name": "Cog Crew",
-      "description": "Build a cozy factory with a crew of little robots. Automate everything from gears to knitted hats, run freight trains across five biomes and let Maestro make the conveyor belts dance. Play solo or with up to seven friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634140/0c83cca992c8ec606c22f475a5104401187232f6/ss_0c83cca992c8ec606c22f475a5104401187232f6.1920x1080.jpg?t=1798136825",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5527910,
-      "name": "Ashford Avenue",
-      "description": "A casual street-managment desktop companion that sits at the bottom of your screen. Play as a police chief, manage the streets and keep the criminals away.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527910/3daea972a26b31d9b36d162d67d6cf94253d8b1c/ss_3daea972a26b31d9b36d162d67d6cf94253d8b1c.1920x1080.jpg?t=1797765391",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5134680,
-      "name": "Leukocyte",
-      "description": "Defend your host body against endless waves of pathogens in this &quot;Bullet Heaven&quot; action game. Mutate and evolve to survive against viruses and bacteria of ever-growing strengths. Encounter random events that shake up the bloodstream! How long can you keep your microbiome safe from certain death?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134680/191e5882e9ae9c3f1b746d3f97d94625b6d49319/ss_191e5882e9ae9c3f1b746d3f97d94625b6d49319.1920x1080.jpg?t=1797403963",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5081620,
-      "name": "Backyard Survivors",
-      "description": "A cozy bullet heaven with cute dogs. Pick a pup, defend your backyard from a night's worth of squirrels, raccoons and one very unimpressed cat, and hold out until bath time. Learn tricks, evolve them, adopt more dogs, dress them up, and pet every one of them.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5081620/c7ccc21dae67166f8eee5efa04cb1dc1d6199141/ss_c7ccc21dae67166f8eee5efa04cb1dc1d6199141.1920x1080.jpg?t=1798227130",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5079720,
-      "name": "The Evertree Must Live",
-      "description": "The sacred Evertree is in danger! Nourish it and manage your resources during the day and strike down those who would see your tree destroyed during the night. Build your kingdom, purchase upgrades, make new friends and new enemies in this idle/incremental game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5079720/c6c14195a8a9c10814e66e0ccd9b5feaf4ef353e/ss_c6c14195a8a9c10814e66e0ccd9b5feaf4ef353e.1920x1080.jpg?t=1798170958",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 4642440,
-      "name": "Thrivelands",
-      "description": "A cozy minimalist citybuilder about finding the best placements.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642440/0e00e39445daeea0bc286043c87df212b0a375b4/ss_0e00e39445daeea0bc286043c87df212b0a375b4.1920x1080.jpg?t=1797630994",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4503460,
-      "name": "No Face, No Case",
-      "description": "A retirement home. A night watchman. And a gang of old folks with nothing left to lose. Pull off the worst pranks with your friends right under the watchman's nose, rack up as many points as you can, betray your buddies to come out on top… and watch out : one of you might be a snitch.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4503460/d6b5472d1123063b3bf75063e1c43c4841e7b0a7/ss_d6b5472d1123063b3bf75063e1c43c4841e7b0a7.1920x1080.jpg?t=1797685285",
+      "id": 5806520,
+      "name": "Rotten Roll: Shady Sushi Tycoon",
+      "description": "Run a shady conveyor-belt sushi shop in this idle clicker. Aim for ¥10 trillion in sales! Pass off stale sushi as fresh, fool inspectors, and hide food poisoning (all while fleecing your customers!) Cute on the outside, rotten on the inside!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806520/686d88bc3f45a94d5d212921ffe08da17d482842/ss_686d88bc3f45a94d5d212921ffe08da17d482842.1920x1080.jpg?t=1798007486",
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "incremental",
       "score": 6
