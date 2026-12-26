@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2026-12-25T23:51:02.937Z",
+  "checkedAt": "2026-12-26T03:26:03.061Z",
   "games": [
+    {
+      "id": 5685330,
+      "name": "Grass The Planet",
+      "description": "One red planet. Room for 1.6 billion blades of grass. You start by planting one blade per click. Then come seed pistols, rovers, a minigun and swarms of robots, until whole continents turn green in seconds. Online co-op for up to 4 players. Please don’t plant grass on your friends. – The Office",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685330/75319089251ffaaa2f93319e26a78aaf2522d5ed/ss_75319089251ffaaa2f93319e26a78aaf2522d5ed.1920x1080.jpg?t=1798102967",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 5605140,
       "name": "Grab Something!",
@@ -29,30 +38,102 @@
       "score": 9
     },
     {
+      "id": 5772140,
+      "name": "Disco Underground",
+      "description": "Disco didn't die. It moved to the basement, in with the skeletons. A co-op roguelike about disco regulars with air hockey pucks. They have no magic, only old habits that disco sparks turn into signature moves. Crude, loud and funny.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772140/cf85e7a3ebf8c99ad45a3a77b12882ebb59b65d4/ss_cf85e7a3ebf8c99ad45a3a77b12882ebb59b65d4.1920x1080.jpg?t=1797818930",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5767610,
+      "name": "Still Ticking: Cozy Clock Repair",
+      "description": "More than 900 gears, springs, screws and jewels lie loose, and twelve clocks are waiting for them. Set the last part, wind the key, and the clock goes up on your wall, ticks with the others and strikes your real hours.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767610/168c0b2a11945002e8c840c5583d6ff27c7dfb48/ss_168c0b2a11945002e8c840c5583d6ff27c7dfb48.1920x1080.jpg?t=1798216347",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5738210,
+      "name": "Cozy Rail Ride",
+      "description": "A mini train desktop companion city builder game. Ride the rails, deliver goods, and enjoy a relaxing experience with the trains’ “choo-choo!” sounds. Your trains run day and night, responding to all your keyboard and mouse input in mini mode or while running in the background.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5738210/0289509a5dc38790fea92bbf5662d04629de15cf/ss_0289509a5dc38790fea92bbf5662d04629de15cf.1920x1080.jpg?t=1797475604",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5731290,
+      "name": "Tick or Die",
+      "description": "Eight traders. Eight desks. Five minutes. Tick or Die is a live trading-show party game: everyone starts with a random balance, the market goes wild and the crowd watches who gets liquidated and who lifts the trophy. Fictional money, real tension.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5731290/2462bfec60ce7aa72424b24dad74ce5d8249fb6b/ss_2462bfec60ce7aa72424b24dad74ce5d8249fb6b.1920x1080.jpg?t=1798210430",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5727160,
+      "name": "Geolite",
+      "description": "Do you know where it is? Click the map as close as you can, as fast as you can. A geography roguelike with a casino soul: 12 rounds, 3 acts, a dealer who plays dirty, a 1v1 online ladder and 7,777 encyclopedia cards to unlock.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5727160/a2d0045b0db5c162f49bd559bd064c192dd2fa55/ss_a2d0045b0db5c162f49bd559bd064c192dd2fa55.1920x1080.jpg?t=1797962206",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5709460,
+      "name": "Wait Fast",
+      "description": "Wait Fast is a dexterity typing game where you assemble orders and serve customers by pressing the right keys, real fast.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709460/943a26c19d9d39c4075057a7354b2c4f8a2d908e/ss_943a26c19d9d39c4075057a7354b2c4f8a2d908e.1920x1080.jpg?t=1797324940",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5707720,
+      "name": "Flock it!",
+      "description": "Become a destructive baby bird and smash &amp; loot everything in sight! FLOCK IT! is a 2–4 player online co-op physics destruction &amp; looting action game. Wreck the village, take out locals in your way, load loot onto your cart, and escape the burning town—or send a friend flying!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707720/044e37877a6c3254a8c9793c72ecd03b54e05bd2/ss_044e37877a6c3254a8c9793c72ecd03b54e05bd2.1920x1080.jpg?t=1798070352",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5707640,
+      "name": "ORBITDOCK",
+      "description": "A cozy idle desktop companion. Your space station sits in a transparent strip above the taskbar and keeps running while you use your PC. Drones mine asteroids on their own, and you drop in to build modules, collect relics, and launch rockets. Clicks on empty space go to the windows behind it.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707640/e722ae317db035d7e32c2f1e74c6b08416915636/ss_e722ae317db035d7e32c2f1e74c6b08416915636.1920x1080.jpg?t=1797773640",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5705690,
+      "name": "Tidy Tides",
+      "description": "100,000 pieces of litter. Start with one can. In this cozy first-person incremental game, sort recyclables, upgrade from a grabber to a rake and vacuum, and put Crab Bots to work. Stay after sunset for glowing waves.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5705690/3a662b181fabae213d9604fc5f558251564223a6/ss_3a662b181fabae213d9604fc5f558251564223a6.1920x1080.jpg?t=1797819124",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5673190,
+      "name": "Unpaid Apprentice",
+      "description": "After decades of training, the only magic you've mastered is levitation. Your master has given up and won't see you again until the cellar is clean. Sort thousands of things and spot the magical junk among them. Then put it all neatly back on the shelves.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673190/fcf9627500a093103fe96587db6bd97041cf3790/ss_fcf9627500a093103fe96587db6bd97041cf3790.1920x1080.jpg?t=1797373830",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
       "id": 5664440,
       "name": "Ducky Clicker",
       "description": "Build your ultimate duck empire in Ducky Clicker! Collect ducks, unlock hundreds of upgrades, automate your earnings and enjoy rewarding mini games. Hatch mysterious eggs, discover treasures, manage your economy and work towards prestige!",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664440/293491e72cd2e254e243295d1efd7bb503c8d5da/ss_293491e72cd2e254e243295d1efd7bb503c8d5da.1920x1080.jpg?t=1797907307",
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5660350,
-      "name": "Make It Tick - Sort & Build Clocks",
-      "description": "A cozy sorting and clock-building game. An old clockmaker's shop, closed for years, lies buried under a mountain of loose parts. Sort every gear, spring and clock hand into its drawer, then build clocks from what you've sorted and wind them up, one ticking clock at a time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660350/bc505dd029fdd3c196cc66ba00f137391af36732/ss_bc505dd029fdd3c196cc66ba00f137391af36732.1920x1080.jpg?t=1797775014",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5624940,
-      "name": "Barber Simulator",
-      "description": "A first-person barbershop sim where every strand is cut for real. Blend fades with clipper guards, line up beards, shave with a straight razor – then turn an empty shop into the best on the street, solo or with up to 3 friends online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624940/0ea8de53859f89c687fd6bebae54be797d06d89c/ss_0ea8de53859f89c687fd6bebae54be797d06d89c.1920x1080.jpg?t=1797775437",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
       "score": 8
     },
     {
@@ -209,12 +290,12 @@
       "score": 8
     },
     {
-      "id": 5627360,
-      "name": "PC Store Tycoon",
-      "description": "Run your own computer repair shop. Build PCs to each customer's budget from compatible parts, hunt down faults with a multimeter and POST card, install the OS, stress test and overclock, and grow from a home garage into a busy shop on the high street.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627360/9bd943c4004357629bf42e0ffd1952c53e96919c/ss_9bd943c4004357629bf42e0ffd1952c53e96919c.1920x1080.jpg?t=1797383715",
+      "id": 5734580,
+      "name": "OMGG: One More Game Guys",
+      "description": "One hand holds your friend. The other pulls the lever. OMGG is a ragdoll party game for 1–4 players in split screen or online. Outrun lava, fly a saucer and fight for first place. Knocked out? Win a second-chance event and come back for payback.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5734580/34b97cbf90f044d517b5ecb121bbf7af7383be55/ss_34b97cbf90f044d517b5ecb121bbf7af7383be55.1920x1080.jpg?t=1797783555",
       "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
+      "mechanic": "physics",
       "score": 7
     },
     {
@@ -236,21 +317,48 @@
       "score": 7
     },
     {
+      "id": 5770020,
+      "name": "Implosion for Hire",
+      "description": "Run a demolition company, put every charge in the right place, time the blasts and bring down what you were hired to. Debris, physics, profit and plenty of destruction you will want to watch again.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770020/fdf03f07c6230aca132f23d3f21f38d300259028/ss_fdf03f07c6230aca132f23d3f21f38d300259028.1920x1080.jpg?t=1798252199",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5740340,
+      "name": "Until It’s Done",
+      "description": "The goal is simple: drop all the stones into the pit. Clear the pile solo or with up to three friends online. Spin the wheel of challenges and see if you can complete the task you land on. You don't leave UNTIL IT'S DONE.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5740340/d4f5e2ee45c7913759a253653503b30de9edd8db/ss_d4f5e2ee45c7913759a253653503b30de9edd8db.1920x1080.jpg?t=1797964756",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5715710,
+      "name": "Dear Sa_",
+      "description": "You're an office clerk, and you have to save Christmas! Letters to Santa got mixed up with letters to Satan, and worse, you can only make out the first letters of each name. Read every letter and pick which Sa_ to send it to. Do well and a present awaits you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5715710/8e4eb9be2d278826f1682ff3b3bf86671535889b/ss_8e4eb9be2d278826f1682ff3b3bf86671535889b.1920x1080.jpg?t=1797347438",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5689240,
+      "name": "Team Building",
+      "description": "An online horror party game for 2 to 4 players, set in the offices of a 90s corporation. Twelve deadly trials between coworkers: blend in among armed employees, escape the director and his hammer, memorize or die. Only one will be employee of the month.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689240/ba550f3c5d00c240c645867e4b58f618ff94e061/ss_ba550f3c5d00c240c645867e4b58f618ff94e061.1920x1080.jpg?t=1798066193",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
       "id": 5634140,
       "name": "Cog Crew",
       "description": "Build a cozy factory with a crew of little robots. Automate everything from gears to knitted hats, run freight trains across five biomes and let Maestro make the conveyor belts dance. Play solo or with up to seven friends.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634140/0c83cca992c8ec606c22f475a5104401187232f6/ss_0c83cca992c8ec606c22f475a5104401187232f6.1920x1080.jpg?t=1798136825",
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5620670,
-      "name": "Desktop Homestead",
-      "description": "A cozy idle farming game you build anywhere on your desktop, in any shape you like, while you get on with your day.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620670/dbaef220a9c319e6004a64651203bfe1b34bbcc0/ss_dbaef220a9c319e6004a64651203bfe1b34bbcc0.1920x1080.jpg?t=1797681776",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
       "score": 6
     },
     {
@@ -335,15 +443,6 @@
       "score": 6
     },
     {
-      "id": 5590170,
-      "name": "Eviction Notice",
-      "description": "From broke renter to ruthless property tycoon: buy apartments, cut corners on renovations, and squeeze tenants for every dollar in Mercer City. Build your empire through shady deals, intimidation, corruption and automation. Your pursuit of profit shapes the city's homelessness and crime rate.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590170/4bff0645b9b24d1f47e0a82fd3838a6c82744324/ss_4bff0645b9b24d1f47e0a82fd3838a6c82744324.1920x1080.jpg?t=1797959946",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
       "id": 4555210,
       "name": "Oar'some Adventures",
       "description": "Paddles up, Hosers! OAR'SOME Adventures is a cozy/chaotic rafting and nature adventure for 1-8 players. Casually paddle your way down the river alone, or gather your friends for whitewater mischief and exploration in beautiful, yet dangerous, surroundings.",
@@ -351,15 +450,6 @@
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "party",
       "score": 5
-    },
-    {
-      "id": 5810290,
-      "name": "SnowAgain?!",
-      "description": "A ski resort is buried in snow, and all you have is a teaspoon. Dig, haul it to the melter, get paid, and trade up: spoon, ladle, shovel, snow blower, a team of robots. Clear the whole mountain alone or with up to 4 players in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810290/26de5ce391de78b8fa17218f9310c62309e9c7b0/ss_26de5ce391de78b8fa17218f9310c62309e9c7b0.1920x1080.jpg?t=1797480026",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 10
     },
     {
       "id": 5801700,
@@ -410,27 +500,9 @@
       "id": 5803840,
       "name": "10 Billion Mosquitoes",
       "description": "Ten billion mosquitoes. One pair of hands. Swat and spray your way from flip-flops to a bug nuke, hire geckos and drones, cut deeper into five rainforest zones, tip out the breeding water and face the Queen under the giant tree. A first-person incremental game where the numbers get huge.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803840/7f8db17cd25b2266537e44423fd02ec346555caa/ss_7f8db17cd25b2266537e44423fd02ec346555caa.1920x1080.jpg?t=1797959478",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803840/7f8db17cd25b2266537e44423fd02ec346555caa/ss_7f8db17cd25b2266537e44423fd02ec346555caa.1920x1080.jpg?t=1798252860",
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "incremental",
-      "score": 9
-    },
-    {
-      "id": 5799990,
-      "name": "unpixl.",
-      "description": "Uncover pictures one pixel at a time! Turn your photos, drawings and memes into mystery .pixl files, choose how many clicks it'll take to uncover them and send them to your friends. Hide a silly surprise or ruin someone's day by making them click 10,000 times just to reveal a potato!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799990/9ddb72c82c129577a5cc69d1a9c2917e10a67329/ss_9ddb72c82c129577a5cc69d1a9c2917e10a67329.1920x1080.jpg?t=1797357665",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 9
-    },
-    {
-      "id": 5662650,
-      "name": "Claw Royale",
-      "description": "Your friends are prizes too. Up to 8 players fight over one claw machine in this physics party game: grab plushies, golden prizes, even your friends' dolls. Ink bombs, blackouts and squeaky hammers flip every round, and bots fill empty seats. Solo? Save a doomed Seoul arcade over 20 nights.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662650/007a47c43c449c924ce51938cbbb3e8add441f12/ss_007a47c43c449c924ce51938cbbb3e8add441f12.1920x1080.jpg?t=1797303125",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
       "score": 9
     },
     {
@@ -465,78 +537,6 @@
       "name": "Gather Round",
       "description": "A cosy hand-drawn clicker of about two to three hours. A pencil sketches a tiny planet and a cold campfire. Light the fire, and people of twelve trades come one by one. Grant their wishes, build together and watch the little planet grow into a home.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796320/e14561ee8226205db81963019d796fbd7505ebb8/ss_e14561ee8226205db81963019d796fbd7505ebb8.1920x1080.jpg?t=1797255911",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5796140,
-      "name": "Star Harvest",
-      "description": "Stand on a star and take its light. Build a fleet around it, then fly one star inward, to a hotter one, and start again. Keep going until the only star left is the black hole at the heart of the galaxy.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796140/a17ef5453d3b36d68aa27371dbb043c3c24c94bb/ss_a17ef5453d3b36d68aa27371dbb043c3c24c94bb.1920x1080.jpg?t=1797282467",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5794870,
-      "name": "Hexfolio",
-      "description": "Stack cards on an arcane astrolabe tabletop to build your own legendary magic academy! Hexfolio is a card-stacking management and strategy adventure. Craft resources, decrypt grimoires, upgrade your campus, explore 3 realms, defeat 4 bosses, and uncover multiple storylines.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794870/0515986ba1c84274ceec5a1ec980ff0411653a17/ss_0515986ba1c84274ceec5a1ec980ff0411653a17.1920x1080.jpg?t=1797297876",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5792100,
-      "name": "Blockout",
-      "description": "Blockout is an incremental game where an army of tiny stick figures smashes colorful bricks for you. Hire ninjas, robots and mages, unleash meteors and black holes, tear down castles, and rebirth to grow stronger until every map is yours.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792100/2c598387b6b0b1eccbf0a8fd335e6bf884078e52/ss_2c598387b6b0b1eccbf0a8fd335e6bf884078e52.1920x1080.jpg?t=1798169887",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5789280,
-      "name": "Sneaker Restoration Simulator",
-      "description": "Run a small sneaker restoration workshop in first person. Buy worn pairs online, brush, foam and dry them part by part, photograph them and sell them on, or restore the pairs walk-in customers bring you. Unlock better tools, explore the street and play Story or Free Play.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789280/ec36c358e5d73475b5a39b9c1c1b68f82fc29c20/ss_ec36c358e5d73475b5a39b9c1c1b68f82fc29c20.1920x1080.jpg?t=1797282639",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5788260,
-      "name": "Flimsy Summit",
-      "description": "Build your way up a mountain of cardboard boxes in a kid's bedroom. Tape cardboard strips into wobbly bridges, tie strings, fling yourself with rubber bands and climb a new mountain every run, alone or with up to 4 friends on one screen. Try not to fall.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788260/15e83fca6b533704a63eaed15e133a78d06ed0c0/ss_15e83fca6b533704a63eaed15e133a78d06ed0c0.1920x1080.jpg?t=1797322784",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5788250,
-      "name": "Do Not Stack the Tenants",
-      "description": "Pack strange tenants into a tiny elevator, then survive the gravity flip. A deadpan puzzle game about fitting a moon, a fridge, a heavy sofa and fussy VIPs onto a 4x4 grid without stacking anyone. Plan every trip, earn medals and work through 12 shifts.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788250/25d0f1b3c7527306cd39664482931949a0425c54/ss_25d0f1b3c7527306cd39664482931949a0425c54.1920x1080.jpg?t=1797322752",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5788030,
-      "name": "Ducky Pool: Cozy Idle Tycoon",
-      "description": "Build a cozy duck pond full of surprises! Collect eggs, hatch and fuse them into 90+ duck breeds, trade feathers for rare ducks and play pachinko, fishing, duck races and more. A relaxing pixel-art idle tycoon that keeps earning while you're away.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788030/d7b3ce50fe37dbbd57492e6b941eaa41b91f0f62/ss_d7b3ce50fe37dbbd57492e6b941eaa41b91f0f62.1920x1080.jpg?t=1797637123",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5782260,
-      "name": "Ghostly Laundry",
-      "description": "Open your very own laundromat for lovable ghosts! Whip up custom detergents and get stubborn stains out of favorite clothes. Add new washers and dryers, upgrade your machines, and turn your little laundromat into the coziest spot in town!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782260/9cfdd689b59514ee214f93dae635ba437493675b/ss_9cfdd689b59514ee214f93dae635ba437493675b.1920x1080.jpg?t=1797803576",
       "firstSeen": "2026-12-15T08:29:50.718Z",
       "mechanic": "incremental",
       "score": 8
