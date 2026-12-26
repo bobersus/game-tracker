@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T03:26:03.061Z",
+  "checkedAt": "2026-12-26T10:31:41.167Z",
   "games": [
     {
       "id": 5685330,
@@ -20,6 +20,15 @@
       "score": 10
     },
     {
+      "id": 5785610,
+      "name": "AEROMOVE | Combat Racing",
+      "description": "4-player split-screen arcade combat racer with power-ups and trash-talking rivals. Play on one couch or online with friends via Steam Remote Play Together, beat the rival who taunts you in every championship, then push everyone off a snowy summit in Summit Brawl.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785610/2e2be19b700c129cc1678e8365cb920e0d610960/ss_2e2be19b700c129cc1678e8365cb920e0d610960.1920x1080.jpg?t=1798098073",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
       "id": 5656820,
       "name": "Hexshire",
       "description": "Lay hex tiles from an old parchment map and watch a medieval countryside wake: cottages rise, smoke curls from chimneys, villagers set off to work and sheep wander the meadows. Answer what its people ask, earn special buildings, and grow a land of your own.",
@@ -36,6 +45,78 @@
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "physics",
       "score": 9
+    },
+    {
+      "id": 5794080,
+      "name": "ReGreen",
+      "description": "Start with one little water gun and bring the entire planet back to life! Water deserts, upgrade your gear, drive massive water trucks, build industrial water networks, and deploy automated robots and drones. Explore all seven continents and team up with up to 16 players to restore the Earth!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794080/938b09d133fcd6b4831827cdceed915b97f49c89/ss_938b09d133fcd6b4831827cdceed915b97f49c89.1920x1080.jpg?t=1797576240",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5791620,
+      "name": "Handvoll",
+      "description": "You are a newborn god lending a helping hand. Build on voxel islands and grow your followers. Oh no, raiders! Grab them and fling them away, or sink their longships with a well-aimed tree. Befriend legendary animals to harness their magic and take on mighty bosses.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791620/e1b0085f43fe711085ac95daf2a3e3820005da0a/ss_e1b0085f43fe711085ac95daf2a3e3820005da0a.1920x1080.jpg?t=1797368157",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5787810,
+      "name": "Tiny Tails",
+      "description": "A cozy idle RPG that lives above your Windows taskbar. A caravan of animal heroes walks and fights on its own while you work or play: find loot, level up, learn skills and cross 24 biomes. Light, click-through and never steals your focus.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787810/cb106b668117e2548ce8f596e63d84def276bed2/ss_cb106b668117e2548ce8f596e63d84def276bed2.1920x1080.jpg?t=1798263706",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5783100,
+      "name": "Smash It! Burn It!",
+      "description": "Smash It! Burn It! is a roguelite about bringing down mountains, one after another. Aim, swing, and watch the rock burst into thousands of stones. On breaks, fill your backpack and build guns, mortars and lasers. Between runs, unlock upgrades in the workshop. Every mountain has its own hazard.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783100/544e4fd3999cbe5c9e08034851053462e79b4e32/ss_544e4fd3999cbe5c9e08034851053462e79b4e32.1920x1080.jpg?t=1797739580",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5780030,
+      "name": "Pocket Colony",
+      "description": "Pocket Colony is a cozy fantasy colony builder set on a tiny voxel diorama. Build homes and workshops, send your citizens to mine ore, fish and farm, dig into hidden caves, and defend your growing town from a dragon.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5780030/603f5dea933660a050593f019e73692e8a47afd6/ss_603f5dea933660a050593f019e73692e8a47afd6.1920x1080.jpg?t=1797369704",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5778040,
+      "name": "Get Me Off This Rock!",
+      "description": "Drill. Sell. Upgrade. Dig deeper. A first-person mining game where your spaceship is stuck on an alien planet. Light up dark tunnels, blow up cracked rock, and find the plutonium that gets you home.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5778040/ec5ced26a2a33e4058f42a58e8fac198b665f9e2/ss_ec5ced26a2a33e4058f42a58e8fac198b665f9e2.1920x1080.jpg?t=1797360271",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5776230,
+      "name": "Solder Sim: Bring It Back",
+      "description": "Run your own small electronics repair shop. Open up each morning, take in customers' broken devices, solder them back to life and ring up the bill. Cold joints really fail, bridges really short. Earn your stars and bring an old master's shop back.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776230/93f743bd5740ed9d239d390f10cbd45b49d6facc/ss_93f743bd5740ed9d239d390f10cbd45b49d6facc.1920x1080.jpg?t=1798259855",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5772480,
+      "name": "Pomodoro: Turkish Tea",
+      "description": "A tiny focus timer that sits on top of your screen. Every focus session brews a glass of Turkish tea; the break drinks it down. Count your glasses by day, week and year, earn 20 achievements and spend your focus hours on funny Turkish voice lines.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772480/03845997d5c9039d95d2ce41c0d7c846fca49edb/ss_03845997d5c9039d95d2ce41c0d7c846fca49edb.1920x1080.jpg?t=1797342582",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5772140,
@@ -203,7 +284,7 @@
       "id": 5392070,
       "name": "Drawing Impostor",
       "description": "Everyone draws the same prompt, like “Ninja eating a giant pizza.” The impostor sees “N____ e_____ a g____ p____” and watches you draw. Draw too clearly and they copy you. Draw too little and you look guilty. Vote them out before they eliminate you one by one. An online party game for 3–12 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392070/35686474ef6790d440691d9fec045e2e9adc9280/ss_35686474ef6790d440691d9fec045e2e9adc9280.1920x1080.jpg?t=1798233098",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392070/35686474ef6790d440691d9fec045e2e9adc9280/ss_35686474ef6790d440691d9fec045e2e9adc9280.1920x1080.jpg?t=1798280633",
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "party",
       "score": 8
@@ -290,6 +371,24 @@
       "score": 8
     },
     {
+      "id": 5796000,
+      "name": "Warlock Arena",
+      "description": "Wizards with day jobs shove each other off trap-filled arenas in this top-down online PvP brawler for up to 8. Pick one of 16 comic classes, score a point for every knockout, and call down a giant Special that sends your friends flying toward the lava.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796000/e7483af847c4eca1397c760bedbcc59a68b28254/ss_e7483af847c4eca1397c760bedbcc59a68b28254.1920x1080.jpg?t=1797888526",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5777970,
+      "name": "Parted Out",
+      "description": "Run a power-tool salvage shop. Buy pallets of broken tools, pull good parts from bad machines, and repair what your customers need. Build a line that can inspect, repair, and ship whole contracts while you pick the next pallet.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777970/592d072898d3fb66bc48194c97b5a7476928e12c/ss_592d072898d3fb66bc48194c97b5a7476928e12c.1920x1080.jpg?t=1797362384",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
       "id": 5734580,
       "name": "OMGG: One More Game Guys",
       "description": "One hand holds your friend. The other pulls the lever. OMGG is a ragdoll party game for 1–4 players in split screen or online. Outrun lava, fly a saucer and fight for first place. Knocked out? Win a second-chance event and come back for payback.",
@@ -315,6 +414,33 @@
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5797720,
+      "name": "Bottom of the Lake",
+      "description": "A cosy horror incremental game about draining a lake. Scoop it dry with your bare hands, then buy your way up to buckets, barrels, backpack tanks and a dozen pumps. Fish, mine, craft and pull sixteen odd finds out of the mud. The fish have stopped jumping, though. Probably nothing.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797720/7750a9d82a97dbcd4254664c9bfe9748d6b6db57/ss_7750a9d82a97dbcd4254664c9bfe9748d6b6db57.1920x1080.jpg?t=1798115576",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5789190,
+      "name": "Lost Count",
+      "description": "A cute 3D counting puzzle where crowds of animals never stand still. Count the penguins, crabs and dinosaurs before the lights go out, then prove it against your friends: online, on your local network or on the same couch. 9 worlds, 117 levels, more than a dozen ways to count.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789190/7e1d3fc8c37d1734362d7be79f5af13886c93f4b/ss_7e1d3fc8c37d1734362d7be79f5af13886c93f4b.1920x1080.jpg?t=1798272302",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5775490,
+      "name": "Hoard Road",
+      "description": "A free idle adventure. Your hero runs an endless road on their own; you jump for coins, forge gear you can see on them and beat the guardian of each land. Prestige for Stars and chart new worlds: crystal mines, a magma rift, a sunken reef, another planet, a citadel in the clouds and the Void.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5775490/a367fdeae81faa22ffe7f3f73f850348c37d434c/ss_a367fdeae81faa22ffe7f3f73f850348c37d434c.1920x1080.jpg?t=1797369352",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5770020,
@@ -414,132 +540,6 @@
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "incremental",
       "score": 6
-    },
-    {
-      "id": 4134150,
-      "name": "Kent Kaos",
-      "description": "A 2-4 player online party card game where friendships go up in smoke. Build your city first, then bomb, nuke, assassinate and betray your way to victory. Argue with friends over voice chat, or play solo against bots that form alliances and hold grudges.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4134150/f33672246a338b1caecb1482d5fd81831d638484/ss_f33672246a338b1caecb1482d5fd81831d638484.1920x1080.jpg?t=1797946126",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 4024210,
-      "name": "Cavern Garden",
-      "description": "Cavern Garden is a cozy idle game nestled inside a tiny geode. Help the gardener homestead, scavenge for resources, and unlock decorations. All in a hidden world that sits on your desktop.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4024210/3287d2e3a7d95a3c8e996f55ba83d1bb82fc0e51/ss_3287d2e3a7d95a3c8e996f55ba83d1bb82fc0e51.1920x1080.jpg?t=1797435905",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 3845690,
-      "name": "Nomad Idle 2",
-      "description": "Lead three heroes through hordes of enemies automatically, and build each one by changing jobs, distributing stat points, unlocking augments and collecting gear. An idle RPG about growing stronger, building synergies and conquering dungeons. The sequel to Nomad Idle.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3845690/ba5c3a577c06eabe258d2264b93dc5cc24b76247/ss_ba5c3a577c06eabe258d2264b93dc5cc24b76247.1920x1080.jpg?t=1798170956",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4555210,
-      "name": "Oar'some Adventures",
-      "description": "Paddles up, Hosers! OAR'SOME Adventures is a cozy/chaotic rafting and nature adventure for 1-8 players. Casually paddle your way down the river alone, or gather your friends for whitewater mischief and exploration in beautiful, yet dangerous, surroundings.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4555210/9aa2c8f9ee6545a03d0873038b36eb1c3eaf87bc/ss_9aa2c8f9ee6545a03d0873038b36eb1c3eaf87bc.1920x1080.jpg?t=1797392388",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 5801700,
-      "name": "Blowout Sale",
-      "description": "Everything must go! Smash an entire supermarket, all one million items, in this first-person incremental game. The more you smash, the more you earn. Upgrade from bare fists to a fire axe, an assault rifle, a flame jet, rockets and chain lightning.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5801700/2fea0cd707ecf0126e8a6c16653aca06cbce9bae/ss_2fea0cd707ecf0126e8a6c16653aca06cbce9bae.1920x1080.jpg?t=1798100593",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 10
-    },
-    {
-      "id": 5788840,
-      "name": "Tiny Cooking",
-      "description": "How do you cook dinner when you're smaller than a tomato? Grab up to 3 friends and take on human-sized kitchens around the world! Master unique gadgets, discover local recipes, and serve hungry customers in this co-op cooking adventure.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788840/26894b9cf634f4c3213f228d047e3cd2c8bfce4e/ss_26894b9cf634f4c3213f228d047e3cd2c8bfce4e.1920x1080.jpg?t=1797590917",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 10
-    },
-    {
-      "id": 5661250,
-      "name": "Deckhands",
-      "description": "Slap your friends overboard, then fish them back out. Deckhands is a physics-driven co-op fishing game for 1–4 players, online or split screen. Fight big fish, patch leaks, ride out storms, and try to get the catch home before the boat sinks.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661250/eaf66d85a7edd45cae42b95d5c647ff116dd7ae9/ss_eaf66d85a7edd45cae42b95d5c647ff116dd7ae9.1920x1080.jpg?t=1797945589",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
-      "id": 5515740,
-      "name": "WebWeb",
-      "description": "You're a tiny spider, and you're tied to your friends. Together you climb the junk falling out of a plane. Swing like a superhero, shoot webs, and pull each other up.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5515740/f114627fc8877851a853c0bc72ac37a16cd83a9d/ss_f114627fc8877851a853c0bc72ac37a16cd83a9d.1920x1080.jpg?t=1797247586",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5805260,
-      "name": "Terra Abyss",
-      "description": "Play solo or in a crew of up to 12. Mine ore and scavenge loot, then sell what you find to meet your sales quota and move on to the next map. The farther you venture on each map and the more runs you complete, the tougher the expedition gets.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805260/22c3b7e31dd4f6e07a11651ac3a4ecd595a41a0c/ss_22c3b7e31dd4f6e07a11651ac3a4ecd595a41a0c.1920x1080.jpg?t=1797618886",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 9
-    },
-    {
-      "id": 5803840,
-      "name": "10 Billion Mosquitoes",
-      "description": "Ten billion mosquitoes. One pair of hands. Swat and spray your way from flip-flops to a bug nuke, hire geckos and drones, cut deeper into five rainforest zones, tip out the breeding water and face the Queen under the giant tree. A first-person incremental game where the numbers get huge.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803840/7f8db17cd25b2266537e44423fd02ec346555caa/ss_7f8db17cd25b2266537e44423fd02ec346555caa.1920x1080.jpg?t=1798252860",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 9
-    },
-    {
-      "id": 5659320,
-      "name": "Mental Breakdown Simulator",
-      "description": "Mental Breakdown Simulator is a casual card-drawing and collection game. Draw a variety of cards, collect cards of different rarities, and explore their descriptions in your card gallery. From ordinary facts and trivia to absurd nonsense and dark humor, you never know what the next card will bring.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659320/0f2479fb315c23ea502e3a321c1f659c49b97ce9/ss_0f2479fb315c23ea502e3a321c1f659c49b97ce9.1920x1080.jpg?t=1798020572",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
-      "id": 3950480,
-      "name": "Odd Eggs",
-      "description": "Build a bustling island with hundreds of hardworking cats in this cozy automation and management sim. Set up production chains, meet quirky residents, and enjoy fishing, flowers, and cooking. Play at your own pace, or visit friends and help their islands grow.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950480/5eed8e9d8843827c69d05d1d397c9632b83bc5c2/ss_5eed8e9d8843827c69d05d1d397c9632b83bc5c2.1920x1080.jpg?t=1797475883",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
-      "id": 5798390,
-      "name": "Delivery Keeper",
-      "description": "Sort and deliver up to 3,000 objects in 1940s New York. Read addresses, fill district carts and load the van, then post letters into lobby mailboxes and carry parcels to apartment doors. Earn upgrades in Cozy mode or race the clock in Hardcore.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5798390/f33cb69b6e0986ef980b6f689e8f0571d9b044bf/ss_f33cb69b6e0986ef980b6f689e8f0571d9b044bf.1920x1080.jpg?t=1798053569",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5796320,
-      "name": "Gather Round",
-      "description": "A cosy hand-drawn clicker of about two to three hours. A pencil sketches a tiny planet and a cold campfire. Light the fire, and people of twelve trades come one by one. Grant their wishes, build together and watch the little planet grow into a home.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796320/e14561ee8226205db81963019d796fbd7505ebb8/ss_e14561ee8226205db81963019d796fbd7505ebb8.1920x1080.jpg?t=1797255911",
-      "firstSeen": "2026-12-15T08:29:50.718Z",
-      "mechanic": "incremental",
-      "score": 8
     }
   ]
 }
