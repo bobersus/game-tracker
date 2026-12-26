@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2026-12-26T20:23:14.973Z",
+  "checkedAt": "2026-12-26T23:56:36.032Z",
   "games": [
+    {
+      "id": 5698220,
+      "name": "Supermarket Clean Up 2027",
+      "description": "Scrape your first tile with a bank card. Earn cash, upgrade to a turbo vacuum and automate a million square metres of cleaning in this incremental game. Play solo or in 4-player co-op with voice chat. Relaxed lets you skip combat. Switch to Chaos to find out why the roaches wear helmets.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698220/0e16d3db9958289330b22fd776d1846c72e538aa/ss_0e16d3db9958289330b22fd776d1846c72e538aa.1920x1080.jpg?t=1798278799",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "incremental",
+      "score": 10
+    },
     {
       "id": 4046380,
       "name": "OverPick: Warehouse Chaos",
@@ -9,6 +18,96 @@
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "incremental",
       "score": 10
+    },
+    {
+      "id": 5786590,
+      "name": "Frog Record",
+      "description": "Uncover the secret of this pond, with a whole lot of frogs. While observing frogs, you notice something strange happening to the pond. To dig into the mystery, raise more and more frogs and grow their abilities in this incremental game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786590/aa0771090c7df97fa50df50deae6b8d4bf5d955f/ss_aa0771090c7df97fa50df50deae6b8d4bf5d955f.1920x1080.jpg?t=1797410221",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5775010,
+      "name": "Square Barrage: Space Sweep",
+      "description": "Square Barrage: Space Sweep is a simple reverse-bullet-hell incremental game that makes heavy use of quadrilaterals. Out of cash, you clear space rocks and shipwrecks for pay, buy and sell ore for extra income, keep upgrading to earn more money, and finally retire.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5775010/64e737787b9fc1f3e65ee7d11830f447291acf5f/ss_64e737787b9fc1f3e65ee7d11830f447291acf5f.1920x1080.jpg?t=1797343007",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5773150,
+      "name": "All My Marbles",
+      "description": "A room full of loose marbles and empty shelves. Pick them up, sort them by family and colour, flick them into place and fill the jars. No timers, no fail states, just the quiet joy of putting thousands of marbles exactly where they belong.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773150/7d1b032001a8b273d32ec51f299802bb96b7f69a/ss_7d1b032001a8b273d32ec51f299802bb96b7f69a.1920x1080.jpg?t=1797449432",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5770630,
+      "name": "Sell the Haunted Property!",
+      "description": "You're a real-estate agent showing a haunted property. Don't let the customer notice the previous tenants: cough over the footsteps, block the view, punch the ghost if you must. Get the contract stamped and the sale is yours. A first-person horror comedy in broad daylight.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770630/173e984ed11974087255dcb89b5445e1a2059ce4/ss_173e984ed11974087255dcb89b5445e1a2059ce4.1920x1080.jpg?t=1797408076",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5731100,
+      "name": "Still Saved",
+      "description": "Remember the fourth controller, the save you copied before selling your console, and the friends who stopped logging in? Grow up through an era of games in this single-player life sim. Make choices across 48 scenes, then open an album of the player you became.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5731100/cfcd579b45a8d820dbd5eb084ede5de1f6cf2740/ss_cfcd579b45a8d820dbd5eb084ede5de1f6cf2740.1920x1080.jpg?t=1797399310",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5675860,
+      "name": "Moto Racing Academy",
+      "description": "Arcade motorcycle racing seen from above. Climb from scooters to sci-fi prototypes across five classes, 60 vehicles and more than 40 circuits, master the Driving Academy, and race friends online or in split screen with phones as controllers.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675860/e5c116eccbee3d1ad02f84a9933d628eef09d0f3/ss_e5c116eccbee3d1ad02f84a9933d628eef09d0f3.1920x1080.jpg?t=1798061082",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5672810,
+      "name": "Maid&Sweet-CozyTime-",
+      "description": "Add a dash of sweetness to your desktop corner! A cozy idle &amp; merge game where cute maids take shifts crafting desserts, bumping sweets to upgrade them, and happily eating treats you hand-pick. Tuck it into a tiny side window when busy, and enjoy sweet slice-of-life stories!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672810/4ab474568e1ff72134848090a6e570556a3aaa85/ss_4ab474568e1ff72134848090a6e570556a3aaa85.1920x1080.jpg?t=1797434210",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5662370,
+      "name": "Where's the Other One?",
+      "description": "Where's the Other One? is a first-person hidden-object matching game. Over 3,000 kinds of objects, exactly two of each, are mixed in one huge pile. Dig for pairs as you go, or sort the pile by type first and find every match. Try the extra game modes for a change of pace!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662370/f99f001097b9b893ffc3942b4b92d77671fb53ea/ss_f99f001097b9b893ffc3942b4b92d77671fb53ea.1920x1080.jpg?t=1797430853",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5661060,
+      "name": "Shout Racers",
+      "description": "An online racing party game for up to 12 players where your voice is the weapon, Race through wild obstacle courses, yell item names to unleash rockets, shields and lightning on your friends, and try not to faceplant before the finish line.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661060/6ecb3c6a4e02357a2b9d3d090631009ba2b2191e/ss_6ecb3c6a4e02357a2b9d3d090631009ba2b2191e.1920x1080.jpg?t=1797944893",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5654130,
+      "name": "Crunchy Squishy Factory",
+      "description": "Squeeze a wax-coated squishy and — crackle, snap! A cozy, laid-back game of soothing sounds. Pack the wax shards into containers to fill orders, then spend your pay on furniture, wallpaper and hanging decor to turn a plain factory into a space full of everything you love.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5654130/5065a3f617116c369dd8e7771984183d644d297c/ss_5065a3f617116c369dd8e7771984183d644d297c.1920x1080.jpg?t=1797430996",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5382490,
@@ -43,7 +142,7 @@
       "description": "Lose a round, curse the winner! A top-down party shooter for 2-4 players on the couch or online. Discover cruel combos from 70+ nasty devolutions.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745100/9be49f22540bb64a6b79547d151e2a698cd4f5ec/ss_9be49f22540bb64a6b79547d151e2a698cd4f5ec.1920x1080.jpg?t=1798191730",
       "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "party",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -54,6 +153,15 @@
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "simulator",
       "score": 8
+    },
+    {
+      "id": 5664900,
+      "name": "Rookie Director",
+      "description": "Rookie Director is a filmmaking sim about movies—and stars. Pick a script, cast, shoot, edit, release, promote, and watch the box office. Sign twelve actors, get close to them, and turn unknowns into stars across 14 genres and 4 seasons—from an unknown studio to a world-famous film empire.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664900/83d4cc951b64e41ab4a224e8c380f9aad2b59150/ss_83d4cc951b64e41ab4a224e8c380f9aad2b59150.1920x1080.jpg?t=1797920621",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "incremental",
+      "score": 7
     },
     {
       "id": 5619810,
@@ -179,6 +287,15 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5819180/39fc3bcc0f6cae87d44696908a3ccf67221cd6f6/ss_39fc3bcc0f6cae87d44696908a3ccf67221cd6f6.1920x1080.jpg?t=1798079277",
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5815040,
+      "name": "Splat Party",
+      "description": "SPLAT PARTY is a party game for 2 to 4 players. An old arcade machine randomly picks from 25 short minigames: duels, races, dodging, climbing and more. Try to score the most points in every game. The player with the highest total wins.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5815040/f4b28138ca4c5e5e7cc8cf5e78fd9bf2141833b7/ss_f4b28138ca4c5e5e7cc8cf5e78fd9bf2141833b7.1920x1080.jpg?t=1797906324",
+      "firstSeen": "2026-12-16T03:53:34.259Z",
+      "mechanic": "party",
       "score": 8
     },
     {
@@ -423,123 +540,6 @@
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "simulator",
       "score": 8
-    },
-    {
-      "id": 5392070,
-      "name": "Drawing Impostor",
-      "description": "Everyone draws the same prompt, like “Ninja eating a giant pizza.” The impostor sees “N____ e_____ a g____ p____” and watches you draw. Draw too clearly and they copy you. Draw too little and you look guilty. Vote them out before they eliminate you one by one. An online party game for 3–12 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5392070/35686474ef6790d440691d9fec045e2e9adc9280/ss_35686474ef6790d440691d9fec045e2e9adc9280.1920x1080.jpg?t=1798280633",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5164180,
-      "name": "Round Rumble",
-      "description": "Smash your friends overboard in this couch/online party brawler! With a game-changing rule added every round, power-ups, stage hazards, and a crumbling arena, turn chaos to your advantage to be the last toy standing.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164180/2f02003c65896e5883e6fa96a215816756fc5a7f/ss_2f02003c65896e5883e6fa96a215816756fc5a7f.1920x1080.jpg?t=1797955660",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 4921500,
-      "name": "Tiny Harbor",
-      "description": "Build and automate your own fishing harbor in this cozy idle management game! Grow your fleet, discover new species, and expand your little coastal world. Run things by hand in full screen mode or let your harbor grow in the background while you work and study in desktop mode.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921500/b9d459a1867d8016401532f78632e72e8f5b7ce1/ss_b9d459a1867d8016401532f78632e72e8f5b7ce1.1920x1080.jpg?t=1797512946",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4912990,
-      "name": "The Rug Racket",
-      "description": "You've inherited a failing rug-cleaning shop and its debt to the local mob. Pick your jobs, scrub out stains you'd rather not ask about, keep up with the rent and the weekly tribute, and earn enough to buy the building outright in this dark-comedy cleaning &amp; shop sim.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912990/c07180b6abc913b99d5b68724c05a59bf5ba297a/ss_c07180b6abc913b99d5b68724c05a59bf5ba297a.1920x1080.jpg?t=1797354063",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 4912810,
-      "name": "ReCollider",
-      "description": "ReCollider is an incremental game where you smash shapes into each other and earn currency to unleash bigger and bigger destruction with every run! Become the strongest player and fulfill the great plan of the God of Shapes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912810/7d968b7b40dbdb0cc039c2c3a133e3630f88468f/ss_7d968b7b40dbdb0cc039c2c3a133e3630f88468f.1920x1080.jpg?t=1797347178",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4716720,
-      "name": "Brass Hearts",
-      "description": "Hearts against three robots, roguelike-style. Engrave runes on your cards and install artifacts to push a rival to 100 points before the clock runs out. But the deck belongs to everyone: the rune you engrave for a rival can end up in your own trick.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4716720/670727caa49d2784ed6386fc1443bfc0e18d8cc1/ss_670727caa49d2784ed6386fc1443bfc0e18d8cc1.1920x1080.jpg?t=1797334500",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4668270,
-      "name": "Alchemental",
-      "description": "Play as a witch defending her citadel with an Alchemy Circle, reliving the last day before the Endless Night, over and over. Harvest the souls of the horde to grow your power. Forge your own path across multiple skill trees and wield powerful spells. Will you reap enough to reach tomorrow?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668270/b11163a63b90063f0eaca7aeed67ccc82a1670ff/ss_b11163a63b90063f0eaca7aeed67ccc82a1670ff.1920x1080.jpg?t=1797543193",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4193810,
-      "name": "Disorientation Arena",
-      "description": "A chaotic PvP arena for mages. Every spell breaks your enemy's controls - flip their camera upside down, swap their keys, invert their mouse. Reflect spells with a mirror, swap places, shuffle abilities. Adapt in seconds or get blasted.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4193810/6c68b82824e187ef8082439a130c49c6f1b17c05/ss_6c68b82824e187ef8082439a130c49c6f1b17c05.1920x1080.jpg?t=1797946369",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 3840210,
-      "name": "Fools Rush",
-      "description": "Escaping your boss has never been this hard! One of you becomes the boss, a flying golden head who controls the traps. The rest of you are blue fools running for the freedom chalice. Hack the traps and zap the boss with his own! For 2-5 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3840210/e03c543ea139777e4f064cf4e4100fa0f48e6525/ss_e03c543ea139777e4f064cf4e4100fa0f48e6525.1920x1080.jpg?t=1798030294",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 2713230,
-      "name": "Stardust Pebble",
-      "description": "Click a tiny pebble and watch it grow into a moon, a living planet and far beyond. A cozy pixel-art idle clicker where every stage plays differently, with branching planet paths, alien raiders and space whales.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2713230/10229d1075642cfbd0b9573a0ab320a9b2b7b979/ss_10229d1075642cfbd0b9573a0ab320a9b2b7b979.1920x1080.jpg?t=1797519347",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5815040,
-      "name": "Splat Party",
-      "description": "SPLAT PARTY is a party game for 2 to 4 players. An old arcade machine randomly picks from 25 short minigames: duels, races, dodging, climbing and more. Try to score the most points in every game. The player with the highest total wins.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5815040/f4b28138ca4c5e5e7cc8cf5e78fd9bf2141833b7/ss_f4b28138ca4c5e5e7cc8cf5e78fd9bf2141833b7.1920x1080.jpg?t=1797906324",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5803910,
-      "name": "Nobody Wins Tonight",
-      "description": "A TV game show in your living room for 2-8 players. Your screen is the set, your phones are the controllers, and your host can't stand you. Bluff, bid, pass the bomb and outguess your friends across 17 games. No app needed: scan and play.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803910/4a826b46e326eaf1fe25c979ae50c87efb670b38/ss_4a826b46e326eaf1fe25c979ae50c87efb670b38.1920x1080.jpg?t=1797708492",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5796000,
-      "name": "Warlock Arena",
-      "description": "Wizards with day jobs shove each other off trap-filled arenas in this top-down online PvP brawler for up to 8. Pick one of 16 comic classes, score a point for every knockout, and call down a giant Special that sends your friends flying toward the lava.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796000/e7483af847c4eca1397c760bedbcc59a68b28254/ss_e7483af847c4eca1397c760bedbcc59a68b28254.1920x1080.jpg?t=1797888526",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 7
     }
   ]
 }
