@@ -1,6 +1,132 @@
 {
-  "checkedAt": "2026-12-27T05:28:25.936Z",
+  "checkedAt": "2026-12-27T11:59:33.755Z",
   "games": [
+    {
+      "id": 5681680,
+      "name": "Rock to Rocket",
+      "description": "You start on a random island with a pile of rocks and zero idea of what to do with them. Power it up. Dig. Sell. Dig more. Before you know it, there are trucks everywhere, trains running across the map and ships taking your extra stuff overseas.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681680/b273fe668e7c7f3a4ae1dcb2013123b116f07549/ss_b273fe668e7c7f3a4ae1dcb2013123b116f07549.1920x1080.jpg?t=1797453065",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5657790,
+      "name": "Junktron",
+      "description": "In Vila Ferrugem, forgotten things have woken up. Old fans, pots, radios and phones became Junktrons, and you, the new apprentice at Seu Toninho's repair shop, fix each one so it joins your team. A pixel art creature RPG with 173 Junktrons to find.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657790/0b87e05f40df1d4b1246022d7e614d457c06acf8/ss_0b87e05f40df1d4b1246022d7e614d457c06acf8.1920x1080.jpg?t=1797448221",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5595200,
+      "name": "Charset",
+      "description": "Charset is a single-player tower defense game. Deploy letters and symbols, then stack copies of the same card to upgrade towers with no level cap. Arrange letters into words to activate bonuses and build different formations against geometric enemies and bosses.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595200/7a3294027873f1fe4879ebda5cd783e7b5b64702/ss_7a3294027873f1fe4879ebda5cd783e7b5b64702.1920x1080.jpg?t=1797448133",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5449260,
+      "name": "Desk Harvest",
+      "description": "Build your own little farm at the bottom of your screen! Grow crops, expand your fields, buy new machinery, and watch your farm flourish while you work, study, or relax. A cozy idle farming game that grows alongside your day.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5449260/3c41774d811f790655d290172bacb999d945b957/ss_3c41774d811f790655d290172bacb999d945b957.1920x1080.jpg?t=1798025578",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5448470,
+      "name": "Sort Deez Nuts",
+      "description": "A relaxing game about sorting 35,000 nuts of 40 kinds that spilled onto a barn floor. Toss them into their bins, scoop them up with a basket, fire the Nut Launcher, send out Nut Drones and build a sorting machine. Sort and buy upgrades until the floor is clear. Put those nuts where they belong.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448470/45525e4358e10daea97066d97a09e11df7589b5c/ss_45525e4358e10daea97066d97a09e11df7589b5c.1920x1080.jpg?t=1798071381",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5445600,
+      "name": "Chopsticks: Mine! Mine!",
+      "description": "Grab the good bits before your friends do! Chopsticks: Mine! Mine! is a chaotic physics party game for 1–6 players. Dig through sizzling dishes, steal food from rival chopsticks, and feed them something spicy.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445600/838ced6a00edc255559a0a3144f3476e2aaf6426/ss_838ced6a00edc255559a0a3144f3476e2aaf6426.1920x1080.jpg?t=1798099676",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5405680,
+      "name": "Scrap To Riches",
+      "description": "Turn scrap into cash in this cozy first-person simulator! Explore different locations, smash furniture, cut through metal, and hunt for hidden valuables. Toss your haul into your truck with satisfying physics-based throws, buy new tools, and upgrade your skills on your way from scrap to riches!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405680/4392b365ba63952d7a619f4af33c9094d935e8d9/ss_4392b365ba63952d7a619f4af33c9094d935e8d9.1920x1080.jpg?t=1797427636",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4324710,
+      "name": "Magnetic Catch",
+      "description": "A magnet fishing adventure about rusty scrap and hidden wonders. Clean your finds and upgrade your gear to explore murky city canals, countryside lakes, and forgotten places, where every pull brings a little surprise.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4324710/bf2b4a9cb0647c3e43a6c0c6f31b6fa0e93488ba/ss_bf2b4a9cb0647c3e43a6c0c6f31b6fa0e93488ba.1920x1080.jpg?t=1797446370",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5681910,
+      "name": "NORB. A tale of garlic, blood and love",
+      "description": "Norb is a funny and dark vampire adventure game set between the vampire realm and earth. He battles his way through plentiful enemies in an effort to save his beloved Neva and topple down Dracomir, the one behind his banishment.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681910/298a6317135fc2cd47ff6a719da3b97ed470b3eb/ss_298a6317135fc2cd47ff6a719da3b97ed470b3eb.1920x1080.jpg?t=1797728857",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5657020,
+      "name": "Just Football",
+      "description": "Bank a pass off the wall, volley it home and hope your boots stay on. Play arcade football from 1v1 to 5v5 with Steam friends, squeeze four players onto one screen or climb the ranked leagues. Then try scoring when the goals start moving.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657020/e901c4582e33b930bff8d887679626d34ccd39bf/ss_e901c4582e33b930bff8d887679626d34ccd39bf.1920x1080.jpg?t=1797517996",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5585760,
+      "name": "Pixel Card Clash",
+      "description": "The schoolyard stat-battle card game as a retro pixel duel: pick a stat, compare – CLASH! 288 cards in nine worlds, four rivals with big mouths, arcade games mid-match and a fresh duel every day. Free, complete, offline and ad-free.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585760/8c05ae56cc727d6cbf61284fb15d1cffe7d456ba/ss_8c05ae56cc727d6cbf61284fb15d1cffe7d456ba.1920x1080.jpg?t=1798155949",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5233650,
+      "name": "Junk Dunk",
+      "description": "Grab the ball, fight your way up a tower of rusted junk and DUNK! Up to 8 weirdos punch, blast and rocket their way to the goal in this chaotic multiplayer brawler. Play two on one screen or with up to eight online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233650/f04e05ed75dd0c6d80ef1f63cb192da78e495b59/ss_f04e05ed75dd0c6d80ef1f63cb192da78e495b59.1920x1080.jpg?t=1798327884",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 4806450,
+      "name": "Mine Your Own Pixels!",
+      "description": "Mine away every pixel on the screen with lasers and reveal the pixel art underneath. Uncover a new picture in every map of this relaxing incremental game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4806450/6396843c05d0883cbfdd0e89b602f015e88ea6f6/ss_6396843c05d0883cbfdd0e89b602f015e88ea6f6.1920x1080.jpg?t=1797459940",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 3617410,
+      "name": "Goblomite",
+      "description": "Submerge yourself in the goblin lifestyle and propel yourself through the world of Goblomite! Set new records with the speedrun mode and explore the world in this challenging physics-based platformer!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3617410/ba5faf6ad07971d49d019ed788b8797fb9ed8afa/ss_ba5faf6ad07971d49d019ed788b8797fb9ed8afa.1920x1080.jpg?t=1797453277",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "physics",
+      "score": 6
+    },
     {
       "id": 5810810,
       "name": "Plate Panic",
@@ -14,7 +140,7 @@
       "id": 5698220,
       "name": "Supermarket Clean Up 2027",
       "description": "Scrape your first tile with a bank card. Earn cash, upgrade to a turbo vacuum and automate a million square metres of cleaning in this incremental game. Play solo or in 4-player co-op with voice chat. Relaxed lets you skip combat. Switch to Chaos to find out why the roaches wear helmets.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698220/0e16d3db9958289330b22fd776d1846c72e538aa/ss_0e16d3db9958289330b22fd776d1846c72e538aa.1920x1080.jpg?t=1798278799",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698220/0e16d3db9958289330b22fd776d1846c72e538aa/ss_0e16d3db9958289330b22fd776d1846c72e538aa.1920x1080.jpg?t=1798365585",
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "incremental",
       "score": 10
@@ -36,15 +162,6 @@
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "party",
       "score": 9
-    },
-    {
-      "id": 5825270,
-      "name": "Vacuum a Million Cubes",
-      "description": "Vacuum a million cubes at your own pace in this relaxing first-person automation game. Upgrade your vacuum, put a fleet of robots to work and build a rocket. Play all of Green Plains for free, from your first cube to liftoff.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825270/759a10817e5552d746f87b1eb961b0a60c2c3f31/ss_759a10817e5552d746f87b1eb961b0a60c2c3f31.1920x1080.jpg?t=1798050252",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "simulator",
-      "score": 8
     },
     {
       "id": 5817990,
@@ -85,8 +202,8 @@
     {
       "id": 5793910,
       "name": "Atlas Ocean",
-      "description": "ATLAS OCEAN is a cozy sailing adventure where you chart the sea by hand. Catch rare fish, dive for sunken treasure, cook your haul for picky islanders and pay a fortune teller to peek at tomorrow's weather. No quest markers - just wind, ink and a map you drew yourself.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793910/e880725210eb9f7fc506d1ab0ff2151e19ef2ec8/ss_e880725210eb9f7fc506d1ab0ff2151e19ef2ec8.1920x1080.jpg?t=1797754008",
+      "description": "ATLAS OCEAN is a cozy sailing game with no minimap. You get a small boat, a compass, a pencil and a map that's mostly blank. Catch fish, cook them for picky locals, dive for sunken chests and draw what you find. If you get lost, blame the map. You drew it.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793910/e880725210eb9f7fc506d1ab0ff2151e19ef2ec8/ss_e880725210eb9f7fc506d1ab0ff2151e19ef2ec8.1920x1080.jpg?t=1798365170",
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "simulator",
       "score": 8
@@ -272,15 +389,6 @@
       "score": 6
     },
     {
-      "id": 5788540,
-      "name": "FightNex",
-      "description": "FightNex is an idle pixel-art brawler about rival street crews: found your crew, pick your colors, and they brawl on their own while you build them up. Arcade knockouts, a boss at the end of every street and drops along the way.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788540/bc0d78a0605034428f80956cb4d3ccfb4367d4b0/ss_bc0d78a0605034428f80956cb4d3ccfb4367d4b0.1920x1080.jpg?t=1797263749",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
       "id": 5619810,
       "name": "罐头危机",
       "description": "Zombie hordes destroyed the old order; the infected zone is split into five regions. Scavenge ruins, hospitals, fire stations, camps and towns. Manage hunger, thirst, health and temperature; hold your safe house through nights and blood moons. Go solo, recruit survivors, or survive with friends over LAN.",
@@ -374,7 +482,7 @@
       "id": 5849900,
       "name": "How the Calendar Ends",
       "description": "The Maya said the calendar would end. Nobody knows how. In the meantime, shall we build a pyramid? Quarry, polish, stucco and paint every stone, automate the work with belts, water wheels and gears, and raise a Mesoamerican temple alone or with up to 4 friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849900/5d76460641fa4ad2fd863594fcd7ad9388ce8944/ss_5d76460641fa4ad2fd863594fcd7ad9388ce8944.1920x1080.jpg?t=1797972116",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849900/5d76460641fa4ad2fd863594fcd7ad9388ce8944/ss_5d76460641fa4ad2fd863594fcd7ad9388ce8944.1920x1080.jpg?t=1798367660",
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "party",
       "score": 8
@@ -431,114 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807350/fa541139279da0b9833e0265a2664edebd5edbb8/ss_fa541139279da0b9833e0265a2664edebd5edbb8.1920x1080.jpg?t=1797519517",
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5804940,
-      "name": "Off the Wall!",
-      "description": "Hold the castle wall for one night. Drop rocks on the orcs climbing ladders, bounce them into combos, tip the boiling oil, and hurry to rearm before the Siege Ogre arrives. Get these orcs Off the Wall!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804940/5f8d8e97824e0dca4001d239a867d1d43839dfba/ss_5f8d8e97824e0dca4001d239a867d1d43839dfba.1920x1080.jpg?t=1798121231",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5794080,
-      "name": "ReGreen",
-      "description": "Start with one little water gun and bring the entire planet back to life! Water deserts, upgrade your gear, drive massive water trucks, build industrial water networks, and deploy automated robots and drones. Explore all seven continents and team up with up to 16 players to restore the Earth!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794080/938b09d133fcd6b4831827cdceed915b97f49c89/ss_938b09d133fcd6b4831827cdceed915b97f49c89.1920x1080.jpg?t=1797576240",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5787810,
-      "name": "Tiny Tails",
-      "description": "A cozy idle RPG that lives above your Windows taskbar. A caravan of animal heroes walks and fights on its own while you work or play: find loot, level up, learn skills and cross 24 biomes. Light, click-through and never steals your focus.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787810/cb106b668117e2548ce8f596e63d84def276bed2/ss_cb106b668117e2548ce8f596e63d84def276bed2.1920x1080.jpg?t=1798263706",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5783100,
-      "name": "Smash It! Burn It!",
-      "description": "Smash It! Burn It! is a roguelite about bringing down mountains, one after another. Aim, swing, and watch the rock burst into thousands of stones. On breaks, fill your backpack and build guns, mortars and lasers. Between runs, unlock upgrades in the workshop. Every mountain has its own hazard.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783100/544e4fd3999cbe5c9e08034851053462e79b4e32/ss_544e4fd3999cbe5c9e08034851053462e79b4e32.1920x1080.jpg?t=1797739580",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5780030,
-      "name": "Pocket Colony",
-      "description": "Pocket Colony is a cozy fantasy colony builder set on a tiny voxel diorama. Build homes and workshops, send your citizens to mine ore, fish and farm, dig into hidden caves, and defend your growing town from a dragon.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5780030/603f5dea933660a050593f019e73692e8a47afd6/ss_603f5dea933660a050593f019e73692e8a47afd6.1920x1080.jpg?t=1797369704",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5778040,
-      "name": "Get Me Off This Rock!",
-      "description": "Drill. Sell. Upgrade. Dig deeper. A first-person mining game where your spaceship is stuck on an alien planet. Light up dark tunnels, blow up cracked rock, and find the plutonium that gets you home.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5778040/ec5ced26a2a33e4058f42a58e8fac198b665f9e2/ss_ec5ced26a2a33e4058f42a58e8fac198b665f9e2.1920x1080.jpg?t=1797360271",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5776230,
-      "name": "Solder Sim: Bring It Back",
-      "description": "Run your own small electronics repair shop. Open up each morning, take in customers' broken devices, solder them back to life and ring up the bill. Cold joints really fail, bridges really short. Earn your stars and bring an old master's shop back.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776230/93f743bd5740ed9d239d390f10cbd45b49d6facc/ss_93f743bd5740ed9d239d390f10cbd45b49d6facc.1920x1080.jpg?t=1798259855",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5772480,
-      "name": "Pomodoro: Turkish Tea",
-      "description": "A tiny focus timer that sits on top of your screen. Every focus session brews a glass of Turkish tea; the break drinks it down. Count your glasses by day, week and year, earn 20 achievements and spend your focus hours on funny Turkish voice lines.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772480/03845997d5c9039d95d2ce41c0d7c846fca49edb/ss_03845997d5c9039d95d2ce41c0d7c846fca49edb.1920x1080.jpg?t=1797342582",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5772140,
-      "name": "Disco Underground",
-      "description": "Disco didn't die. It moved to the basement, in with the skeletons. A co-op roguelike about disco regulars with air hockey pucks. They have no magic, only old habits that disco sparks turn into signature moves. Crude, loud and funny.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772140/cf85e7a3ebf8c99ad45a3a77b12882ebb59b65d4/ss_cf85e7a3ebf8c99ad45a3a77b12882ebb59b65d4.1920x1080.jpg?t=1797818930",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5767610,
-      "name": "Still Ticking: Cozy Clock Repair",
-      "description": "More than 900 gears, springs, screws and jewels lie loose, and twelve clocks are waiting for them. Set the last part, wind the key, and the clock goes up on your wall, ticks with the others and strikes your real hours.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767610/168c0b2a11945002e8c840c5583d6ff27c7dfb48/ss_168c0b2a11945002e8c840c5583d6ff27c7dfb48.1920x1080.jpg?t=1798308906",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5738210,
-      "name": "Cozy Rail Ride",
-      "description": "A mini train desktop companion city builder game. Ride the rails, deliver goods, and enjoy a relaxing experience with the trains’ “choo-choo!” sounds. Your trains run day and night, responding to all your keyboard and mouse input in mini mode or while running in the background.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5738210/0289509a5dc38790fea92bbf5662d04629de15cf/ss_0289509a5dc38790fea92bbf5662d04629de15cf.1920x1080.jpg?t=1797475604",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5731290,
-      "name": "Tick or Die",
-      "description": "Eight traders. Eight desks. Five minutes. Tick or Die is a live trading-show party game: everyone starts with a random balance, the market goes wild and the crowd watches who gets liquidated and who lifts the trophy. Fictional money, real tension.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5731290/2462bfec60ce7aa72424b24dad74ce5d8249fb6b/ss_2462bfec60ce7aa72424b24dad74ce5d8249fb6b.1920x1080.jpg?t=1798210430",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
       "score": 8
     }
   ]
