@@ -1,6 +1,69 @@
 {
-  "checkedAt": "2026-12-27T17:57:42.226Z",
+  "checkedAt": "2026-12-27T22:03:23.139Z",
   "games": [
+    {
+      "id": 5194820,
+      "name": "Arcane Furnace of the Supreme Lord",
+      "description": "Shoot marbles, slide herbs together like 2048, and watch your potions blast the chain. Pack up to 29 potion types for a 250-floor asynchronous climb or a live PvP tug-of-war. Before you fire your first shot, draw your daily fortune.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194820/ce5e2f84d9b0a96734982585e0605ebebb9183ad/ss_ce5e2f84d9b0a96734982585e0605ebebb9183ad.1920x1080.jpg?t=1797862177",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 2793330,
+      "name": "No Bugs Please",
+      "description": "Squash endless crowds of cute pixel bugs in this cozy incremental clicker. Click to squash, grab the coins, upgrade everything, grow a huge skill tree and watch wild abilities fill the screen across 10 locations, each ruled by a Queen.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2793330/1e88439f150dc56a41ef9b5cc64c32a40a4c28b1/ss_1e88439f150dc56a41ef9b5cc64c32a40a4c28b1.1920x1080.jpg?t=1798128714",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 2303850,
+      "name": "Toxic Crusaders",
+      "description": "The Toxic Crusaders return for an all-new, all-action beat 'em up for one to four players! Grab your mop, tutu and attitude, and get ready to clean up the mean streets of Tromaville and beyond, one radioactive menace at a time!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303850/e0e57e6a6b6600d81f360973c461515fff31c609/ss_e0e57e6a6b6600d81f360973c461515fff31c609.1920x1080.jpg?t=1797529036",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4903270,
+      "name": "SCREWJOB",
+      "description": "SCREWJOB is an online co-op game where you play as henchmen of SCREW: the world’s premiere evil organization. Up to 6 players work together to achieve global domination through menial tasks, labor, and self-defense. Climb the ladder and see if you have what it takes to become a true supervillain!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903270/866c78536f1b18fee7971824084e38b814592c0c/ss_866c78536f1b18fee7971824084e38b814592c0c.1920x1080.jpg?t=1798232070",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 4375340,
+      "name": "Vexel",
+      "description": "Build a bridge, wire up a machine, then find its breaking point. Vexel is a voxel physics sandbox with destructible objects, flowing water, fire and changing weather. Play alone or bring up to nine friends into your world.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4375340/47ec8cd8023961e6fc3369cf85e5b4d9bd9a1b33/ss_47ec8cd8023961e6fc3369cf85e5b4d9bd9a1b33.1920x1080.jpg?t=1797637936",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5838010,
+      "name": "Deposit Billionaire",
+      "description": "Someone returned a billion cans at once and dumped them on a Polish discount store's car park. The return machine pays a deposit on every single one. Start with your bare hands, finish with a homemade septic pump. Solo or online co-op for up to 4. The pigeons help too. Sometimes.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838010/8a63fd11c4fbdb72035c24ba60ee401f1308bb7a/ss_8a63fd11c4fbdb72035c24ba60ee401f1308bb7a.1920x1080.jpg?t=1798374407",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5832340,
+      "name": "Snowfort Showdown",
+      "description": "The couch co-op snowball fight you've been missing. Grab a controller for every friend on the couch: 1-4 player local multiplayer where you steal the rival crew's sled, freeze their whole team and dodge a runaway snow plow. Play together on one screen, or online with Remote Play Together.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5832340/f109c403f3a777e4c6320ecf4ca72e481a5bbc17/ss_f109c403f3a777e4c6320ecf4ca72e481a5bbc17.1920x1080.jpg?t=1798381901",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 5802480,
       "name": "What Is That?",
@@ -11,13 +74,67 @@
       "score": 10
     },
     {
-      "id": 5813180,
-      "name": "Haunt Flipper",
-      "description": "First-person online co-op horror comedy for 1-6 players. Buy a haunted house, fix it up while the ghost hunts your crew, then sell it before the buyers find out.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5813180/dab17754e0d98d1ed01e131462fd11740b263ab6/ss_dab17754e0d98d1ed01e131462fd11740b263ab6.1920x1080.jpg?t=1797458606",
+      "id": 5866770,
+      "name": "A Great Day Fishing",
+      "description": "Take the boat out with friends and make a day of it. A hands-on VR fishing sim on North American lakes and rivers: drive the boat, read the water, pick your lure, cast, and fight every fish on a rod that bends under the pull. Fish solo or share a boat with friends in online multiplayer.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5866770/413d98c1e88c6485c2fa2618cc016426d459cb5f/ss_413d98c1e88c6485c2fa2618cc016426d459cb5f.1920x1080.jpg?t=1797457596",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 5833590,
+      "name": "Viaduct",
+      "description": "Drive every train yourself in a side-view pixel-art railway game. Heavy momentum, steep Alpine grades, snowy rails, and a platform mark to stop on. Then spend the fares: 22 trains, 18 stations, hired drivers, depots, rivals, and a bursar who counts every pfennig. A railway, one stop at a time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833590/bc71edec5817fe1ca529c455c49438f78d70b4b2/ss_bc71edec5817fe1ca529c455c49438f78d70b4b2.1920x1080.jpg?t=1797722169",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5833580,
+      "name": "Northlight",
+      "description": "Skipper every voyage yourself in a pixel-art coastal shipping game. Ride the swell, find reefs with your searchlight, and bring her alongside for a CLEAN DOCK. Then spend the fares: 22 boats, 18 harbours, hired skippers, home ports and a bookkeeper who worries.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833580/57e766fc6818e69874049d3054b0688ac75d69a9/ss_57e766fc6818e69874049d3054b0688ac75d69a9.1920x1080.jpg?t=1797722088",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5829750,
+      "name": "Twas the Sort Before Christmas",
+      "description": "It's Christmas Eve at the North Pole. The other elves left for the Christmas party. You’re the last one on the floor of a messy workshop hall: gifts everywhere, sacks empty, sleigh waiting. Sort gifts into the right sacks before the end of the night.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5829750/14cef8f18ac1eb7846afd7d09cc590978fa43d16/ss_14cef8f18ac1eb7846afd7d09cc590978fa43d16.1920x1080.jpg?t=1797701378",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5828180,
+      "name": "Delivery Wars",
+      "description": "Two rival delivery companies. One neon city. Grab the order, dodge foam darts, a van that never brakes and drone drops, and get the food to the door before the other crew does. A cartoon team shooter for 2–6 players where shooting helps — but delivering wins.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5828180/25d3acacc99ad1c13013edd20e25793695577c0d/ss_25d3acacc99ad1c13013edd20e25793695577c0d.1920x1080.jpg?t=1798406249",
       "firstSeen": "2026-12-16T22:39:22.266Z",
       "mechanic": "party",
-      "score": 9
+      "score": 8
+    },
+    {
+      "id": 5822840,
+      "name": "GRAVE　DIGGER",
+      "description": "Dig beneath forgotten graveyards in this dark fantasy incremental mining game. Unearth treasures, appraise mysterious relics, summon undead workers, and automate your operations. Upgrade your skills, unlock new graveyards, and venture ever deeper.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822840/a43d95328d6050147c9ed748c6168fffdc71b14f/ss_a43d95328d6050147c9ed748c6168fffdc71b14f.1920x1080.jpg?t=1797774793",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5821000,
+      "name": "Schakt: Archaeology Simulator",
+      "description": "Remember when you wanted to be an archaeologist? Now you can. Run your own Scandinavian excavations from the Stone Age to the 1800s: survey the trench, dig with trowel and spade, sieve for finds, document every feature and write the report that earns your next contract.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5821000/3051f51d01291233b623c77127c44fdf50cadda5/ss_3051f51d01291233b623c77127c44fdf50cadda5.1920x1080.jpg?t=1797438853",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5820280,
@@ -53,15 +170,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792080/f07973abd46f0c42a04da821c20e3545220481fd/ss_f07973abd46f0c42a04da821c20e3545220481fd.1920x1080.jpg?t=1798189716",
       "firstSeen": "2026-12-16T22:39:22.266Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5778610,
-      "name": "SORT THE AXOLOTLS",
-      "description": "4,540 plush axolotls. 227 unique designs. 16 collections. One very messy toy store! Sort adorable plushies, fill the shelves, earn Gill Coins and unlock helpful upgrades. Turn chaos into order in this relaxing first-person sorting game, at your own pace.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5778610/fed318cb706cb81584090d149a96b7f7c427dbf0/ss_fed318cb706cb81584090d149a96b7f7c427dbf0.1920x1080.jpg?t=1797415108",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -155,6 +263,24 @@
       "score": 7
     },
     {
+      "id": 5828090,
+      "name": "Extreme Birdwatching",
+      "description": "It's 1989. Leap ravines, swing over crocodiles and scale cliffs on seven continents, all to photograph every bird on Earth. Creep up quietly, frame the perfect shot and get your best pictures into the League's Hall of Fame. Birdwatching. But EXTREME.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5828090/001dee893d4612fed5cf624fe5e71855d47349a5/ss_001dee893d4612fed5cf624fe5e71855d47349a5.1920x1080.jpg?t=1798115715",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5827480,
+      "name": "Putt Party",
+      "description": "A free to play multiplayer mini golf game where you build the course before you play it. Each round, place boost pads, trampolines, portals and traps on the map, then putt through the chaos with your friends. Sabotage your rivals and unlock new balls, cursors and trails.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827480/35f36757d02dee5d31b3b54f59babebb29721d73/ss_35f36757d02dee5d31b3b54f59babebb29721d73.1920x1080.jpg?t=1797918952",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
       "id": 5820590,
       "name": "3D Classics - 21 in 1",
       "description": "Thread traffic, land on a tiny pad, or turn a falling block to fit the last gap. Play 21 arcade games in 3D and switch between seven vintage machines, from the wireframes of the Commodore 64 to the four greens of the Game Boy.",
@@ -236,15 +362,6 @@
       "score": 6
     },
     {
-      "id": 5810810,
-      "name": "Plate Panic",
-      "description": "Play together with 2 players in a kitchen that refuses to sit still. Chop, cook, bake and serve against the clock while belts roll, ships rock, storms blow in, portals open and the floor gives way under your feet. Shout, throw food and save every order - together!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810810/c3fcb62c36df1df75d87050a284f4ed76470136e/ss_c3fcb62c36df1df75d87050a284f4ed76470136e.1920x1080.jpg?t=1798105563",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "incremental",
-      "score": 10
-    },
-    {
       "id": 5698220,
       "name": "Supermarket Clean Up 2027",
       "description": "Scrape your first tile with a bank card. Earn cash, upgrade to a turbo vacuum and automate a million square metres of cleaning in this incremental game. Play solo or in 4-player co-op with voice chat. Relaxed lets you skip combat. Switch to Chaos to find out why the roaches wear helmets.",
@@ -261,6 +378,15 @@
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "incremental",
       "score": 10
+    },
+    {
+      "id": 5810810,
+      "name": "Plate Panic",
+      "description": "Play together with 2 players in a kitchen that refuses to sit still. Chop, cook, bake and serve against the clock while belts roll, ships rock, storms blow in, portals open and the floor gives way under your feet. Shout, throw food and save every order - together!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810810/c3fcb62c36df1df75d87050a284f4ed76470136e/ss_c3fcb62c36df1df75d87050a284f4ed76470136e.1920x1080.jpg?t=1798105563",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "incremental",
+      "score": 9
     },
     {
       "id": 5795020,
@@ -383,7 +509,7 @@
       "id": 5661060,
       "name": "Shout Racers",
       "description": "An online racing party game for up to 12 players where your voice is the weapon, Race through wild obstacle courses, yell item names to unleash rockets, shields and lightning on your friends, and try not to faceplant before the finish line.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661060/6ecb3c6a4e02357a2b9d3d090631009ba2b2191e/ss_6ecb3c6a4e02357a2b9d3d090631009ba2b2191e.1920x1080.jpg?t=1797944893",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661060/6ecb3c6a4e02357a2b9d3d090631009ba2b2191e/ss_6ecb3c6a4e02357a2b9d3d090631009ba2b2191e.1920x1080.jpg?t=1798401535",
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "party",
       "score": 8
@@ -401,7 +527,7 @@
       "id": 5382490,
       "name": "CLEAN UP YOUR ROOM: Earn Your Gaming Time",
       "description": "It's 1993. Your room is a mess, and Mom won't let you play until you clean it. Earn your gaming time, collect and play original 8-bit and 16-bit games, read gaming magazines, and spend your afternoons surrounded by cartridges, mixtapes, and the glow of a CRT.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382490/03907f9f6cc0a2f2812725036aeba07c96522657/ss_03907f9f6cc0a2f2812725036aeba07c96522657.1920x1080.jpg?t=1798311061",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382490/03907f9f6cc0a2f2812725036aeba07c96522657/ss_03907f9f6cc0a2f2812725036aeba07c96522657.1920x1080.jpg?t=1798406802",
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "incremental",
       "score": 8
@@ -414,132 +540,6 @@
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "incremental",
       "score": 8
-    },
-    {
-      "id": 5082120,
-      "name": "Misfortuna",
-      "description": "Misfortuna is an incremental roulette game about breaking the casino, and the evil mafia along with it! Spin the wheel, buy an upgrade, spin again. Soon one ball becomes a swarm, every pocket has a power, and your payouts are in the quadrillions! But the mafia is not going down without a fight!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082120/2827b80222c42d8b4a645730bbdb5e9c03d7a52f/ss_2827b80222c42d8b4a645730bbdb5e9c03d7a52f.1920x1080.jpg?t=1797610026",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4745100,
-      "name": "Devolution Duel",
-      "description": "Lose a round, curse the winner! A top-down party shooter for 2-4 players on the couch or online. Discover cruel combos from 70+ nasty devolutions.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745100/9be49f22540bb64a6b79547d151e2a698cd4f5ec/ss_9be49f22540bb64a6b79547d151e2a698cd4f5ec.1920x1080.jpg?t=1798384421",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 4579640,
-      "name": "Whispers from the Dark: Grandma's Helper",
-      "description": "A psychological horror set in rural Thailand. After receiving a mysterious message, a university student returns home to help her grandmother sell grilled meat skewers with sticky rice. But between the smoke of the grill and the whispers of the villagers, a terrifying truth begins to emerge.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4579640/323034fe8159709db1e1f5938fe448f16b1b675d/ss_323034fe8159709db1e1f5938fe448f16b1b675d.1920x1080.jpg?t=1797718545",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5806540,
-      "name": "One More Click",
-      "description": "An online card game for 2–8 players in a cyberpunk speakeasy. The previous player's card is hidden. Lock the gauge at the right moment or accuse your friend of overshooting the target. Get it wrong and the robotic arms will take care of you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806540/708692a0862aabf520ba80ef52466483b636af1f/ss_708692a0862aabf520ba80ef52466483b636af1f.1920x1080.jpg?t=1797407116",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5664900,
-      "name": "Rookie Director",
-      "description": "Rookie Director is a filmmaking sim about movies—and stars. Pick a script, cast, shoot, edit, release, promote, and watch the box office. Sign twelve actors, get close to them, and turn unknowns into stars across 14 genres and 4 seasons—from an unknown studio to a world-famous film empire.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664900/83d4cc951b64e41ab4a224e8c380f9aad2b59150/ss_83d4cc951b64e41ab4a224e8c380f9aad2b59150.1920x1080.jpg?t=1797920621",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5827390,
-      "name": "It's Okay to Run Away! - I Quit Being a Hero and Ran Away",
-      "description": "Fifteen-year-old Lily ran away rather than become a hero. In the harbor town of Beloa she works, studies, and sometimes just rests at Marta's house. Guide her through 144 weeks until she turns eighteen and help her find one of 30 possible tomorrows.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827390/0f501e24bc751ac9a22047d4c3ec26cf940ed64f/ss_0f501e24bc751ac9a22047d4c3ec26cf940ed64f.1920x1080.jpg?t=1798376153",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5814340,
-      "name": "Meowbar",
-      "description": "&quot;I napped on your strip today. Ten out of ten, would nap again.&quot; Meowbar puts pixel cats on your Windows taskbar. You work, they nap, and your typing pays for their fish, toys and tiny hats. New cats keep dropping by to see what the fuss is about.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814340/d54aeea6fc58e89626003902a95608a19f14245a/ss_d54aeea6fc58e89626003902a95608a19f14245a.1920x1080.jpg?t=1797429104",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5619810,
-      "name": "罐头危机",
-      "description": "Zombie hordes destroyed the old order; the infected zone is split into five regions. Scavenge ruins, hospitals, fire stations, camps and towns. Manage hunger, thirst, health and temperature; hold your safe house through nights and blood moons. Go solo, recruit survivors, or survive with friends over LAN.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619810/6d40d3ca8933d1a89387127834a93227f3c5aa06/ss_6d40d3ca8933d1a89387127834a93227f3c5aa06.1920x1080.jpg?t=1797419697",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5516550,
-      "name": "Ultimate Dungeon Loot Heroes",
-      "description": "An incremental roguelite where a guild of heroes descends into an unknown dungeon. Find your own build by picking relics, buying upgrades, and prestiging to descend deeper every run. But the deeper they go, the less of them comes back.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5516550/be799acc242f40ea288a8859b86ca02bf7a6ca6d/ss_be799acc242f40ea288a8859b86ca02bf7a6ca6d.1920x1080.jpg?t=1797429454",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5337510,
-      "name": "El Tren",
-      "description": "A runaway train, two tracks and people tied to each one. Defend yours with cards and arguments, put the guilty on the rival's track and convince the driver to run over the other one. An absurd party game of dilemmas for 3 to 13 friends, with voice and chat.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337510/7e8f3cf3c3793f77adf0f8f5f505afd76bf280e0/ss_7e8f3cf3c3793f77adf0f8f5f505afd76bf280e0.1920x1080.jpg?t=1797487956",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 4245210,
-      "name": "Whack It!",
-      "description": "Whack It! is a multiplayer golf game for up to 4 players, where precision meets chaos. Master physics-based mouse controls and challenge your friends across unique game modes in quick, competitive matches.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4245210/e50786eb52b5405637dc7f52dd7e053265506c98/ss_e50786eb52b5405637dc7f52dd7e053265506c98.1920x1080.jpg?t=1797420658",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5707720,
-      "name": "Flock it!",
-      "description": "Become a destructive baby bird and smash &amp; loot everything in sight! FLOCK IT! is a 2–4 player online co-op physics destruction &amp; looting action game. Wreck the village, take out locals in your way, load loot onto your cart, and escape the burning town—or send a friend flying!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707720/044e37877a6c3254a8c9793c72ecd03b54e05bd2/ss_044e37877a6c3254a8c9793c72ecd03b54e05bd2.1920x1080.jpg?t=1798070352",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
-      "id": 5685330,
-      "name": "Grass The Planet",
-      "description": "One red planet. Room for 1.6 billion blades of grass. You start by planting one blade per click. Then come seed pistols, rovers, a minigun and swarms of robots, until whole continents turn green in seconds. Online co-op for up to 4 players. Please don’t plant grass on your friends. – The Office",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685330/75319089251ffaaa2f93319e26a78aaf2522d5ed/ss_75319089251ffaaa2f93319e26a78aaf2522d5ed.1920x1080.jpg?t=1798102967",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5605140,
-      "name": "Grab Something!",
-      "description": "A physics brawler where everything is a weapon. Grab a chair, a stop sign or the fighter next to you, then swing it or throw it. Five game modes, from football with furniture to a ten-a-side team deathmatch. Play online, in a room with friends, or on one couch.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605140/60a62b222c941ab82d46234582e798af070ec39f/ss_60a62b222c941ab82d46234582e798af070ec39f.1920x1080.jpg?t=1797517382",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 10
     }
   ]
 }
