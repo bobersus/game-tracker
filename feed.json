@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2026-12-26T23:56:36.032Z",
+  "checkedAt": "2026-12-27T05:28:25.936Z",
   "games": [
+    {
+      "id": 5810810,
+      "name": "Plate Panic",
+      "description": "Play together with 2 players in a kitchen that refuses to sit still. Chop, cook, bake and serve against the clock while belts roll, ships rock, storms blow in, portals open and the floor gives way under your feet. Shout, throw food and save every order - together!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810810/c3fcb62c36df1df75d87050a284f4ed76470136e/ss_c3fcb62c36df1df75d87050a284f4ed76470136e.1920x1080.jpg?t=1798105563",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "incremental",
+      "score": 10
+    },
     {
       "id": 5698220,
       "name": "Supermarket Clean Up 2027",
@@ -18,6 +27,78 @@
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "incremental",
       "score": 10
+    },
+    {
+      "id": 5795020,
+      "name": "Butterhooks",
+      "description": "Assemble a crew of friends. Assemble yourself from foes. In this pirate adventure for 1–4 players, hunt for treasure, mix and match arms and legs, upgrade your weapons, and turn the powers of the island’s creatures against them.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795020/9d42391480cbb7a9f8503b0cab80074491d846a3/ss_9d42391480cbb7a9f8503b0cab80074491d846a3.1920x1080.jpg?t=1797527818",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5825270,
+      "name": "Vacuum a Million Cubes",
+      "description": "Vacuum a million cubes at your own pace in this relaxing first-person automation game. Upgrade your vacuum, put a fleet of robots to work and build a rocket. Play all of Green Plains for free, from your first cube to liftoff.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825270/759a10817e5552d746f87b1eb961b0a60c2c3f31/ss_759a10817e5552d746f87b1eb961b0a60c2c3f31.1920x1080.jpg?t=1798050252",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5817990,
+      "name": "Worm in Harvestland",
+      "description": "Worm adventure continues in farm themed map. Avoid traps and collect stars in this third person walking adventure game and avoid traps and obstacles",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817990/5435809e5c0d754e2401d81c4174875f074d67da/ss_5435809e5c0d754e2401d81c4174875f074d67da.1920x1080.jpg?t=1797405371",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5808430,
+      "name": "Retro Video Store: Together",
+      "description": "Step back into the 90s and run your very own video rental store! Stock shelves with movies, serve customers, manage rentals, expand your business and build the ultimate movie rental empire with your friends. Can you become the biggest video store in town?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5808430/280d28ba90dc158b15608c157ff4e98263a25a25/ss_280d28ba90dc158b15608c157ff4e98263a25a25.1920x1080.jpg?t=1798142218",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5806490,
+      "name": "Santa Needs You!",
+      "description": "The elves goofed off, and now Santa needs you. It's Christmas Eve, and 100,000 gifts are not wrapped. Cut the paper, fold it, tape it, add a ribbon and a bow, then load Santa's sleigh. Play solo or in online co-op for up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806490/b652b149f6be9f36d52b2bf6c9ac097ee4ad0eee/ss_b652b149f6be9f36d52b2bf6c9ac097ee4ad0eee.1920x1080.jpg?t=1797652908",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5802420,
+      "name": "Plop Post",
+      "description": "One million parcels. One enormous pit. Up to three postal workers to clear it out. Start with your bare hands, buy outrageous tools, send in the drones and discover what’s hiding at the very bottom!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5802420/224aaf3849550fd62100725b195d2cf20c2a506d/ss_224aaf3849550fd62100725b195d2cf20c2a506d.1920x1080.jpg?t=1798110815",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5793910,
+      "name": "Atlas Ocean",
+      "description": "ATLAS OCEAN is a cozy sailing adventure where you chart the sea by hand. Catch rare fish, dive for sunken treasure, cook your haul for picky islanders and pay a fortune teller to peek at tomorrow's weather. No quest markers - just wind, ink and a map you drew yourself.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793910/e880725210eb9f7fc506d1ab0ff2151e19ef2ec8/ss_e880725210eb9f7fc506d1ab0ff2151e19ef2ec8.1920x1080.jpg?t=1797754008",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5787570,
+      "name": "Only Booze: Liquor Store Simulator - Prologue",
+      "description": "When an alcoholic opens a liquor store… what could go wrong? Run, manage, and grow your own liquor empire in a dynamic market where prices change daily, trends shift overnight, and your reputation lives or dies on social media. This isn’t just another shop simulator. Welcome to OnlyBooze.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787570/d849f85414b79bf8d4c771efcfc762cd774b969f/ss_d849f85414b79bf8d4c771efcfc762cd774b969f.1920x1080.jpg?t=1797424644",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5786590,
@@ -155,6 +236,15 @@
       "score": 8
     },
     {
+      "id": 5806540,
+      "name": "One More Click",
+      "description": "An online card game for 2–8 players in a cyberpunk speakeasy. The previous player's card is hidden. Lock the gauge at the right moment or accuse your friend of overshooting the target. Get it wrong and the robotic arms will take care of you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806540/708692a0862aabf520ba80ef52466483b636af1f/ss_708692a0862aabf520ba80ef52466483b636af1f.1920x1080.jpg?t=1797407116",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
       "id": 5664900,
       "name": "Rookie Director",
       "description": "Rookie Director is a filmmaking sim about movies—and stars. Pick a script, cast, shoot, edit, release, promote, and watch the box office. Sign twelve actors, get close to them, and turn unknowns into stars across 14 genres and 4 seasons—from an unknown studio to a world-famous film empire.",
@@ -162,6 +252,33 @@
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5827390,
+      "name": "It's Okay to Run Away! - I Quit Being a Hero and Ran Away",
+      "description": "Fifteen-year-old Lily ran away rather than become a hero. In the harbor town of Beloa she works, studies, and sometimes just rests at Marta's house. Guide her through 144 weeks until she turns eighteen and help her find one of 30 possible tomorrows.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827390/4ab4f7633908eb3a4451d632e93f985894c6a1d5/ss_4ab4f7633908eb3a4451d632e93f985894c6a1d5.1920x1080.jpg?t=1797863800",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5814340,
+      "name": "Meowbar",
+      "description": "&quot;I napped on your strip today. Ten out of ten, would nap again.&quot; Meowbar puts pixel cats on your Windows taskbar. You work, they nap, and your typing pays for their fish, toys and tiny hats. New cats keep dropping by to see what the fuss is about.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814340/d54aeea6fc58e89626003902a95608a19f14245a/ss_d54aeea6fc58e89626003902a95608a19f14245a.1920x1080.jpg?t=1797429104",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5788540,
+      "name": "FightNex",
+      "description": "FightNex is an idle pixel-art brawler about rival street crews: found your crew, pick your colors, and they brawl on their own while you build them up. Arcade knockouts, a boss at the end of every street and drops along the way.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788540/bc0d78a0605034428f80956cb4d3ccfb4367d4b0/ss_bc0d78a0605034428f80956cb4d3ccfb4367d4b0.1920x1080.jpg?t=1797263749",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5619810,
@@ -422,123 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5731290/2462bfec60ce7aa72424b24dad74ce5d8249fb6b/ss_2462bfec60ce7aa72424b24dad74ce5d8249fb6b.1920x1080.jpg?t=1798210430",
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5727160,
-      "name": "Geolite",
-      "description": "Do you know where it is? Click the map as close as you can, as fast as you can. A geography roguelike with a casino soul: 12 rounds, 3 acts, a dealer who plays dirty, a 1v1 online ladder and 7,777 encyclopedia cards to unlock.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5727160/a2d0045b0db5c162f49bd559bd064c192dd2fa55/ss_a2d0045b0db5c162f49bd559bd064c192dd2fa55.1920x1080.jpg?t=1797962206",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5709460,
-      "name": "Wait Fast",
-      "description": "Wait Fast is a dexterity typing game where you assemble orders and serve customers by pressing the right keys, real fast.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709460/943a26c19d9d39c4075057a7354b2c4f8a2d908e/ss_943a26c19d9d39c4075057a7354b2c4f8a2d908e.1920x1080.jpg?t=1797324940",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5707640,
-      "name": "ORBITDOCK",
-      "description": "A cozy idle desktop companion. Your space station sits in a transparent strip above the taskbar and keeps running while you use your PC. Drones mine asteroids on their own, and you drop in to build modules, collect relics, and launch rockets. Clicks on empty space go to the windows behind it.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707640/e722ae317db035d7e32c2f1e74c6b08416915636/ss_e722ae317db035d7e32c2f1e74c6b08416915636.1920x1080.jpg?t=1797773640",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5705690,
-      "name": "Tidy Tides",
-      "description": "100,000 pieces of litter. Start with one can. In this cozy first-person incremental game, sort recyclables, upgrade from a grabber to a rake and vacuum, and put Crab Bots to work. Stay after sunset for glowing waves.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5705690/3a662b181fabae213d9604fc5f558251564223a6/ss_3a662b181fabae213d9604fc5f558251564223a6.1920x1080.jpg?t=1797819124",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5673190,
-      "name": "Unpaid Apprentice",
-      "description": "After decades of training, the only magic you've mastered is levitation. Your master has given up and won't see you again until the cellar is clean. Sort thousands of things and spot the magical junk among them. Then put it all neatly back on the shelves.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673190/fcf9627500a093103fe96587db6bd97041cf3790/ss_fcf9627500a093103fe96587db6bd97041cf3790.1920x1080.jpg?t=1797373830",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5664440,
-      "name": "Ducky Clicker",
-      "description": "Build your ultimate duck empire in Ducky Clicker! Collect ducks, unlock hundreds of upgrades, automate your earnings and enjoy rewarding mini games. Hatch mysterious eggs, discover treasures, manage your economy and work towards prestige!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664440/293491e72cd2e254e243295d1efd7bb503c8d5da/ss_293491e72cd2e254e243295d1efd7bb503c8d5da.1920x1080.jpg?t=1797907307",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5624830,
-      "name": "Annoying Brat: Tidy Up the House",
-      "description": "Annoying Brat: Tidy Up the House is a cozy first-person tidying game. The brat has wrecked the house. Again. Find every toy, tool and tomato, carry it home and sort it until the whole house is tidy. One very annoying kid will do his best to undo it.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5624830/6bf89ac11a4e0ac775dd356d59f033b618d12111/ss_6bf89ac11a4e0ac775dd356d59f033b618d12111.1920x1080.jpg?t=1797363288",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5591720,
-      "name": "Pirate Island: Tidy Up the Treasury!",
-      "description": "Pirate Island is your crew’s storehouse and the captain has been dumping loot here for years. Sort 7,630 treasures of 198 unique kind of items, unload new cargo from the ship with your crate and unlock abilities to tidy faster. An atmospheric cozy first person tidy up!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591720/6980cb1786c7a9ffb170f8fd13612207fc8b5802/ss_6980cb1786c7a9ffb170f8fd13612207fc8b5802.1920x1080.jpg?t=1797342648",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5575000,
-      "name": "GrandMaster 3000: RTS Chess Incremental",
-      "description": "Real time strategy chess short incremental run on an old OS. Move, take pieces, upgrade, automate, chat and change paradigm multiple times while becoming the next GrandMaster 3000!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575000/702a8656d068b91ee00cebcc82959b00fa952b63/ss_702a8656d068b91ee00cebcc82959b00fa952b63.1920x1080.jpg?t=1797456687",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5542220,
-      "name": "Mend",
-      "description": "A calm fly-fishing game on real rivers of the Canadian Rockies. Read the water, time your cast, mend your line for a drag-free drift, and photograph every fish you release as well as the birds. Fish through the seasons, tie your own flies, and upgrade your gear.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5542220/338c6b041af103e5d1003b9d9b672e70c0c7021c/ss_338c6b041af103e5d1003b9d9b672e70c0c7021c.1920x1080.jpg?t=1797348316",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5536480,
-      "name": "Sylvanus: Focus Garden",
-      "description": "Turn your focus into a force of nature! Sylvanus fosters your focus and mindfulness with productivity tools and relaxing natural scenes. While you focus, you grow and place plants in your scene. Get distracted, and your garden struggles. Grow the garden of your dreams alone or with friends!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536480/f44a5b6abdfd253038259a97344f86c337ec8f76/ss_f44a5b6abdfd253038259a97344f86c337ec8f76.1920x1080.jpg?t=1797361159",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5506400,
-      "name": "Pururun Pose Show",
-      "description": "Squeeze through for cheers, go flying for laughs: it's the Pose Show! Strike a pose and squeeze through the hole in the oncoming wall! Grab Pururun's limbs with your mouse and drag. Sync up with a friend online - you'll likely become even closer friends! 4 venues, 64 stages. Go for the win!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5506400/7b8eaf55c6dbb87d72392f5906478dcffc2252d4/ss_7b8eaf55c6dbb87d72392f5906478dcffc2252d4.1920x1080.jpg?t=1797553939",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5468130,
-      "name": "Spider Sprite",
-      "description": "A fluffy soot-ball spider now lives rent-free in the corner of your screen! Transparent, click-through, and power-saving—it catches actual bugs while you fix yours. Watch its dramatic eyes, pop cocoons for coins, collect 99 hand-drawn insects, play silk pinball, and unlock 200+ cosmetics!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5468130/ce4f20a2abf5544aa14a2aa31a8df197077c056c/ss_ce4f20a2abf5544aa14a2aa31a8df197077c056c.1920x1080.jpg?t=1797513167",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
       "score": 8
     }
   ]
