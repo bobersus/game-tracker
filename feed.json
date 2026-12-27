@@ -1,6 +1,78 @@
 {
-  "checkedAt": "2026-12-27T11:59:33.755Z",
+  "checkedAt": "2026-12-27T17:57:42.226Z",
   "games": [
+    {
+      "id": 5802480,
+      "name": "What Is That?",
+      "description": "In this online party game, your friend is screaming behind glass, holding a terrible picture over their head. You can't hear a word. What is that? Dig it out of a warehouse full of junk and hold on tight. The other team will try to steal it from you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5802480/5dfa82383bd67d76ad97b5345074678bea53f2cc/ss_5dfa82383bd67d76ad97b5345074678bea53f2cc.1920x1080.jpg?t=1798381815",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5813180,
+      "name": "Haunt Flipper",
+      "description": "First-person online co-op horror comedy for 1-6 players. Buy a haunted house, fix it up while the ghost hunts your crew, then sell it before the buyers find out.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5813180/dab17754e0d98d1ed01e131462fd11740b263ab6/ss_dab17754e0d98d1ed01e131462fd11740b263ab6.1920x1080.jpg?t=1797458606",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5820280,
+      "name": "Drawn from History",
+      "description": "Start with 20 free packs and earn a new pack every 15 minutes on your desktop! Collect 23,173 oil-painted historical portraits, curate your own museum wall, build synergistic rigs in Astrolabe Pachinko, command 5-stage Roguelite Expeditions in Arena, and test your timeline instincts in Time Tavern!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820280/f146260ef52454c6b4d448c0af4e75cec2539b33/ss_f146260ef52454c6b4d448c0af4e75cec2539b33.1920x1080.jpg?t=1797931815",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5818670,
+      "name": "My Cozy Idle: Garage",
+      "description": "Stack spare parts, repair cars, collect cash piles, and build the ultimate auto shop in this cozy low-poly tycoon game. Step onto floor pads to unlock new bays, hire skilled mechanics, and expand your garage at your own pace.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818670/2575689b4342a4e8e646c61b4ba28f0194ed887e/ss_2575689b4342a4e8e646c61b4ba28f0194ed887e.1920x1080.jpg?t=1797452253",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5811520,
+      "name": "Offshore Slop Factory",
+      "description": "You owe a million dollars and own one raft. Start an AI company at sea with up to three friends: type the slop by hand until you can afford a machine that does it for you. Fix second-hand servers, cool them with the ocean, build a bigger raft and find out what lives in the ocean.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811520/934bf7ba3cf2383cb8248207e646313e69480173/ss_934bf7ba3cf2383cb8248207e646313e69480173.1920x1080.jpg?t=1797907392",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5792080,
+      "name": "Rob a Dragon",
+      "description": "Steal a sleeping dragon's gold, all one trillion coins, in this first-person incremental heist, solo or with up to 8 thieves in online co-op. Scoop gold by hand, haul it out in carts and work up to gold-sucking machines. Too much noise wakes her, and she may swallow you whole and spit you back out.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792080/f07973abd46f0c42a04da821c20e3545220481fd/ss_f07973abd46f0c42a04da821c20e3545220481fd.1920x1080.jpg?t=1798189716",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5778610,
+      "name": "SORT THE AXOLOTLS",
+      "description": "4,540 plush axolotls. 227 unique designs. 16 collections. One very messy toy store! Sort adorable plushies, fill the shelves, earn Gill Coins and unlock helpful upgrades. Turn chaos into order in this relaxing first-person sorting game, at your own pace.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5778610/fed318cb706cb81584090d149a96b7f7c427dbf0/ss_fed318cb706cb81584090d149a96b7f7c427dbf0.1920x1080.jpg?t=1797415108",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5746500,
+      "name": "BREAK THE ICE (cubes)",
+      "description": "A cozy first-person incremental game about breaking 30,000,000 ice cubes for a mysterious snowman. Start with bare hands, feed a hungry walrus, unlock ridiculous tools, and let penguins and machines dig for you. Play solo or with up to three friends in online co-op, with nine silly minigames.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5746500/65f4d831a17660739e51a80afc9438b7b7793e12/ss_65f4d831a17660739e51a80afc9438b7b7793e12.1920x1080.jpg?t=1798310929",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
     {
       "id": 5681680,
       "name": "Rock to Rocket",
@@ -74,10 +146,46 @@
       "score": 8
     },
     {
-      "id": 5681910,
-      "name": "NORB. A tale of garlic, blood and love",
-      "description": "Norb is a funny and dark vampire adventure game set between the vampire realm and earth. He battles his way through plentiful enemies in an effort to save his beloved Neva and topple down Dracomir, the one behind his banishment.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681910/298a6317135fc2cd47ff6a719da3b97ed470b3eb/ss_298a6317135fc2cd47ff6a719da3b97ed470b3eb.1920x1080.jpg?t=1797728857",
+      "id": 5816340,
+      "name": "Limbocracy",
+      "description": "A 2–4 player online co-op physics brawler where every player controls one limb of the same gladiator. Swing, block and stumble together through the arena, sever limbs, please the crowd and fight for your freedom.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5816340/98379d9345cec6a11e7c83dcf832d4410aa53f09/ss_98379d9345cec6a11e7c83dcf832d4410aa53f09.1920x1080.jpg?t=1797719126",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5820590,
+      "name": "3D Classics - 21 in 1",
+      "description": "Thread traffic, land on a tiny pad, or turn a falling block to fit the last gap. Play 21 arcade games in 3D and switch between seven vintage machines, from the wireframes of the Commodore 64 to the four greens of the Game Boy.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820590/3ce200a03eed8bf8154ae6b93530dc107e338fdd/ss_3ce200a03eed8bf8154ae6b93530dc107e338fdd.1920x1080.jpg?t=1797494100",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5788820,
+      "name": "ATC 360°",
+      "description": "Take the role of an air traffic controller and guide planes through some of the most congested airspace in the world. Land planes and prevent collisions as you try to get every plane to the ground safely in ATC 360°.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788820/85409bd4d98bf8dfdce377c6525793c0150a5781/ss_85409bd4d98bf8dfdce377c6525793c0150a5781.1920x1080.jpg?t=1797440884",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5779470,
+      "name": "Backstab Bistro",
+      "description": "A first-person co-op cooking game for 4–8 rat chefs, where one or two of you are secretly Moles. Chop, grill and plate orders to hit the quota while the Moles poison dishes, start fires and cut the power. Call a meeting, follow the evidence and fire the traitor.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5779470/3ed33b551ea2efd40a8286cd25e525f7ec7cf613/ss_3ed33b551ea2efd40a8286cd25e525f7ec7cf613.1920x1080.jpg?t=1797729258",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5774910,
+      "name": "ELAF: Rise Of the Last Hero",
+      "description": "Slash and cast your way through an interconnected world in this 2D metroidvania. Unlock dashing and wall jumping to reach hidden areas, then take on bosses like a mouse piloting a mech.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774910/a428dc785ef3c3b3b2676f43ed7e509c021fa594/ss_a428dc785ef3c3b3b2676f43ed7e509c021fa594.1920x1080.jpg?t=1797710437",
       "firstSeen": "2026-12-16T22:39:22.266Z",
       "mechanic": "physics",
       "score": 6
@@ -203,7 +311,7 @@
       "id": 5793910,
       "name": "Atlas Ocean",
       "description": "ATLAS OCEAN is a cozy sailing game with no minimap. You get a small boat, a compass, a pencil and a map that's mostly blank. Catch fish, cook them for picky locals, dive for sunken chests and draw what you find. If you get lost, blame the map. You drew it.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793910/e880725210eb9f7fc506d1ab0ff2151e19ef2ec8/ss_e880725210eb9f7fc506d1ab0ff2151e19ef2ec8.1920x1080.jpg?t=1798365170",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793910/bf50b5f1ed7a0d8c577650a48a02c6e6de9b3b2f/ss_bf50b5f1ed7a0d8c577650a48a02c6e6de9b3b2f.1920x1080.jpg?t=1798384417",
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "simulator",
       "score": 8
@@ -221,7 +329,7 @@
       "id": 5786590,
       "name": "Frog Record",
       "description": "Uncover the secret of this pond, with a whole lot of frogs. While observing frogs, you notice something strange happening to the pond. To dig into the mystery, raise more and more frogs and grow their abilities in this incremental game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786590/aa0771090c7df97fa50df50deae6b8d4bf5d955f/ss_aa0771090c7df97fa50df50deae6b8d4bf5d955f.1920x1080.jpg?t=1797410221",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786590/aa0771090c7df97fa50df50deae6b8d4bf5d955f/ss_aa0771090c7df97fa50df50deae6b8d4bf5d955f.1920x1080.jpg?t=1798381818",
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "incremental",
       "score": 8
@@ -258,24 +366,6 @@
       "name": "Still Saved",
       "description": "Remember the fourth controller, the save you copied before selling your console, and the friends who stopped logging in? Grow up through an era of games in this single-player life sim. Make choices across 48 scenes, then open an album of the player you became.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5731100/cfcd579b45a8d820dbd5eb084ede5de1f6cf2740/ss_cfcd579b45a8d820dbd5eb084ede5de1f6cf2740.1920x1080.jpg?t=1797399310",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5675860,
-      "name": "Moto Racing Academy",
-      "description": "Arcade motorcycle racing seen from above. Climb from scooters to sci-fi prototypes across five classes, 60 vehicles and more than 40 circuits, master the Driving Academy, and race friends online or in split screen with phones as controllers.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5675860/e5c116eccbee3d1ad02f84a9933d628eef09d0f3/ss_e5c116eccbee3d1ad02f84a9933d628eef09d0f3.1920x1080.jpg?t=1798061082",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5672810,
-      "name": "Maid&Sweet-CozyTime-",
-      "description": "Add a dash of sweetness to your desktop corner! A cozy idle &amp; merge game where cute maids take shifts crafting desserts, bumping sweets to upgrade them, and happily eating treats you hand-pick. Tuck it into a tiny side window when busy, and enjoy sweet slice-of-life stories!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672810/4ab474568e1ff72134848090a6e570556a3aaa85/ss_4ab474568e1ff72134848090a6e570556a3aaa85.1920x1080.jpg?t=1797434210",
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "simulator",
       "score": 8
@@ -338,9 +428,9 @@
       "id": 4745100,
       "name": "Devolution Duel",
       "description": "Lose a round, curse the winner! A top-down party shooter for 2-4 players on the couch or online. Discover cruel combos from 70+ nasty devolutions.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745100/9be49f22540bb64a6b79547d151e2a698cd4f5ec/ss_9be49f22540bb64a6b79547d151e2a698cd4f5ec.1920x1080.jpg?t=1798191730",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745100/9be49f22540bb64a6b79547d151e2a698cd4f5ec/ss_9be49f22540bb64a6b79547d151e2a698cd4f5ec.1920x1080.jpg?t=1798384421",
       "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "physics",
+      "mechanic": "party",
       "score": 8
     },
     {
@@ -374,7 +464,7 @@
       "id": 5827390,
       "name": "It's Okay to Run Away! - I Quit Being a Hero and Ran Away",
       "description": "Fifteen-year-old Lily ran away rather than become a hero. In the harbor town of Beloa she works, studies, and sometimes just rests at Marta's house. Guide her through 144 weeks until she turns eighteen and help her find one of 30 possible tomorrows.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827390/4ab4f7633908eb3a4451d632e93f985894c6a1d5/ss_4ab4f7633908eb3a4451d632e93f985894c6a1d5.1920x1080.jpg?t=1797863800",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827390/0f501e24bc751ac9a22047d4c3ec26cf940ed64f/ss_0f501e24bc751ac9a22047d4c3ec26cf940ed64f.1920x1080.jpg?t=1798376153",
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "incremental",
       "score": 6
@@ -450,96 +540,6 @@
       "firstSeen": "2026-12-16T03:53:34.259Z",
       "mechanic": "physics",
       "score": 10
-    },
-    {
-      "id": 5785610,
-      "name": "AEROMOVE | Combat Racing",
-      "description": "4-player split-screen arcade combat racer with power-ups and trash-talking rivals. Play on one couch or online with friends via Steam Remote Play Together, beat the rival who taunts you in every championship, then push everyone off a snowy summit in Summit Brawl.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785610/2e2be19b700c129cc1678e8365cb920e0d610960/ss_2e2be19b700c129cc1678e8365cb920e0d610960.1920x1080.jpg?t=1798098073",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 9
-    },
-    {
-      "id": 5656820,
-      "name": "Hexshire",
-      "description": "Lay hex tiles from an old parchment map and watch a medieval countryside wake: cottages rise, smoke curls from chimneys, villagers set off to work and sheep wander the meadows. Answer what its people ask, earn special buildings, and grow a land of your own.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656820/83ee0e41e4d20e18ec8b3e50eaadd6e55f0927cc/ss_83ee0e41e4d20e18ec8b3e50eaadd6e55f0927cc.1920x1080.jpg?t=1798099511",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
-      "id": 5476170,
-      "name": "Gravity Wants Me Home!",
-      "description": "Jump and speed home with sideways gravity in this physics platformer. Use the door or smash through the wall. Retry instantly. Solo or up to 6 online: bridge gaps with planks in co-op, or shove and bounce off rivals in races. Paint your walls. Chase global leaderboard records.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476170/72230242f7540bdc4e0dd1871c449a7007a2e6ba/ss_72230242f7540bdc4e0dd1871c449a7007a2e6ba.1920x1080.jpg?t=1797363730",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 9
-    },
-    {
-      "id": 5849900,
-      "name": "How the Calendar Ends",
-      "description": "The Maya said the calendar would end. Nobody knows how. In the meantime, shall we build a pyramid? Quarry, polish, stucco and paint every stone, automate the work with belts, water wheels and gears, and raise a Mesoamerican temple alone or with up to 4 friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849900/5d76460641fa4ad2fd863594fcd7ad9388ce8944/ss_5d76460641fa4ad2fd863594fcd7ad9388ce8944.1920x1080.jpg?t=1798367660",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5827050,
-      "name": "Studio Saga - Game Dev Simulator",
-      "description": "Start in an 80's bedroom and build real games in your own editor. Upgrade your engine, hire a team and grow through every console generation to today. Design it, play it, ship it, and face the critics.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827050/7cb38b2b04cb504b1cc3eebea6520e2c2715988d/ss_7cb38b2b04cb504b1cc3eebea6520e2c2715988d.1920x1080.jpg?t=1797541611",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5820220,
-      "name": "Wallpaper Farmer",
-      "description": "A cozy idle farm that lives on your Windows desktop as your wallpaper. A farmer tends his fields, fishes, grills and plays disc golf behind your windows, all day. Tap Ctrl to step in, shop and decorate, then get back to work.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820220/7bf21d9f9145ca02eb47c8c74b8c2db25e415b85/ss_7bf21d9f9145ca02eb47c8c74b8c2db25e415b85.1920x1080.jpg?t=1797341329",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5819180,
-      "name": "Android Fuck Machine Simulator",
-      "description": "Sexy androids, strapped down in a maintenance bay and surrounded by massive mechanical arms. Choose from 17 machine tools, develop 16 body zones, tear off their clothes and push seven android girls into chain Overloads.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5819180/39fc3bcc0f6cae87d44696908a3ccf67221cd6f6/ss_39fc3bcc0f6cae87d44696908a3ccf67221cd6f6.1920x1080.jpg?t=1798079277",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5815040,
-      "name": "Splat Party",
-      "description": "SPLAT PARTY is a party game for 2 to 4 players. An old arcade machine randomly picks from 25 short minigames: duels, races, dodging, climbing and more. Try to score the most points in every game. The player with the highest total wins.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5815040/f4b28138ca4c5e5e7cc8cf5e78fd9bf2141833b7/ss_f4b28138ca4c5e5e7cc8cf5e78fd9bf2141833b7.1920x1080.jpg?t=1797906324",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5814040,
-      "name": "St-art",
-      "description": "Draw your own wheels, then race them! A low tunnel wants a tiny wheel, a pull-up bar wants a hook. Race up to 16 players online or bots offline, with slingshots, cannonballs and grannies throwing slippers.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814040/527e8e70a1cbdf8ad05adce1e825dd873b82d038/ss_527e8e70a1cbdf8ad05adce1e825dd873b82d038.1920x1080.jpg?t=1798099866",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5807350,
-      "name": "LUMA",
-      "description": "Restore the mind of a burnt-out game developer in this cosy first-person puzzle game. Explore a glowing archive, sort thousands of dream orbs back onto their shelves, cleanse the nightmares creeping in and uncover the memories he has lost. Play solo or with a friend in split-screen co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807350/fa541139279da0b9833e0265a2664edebd5edbb8/ss_fa541139279da0b9833e0265a2664edebd5edbb8.1920x1080.jpg?t=1797519517",
-      "firstSeen": "2026-12-16T03:53:34.259Z",
-      "mechanic": "simulator",
-      "score": 8
     }
   ]
 }
