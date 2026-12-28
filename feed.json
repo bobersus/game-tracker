@@ -1,6 +1,159 @@
 {
-  "checkedAt": "2026-12-28T09:39:02.619Z",
+  "checkedAt": "2026-12-28T20:22:31.150Z",
   "games": [
+    {
+      "id": 5597660,
+      "name": "Me is What?",
+      "description": "Everyone can see your picture except you. Spin the bottle, follow the clues and race the clock in this multiplayer guessing party game. Play Classic with 4–10 players or go endless with 2–3, guess 300 pictures, and unlock new looks as you play.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597660/7f9de5a20169c9ee466dd8f57d4f40ca2ab5080e/ss_7f9de5a20169c9ee466dd8f57d4f40ca2ab5080e.1920x1080.jpg?t=1797517690",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5773220,
+      "name": "Sort Them Otters",
+      "description": "Pick a favorite otter from a jumble of toys, hunt for its matches and line them up on the shelf in this cozy first-person sorting game. With 240 designs and no countdown, will you start with the red pandas, the strawberries or the tiny train drivers?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773220/5028f27973ee18ebbd5ea0d1048dd14b945d6403/ss_5028f27973ee18ebbd5ea0d1048dd14b945d6403.1920x1080.jpg?t=1797521548",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5614610,
+      "name": "The Bell Guy",
+      "description": "The Bell Guy is a 2-6 player game of hide-and-seek but the Hunter wears a bell on his leg! As a Runner, coordinate with teammates to find clues, grab skills, and unlock escape doors. Survive together, or betray them to save yourself! Or play as the Hunter and catch them all!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614610/63c63678337a6900298435838888d0fdf08c8d0e/ss_63c63678337a6900298435838888d0fdf08c8d0e.1920x1080.jpg?t=1797646822",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5562850,
+      "name": "There Be Treasure",
+      "description": "YARRR!!! Find your fortune on Treasure Isle in this loot-smashing incremental adventure! Locate, dig up and break open buried chests to plunder the PIRATE BOOTY within! Gather GUNS and RUM and CRABS to hoard even more TREASURE! Become the RICHEST. PIRATE. EVER! THERE BE TREASURE!!!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562850/c1e548d08309b9897ba97c3fc22fc9b347f63081/ss_c1e548d08309b9897ba97c3fc22fc9b347f63081.1920x1080.jpg?t=1798195318",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5391040,
+      "name": "RIHTIM: Istanbul Kiosk Simulator",
+      "description": "Run a tiny kiosk on Istanbul’s Kadıköy waterfront in 2008. Stock the shelves and set your prices before the ferry docks. Sell papers, top up transit cards, press tost and count out change. Will you hire help or open a second window before the next rush?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391040/5d0e5d87064d922f76b68f672def7255e9465f2a/ss_5d0e5d87064d922f76b68f672def7255e9465f2a.1920x1080.jpg?t=1798290744",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5038950,
+      "name": "PICKRIFT",
+      "description": "Steer your pickaxe through 50 planets, unleash pulses, rift storms and starfall, and defeat the guardians of the deep. Collect 100 pickaxes, hatch companions, expand your star harbor and factory – and prestige to come back stronger every time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038950/a41233fa83ee3f407f699de091b4b5187352920f/ss_a41233fa83ee3f407f699de091b4b5187352920f.1920x1080.jpg?t=1797508654",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 2321750,
+      "name": "FESTIVAL CLEANUP SIMULATOR",
+      "description": "The festival is over, two million pieces of trash are left behind. Grab, rake, shovel and vacuum your way across a huge festival ground, cash in deposit cups, buy better tools and vehicles, unlock new areas and watch the grass grow back. A cozy first-person cleanup incremental.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321750/8b9490a7c1fa714b62200244f13c4864509058e2/ss_8b9490a7c1fa714b62200244f13c4864509058e2.1920x1080.jpg?t=1798064315",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4559690,
+      "name": "Uprising: Toys for Oppressors",
+      "description": "As an awakened &quot;toy&quot; with no memory and a newfound purpose, manage an autonomous nightclub to recruit allies, dodge corporate suspicion, and orchestrate a city-wide revolution against the very people who built you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4559690/25c4d7f758c3bc4230f692b9694c88af31e346ca/ss_25c4d7f758c3bc4230f692b9694c88af31e346ca.1920x1080.jpg?t=1797509414",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5745460,
+      "name": "Doodle Ahead",
+      "description": "The line you draw is the road. A pencil-and-paper runner where the ground ahead doesn't exist until you sketch it: four shapes, about a second to choose, no undo. Run solo, share one keyboard, or take the page online with up to three friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5745460/017b72363d23e5aa5ed3036d7f5c7611ddee66c6/ss_017b72363d23e5aa5ed3036d7f5c7611ddee66c6.1920x1080.jpg?t=1798374210",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5686490,
+      "name": "profiteer simulator",
+      "description": "A business simulation game. Complete resource collection, management, and trading through mouse clicks and keyboard shortcuts. Hone your skills and optimize your strategies to improve resource acquisition efficiency, and take on the challenge of earning the most money within a time limit.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686490/9c63a72588e36b8e7bcbfb88f286bc16347e1090/ss_9c63a72588e36b8e7bcbfb88f286bc16347e1090.1920x1080.jpg?t=1797731718",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5662150,
+      "name": "Increblade",
+      "description": "An idle arena brawler with spinning tops. Build tops from 81 parts, fuse elements and knock rivals out of the bowl. Beat 22 team captains to win their crests and their signature moves, duel other clubs and fight your way to the World Cup Final. Your tops keep earning while you're away.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662150/a2a6d5b91ee569e75524de76d7d4714e8984d34b/ss_a2a6d5b91ee569e75524de76d7d4714e8984d34b.1920x1080.jpg?t=1798451022",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5585440,
+      "name": "Glibber Cup",
+      "description": "Beach volleyball with wobbly jelly characters. Play solo against the computer or with two players on one PC, with keyboard or controller. 11 worlds, 8 characters, 6 balls, fireball spikes. No ads, no microtransactions.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585440/162f324962ac60e541c55434230bcf8704658cce/ss_162f324962ac60e541c55434230bcf8704658cce.1920x1080.jpg?t=1797509060",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5555980,
+      "name": "Ham On Air",
+      "description": "See that swirl of blue beneath the hamster's paws? Find it on the painting! Ham on Air is a hide-and-seek party game on a masterpiece. Go live as a hamster and play minigames for sunflower seeds, or be the seeker and spot your friends by matching brushstrokes in their streams.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555980/f8728696ed8b91fae04a7aff6eff1bb26c17323f/ss_f8728696ed8b91fae04a7aff6eff1bb26c17323f.1920x1080.jpg?t=1797899123",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5283640,
+      "name": "Maverick Combat",
+      "description": "Flightless birds have found their way to rule the skies through airplanes. Pilot armed aircraft in intense aerial battles, face off against enemies, and engage in local PvP or cooperative matches.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283640/5bb5e64b0945f2c2825d4c2c3b023885e84b126d/ss_5bb5e64b0945f2c2825d4c2c3b023885e84b126d.1920x1080.jpg?t=1797511542",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 4907490,
+      "name": "Maya's Desk: Study Companion",
+      "description": "An anime-theme companion game that shares your desk with Maya, a classmate who helps your day-to-day feel less empty with cozy music, small chitchats, and minigames. Stay on focused with Pomodoro timer, To-Do list, as well as customizable reminders as you spend your time together.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4907490/666ceebef6831b4b75c1bb2a265e5f90078e9fd0/ss_666ceebef6831b4b75c1bb2a265e5f90078e9fd0.1920x1080.jpg?t=1798239237",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 3509520,
+      "name": "Island at Work",
+      "description": "A cozy idle island that lives in a corner of your desktop. Villagers fish, chop and build on their own while you work; you choose what to build, where, and who moves in. Seven islands, 130 fish, 100 achievements and hundreds of hours of growth, with no resets.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509520/36fe7ed97c30d0debf0a2e8b6bd9087324b522c6/ss_36fe7ed97c30d0debf0a2e8b6bd9087324b522c6.1920x1080.jpg?t=1798056970",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 3847930,
+      "name": "\"Did You Submit a Ticket?\" Simulator",
+      "description": "Welcome to your new job. HelpDesk OS is a corporate IT support simulator where you battle frustrated coworkers using logic, dialogue, and weaponized company policy. Drain their willpower, manage their rage, and survive your 9-to-5 shift without HR firing you. Have you tried turning it off and on?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3847930/a9142390b80c23f6e23887f611ea06a056fbe2cf/ss_a9142390b80c23f6e23887f611ea06a056fbe2cf.1920x1080.jpg?t=1797875944",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
     {
       "id": 5831270,
       "name": "Sort Slimes Together",
@@ -44,15 +197,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837730/d14d2f5788dd1df0e80facfd5cbef5d10f411d26/ss_d14d2f5788dd1df0e80facfd5cbef5d10f411d26.1920x1080.jpg?t=1797895012",
       "firstSeen": "2026-12-17T09:35:12.635Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5835600,
-      "name": "Frites à la Gull",
-      "description": "Run a little fries cart at the bottom of your desktop and let the seagull gradually take over. Upgrade your gear, unlock deliveries, then fund trips that bring back postcards, collectibles, and new seasoning recipes. Get on with your day, and look forward to the next homecoming.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835600/baf825876970a263b01062679c6c7387eb303be1/ss_baf825876970a263b01062679c6c7387eb303be1.1920x1080.jpg?t=1797579027",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -119,15 +263,6 @@
       "score": 8
     },
     {
-      "id": 5611400,
-      "name": "Familiar Hotel",
-      "description": "High above the clouds, witches leave their magical pets in your care. Feed them their favorite food, bathe them, tuck them in and keep fire and frost pets apart. Earn five stars, unlock all 30 quirky pets, decorate your hotel and brew magic potions.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5611400/b29b36d545491ebde18025ee2f3cf82f4138efca/ss_b29b36d545491ebde18025ee2f3cf82f4138efca.1920x1080.jpg?t=1798137472",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5417060,
       "name": "Brick Fleet",
       "description": "Brick Fleet is a space-fleet card game with retro cartridge and CRT visuals. Each card is a battle order; stronger combos hit harder. Sink enemy fleets, salvage parts to refit ships and upgrade orders, defeat warlords, then replay for multiple endings and hidden content.",
@@ -167,7 +302,7 @@
       "id": 5485760,
       "name": "Oh, Sheet!",
       "description": "A paper brawl on top of a desk! Become a single sheet of paper and punch, shove, fold and fly. Battle up to 8 players online with paper you drew yourself in this party brawler. Every hit crumples you smaller, and the last sheet still standing flat wins.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485760/4d4eb0bbd4b790b40f932fd224cb80b30eb5297c/ss_4d4eb0bbd4b790b40f932fd224cb80b30eb5297c.1920x1080.jpg?t=1798378938",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485760/4d4eb0bbd4b790b40f932fd224cb80b30eb5297c/ss_4d4eb0bbd4b790b40f932fd224cb80b30eb5297c.1920x1080.jpg?t=1798474289",
       "firstSeen": "2026-12-17T09:35:12.635Z",
       "mechanic": "party",
       "score": 6
@@ -254,10 +389,19 @@
       "score": 7
     },
     {
+      "id": 4903270,
+      "name": "SCREWJOB",
+      "description": "Online co-op chaos for up to 6 players. As henchmen for SCREW, the world's premier evil organization, you'll haul explosives, fend off spies, mop up the mess and ship doomsday devices to achieve world domination. See if you have what it takes to be a true supervillain.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903270/866c78536f1b18fee7971824084e38b814592c0c/ss_866c78536f1b18fee7971824084e38b814592c0c.1920x1080.jpg?t=1798489289",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
       "id": 5836520,
       "name": "ALIDLE",
       "description": "ALIDLE is an idle Incremental RPG where Alice fights automatically, making her way toward a wish that lies beyond Floor 100. Carve a path through a cute yet strangely unsettling world with a build all your own.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836520/12dda2bfe3c6501e06d8eb23fdeed2629d6e9f02/ss_12dda2bfe3c6501e06d8eb23fdeed2629d6e9f02.1920x1080.jpg?t=1798295799",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836520/12dda2bfe3c6501e06d8eb23fdeed2629d6e9f02/ss_12dda2bfe3c6501e06d8eb23fdeed2629d6e9f02.1920x1080.jpg?t=1798471862",
       "firstSeen": "2026-12-17T02:52:24.009Z",
       "mechanic": "incremental",
       "score": 6
@@ -269,15 +413,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835810/e26be5f59c9c37c61056684cd781a0f9e1a5fea9/ss_e26be5f59c9c37c61056684cd781a0f9e1a5fea9.1920x1080.jpg?t=1797524670",
       "firstSeen": "2026-12-17T02:52:24.009Z",
       "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4903270,
-      "name": "SCREWJOB",
-      "description": "SCREWJOB is an online co-op game where you play as henchmen of SCREW: the world’s premiere evil organization. Up to 6 players work together to achieve global domination through menial tasks, labor, and self-defense. Climb the ladder and see if you have what it takes to become a true supervillain!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903270/866c78536f1b18fee7971824084e38b814592c0c/ss_866c78536f1b18fee7971824084e38b814592c0c.1920x1080.jpg?t=1798232070",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "party",
       "score": 6
     },
     {
@@ -401,145 +536,10 @@
       "id": 5792080,
       "name": "Rob a Dragon",
       "description": "Steal a trillion gold coins from a sleeping dragon in this first-person incremental heist, solo or with up to 8 thieves in online co-op. Scoop gold by hand, haul it out in carts and work up to gold-sucking machines. Too much noise wakes her, and she may swallow you whole and spit you back out.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792080/810f217794bd6b670921eaa4bbc832b87f6067b3/ss_810f217794bd6b670921eaa4bbc832b87f6067b3.1920x1080.jpg?t=1798449527",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792080/810f217794bd6b670921eaa4bbc832b87f6067b3/ss_810f217794bd6b670921eaa4bbc832b87f6067b3.1920x1080.jpg?t=1798479743",
       "firstSeen": "2026-12-16T22:39:22.266Z",
       "mechanic": "incremental",
       "score": 8
-    },
-    {
-      "id": 5746500,
-      "name": "BREAK THE ICE (cubes)",
-      "description": "A cozy first-person incremental game about breaking 30,000,000 ice cubes for a mysterious snowman. Start with bare hands, feed a hungry walrus, unlock ridiculous tools, and let penguins and machines dig for you. Play solo or with up to three friends in online co-op, with nine silly minigames.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5746500/65f4d831a17660739e51a80afc9438b7b7793e12/ss_65f4d831a17660739e51a80afc9438b7b7793e12.1920x1080.jpg?t=1798310929",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5681680,
-      "name": "Rock to Rocket",
-      "description": "You start on a random island with a pile of rocks and zero idea of what to do with them. Power it up. Dig. Sell. Dig more. Before you know it, there are trucks everywhere, trains running across the map and ships taking your extra stuff overseas.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681680/b273fe668e7c7f3a4ae1dcb2013123b116f07549/ss_b273fe668e7c7f3a4ae1dcb2013123b116f07549.1920x1080.jpg?t=1797453065",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5657790,
-      "name": "Junktron",
-      "description": "In Vila Ferrugem, forgotten things have woken up. Old fans, pots, radios and phones became Junktrons, and you, the new apprentice at Seu Toninho's repair shop, fix each one so it joins your team. A pixel art creature RPG with 173 Junktrons to find.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657790/0b87e05f40df1d4b1246022d7e614d457c06acf8/ss_0b87e05f40df1d4b1246022d7e614d457c06acf8.1920x1080.jpg?t=1797448221",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5595200,
-      "name": "Charset",
-      "description": "Charset is a single-player tower defense game. Deploy letters and symbols, then stack copies of the same card to upgrade towers with no level cap. Arrange letters into words to activate bonuses and build different formations against geometric enemies and bosses.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595200/7a3294027873f1fe4879ebda5cd783e7b5b64702/ss_7a3294027873f1fe4879ebda5cd783e7b5b64702.1920x1080.jpg?t=1797448133",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5449260,
-      "name": "Desk Harvest",
-      "description": "Build your own little farm at the bottom of your screen! Grow crops, expand your fields, buy new machinery, and watch your farm flourish while you work, study, or relax. A cozy idle farming game that grows alongside your day.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5449260/3c41774d811f790655d290172bacb999d945b957/ss_3c41774d811f790655d290172bacb999d945b957.1920x1080.jpg?t=1798025578",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5448470,
-      "name": "Sort Deez Nuts",
-      "description": "A relaxing game about sorting 35,000 nuts of 40 kinds that spilled onto a barn floor. Toss them into their bins, scoop them up with a basket, fire the Nut Launcher, send out Nut Drones and build a sorting machine. Sort and buy upgrades until the floor is clear. Put those nuts where they belong.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448470/45525e4358e10daea97066d97a09e11df7589b5c/ss_45525e4358e10daea97066d97a09e11df7589b5c.1920x1080.jpg?t=1798071381",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5445600,
-      "name": "Chopsticks: Mine! Mine!",
-      "description": "Grab the good bits before your friends do! Chopsticks: Mine! Mine! is a chaotic physics party game for 1–6 players. Dig through sizzling dishes, steal food from rival chopsticks, and feed them something spicy.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445600/838ced6a00edc255559a0a3144f3476e2aaf6426/ss_838ced6a00edc255559a0a3144f3476e2aaf6426.1920x1080.jpg?t=1798099676",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5405680,
-      "name": "Scrap To Riches",
-      "description": "Turn scrap into cash in this cozy first-person simulator! Explore different locations, smash furniture, cut through metal, and hunt for hidden valuables. Toss your haul into your truck with satisfying physics-based throws, buy new tools, and upgrade your skills on your way from scrap to riches!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405680/4392b365ba63952d7a619f4af33c9094d935e8d9/ss_4392b365ba63952d7a619f4af33c9094d935e8d9.1920x1080.jpg?t=1797427636",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 4324710,
-      "name": "Magnetic Catch",
-      "description": "A magnet fishing adventure about rusty scrap and hidden wonders. Clean your finds and upgrade your gear to explore murky city canals, countryside lakes, and forgotten places, where every pull brings a little surprise.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4324710/bf2b4a9cb0647c3e43a6c0c6f31b6fa0e93488ba/ss_bf2b4a9cb0647c3e43a6c0c6f31b6fa0e93488ba.1920x1080.jpg?t=1797446370",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5816340,
-      "name": "Limbocracy",
-      "description": "A 2–4 player online co-op physics brawler where every player controls one limb of the same gladiator. Swing, block and stumble together through the arena, sever limbs, please the crowd and fight for your freedom.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5816340/98379d9345cec6a11e7c83dcf832d4410aa53f09/ss_98379d9345cec6a11e7c83dcf832d4410aa53f09.1920x1080.jpg?t=1797719126",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5828090,
-      "name": "Extreme Birdwatching",
-      "description": "It's 1989. Leap ravines, swing over crocodiles and scale cliffs on seven continents, all to photograph every bird on Earth. Creep up quietly, frame the perfect shot and get your best pictures into the League's Hall of Fame. Birdwatching. But EXTREME.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5828090/001dee893d4612fed5cf624fe5e71855d47349a5/ss_001dee893d4612fed5cf624fe5e71855d47349a5.1920x1080.jpg?t=1798115715",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5827480,
-      "name": "Putt Party",
-      "description": "A free to play multiplayer mini golf game where you build the course before you play it. Each round, place boost pads, trampolines, portals and traps on the map, then putt through the chaos with your friends. Sabotage your rivals and unlock new balls, cursors and trails.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827480/35f36757d02dee5d31b3b54f59babebb29721d73/ss_35f36757d02dee5d31b3b54f59babebb29721d73.1920x1080.jpg?t=1797918952",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5820590,
-      "name": "3D Classics - 21 in 1",
-      "description": "Thread traffic, land on a tiny pad, or turn a falling block to fit the last gap. Play 21 arcade games in 3D and switch between seven vintage machines, from the wireframes of the Commodore 64 to the four greens of the Game Boy.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820590/3ce200a03eed8bf8154ae6b93530dc107e338fdd/ss_3ce200a03eed8bf8154ae6b93530dc107e338fdd.1920x1080.jpg?t=1797494100",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5788820,
-      "name": "ATC 360°",
-      "description": "Take the role of an air traffic controller and guide planes through some of the most congested airspace in the world. Land planes and prevent collisions as you try to get every plane to the ground safely in ATC 360°.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788820/85409bd4d98bf8dfdce377c6525793c0150a5781/ss_85409bd4d98bf8dfdce377c6525793c0150a5781.1920x1080.jpg?t=1797440884",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5779470,
-      "name": "Backstab Bistro",
-      "description": "A first-person co-op cooking game for 4–8 rat chefs, where one or two of you are secretly Moles. Chop, grill and plate orders to hit the quota while the Moles poison dishes, start fires and cut the power. Call a meeting, follow the evidence and fire the traitor.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5779470/3ed33b551ea2efd40a8286cd25e525f7ec7cf613/ss_3ed33b551ea2efd40a8286cd25e525f7ec7cf613.1920x1080.jpg?t=1797729258",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "incremental",
-      "score": 6
     }
   ]
 }
