@@ -1,6 +1,105 @@
 {
-  "checkedAt": "2026-12-27T22:03:23.139Z",
+  "checkedAt": "2026-12-28T02:00:26.254Z",
   "games": [
+    {
+      "id": 5611400,
+      "name": "Familiar Hotel",
+      "description": "High above the clouds, witches leave their magical pets in your care. Feed them their favorite food, bathe them, tuck them in and keep fire and frost pets apart. Earn five stars, unlock all 30 quirky pets, decorate your hotel and brew magic potions.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5611400/b29b36d545491ebde18025ee2f3cf82f4138efca/ss_b29b36d545491ebde18025ee2f3cf82f4138efca.1920x1080.jpg?t=1798137472",
+      "firstSeen": "2026-12-17T09:35:12.635Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5417060,
+      "name": "Brick Fleet",
+      "description": "Brick Fleet is a space-fleet card game with retro cartridge and CRT visuals. Each card is a battle order; stronger combos hit harder. Sink enemy fleets, salvage parts to refit ships and upgrade orders, defeat warlords, then replay for multiple endings and hidden content.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417060/d0598c0ebf17b13d42e3c9836eb9b6ce2022f6d6/ss_d0598c0ebf17b13d42e3c9836eb9b6ce2022f6d6.1920x1080.jpg?t=1798191595",
+      "firstSeen": "2026-12-17T09:35:12.635Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5265070,
+      "name": "Pawstead Idle",
+      "description": "A deep 16-bit pixel cat RPG at the bottom of your desktop! Combine 400+ skills, 259 gear recipes &amp; 104 lockable affixes across 11 regions—then push deep into Stardust Rifts &amp; hidden frontier secrets. Boss passing by? Hit F2 to disguise your village as a working spreadsheet!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265070/4a0bf16e5123de280a0c6b6368acdb9e0d78937c/ss_4a0bf16e5123de280a0c6b6368acdb9e0d78937c.1920x1080.jpg?t=1797671566",
+      "firstSeen": "2026-12-17T09:35:12.635Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4783930,
+      "name": "Zombie Horde Survivors",
+      "description": "Zombie Horde Survivors is a 2D pixel-art top-down bullet heaven shooter. Survive in a post-apocalyptic world ravaged by a biochemical outbreak. Upgrade your gear, strengthen your body, break through waves of zombies, and fight to the end!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4783930/398951730b053b040aa24909872e80e9ce1bee81/ss_398951730b053b040aa24909872e80e9ce1bee81.1920x1080.jpg?t=1797497394",
+      "firstSeen": "2026-12-17T09:35:12.635Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 2640500,
+      "name": "Jiangnan 1024",
+      "description": "Build your own picturesque Jiangnan town! Merge buildings to unlock new structures, collect Tongbao, and discover iconic landmarks. From humble homes to magnificent pavilions, create a charming water town inspired by the beauty and heritage of ancient China.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640500/41d716f141dbeb02414d196b4159f1614585cf2f/ss_41d716f141dbeb02414d196b4159f1614585cf2f.1920x1080.jpg?t=1797493059",
+      "firstSeen": "2026-12-17T09:35:12.635Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5485760,
+      "name": "Oh, Sheet!",
+      "description": "A paper brawl on top of a desk! Become a single sheet of paper and punch, shove, fold and fly. Battle up to 8 players online with paper you drew yourself in this party brawler. Every hit crumples you smaller, and the last sheet still standing flat wins.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485760/4d4eb0bbd4b790b40f932fd224cb80b30eb5297c/ss_4d4eb0bbd4b790b40f932fd224cb80b30eb5297c.1920x1080.jpg?t=1798378938",
+      "firstSeen": "2026-12-17T09:35:12.635Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5208030,
+      "name": "Cards: Classic Card Games",
+      "description": "A 3D card game collection with 10 classics - Makao, Durak, Canasta, Gin Rummy and more. Find a table online, invite your Steam friends or practice against bots, and tweak the rules to match the way you like to play.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208030/2060ea7b1ba6394a7f505c12acd9e85657607b4c/ss_2060ea7b1ba6394a7f505c12acd9e85657607b4c.1920x1080.jpg?t=1798367541",
+      "firstSeen": "2026-12-17T09:35:12.635Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5586560,
+      "name": "Mow Mars",
+      "description": "Can you mow an entire planet? Mars has one trillion blades of grass. You start with a sickle. Play solo or bring up to five friends in online co-op. Sell your clippings, buy a tractor and put a fleet of mowing robots to work.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586560/fe8aa1dfb5e9c2921f97be0805bc43cfe8b3e670/ss_fe8aa1dfb5e9c2921f97be0805bc43cfe8b3e670.1920x1080.jpg?t=1797885527",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 5829640,
+      "name": "BYOC Simulator",
+      "description": "Run your own street-food shop where every customer brings their own bag of chips. Cut it open, load it with fresh toppings, hot meats and sauces, stock up at the market, and grow your little shop from the lunch rush to the late-night crowd.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5829640/0e58887ca4d06cdf1544c2f5d97e630e165f223d/ss_0e58887ca4d06cdf1544c2f5d97e630e165f223d.1920x1080.jpg?t=1798016682",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5765970,
+      "name": "Grandma Has No Brakes",
+      "description": "Grandma's scooter has no brakes, and her road isn't finished. Play solo or with up to three friends: sprint ahead, hammer each piece into place before she reaches the gap, and decide which way she turns. Then lift her on a butter scale and row her across the sink.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5765970/fb7d8172fd4b66f73a269a41c6c2e2da2cf346c7/ss_fb7d8172fd4b66f73a269a41c6c2e2da2cf346c7.1920x1080.jpg?t=1797465343",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5298670,
+      "name": "This Goes Where?!",
+      "description": "Go solo or play co-op in this hilarious physics-based platformer! Every level gives you something new to carry and a fresh challenge to take on. Keep your balance, dodge hazards, and see if you and a friend can solve whatever puzzles come your way!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5298670/30cf72247a14b01912bc7b954dc8c5beb11d70bc/ss_30cf72247a14b01912bc7b954dc8c5beb11d70bc.1920x1080.jpg?t=1798357263",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "physics",
+      "score": 8
+    },
     {
       "id": 5194820,
       "name": "Arcane Furnace of the Supreme Lord",
@@ -27,6 +126,33 @@
       "firstSeen": "2026-12-17T02:52:24.009Z",
       "mechanic": "physics",
       "score": 8
+    },
+    {
+      "id": 5855720,
+      "name": "SKYCORPS: Throwdown",
+      "description": "Punch through a tower and catch your rival in midair. Fight across seven destructible arenas as one of nine heroes in this 3D brawler for 1–4 players. Play the story solo, team up for local 2v2 or invite Steam friends to online duels and free-for-alls.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5855720/997316cceb3e5fbef0d7797928753d39b7829a94/ss_997316cceb3e5fbef0d7797928753d39b7829a94.1920x1080.jpg?t=1798406281",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5836520,
+      "name": "ALIDLE",
+      "description": "ALIDLE is an idle Incremental RPG where Alice fights automatically, making her way toward a wish that lies beyond Floor 100. Carve a path through a cute yet strangely unsettling world with a build all your own.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836520/12dda2bfe3c6501e06d8eb23fdeed2629d6e9f02/ss_12dda2bfe3c6501e06d8eb23fdeed2629d6e9f02.1920x1080.jpg?t=1798295799",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5835810,
+      "name": "Iron Grudge",
+      "description": "The South burned his village on their way to war. Now the blacksmith, a soldier once, picks up a sword and walks up their army's road the wrong way. An idle brawler: build him, gather a crew, give the orders, and watch him tear through all of them.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835810/e26be5f59c9c37c61056684cd781a0f9e1a5fea9/ss_e26be5f59c9c37c61056684cd781a0f9e1a5fea9.1920x1080.jpg?t=1797524670",
+      "firstSeen": "2026-12-17T02:52:24.009Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 4903270,
@@ -72,15 +198,6 @@
       "firstSeen": "2026-12-16T22:39:22.266Z",
       "mechanic": "party",
       "score": 10
-    },
-    {
-      "id": 5866770,
-      "name": "A Great Day Fishing",
-      "description": "Take the boat out with friends and make a day of it. A hands-on VR fishing sim on North American lakes and rivers: drive the boat, read the water, pick your lure, cast, and fight every fish on a rod that bends under the pull. Fish solo or share a boat with friends in online multiplayer.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5866770/413d98c1e88c6485c2fa2618cc016426d459cb5f/ss_413d98c1e88c6485c2fa2618cc016426d459cb5f.1920x1080.jpg?t=1797457596",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "simulator",
-      "score": 9
     },
     {
       "id": 5833590,
@@ -155,19 +272,10 @@
       "score": 8
     },
     {
-      "id": 5811520,
-      "name": "Offshore Slop Factory",
-      "description": "You owe a million dollars and own one raft. Start an AI company at sea with up to three friends: type the slop by hand until you can afford a machine that does it for you. Fix second-hand servers, cool them with the ocean, build a bigger raft and find out what lives in the ocean.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811520/934bf7ba3cf2383cb8248207e646313e69480173/ss_934bf7ba3cf2383cb8248207e646313e69480173.1920x1080.jpg?t=1797907392",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
       "id": 5792080,
       "name": "Rob a Dragon",
       "description": "Steal a sleeping dragon's gold, all one trillion coins, in this first-person incremental heist, solo or with up to 8 thieves in online co-op. Scoop gold by hand, haul it out in carts and work up to gold-sucking machines. Too much noise wakes her, and she may swallow you whole and spit you back out.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792080/f07973abd46f0c42a04da821c20e3545220481fd/ss_f07973abd46f0c42a04da821c20e3545220481fd.1920x1080.jpg?t=1798189716",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792080/9876408ba5f6d2294b036854b75bf5c3c216cf2c/ss_9876408ba5f6d2294b036854b75bf5c3c216cf2c.1920x1080.jpg?t=1798418326",
       "firstSeen": "2026-12-16T22:39:22.266Z",
       "mechanic": "incremental",
       "score": 8
@@ -290,6 +398,15 @@
       "score": 6
     },
     {
+      "id": 5811520,
+      "name": "Offshore Slop Factory",
+      "description": "You owe a million dollars and own one raft. Start an AI company at sea with up to three friends: type the slop by hand until you can afford a machine that does it for you. Fix second-hand servers, cool them with the ocean, build a bigger raft and find out what lives in the ocean.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811520/934bf7ba3cf2383cb8248207e646313e69480173/ss_934bf7ba3cf2383cb8248207e646313e69480173.1920x1080.jpg?t=1797907392",
+      "firstSeen": "2026-12-16T22:39:22.266Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
       "id": 5788820,
       "name": "ATC 360°",
       "description": "Take the role of an air traffic controller and guide planes through some of the most congested airspace in the world. Land planes and prevent collisions as you try to get every plane to the ground safely in ATC 360°.",
@@ -362,6 +479,15 @@
       "score": 6
     },
     {
+      "id": 5810810,
+      "name": "Plate Panic",
+      "description": "Play together with 2 players in a kitchen that refuses to sit still. Chop, cook, bake and serve against the clock while belts roll, ships rock, storms blow in, portals open and the floor gives way under your feet. Shout, throw food and save every order - together!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810810/c3fcb62c36df1df75d87050a284f4ed76470136e/ss_c3fcb62c36df1df75d87050a284f4ed76470136e.1920x1080.jpg?t=1798105563",
+      "firstSeen": "2026-12-16T15:15:52.705Z",
+      "mechanic": "incremental",
+      "score": 10
+    },
+    {
       "id": 5698220,
       "name": "Supermarket Clean Up 2027",
       "description": "Scrape your first tile with a bank card. Earn cash, upgrade to a turbo vacuum and automate a million square metres of cleaning in this incremental game. Play solo or in 4-player co-op with voice chat. Relaxed lets you skip combat. Switch to Chaos to find out why the roaches wear helmets.",
@@ -378,15 +504,6 @@
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "incremental",
       "score": 10
-    },
-    {
-      "id": 5810810,
-      "name": "Plate Panic",
-      "description": "Play together with 2 players in a kitchen that refuses to sit still. Chop, cook, bake and serve against the clock while belts roll, ships rock, storms blow in, portals open and the floor gives way under your feet. Shout, throw food and save every order - together!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810810/c3fcb62c36df1df75d87050a284f4ed76470136e/ss_c3fcb62c36df1df75d87050a284f4ed76470136e.1920x1080.jpg?t=1798105563",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "incremental",
-      "score": 9
     },
     {
       "id": 5795020,
@@ -422,123 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806490/b652b149f6be9f36d52b2bf6c9ac097ee4ad0eee/ss_b652b149f6be9f36d52b2bf6c9ac097ee4ad0eee.1920x1080.jpg?t=1797652908",
       "firstSeen": "2026-12-16T15:15:52.705Z",
       "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5802420,
-      "name": "Plop Post",
-      "description": "One million parcels. One enormous pit. Up to three postal workers to clear it out. Start with your bare hands, buy outrageous tools, send in the drones and discover what’s hiding at the very bottom!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5802420/224aaf3849550fd62100725b195d2cf20c2a506d/ss_224aaf3849550fd62100725b195d2cf20c2a506d.1920x1080.jpg?t=1798110815",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5793910,
-      "name": "Atlas Ocean",
-      "description": "ATLAS OCEAN is a cozy sailing game with no minimap. You get a small boat, a compass, a pencil and a map that's mostly blank. Catch fish, cook them for picky locals, dive for sunken chests and draw what you find. If you get lost, blame the map. You drew it.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793910/bf50b5f1ed7a0d8c577650a48a02c6e6de9b3b2f/ss_bf50b5f1ed7a0d8c577650a48a02c6e6de9b3b2f.1920x1080.jpg?t=1798384417",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5787570,
-      "name": "Only Booze: Liquor Store Simulator - Prologue",
-      "description": "When an alcoholic opens a liquor store… what could go wrong? Run, manage, and grow your own liquor empire in a dynamic market where prices change daily, trends shift overnight, and your reputation lives or dies on social media. This isn’t just another shop simulator. Welcome to OnlyBooze.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787570/d849f85414b79bf8d4c771efcfc762cd774b969f/ss_d849f85414b79bf8d4c771efcfc762cd774b969f.1920x1080.jpg?t=1797424644",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5786590,
-      "name": "Frog Record",
-      "description": "Uncover the secret of this pond, with a whole lot of frogs. While observing frogs, you notice something strange happening to the pond. To dig into the mystery, raise more and more frogs and grow their abilities in this incremental game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786590/aa0771090c7df97fa50df50deae6b8d4bf5d955f/ss_aa0771090c7df97fa50df50deae6b8d4bf5d955f.1920x1080.jpg?t=1798381818",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5775010,
-      "name": "Square Barrage: Space Sweep",
-      "description": "Square Barrage: Space Sweep is a simple reverse-bullet-hell incremental game that makes heavy use of quadrilaterals. Out of cash, you clear space rocks and shipwrecks for pay, buy and sell ore for extra income, keep upgrading to earn more money, and finally retire.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5775010/64e737787b9fc1f3e65ee7d11830f447291acf5f/ss_64e737787b9fc1f3e65ee7d11830f447291acf5f.1920x1080.jpg?t=1797343007",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5773150,
-      "name": "All My Marbles",
-      "description": "A room full of loose marbles and empty shelves. Pick them up, sort them by family and colour, flick them into place and fill the jars. No timers, no fail states, just the quiet joy of putting thousands of marbles exactly where they belong.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773150/7d1b032001a8b273d32ec51f299802bb96b7f69a/ss_7d1b032001a8b273d32ec51f299802bb96b7f69a.1920x1080.jpg?t=1797449432",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5770630,
-      "name": "Sell the Haunted Property!",
-      "description": "You're a real-estate agent showing a haunted property. Don't let the customer notice the previous tenants: cough over the footsteps, block the view, punch the ghost if you must. Get the contract stamped and the sale is yours. A first-person horror comedy in broad daylight.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770630/173e984ed11974087255dcb89b5445e1a2059ce4/ss_173e984ed11974087255dcb89b5445e1a2059ce4.1920x1080.jpg?t=1797408076",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5731100,
-      "name": "Still Saved",
-      "description": "Remember the fourth controller, the save you copied before selling your console, and the friends who stopped logging in? Grow up through an era of games in this single-player life sim. Make choices across 48 scenes, then open an album of the player you became.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5731100/cfcd579b45a8d820dbd5eb084ede5de1f6cf2740/ss_cfcd579b45a8d820dbd5eb084ede5de1f6cf2740.1920x1080.jpg?t=1797399310",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5662370,
-      "name": "Where's the Other One?",
-      "description": "Where's the Other One? is a first-person hidden-object matching game. Over 3,000 kinds of objects, exactly two of each, are mixed in one huge pile. Dig for pairs as you go, or sort the pile by type first and find every match. Try the extra game modes for a change of pace!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662370/f99f001097b9b893ffc3942b4b92d77671fb53ea/ss_f99f001097b9b893ffc3942b4b92d77671fb53ea.1920x1080.jpg?t=1797430853",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5661060,
-      "name": "Shout Racers",
-      "description": "An online racing party game for up to 12 players where your voice is the weapon, Race through wild obstacle courses, yell item names to unleash rockets, shields and lightning on your friends, and try not to faceplant before the finish line.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661060/6ecb3c6a4e02357a2b9d3d090631009ba2b2191e/ss_6ecb3c6a4e02357a2b9d3d090631009ba2b2191e.1920x1080.jpg?t=1798401535",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5654130,
-      "name": "Crunchy Squishy Factory",
-      "description": "Squeeze a wax-coated squishy and — crackle, snap! A cozy, laid-back game of soothing sounds. Pack the wax shards into containers to fill orders, then spend your pay on furniture, wallpaper and hanging decor to turn a plain factory into a space full of everything you love.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5654130/5065a3f617116c369dd8e7771984183d644d297c/ss_5065a3f617116c369dd8e7771984183d644d297c.1920x1080.jpg?t=1797430996",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5382490,
-      "name": "CLEAN UP YOUR ROOM: Earn Your Gaming Time",
-      "description": "It's 1993. Your room is a mess, and Mom won't let you play until you clean it. Earn your gaming time, collect and play original 8-bit and 16-bit games, read gaming magazines, and spend your afternoons surrounded by cartridges, mixtapes, and the glow of a CRT.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382490/03907f9f6cc0a2f2812725036aeba07c96522657/ss_03907f9f6cc0a2f2812725036aeba07c96522657.1920x1080.jpg?t=1798406802",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5224610,
-      "name": "Clicker Factory",
-      "description": "Build the ultimate auto-clicker! Manufacture mouse cursors in different shapes and colours, then deliver them to a button to do the clicking for you. Grow your cosy factory solo or in co-op with up to 4 players, discover 21 minigames, and take everything at your own pace.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224610/d032aab2f89e6a3e4cb5851af238bfd1768e736d/ss_d032aab2f89e6a3e4cb5851af238bfd1768e736d.1920x1080.jpg?t=1797421176",
-      "firstSeen": "2026-12-16T15:15:52.705Z",
-      "mechanic": "incremental",
       "score": 8
     }
   ]
