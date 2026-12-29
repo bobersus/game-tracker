@@ -1,6 +1,51 @@
 {
-  "checkedAt": "2026-12-29T11:12:35.158Z",
+  "checkedAt": "2026-12-29T18:54:41.650Z",
   "games": [
+    {
+      "id": 3993150,
+      "name": "Local Music",
+      "description": "Create musicians, shape rehearsal spaces, and watch a local scene grow its own relationships, songs, influences, arguments, and memories in a handcrafted stop-motion zineworld.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3993150/e4e4bead173274c76007170f5d17ce84fe0db2b4/ss_e4e4bead173274c76007170f5d17ce84fe0db2b4.1920x1080.jpg?t=1798408816",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4855610,
+      "name": "Bee Team",
+      "description": "Welcome to the Bee Team! Cooperate with friends on this chaotic, zany &quot;Bee Farm&quot; to gather as much honey as possible. Defend your hives from animals, floods, and other mysterious occult forces. Develop your farm with new equipment, specialized queen bees, and power ups. Gather your team, good luck!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855610/7852861d0ac5edd393897901f9d7e6a86f7b64a9/ss_7852861d0ac5edd393897901f9d7e6a86f7b64a9.1920x1080.jpg?t=1797513841",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 4475860,
+      "name": "Era of Dinosaurs: Extinction Canceled",
+      "description": "A dinosaur game that lives on your desktop. Hatch three Triceratops eggs in a burnt, dried-out world, hold the rain in the pond with clay, plant the first green and keep your little herd alive and comfortable. They mostly look after themselves while you work. But they've got no one else but you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4475860/9392a612916899ffdd6fae3adc1511f7d1c561aa/ss_9392a612916899ffdd6fae3adc1511f7d1c561aa.1920x1080.jpg?t=1797540106",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 4481030,
+      "name": "End of Quarter",
+      "description": "An incremental dead-end job simulator about the meaning of life.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4481030/6b5d14f3d72c805b2f3d00ce22a413135da2c2d9/ss_6b5d14f3d72c805b2f3d00ce22a413135da2c2d9.1920x1080.jpg?t=1797538576",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 5844500,
+      "name": "Clean Your Sh*t",
+      "description": "Humanity's filth ends up in the sewers, and you're the hard-hatted rat who has to clean it. Grab up to 3 friends, sell the trash to a grumpy pig, build robots to do the work, and shove your pals into the muck whenever you like. Have fun!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5844500/dde719b0a9ef6b3928e7a483a7f7a1a3c0534605/ss_dde719b0a9ef6b3928e7a483a7f7a1a3c0534605.1920x1080.jpg?t=1797663154",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 5504120,
       "name": "UNDERGROUND CASINO",
@@ -18,6 +63,60 @@
       "firstSeen": "2026-12-17T20:27:20.302Z",
       "mechanic": "simulator",
       "score": 9
+    },
+    {
+      "id": 5845170,
+      "name": "Slime Nursery",
+      "description": "Sort the eggs of 4,096 slimes into the nests of a torch-lit dungeon. When a species is complete, every egg hatches at once: the babies pop out, frolic, then join their park in the cloister garden. A cozy sorting game with no timer and no penalty.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5845170/050cba23fb656db01f6585d3d6a4756ef47df5b8/ss_050cba23fb656db01f6585d3d6a4756ef47df5b8.1920x1080.jpg?t=1797697797",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5841210,
+      "name": "Mushrooms After Rain",
+      "description": "The rain has stopped, and mushrooms are poking through the moss. Pick them by hand, sell your haul, and gear up to gather whole clusters at a time. A cozy incremental foraging game for anyone who spots one more mushroom on the way home.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5841210/a04007169c1d81f38b7c3665fe668bf8ae0fd103/ss_a04007169c1d81f38b7c3665fe668bf8ae0fd103.1920x1080.jpg?t=1797527097",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5839310,
+      "name": "After Dark Street Food",
+      "description": "Push a food cart through a rainy, neon-lit city and cook every burger by hand. Grill, flip, chop, fry and stack orders for a growing line, stock up at the Midnight Mart, meet the regulars and keep Tom Katz's late-night cart running until the bars let out.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5839310/270c6c27006fe70fee56ed0935272c3cee04d777/ss_270c6c27006fe70fee56ed0935272c3cee04d777.1920x1080.jpg?t=1797533993",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5830600,
+      "name": "Deep Idle Miner",
+      "description": "Dig, click, and unwind in a cozy pixel-art idle mining game. Explore six underground layers, hire a quirky crew, forge special pickaxes, fish in hidden cave pools, restore your Homestead, and play solo or in 4-player online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830600/10682f216402d4649034dd829b109c840de103b0/ss_10682f216402d4649034dd829b109c840de103b0.1920x1080.jpg?t=1797529302",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5825210,
+      "name": "PØLES",
+      "description": "Grab a floppy pole and vault over the prison wall. Or into it. Bonk. The wall gets taller, the crocodile gets hungrier, your friends laugh louder. Goofy pole vaulting for 1 to 8 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825210/f722626f39268699f14cee921c6667d419f76e0b/ss_f722626f39268699f14cee921c6667d419f76e0b.1920x1080.jpg?t=1797523425",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5823980,
+      "name": "Seven Twelve: Tidy Up! Thai Store",
+      "description": "A cozy tidying game where you turn chaos into order in a Thai convenience store. Sort thousands of products, fill the shelves, and put everything in its place. Relax, soak up the tropical atmosphere, and enjoy the satisfaction of a perfectly organized store. Made by Tidy-UP fans for Tidy-UP fans &lt;3",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823980/a23ebf4372a0e0dd950895048b27c5e4f4c30eae/ss_a23ebf4372a0e0dd950895048b27c5e4f4c30eae.1920x1080.jpg?t=1798390534",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5815750,
@@ -47,15 +146,6 @@
       "score": 8
     },
     {
-      "id": 5766790,
-      "name": "Doom Delivery",
-      "description": "Race trucks, balance your cargo and deliver through wild terrain.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766790/93b7da08b21394cd8a58bce9c2d13e905cfb8ee6/ss_93b7da08b21394cd8a58bce9c2d13e905cfb8ee6.1920x1080.jpg?t=1797519400",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5671290,
       "name": "Sort the Ball Hall",
       "description": "A well-aimed throw can set several balls rolling. Run through a pile and watch them scatter. Sort 5,000 balls into 40 baskets. Earn points to unlock abilities that make the job easier. Try sorting in zero gravity or play basketball, soccer, or bowling.",
@@ -71,15 +161,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625430/d21eb32f78b6fa983eda634ce4e5b47ba5027123/ss_d21eb32f78b6fa983eda634ce4e5b47ba5027123.1920x1080.jpg?t=1798398692",
       "firstSeen": "2026-12-17T20:27:20.302Z",
       "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5617720,
-      "name": "Sheep Shop",
-      "description": "Open a barbershop for sheep... with a secret. A trapdoor under the chair leads to a kebab shop for wolves. Give haircuts, serve kebabs, hire staff, and expand both shops in this dark comedy management sim.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617720/546198764961443be9a729a03e8b5edaa5af1b93/ss_546198764961443be9a729a03e8b5edaa5af1b93.1920x1080.jpg?t=1797534732",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -128,6 +209,33 @@
       "score": 8
     },
     {
+      "id": 5839540,
+      "name": "Disc Golf Buddies",
+      "description": "Play disc golf with your friends! Experience realistic flight physics, accurate disc stats combined with playful levels designed to challenge your skills. Whether you're a seasoned disc golfer or completely new to the sport, there's something here for everyone. See you at the course!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5839540/16b1e3196465ee23e0180e4210322128fdd5dca9/ss_16b1e3196465ee23e0180e4210322128fdd5dca9.1920x1080.jpg?t=1798282532",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5831020,
+      "name": "Gold Laundering",
+      "description": "Stolen gold bars can be traced. Gold beads can't. Gather your crew, empty a vault of a million gold bars and melt them into beads: by hand at first, then with drones, robots and a giant suction hose. Then follow the beads to the coast and smuggle a billion of them out. Co-op for 1-4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831020/26ebc19cf0a0e50c269c7c1680458be7ff8aac02/ss_26ebc19cf0a0e50c269c7c1680458be7ff8aac02.1920x1080.jpg?t=1798471451",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5820230,
+      "name": "DRIFTKIN",
+      "description": "A tiny civilization lives in a corner of your screen. Guide one human lineage from the stone age to a posthuman future: evolve its body, choose its technologies, survive disasters and decide who your people become. A retro PC-98 idle game that lives only while it is open.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820230/4cc091912ab7e341928f17eda1ee2559e5348afb/ss_4cc091912ab7e341928f17eda1ee2559e5348afb.1920x1080.jpg?t=1797537172",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
       "id": 5807110,
       "name": "Mini Golf: Sky Links",
       "description": "Putt across sixteen floating worlds in a bright mini golf game built for mouse and trackpad. Bend shots with spin, chip over walls, build your own holes and play online rooms of up to eight golfers with friends, chat and voice.",
@@ -144,6 +252,15 @@
       "firstSeen": "2026-12-17T20:27:20.302Z",
       "mechanic": "incremental",
       "score": 6
+    },
+    {
+      "id": 5829250,
+      "name": "Batalha de Sangue",
+      "description": "Build a freestyle rap battle from an empty town square to a national arena. Rhymes are generated live, bar by bar, and the crowd — or the judges — decide who got robbed. Or step into the cypher yourself and rhyme your way up from nobody to champion.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5829250/8ad08aefc5e05aed264cb9e90b233efc02ef7ad2/ss_8ad08aefc5e05aed264cb9e90b233efc02ef7ad2.1920x1080.jpg?t=1798478224",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "incremental",
+      "score": 5
     },
     {
       "id": 5597660,
@@ -362,15 +479,6 @@
       "score": 6
     },
     {
-      "id": 5585440,
-      "name": "Glibber Cup",
-      "description": "Beach volleyball with wobbly jelly characters. Play solo against the computer or with two players on one PC, with keyboard or controller. 11 worlds, 8 characters, 6 balls, fireball spikes. No ads, no microtransactions.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585440/162f324962ac60e541c55434230bcf8704658cce/ss_162f324962ac60e541c55434230bcf8704658cce.1920x1080.jpg?t=1797509060",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
       "id": 5555980,
       "name": "Ham On Air",
       "description": "See that swirl of blue beneath the hamster's paws? Find it on the painting! Ham on Air is a hide-and-seek party game on a masterpiece. Go live as a hamster and play minigames for sunflower seeds, or be the seeker and spot your friends by matching brushstrokes in their streams.",
@@ -432,114 +540,6 @@
       "firstSeen": "2026-12-17T09:35:12.635Z",
       "mechanic": "party",
       "score": 10
-    },
-    {
-      "id": 5631610,
-      "name": "Poo Tycoon: Total Chaos",
-      "description": "Shovel, bag and sell your farm animals' poop to build a filthy fortune. Turn a hand-cranked mess into a first-person conveyor-belt factory, solo or in chaotic online co-op for up to 4 players, while the animals keep pooping, kicking and wrecking your line.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631610/93c05105fd848032c6fef393095923b4a5b7f8d8/ss_93c05105fd848032c6fef393095923b4a5b7f8d8.1920x1080.jpg?t=1797674645",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5839730,
-      "name": "Crown And Clutter: Tidy Up Together",
-      "description": "Tidy up to 20,000 objects in a medieval castle, alone or with up to 3 friends in online co-op. Carry plates, swords and books back to their places, complete rooms, earn coins and unlock upgrades that make tidying faster, easier and more magical.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5839730/c6d370e02a04a1e18eec46954431659ba2d24379/ss_c6d370e02a04a1e18eec46954431659ba2d24379.1920x1080.jpg?t=1797479088",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5837730,
-      "name": "Big Spice",
-      "description": "Sell chai. Buy her the Taj Mahal. Ravi has a cardboard stall, empty pockets and a huge crush on Asha. Chop, cook and serve in this chaotic first-person Indian street food clicker, hire a crew, fend off cows and thieves, and build an empire, solo or with up to 3 friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837730/d14d2f5788dd1df0e80facfd5cbef5d10f411d26/ss_d14d2f5788dd1df0e80facfd5cbef5d10f411d26.1920x1080.jpg?t=1797895012",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5827710,
-      "name": "Pawtners",
-      "description": "Pawtners is a lightweight 2D pixel-art idle desktop companion simulator. Adopt cats and dogs that live at the bottom of your screen and interact with your desktop. Pet, feed, and play with them, place interactive furniture, and collect 60+ hats with full click-through support.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827710/7625b9c9dc44f9341cce62ea55f98ef533f73b1e/ss_7625b9c9dc44f9341cce62ea55f98ef533f73b1e.1920x1080.jpg?t=1797566860",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5820080,
-      "name": "Pixel & Packs",
-      "description": "Run a trading card shop on a busy town square, alone or with up to three friends: order stock, set prices, open packs and serve customers at the till. Grow it into a business of eight shops staffed by little imps. Just don't ask where the town's people come from.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820080/2e4410d9772c984826c71507c557dc89f1dfb91b/ss_2e4410d9772c984826c71507c557dc89f1dfb91b.1920x1080.jpg?t=1798447777",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5804050,
-      "name": "Dungeonside Shop: Sold As Is",
-      "description": "Run an item shop at the mouth of a dungeon in this darkly comic management roguelite. Sell a rusty sword at a markup and you profit today, but if its owner dies down below, their ghost will be back tomorrow for a refund. What you stock and what you charge decide who makes it home.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804050/926fab031f447e214599992628523f0b33f46e53/ss_926fab031f447e214599992628523f0b33f46e53.1920x1080.jpg?t=1798008491",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5738660,
-      "name": "Big Bang Therapy",
-      "description": "One spark. A whole galaxy goes up. Big Bang Therapy is a chill chain-reaction incremental. Drop a single spark, watch neon stars set each other off, collect the ore, grow your lab and blow up ten galaxies, one Big Bang at a time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5738660/f7081ddfd968c72113d1b3d38b71ae6f8c1e2ea4/ss_f7081ddfd968c72113d1b3d38b71ae6f8c1e2ea4.1920x1080.jpg?t=1797537229",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5706160,
-      "name": "Nimbora Desktop Companions",
-      "description": "Little friends from Nimbora, now living on your desktop. Little Chick strolls along the bottom of your screen pecking at grain, while Little Star drifts lazily in midair. Give them a pat, offer a snack, and watch them grow closer to you day by day. Free.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5706160/7fcbc5752728d10949e831b61240c75fafb57f21/ss_7fcbc5752728d10949e831b61240c75fafb57f21.1920x1080.jpg?t=1797489941",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5677670,
-      "name": "Atralith: Idle RPG",
-      "description": "An idle RPG that lives just above your Windows taskbar. Choose up to four of nine base heroes and let them fight while you work. Come back to sort your loot, try a new formation and break Monoliths.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677670/f23732393989e039103e25c1a835261882dbf0bc/ss_f23732393989e039103e25c1a835261882dbf0bc.1920x1080.jpg?t=1798402869",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5650550,
-      "name": "Coindiver",
-      "description": "Your job: click the screen, drop in coins, collect them. The guy beside you, and the next guy: same job. Nothing more, nothing less. But today… is the screen glitching? &quot;To maximize performance, this is our secret.&quot; A coin pusher with stage upgrades, rebirth and a little story. Clear in ~2.5 hours.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650550/67e76130626399d2b3e393a4168f381c477d9d43/ss_67e76130626399d2b3e393a4168f381c477d9d43.1920x1080.jpg?t=1797495456",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5417060,
-      "name": "Brick Fleet",
-      "description": "Brick Fleet is a space-fleet card game with retro cartridge and CRT visuals. Each card is a battle order; stronger combos hit harder. Sink enemy fleets, salvage parts to refit ships and upgrade orders, defeat warlords, then replay for multiple endings and hidden content.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417060/d0598c0ebf17b13d42e3c9836eb9b6ce2022f6d6/ss_d0598c0ebf17b13d42e3c9836eb9b6ce2022f6d6.1920x1080.jpg?t=1798191595",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5265070,
-      "name": "Pawstead Idle",
-      "description": "A deep 16-bit pixel cat RPG at the bottom of your desktop! Combine 400+ skills, 259 gear recipes &amp; 104 lockable affixes across 11 regions—then push deep into Stardust Rifts &amp; hidden frontier secrets. Boss passing by? Hit F2 to disguise your village as a working spreadsheet!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265070/4a0bf16e5123de280a0c6b6368acdb9e0d78937c/ss_4a0bf16e5123de280a0c6b6368acdb9e0d78937c.1920x1080.jpg?t=1797671566",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "physics",
-      "score": 8
     }
   ]
 }
