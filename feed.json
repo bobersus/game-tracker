@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T20:22:31.150Z",
+  "checkedAt": "2026-12-29T03:10:29.902Z",
   "games": [
     {
       "id": 5597660,
@@ -9,6 +9,96 @@
       "firstSeen": "2026-12-17T16:00:24.509Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5843300,
+      "name": "Spellbuddies",
+      "description": "Hatch a buddy, build a deck of spells that cast themselves, and dodge the horde in this fantasy survival game for 1–4 players. Train your buddy to fetch treasure while you rally your squad for the boss waiting at the eight-minute mark.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843300/d4a6926ffdfc0859185dc33caf7d3e128f29456b/ss_d4a6926ffdfc0859185dc33caf7d3e128f29456b.1920x1080.jpg?t=1797702648",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5840880,
+      "name": "Derby Day",
+      "description": "Ride the race, run the yard. A pixel-art horse racing and stable game: save ground on the bends, sit in behind, keep your sprint for the straight and come past them late. Then go home to train, trade and breed your way from a county fair to the Derby.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840880/8087316ba90d96866d5b7521f7acac4cacb81197/ss_8087316ba90d96866d5b7521f7acac4cacb81197.1920x1080.jpg?t=1797719760",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5838030,
+      "name": "Scrap to Scale: Recycling Factory Simulator",
+      "description": "Run a recycling factory in this first-person simulator. Sort waste, build conveyor lines and automate tasks with drones. Load your van and drive across the city to deliver orders and salvage parts for new machine blueprints.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838030/f395dfb6cfa984fb5b483bbfbed89a6015d9caaa/ss_f395dfb6cfa984fb5b483bbfbed89a6015d9caaa.1920x1080.jpg?t=1798497650",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5837130,
+      "name": "Pick & Loot",
+      "description": "A loot-driven fantasy incremental game where you pick locks, steal valuables, pack a limited backpack and extract before you get caught. Sell, equip, upgrade, recruit thieves and unlock richer locations as your guild reputation grows",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837130/ca0e297890bedd48834ecc1298c5257bf4760438/ss_ca0e297890bedd48834ecc1298c5257bf4760438.1920x1080.jpg?t=1798025661",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5836100,
+      "name": "Kaiju Eats the Planet",
+      "description": "You are a small lizard that ate the wrong thing. Chew through a voxel planet city by city, grow from 100 meters to 10 kilometers, mutate, raise a brood as hungry as you are, shrug off the army, and keep eating until you bite through the core and swallow the whole planet.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836100/ee2c57a9655386134469bfedf9242d00e9ee9142/ss_ee2c57a9655386134469bfedf9242d00e9ee9142.1920x1080.jpg?t=1798167901",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5834310,
+      "name": "Fly Fishing Adventure",
+      "description": "Fly Fishing Adventure is a calm, true-to-life fly fishing game. Read the water, tie your own flies and cast to rising trout and grayling on seven waters, from a stocked beginner's river to a still lake and the mountain river where the huchen hunts. Then drive home to the cabin and go again.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5834310/e426739238e66589cb5b0333de962bfdc88af140/ss_e426739238e66589cb5b0333de962bfdc88af140.1920x1080.jpg?t=1797848743",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5830090,
+      "name": "Candy Factory",
+      "description": "Build a cozy candy factory, one tap at a time. Collect candies with unique bonuses, pair them with recipes, and put Candybot to work. Chase rare hits during a Sugar Rush or let the machines hum along while you’re away.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830090/b42fdd034e8ab272846138f3272fbb9cabf3d2c6/ss_b42fdd034e8ab272846138f3272fbb9cabf3d2c6.1920x1080.jpg?t=1798335935",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5819680,
+      "name": "Wayfellow",
+      "description": "A quiet isometric puzzle journey. Push crates and crystals through rooms of earth, water, fire and air, and find four animal friends who each change the rules: a cat, an otter, a beetle and a crane. Every move can be undone; every room has one idea to find.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5819680/597a70fcfef5262dfb01be8823fa437037c1483c/ss_597a70fcfef5262dfb01be8823fa437037c1483c.1920x1080.jpg?t=1797979899",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5801360,
+      "name": "Nightlife Inc.: Roppongi Area",
+      "description": "A nightlife business sim set in Japan. Grow a tiny Roppongi snack bar into an empire, hire and train star hosts, balance the books and outplay rival companies. Start in 1980 or a later decade, solo or with friends online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5801360/1447977194782d6d79a66ffcd25d1387c20c448b/ss_1447977194782d6d79a66ffcd25d1387c20c448b.1920x1080.jpg?t=1798247875",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5791330,
+      "name": "Run the Range",
+      "description": "Run the Range lets you and your friends take over a New Zealand driving range. Work, expand, and evolve the range, raking in profit whilst keeping the golfers happy. Pick up balls and dodge incoming hits from your customers. Delegate the jobs you don't want to do, or buy tools to make them easier!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791330/d2f96c3e77b9a2f685c7ccacd5af2be1ed4f59aa/ss_d2f96c3e77b9a2f685c7ccacd5af2be1ed4f59aa.1920x1080.jpg?t=1798221244",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "incremental",
+      "score": 8
     },
     {
       "id": 5773220,
@@ -72,6 +162,33 @@
       "firstSeen": "2026-12-17T16:00:24.509Z",
       "mechanic": "incremental",
       "score": 7
+    },
+    {
+      "id": 5837510,
+      "name": "Mud to Gold",
+      "description": "Blast away mud with a pressure washer and uncover 229 treasures in this cozy incremental game. Crack open geodes, pop the clasps on antique lockets and spend your earnings on better nozzles. Fill your museum one tray at a time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837510/ca23b86b5d8f3df0f71f33daff4490b926b139d5/ss_ca23b86b5d8f3df0f71f33daff4490b926b139d5.1920x1080.jpg?t=1798377869",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5794350,
+      "name": "The Street Remembers",
+      "description": "An online party game made of street games. Roll the dice on the board and play a minigame after every round. 1–8 players, solo or in teams.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794350/afcc69ad960584bfb275c43a9dc6896d1835ee3f/ss_afcc69ad960584bfb275c43a9dc6896d1835ee3f.1920x1080.jpg?t=1798411128",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5779960,
+      "name": "Beneath the Surface",
+      "description": "Start with a clownfish and build an underwater garden of your own. Discover 120 marine species, name and feed your favorites, and capture them in photos. In Windows desktop mode, watch them swim behind your desktop icons.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5779960/183090fa2be36932d74837dc495afaabe240eab3/ss_183090fa2be36932d74837dc495afaabe240eab3.1920x1080.jpg?t=1797513772",
+      "firstSeen": "2026-12-17T16:00:24.509Z",
+      "mechanic": "incremental",
+      "score": 6
     },
     {
       "id": 5745460,
@@ -335,15 +452,6 @@
       "score": 8
     },
     {
-      "id": 5765970,
-      "name": "Grandma Has No Brakes",
-      "description": "Grandma's scooter has no brakes, and her road isn't finished. Play solo or with up to three friends: sprint ahead, hammer each piece into place before she reaches the gap, and decide which way she turns. Then lift her on a butter scale and row her across the sink.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5765970/fb7d8172fd4b66f73a269a41c6c2e2da2cf346c7/ss_fb7d8172fd4b66f73a269a41c6c2e2da2cf346c7.1920x1080.jpg?t=1797465343",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
       "id": 5298670,
       "name": "This Goes Where?!",
       "description": "Go solo or play co-op in this hilarious physics-based platformer! Every level gives you something new to carry and a fresh challenge to take on. Keep your balance, dodge hazards, and see if you and a friend can solve whatever puzzles come your way!",
@@ -392,7 +500,7 @@
       "id": 4903270,
       "name": "SCREWJOB",
       "description": "Online co-op chaos for up to 6 players. As henchmen for SCREW, the world's premier evil organization, you'll haul explosives, fend off spies, mop up the mess and ship doomsday devices to achieve world domination. See if you have what it takes to be a true supervillain.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903270/866c78536f1b18fee7971824084e38b814592c0c/ss_866c78536f1b18fee7971824084e38b814592c0c.1920x1080.jpg?t=1798489289",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903270/866c78536f1b18fee7971824084e38b814592c0c/ss_866c78536f1b18fee7971824084e38b814592c0c.1920x1080.jpg?t=1798492725",
       "firstSeen": "2026-12-17T02:52:24.009Z",
       "mechanic": "party",
       "score": 7
@@ -432,114 +540,6 @@
       "firstSeen": "2026-12-16T22:39:22.266Z",
       "mechanic": "party",
       "score": 10
-    },
-    {
-      "id": 5832340,
-      "name": "Snowfort Showdown",
-      "description": "The couch co-op snowball fight you've been missing. Grab a controller for every friend on the couch: 1-4 player local multiplayer where you steal the rival crew's sled, freeze their whole team and dodge a runaway snow plow. Play together on one screen, or online with Remote Play Together.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5832340/f109c403f3a777e4c6320ecf4ca72e481a5bbc17/ss_f109c403f3a777e4c6320ecf4ca72e481a5bbc17.1920x1080.jpg?t=1798381901",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5802480,
-      "name": "What Is That?",
-      "description": "In this online party game, your friend is screaming behind glass, holding a terrible picture over their head. You can't hear a word. What is that? Dig it out of a warehouse full of junk and hold on tight. The other team will try to steal it from you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5802480/5dfa82383bd67d76ad97b5345074678bea53f2cc/ss_5dfa82383bd67d76ad97b5345074678bea53f2cc.1920x1080.jpg?t=1798381815",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5833590,
-      "name": "Viaduct",
-      "description": "Drive every train yourself in a side-view pixel-art railway game. Heavy momentum, steep Alpine grades, snowy rails, and a platform mark to stop on. Then spend the fares: 22 trains, 18 stations, hired drivers, depots, rivals, and a bursar who counts every pfennig. A railway, one stop at a time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833590/bc71edec5817fe1ca529c455c49438f78d70b4b2/ss_bc71edec5817fe1ca529c455c49438f78d70b4b2.1920x1080.jpg?t=1797722169",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5833580,
-      "name": "Northlight",
-      "description": "Skipper every voyage yourself in a pixel-art coastal shipping game. Ride the swell, find reefs with your searchlight, and bring her alongside for a CLEAN DOCK. Then spend the fares: 22 boats, 18 harbours, hired skippers, home ports and a bookkeeper who worries.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833580/57e766fc6818e69874049d3054b0688ac75d69a9/ss_57e766fc6818e69874049d3054b0688ac75d69a9.1920x1080.jpg?t=1797722088",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5829750,
-      "name": "Twas the Sort Before Christmas",
-      "description": "It's Christmas Eve at the North Pole. The other elves left for the Christmas party. You’re the last one on the floor of a messy workshop hall: gifts everywhere, sacks empty, sleigh waiting. Sort gifts into the right sacks before the end of the night.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5829750/14cef8f18ac1eb7846afd7d09cc590978fa43d16/ss_14cef8f18ac1eb7846afd7d09cc590978fa43d16.1920x1080.jpg?t=1797701378",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5828180,
-      "name": "Delivery Wars",
-      "description": "Two rival delivery companies. One neon city. Grab the order, dodge foam darts, a van that never brakes and drone drops, and get the food to the door before the other crew does. A cartoon team shooter for 2–6 players where shooting helps — but delivering wins.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5828180/25d3acacc99ad1c13013edd20e25793695577c0d/ss_25d3acacc99ad1c13013edd20e25793695577c0d.1920x1080.jpg?t=1798406249",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5822840,
-      "name": "GRAVE　DIGGER",
-      "description": "Dig beneath forgotten graveyards in this dark fantasy incremental mining game. Unearth treasures, appraise mysterious relics, summon undead workers, and automate your operations. Upgrade your skills, unlock new graveyards, and venture ever deeper.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822840/a43d95328d6050147c9ed748c6168fffdc71b14f/ss_a43d95328d6050147c9ed748c6168fffdc71b14f.1920x1080.jpg?t=1797774793",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5821000,
-      "name": "Schakt: Archaeology Simulator",
-      "description": "Remember when you wanted to be an archaeologist? Now you can. Run your own Scandinavian excavations from the Stone Age to the 1800s: survey the trench, dig with trowel and spade, sieve for finds, document every feature and write the report that earns your next contract.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5821000/3051f51d01291233b623c77127c44fdf50cadda5/ss_3051f51d01291233b623c77127c44fdf50cadda5.1920x1080.jpg?t=1797438853",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5820280,
-      "name": "Drawn from History",
-      "description": "Start with 20 free packs and earn a new pack every 15 minutes on your desktop! Collect 23,173 oil-painted historical portraits, curate your own museum wall, build synergistic rigs in Astrolabe Pachinko, command 5-stage Roguelite Expeditions in Arena, and test your timeline instincts in Time Tavern!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820280/f146260ef52454c6b4d448c0af4e75cec2539b33/ss_f146260ef52454c6b4d448c0af4e75cec2539b33.1920x1080.jpg?t=1797931815",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5818670,
-      "name": "My Cozy Idle: Garage",
-      "description": "Stack spare parts, repair cars, collect cash piles, and build the ultimate auto shop in this cozy low-poly tycoon game. Step onto floor pads to unlock new bays, hire skilled mechanics, and expand your garage at your own pace.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818670/2575689b4342a4e8e646c61b4ba28f0194ed887e/ss_2575689b4342a4e8e646c61b4ba28f0194ed887e.1920x1080.jpg?t=1797452253",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5811520,
-      "name": "Offshore Slop Factory",
-      "description": "You owe a million dollars and own one raft. Start an AI company at sea with up to three friends: type the slop by hand until you can afford a machine that does it for you. Fix second-hand servers, cool them with the ocean, build a bigger raft and find out what lives in the ocean.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811520/934bf7ba3cf2383cb8248207e646313e69480173/ss_934bf7ba3cf2383cb8248207e646313e69480173.1920x1080.jpg?t=1797907392",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5792080,
-      "name": "Rob a Dragon",
-      "description": "Steal a trillion gold coins from a sleeping dragon in this first-person incremental heist, solo or with up to 8 thieves in online co-op. Scoop gold by hand, haul it out in carts and work up to gold-sucking machines. Too much noise wakes her, and she may swallow you whole and spit you back out.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792080/810f217794bd6b670921eaa4bbc832b87f6067b3/ss_810f217794bd6b670921eaa4bbc832b87f6067b3.1920x1080.jpg?t=1798479743",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "incremental",
-      "score": 8
     }
   ]
 }
