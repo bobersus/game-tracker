@@ -1,6 +1,150 @@
 {
-  "checkedAt": "2026-12-29T03:10:29.902Z",
+  "checkedAt": "2026-12-29T11:12:35.158Z",
   "games": [
+    {
+      "id": 5504120,
+      "name": "UNDERGROUND CASINO",
+      "description": "The &quot;underground casino&quot; really is underground! A dig-and-gamble game for solo play or up to 8 players. Dig up chips, unearth gambling machines, and bet them to grow your stack. 35+ ways to gamble, with co-op, versus, and a laid-back Free Play mode.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5504120/275234c4df1204b3e0f24ebec8665a4888cf3ec6/ss_275234c4df1204b3e0f24ebec8665a4888cf3ec6.1920x1080.jpg?t=1797784066",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5540740,
+      "name": "Noise Complaint",
+      "description": "Your neighbor won't stop. Fight noise with noise: pack your house with drills, subwoofers, dogs and toddlers, aim it all at the shared wall, and keep your own bedroom quiet. Whoever cracks first moves out.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540740/13d0ab2991ebc074286791aaa246f54399956cdb/ss_13d0ab2991ebc074286791aaa246f54399956cdb.1920x1080.jpg?t=1797535474",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 5815750,
+      "name": "SNOW DAYS OFF",
+      "description": "Grandpa left you a pickup and a little red shovel. Dig out driveways, send snow flying with a blower and earn three stars for tidy edges. In this cozy first-person snow clearing game, even a lost mitten can help you pack more gear.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5815750/fa1b5be27109f28f451f7d3a0a2a0e1d083c6e34/ss_fa1b5be27109f28f451f7d3a0a2a0e1d083c6e34.1920x1080.jpg?t=1797621950",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5785870,
+      "name": "Saturn Sucker",
+      "description": "Space pirates hired you to steal Saturn. Mine asteroids, vacuum up resources, upgrade your gear, and automate your operation with drones in this first-person incremental mining game. Start with a single rock. End with an entire planet.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785870/2b86b8a62b1716bc9816341b25b025db8b5a9ed2/ss_2b86b8a62b1716bc9816341b25b025db8b5a9ed2.1920x1080.jpg?t=1798033772",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5780470,
+      "name": "One More Rune",
+      "description": "A Lich demands tribute. All you have is a twig and a hammer. Carve runes until your staff awakens or shatters, and collect 100+ sigils. Every 7 days a door opens: take your best staff inside and win the fight in this first-person roguelite.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5780470/7c75a1f0c314bebcb9639a51ffe7daf40ad63272/ss_7c75a1f0c314bebcb9639a51ffe7daf40ad63272.1920x1080.jpg?t=1798055031",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5766790,
+      "name": "Doom Delivery",
+      "description": "Race trucks, balance your cargo and deliver through wild terrain.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766790/93b7da08b21394cd8a58bce9c2d13e905cfb8ee6/ss_93b7da08b21394cd8a58bce9c2d13e905cfb8ee6.1920x1080.jpg?t=1797519400",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5671290,
+      "name": "Sort the Ball Hall",
+      "description": "A well-aimed throw can set several balls rolling. Run through a pile and watch them scatter. Sort 5,000 balls into 40 baskets. Earn points to unlock abilities that make the job easier. Try sorting in zero gravity or play basketball, soccer, or bowling.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671290/bcdef99a3eb2ae1015833569b648974af4055bbb/ss_bcdef99a3eb2ae1015833569b648974af4055bbb.1920x1080.jpg?t=1797934524",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5625430,
+      "name": "Paddle Me This",
+      "description": "Paddle me this: What has two paddles, one ball and zero room for error? A fast arcade duel where every power-up goes to whoever touched the ball last. Freeze your rival, flip their controls, open a black hole, then miss anyway. Battle the Paddlebot, or a friend beside you or online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625430/d21eb32f78b6fa983eda634ce4e5b47ba5027123/ss_d21eb32f78b6fa983eda634ce4e5b47ba5027123.1920x1080.jpg?t=1798398692",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5617720,
+      "name": "Sheep Shop",
+      "description": "Open a barbershop for sheep... with a secret. A trapdoor under the chair leads to a kebab shop for wolves. Give haircuts, serve kebabs, hire staff, and expand both shops in this dark comedy management sim.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617720/546198764961443be9a729a03e8b5edaa5af1b93/ss_546198764961443be9a729a03e8b5edaa5af1b93.1920x1080.jpg?t=1797534732",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5610510,
+      "name": "Aquarium Alchemist",
+      "description": "A calm, single-player aquarium sim. Breed fish from hidden genes, raise their young and sell them to buyers who want that very fish. Read your fish, keep the water right, grow from one tank to six and win Best in Show.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610510/0152c46353250cace6280a68f4a0c8f129d7c825/ss_0152c46353250cace6280a68f4a0c8f129d7c825.1920x1080.jpg?t=1798201431",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5428530,
+      "name": "Let's Duck!",
+      "description": "Your clothes are your weapons. A pirate hat lobs cannonballs, a shower cap sprays a jet. Dress your rubber duck, quack the swarm back and beat bosses that go ULTRA FURIOUS! A co-op roguelike for 1-4 players, online or on one screen.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428530/907bff99ba0157970d678e5ec2f602f20f84c972/ss_907bff99ba0157970d678e5ec2f602f20f84c972.1920x1080.jpg?t=1797648077",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5408530,
+      "name": "Lithos: Sand to Silicon",
+      "description": "Turn sand into processors in this first-person chip fab simulator. Grow crystals, saw wafers, draw masks and run a real cleanroom, then dice, bond and test your chips. Every step follows real semiconductor physics. Hire staff, win contracts, play solo or in co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408530/a997e0cbfb784397a9c9ee5fa58d97eb7fc49487/ss_a997e0cbfb784397a9c9ee5fa58d97eb7fc49487.1920x1080.jpg?t=1797539810",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5017300,
+      "name": "Planet Doctor",
+      "description": "Meet a tiny planet at the corner of your desktop. Every keystroke and click while you work restores blue oceans, lush forests, and warm days and nights to barren stars. Collect uniquely shaped worlds and decorate your mini-monitor with cute plushies and frames!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017300/554417d6945cf9958e2f1ca92f0270fe0ea5aaf7/ss_554417d6945cf9958e2f1ca92f0270fe0ea5aaf7.1920x1080.jpg?t=1797943427",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 2987210,
+      "name": "Byte Beasts",
+      "description": "Byte Beasts is an idle creature collecting adventure designed to sit at the bottom of your screen, allowing you to work and play while raising your beasts. Every keystroke and mouse click fuels your adventure!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987210/de220ef39cffe9ed2265d0829002c03053e9f327/ss_de220ef39cffe9ed2265d0829002c03053e9f327.1920x1080.jpg?t=1798441499",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5807110,
+      "name": "Mini Golf: Sky Links",
+      "description": "Putt across sixteen floating worlds in a bright mini golf game built for mouse and trackpad. Bend shots with spin, chip over walls, build your own holes and play online rooms of up to eight golfers with friends, chat and voice.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807110/8189ffb646450a2441c922f63b1eb6d6d6afb356/ss_8189ffb646450a2441c922f63b1eb6d6d6afb356.1920x1080.jpg?t=1797529380",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5432200,
+      "name": "Stair to the Moon",
+      "description": "Stair to the Moon is a cozy desktop incremental game where you toss everything on your floating island into a Compactor to build a spiral staircase to the Moon. Play fullscreen or shrink it onto your Windows desktop while you work or browse.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5432200/9b79f2edf3ebcbecfb1a54e129a311724b154c90/ss_9b79f2edf3ebcbecfb1a54e129a311724b154c90.1920x1080.jpg?t=1797602366",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
     {
       "id": 5597660,
       "name": "Me is What?",
@@ -32,7 +176,7 @@
       "id": 5838030,
       "name": "Scrap to Scale: Recycling Factory Simulator",
       "description": "Run a recycling factory in this first-person simulator. Sort waste, build conveyor lines and automate tasks with drones. Load your van and drive across the city to deliver orders and salvage parts for new machine blueprints.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838030/f395dfb6cfa984fb5b483bbfbed89a6015d9caaa/ss_f395dfb6cfa984fb5b483bbfbed89a6015d9caaa.1920x1080.jpg?t=1798497650",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838030/f395dfb6cfa984fb5b483bbfbed89a6015d9caaa/ss_f395dfb6cfa984fb5b483bbfbed89a6015d9caaa.1920x1080.jpg?t=1798539810",
       "firstSeen": "2026-12-17T16:00:24.509Z",
       "mechanic": "simulator",
       "score": 8
@@ -49,8 +193,8 @@
     {
       "id": 5836100,
       "name": "Kaiju Eats the Planet",
-      "description": "You are a small lizard that ate the wrong thing. Chew through a voxel planet city by city, grow from 100 meters to 10 kilometers, mutate, raise a brood as hungry as you are, shrug off the army, and keep eating until you bite through the core and swallow the whole planet.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836100/ee2c57a9655386134469bfedf9242d00e9ee9142/ss_ee2c57a9655386134469bfedf9242d00e9ee9142.1920x1080.jpg?t=1798167901",
+      "description": "Take a bite out of a skyscraper. Absorb the rubble and grow from 100 meters to 10 kilometers on a tiny voxel planet. Evolve stronger jaws, blast through city blocks, and raise a brood of hungry hatchlings. Your last meal? The planet itself.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836100/84f05bb11cba7c997c0fb4b5c18460de5a479a01/ss_84f05bb11cba7c997c0fb4b5c18460de5a479a01.1920x1080.jpg?t=1798520330",
       "firstSeen": "2026-12-17T16:00:24.509Z",
       "mechanic": "simulator",
       "score": 8
@@ -59,7 +203,7 @@
       "id": 5834310,
       "name": "Fly Fishing Adventure",
       "description": "Fly Fishing Adventure is a calm, true-to-life fly fishing game. Read the water, tie your own flies and cast to rising trout and grayling on seven waters, from a stocked beginner's river to a still lake and the mountain river where the huchen hunts. Then drive home to the cabin and go again.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5834310/e426739238e66589cb5b0333de962bfdc88af140/ss_e426739238e66589cb5b0333de962bfdc88af140.1920x1080.jpg?t=1797848743",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5834310/e426739238e66589cb5b0333de962bfdc88af140/ss_e426739238e66589cb5b0333de962bfdc88af140.1920x1080.jpg?t=1798534010",
       "firstSeen": "2026-12-17T16:00:24.509Z",
       "mechanic": "simulator",
       "score": 8
@@ -88,7 +232,7 @@
       "description": "A nightlife business sim set in Japan. Grow a tiny Roppongi snack bar into an empire, hire and train star hosts, balance the books and outplay rival companies. Start in 1980 or a later decade, solo or with friends online.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5801360/1447977194782d6d79a66ffcd25d1387c20c448b/ss_1447977194782d6d79a66ffcd25d1387c20c448b.1920x1080.jpg?t=1798247875",
       "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "simulator",
+      "mechanic": "incremental",
       "score": 8
     },
     {
@@ -396,150 +540,6 @@
       "firstSeen": "2026-12-17T09:35:12.635Z",
       "mechanic": "physics",
       "score": 8
-    },
-    {
-      "id": 4783930,
-      "name": "Zombie Horde Survivors",
-      "description": "Zombie Horde Survivors is a 2D pixel-art top-down bullet heaven shooter. Survive in a post-apocalyptic world ravaged by a biochemical outbreak. Upgrade your gear, strengthen your body, break through waves of zombies, and fight to the end!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4783930/398951730b053b040aa24909872e80e9ce1bee81/ss_398951730b053b040aa24909872e80e9ce1bee81.1920x1080.jpg?t=1797497394",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5837560,
-      "name": "Pulse",
-      "description": "Your PC makes the weather on a tiny island that lives on your Windows desktop. Watch little creatures adapt to storms and heat, build habitats, and discover what the river leaves behind while you work, study, or play.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837560/f298e3a9a91d34ea783272df90362c8d6117cde0/ss_f298e3a9a91d34ea783272df90362c8d6117cde0.1920x1080.jpg?t=1797493077",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5485760,
-      "name": "Oh, Sheet!",
-      "description": "A paper brawl on top of a desk! Become a single sheet of paper and punch, shove, fold and fly. Battle up to 8 players online with paper you drew yourself in this party brawler. Every hit crumples you smaller, and the last sheet still standing flat wins.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485760/4d4eb0bbd4b790b40f932fd224cb80b30eb5297c/ss_4d4eb0bbd4b790b40f932fd224cb80b30eb5297c.1920x1080.jpg?t=1798474289",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5208030,
-      "name": "Cards: Classic Card Games",
-      "description": "A 3D card game collection with 10 classics - Makao, Durak, Canasta, Gin Rummy and more. Find a table online, invite your Steam friends or practice against bots, and tweak the rules to match the way you like to play.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208030/2060ea7b1ba6394a7f505c12acd9e85657607b4c/ss_2060ea7b1ba6394a7f505c12acd9e85657607b4c.1920x1080.jpg?t=1798367541",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5586560,
-      "name": "Mow Mars",
-      "description": "Can you mow an entire planet? Mars has one trillion blades of grass. You start with a sickle. Play solo or bring up to five friends in online co-op. Sell your clippings, buy a tractor and put a fleet of mowing robots to work.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586560/fe8aa1dfb5e9c2921f97be0805bc43cfe8b3e670/ss_fe8aa1dfb5e9c2921f97be0805bc43cfe8b3e670.1920x1080.jpg?t=1797885527",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
-      "id": 5829640,
-      "name": "BYOC Simulator",
-      "description": "Run your own street-food shop where every customer brings their own bag of chips. Cut it open, load it with fresh toppings, hot meats and sauces, stock up at the market, and grow your little shop from the lunch rush to the late-night crowd.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5829640/0e58887ca4d06cdf1544c2f5d97e630e165f223d/ss_0e58887ca4d06cdf1544c2f5d97e630e165f223d.1920x1080.jpg?t=1798016682",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5298670,
-      "name": "This Goes Where?!",
-      "description": "Go solo or play co-op in this hilarious physics-based platformer! Every level gives you something new to carry and a fresh challenge to take on. Keep your balance, dodge hazards, and see if you and a friend can solve whatever puzzles come your way!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5298670/30cf72247a14b01912bc7b954dc8c5beb11d70bc/ss_30cf72247a14b01912bc7b954dc8c5beb11d70bc.1920x1080.jpg?t=1798357263",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5194820,
-      "name": "Arcane Furnace of the Supreme Lord",
-      "description": "Shoot marbles, slide herbs together like 2048, and watch your potions blast the chain. Pack up to 29 potion types for a 250-floor asynchronous climb or a live PvP tug-of-war. Before you fire your first shot, draw your daily fortune.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194820/ce5e2f84d9b0a96734982585e0605ebebb9183ad/ss_ce5e2f84d9b0a96734982585e0605ebebb9183ad.1920x1080.jpg?t=1797862177",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 2793330,
-      "name": "No Bugs Please",
-      "description": "Squash endless crowds of cute pixel bugs in this cozy incremental clicker. Click to squash, grab the coins, upgrade everything, grow a huge skill tree and watch wild abilities fill the screen across 10 locations, each ruled by a Queen.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2793330/1e88439f150dc56a41ef9b5cc64c32a40a4c28b1/ss_1e88439f150dc56a41ef9b5cc64c32a40a4c28b1.1920x1080.jpg?t=1798128714",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 2303850,
-      "name": "Toxic Crusaders",
-      "description": "The Toxic Crusaders return for an all-new, all-action beat 'em up for one to four players! Grab your mop, tutu and attitude, and get ready to clean up the mean streets of Tromaville and beyond, one radioactive menace at a time!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2303850/e0e57e6a6b6600d81f360973c461515fff31c609/ss_e0e57e6a6b6600d81f360973c461515fff31c609.1920x1080.jpg?t=1797529036",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5855720,
-      "name": "SKYCORPS: Throwdown",
-      "description": "Punch through a tower and catch your rival in midair. Fight across seven destructible arenas as one of nine heroes in this 3D brawler for 1–4 players. Play the story solo, team up for local 2v2 or invite Steam friends to online duels and free-for-alls.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5855720/997316cceb3e5fbef0d7797928753d39b7829a94/ss_997316cceb3e5fbef0d7797928753d39b7829a94.1920x1080.jpg?t=1798406281",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 4903270,
-      "name": "SCREWJOB",
-      "description": "Online co-op chaos for up to 6 players. As henchmen for SCREW, the world's premier evil organization, you'll haul explosives, fend off spies, mop up the mess and ship doomsday devices to achieve world domination. See if you have what it takes to be a true supervillain.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4903270/866c78536f1b18fee7971824084e38b814592c0c/ss_866c78536f1b18fee7971824084e38b814592c0c.1920x1080.jpg?t=1798492725",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5836520,
-      "name": "ALIDLE",
-      "description": "ALIDLE is an idle Incremental RPG where Alice fights automatically, making her way toward a wish that lies beyond Floor 100. Carve a path through a cute yet strangely unsettling world with a build all your own.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836520/12dda2bfe3c6501e06d8eb23fdeed2629d6e9f02/ss_12dda2bfe3c6501e06d8eb23fdeed2629d6e9f02.1920x1080.jpg?t=1798471862",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5835810,
-      "name": "Iron Grudge",
-      "description": "The South burned his village on their way to war. Now the blacksmith, a soldier once, picks up a sword and walks up their army's road the wrong way. An idle brawler: build him, gather a crew, give the orders, and watch him tear through all of them.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835810/e26be5f59c9c37c61056684cd781a0f9e1a5fea9/ss_e26be5f59c9c37c61056684cd781a0f9e1a5fea9.1920x1080.jpg?t=1797524670",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4375340,
-      "name": "Vexel",
-      "description": "Build a bridge, wire up a machine, then find its breaking point. Vexel is a voxel physics sandbox with destructible objects, flowing water, fire and changing weather. Play alone or bring up to nine friends into your world.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4375340/47ec8cd8023961e6fc3369cf85e5b4d9bd9a1b33/ss_47ec8cd8023961e6fc3369cf85e5b4d9bd9a1b33.1920x1080.jpg?t=1797637936",
-      "firstSeen": "2026-12-17T02:52:24.009Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5838010,
-      "name": "Deposit Billionaire",
-      "description": "Someone returned a billion cans at once and dumped them on a Polish discount store's car park. The return machine pays a deposit on every single one. Start with your bare hands, finish with a homemade septic pump. Solo or online co-op for up to 4. The pigeons help too. Sometimes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838010/8a63fd11c4fbdb72035c24ba60ee401f1308bb7a/ss_8a63fd11c4fbdb72035c24ba60ee401f1308bb7a.1920x1080.jpg?t=1798374407",
-      "firstSeen": "2026-12-16T22:39:22.266Z",
-      "mechanic": "party",
-      "score": 10
     }
   ]
 }
