@@ -1,6 +1,132 @@
 {
-  "checkedAt": "2026-12-30T00:20:55.891Z",
+  "checkedAt": "2026-12-30T06:51:27.121Z",
   "games": [
+    {
+      "id": 5824800,
+      "name": "Fleece Lightning",
+      "description": "You are a sheep, and your wool turns the color of whatever you eat. Mix flowers into the colors the orders want, get sheared at the barn and sell the wool. Play solo, in co-op, or headbutt your friends' wool off in versus, with up to 6 players online.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824800/e7db48d935623c41b73144b0b7fa29ea759d9dcf/ss_e7db48d935623c41b73144b0b7fa29ea759d9dcf.1920x1080.jpg?t=1797696003",
+      "firstSeen": "2026-12-18T02:46:28.662Z",
+      "mechanic": "incremental",
+      "score": 10
+    },
+    {
+      "id": 5851410,
+      "name": "Catch 50,000 Pigs",
+      "description": "Catch 50,000 pigs! A silly and satisfying 3D incremental game where you unlock bizarre weapons, drive vehicles, and upgrade your pig-catching abilities. Start small, catch faster, and become the ultimate pig catcher!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5851410/81656652dfe534c5a001be90fa17d4c5ca6f89ef/ss_81656652dfe534c5a001be90fa17d4c5ca6f89ef.1920x1080.jpg?t=1797575981",
+      "firstSeen": "2026-12-18T02:46:28.662Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5844860,
+      "name": "Plant Something",
+      "description": "Grow trees on your desktop or in your orchard. Trade mature trees for coins to buy saplings and growth items or unlock gemstone growing and polishing. Save up to buy a little planet of your own. Explore freely, plant more trees and build more houses to give your world a new look.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5844860/d189e2d41fb4235ba9bd21fbd5c841e4dcd93646/ss_d189e2d41fb4235ba9bd21fbd5c841e4dcd93646.1920x1080.jpg?t=1798600085",
+      "firstSeen": "2026-12-18T02:46:28.662Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5826960,
+      "name": "Multiverse Pack Rat",
+      "description": "Tear open multiverse card packs on a 3D physics workbench! Merge 42 Apostles from 1★ to 10★, slot Law Cartridges &amp; Stickers, build 5-unit Sanctum resonances across 6 power systems, shatter 50 Planar Barriers, and tear the timeline seal to prestige into endless loops.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5826960/23cc8c94017764e6f0b6db23737efe58f7ae00f2/ss_23cc8c94017764e6f0b6db23737efe58f7ae00f2.1920x1080.jpg?t=1797551769",
+      "firstSeen": "2026-12-18T02:46:28.662Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5825870,
+      "name": "Sweep Inc.",
+      "description": "Run a one-ship cleanup company. Grab, net, magnetize and beam space junk, sell it at the station and upgrade from a simple claw to a swarm of drones. Clear the orbit, then dive into a second world: an ocean full of trash, with new tools and new dangers.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825870/021be4c3464b48ee1c8931acff946be14dea1757/ss_021be4c3464b48ee1c8931acff946be14dea1757.1920x1080.jpg?t=1798602813",
+      "firstSeen": "2026-12-18T02:46:28.662Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5792760,
+      "name": "Pixel Glitch",
+      "description": "Fire exploit packets at a perfect pixel city and watch it dissolve into code. Agent programs patch the damage and hunt your packets. Upgrade your exploits, break each layer's guardian and dive 100 layers deep, then keep going into endless depth.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792760/e7abb221543c21e3c8b863d000ac4b85a982258c/ss_e7abb221543c21e3c8b863d000ac4b85a982258c.1920x1080.jpg?t=1798444167",
+      "firstSeen": "2026-12-18T02:46:28.662Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4297460,
+      "name": "Floating Tavern",
+      "description": "Set sail in your very own floating tavern in this swashbuckling FPS with chaotic tavern management. Explore tropical islands, find precious booty, craft booze and cook meals for rowdy pirates. Increase your reputation and upgrade your ship to be the most notorious floating tavern on the high seas!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4297460/fa974807d4793232f5c02c9477ff113feb829995/ss_fa974807d4793232f5c02c9477ff113feb829995.1920x1080.jpg?t=1797990703",
+      "firstSeen": "2026-12-18T02:46:28.662Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5735430,
+      "name": "SLASHER SALE 1000% OFF",
+      "description": "Be a Slasher or a Survivor in a PvP duel to the death! Scramble for power in a frantic real-time chase and then outsmart your enemy in strategic turn-based combat! Face your friends locally, outwit the unstoppable killer CPU, or challenge anyone in Online Lobbies! SMASH - GRAB - SLASH - SURVIVE!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5735430/2086b46093b5c88ec131263bbe854ae95035c5a7/ss_2086b46093b5c88ec131263bbe854ae95035c5a7.1920x1080.jpg?t=1798436467",
+      "firstSeen": "2026-12-18T02:46:28.662Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5853620,
+      "name": "MiniGolfExiste Idle: Neon Mini Golf",
+      "description": "Open a blacklight minigolf venue one hole at a time. Keep it in a small window while you work: your friends play every shot with real ball physics, and you take the putter when you like. 18 holes based on a real UV minigolf in Leiria, Portugal. Yes, Leiria exists.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5853620/c27517abf6ec9b519acf73770dc168bd638201e4/ss_c27517abf6ec9b519acf73770dc168bd638201e4.1920x1080.jpg?t=1798606958",
+      "firstSeen": "2026-12-18T02:46:28.662Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5842330,
+      "name": "Human Resources",
+      "description": "Transferred to the cloning department, you're handed a cloning software and one job: improve productivity by any means necessary.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5842330/4b34bc30ffec240529b02fb8ce299d32dfc390ea/ss_4b34bc30ffec240529b02fb8ce299d32dfc390ea.1920x1080.jpg?t=1798597790",
+      "firstSeen": "2026-12-18T02:46:28.662Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5627230,
+      "name": "Animunch",
+      "description": "Feed hungry animals, unleash huge combos, and outmatch your rivals in a colorful falling-block puzzle battler! Build chain reactions in local or online duels, and follow Pomella and Palta on their quest to feed the animals!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627230/2af02850e1399a03f2dd33c549477730f0732652/ss_2af02850e1399a03f2dd33c549477730f0732652.1920x1080.jpg?t=1797552498",
+      "firstSeen": "2026-12-18T02:46:28.662Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5807230,
+      "name": "Vibe Industries - Vibe Coding Simulator",
+      "description": "An incremental typing game disguised as an AI coding CLI inside your native terminal. Type slop prompts, ship code, run six agents at once and climb from unemployed to CTO.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807230/ea52cc5aa22accf1e9f78a81916cae829bdffc52/ss_ea52cc5aa22accf1e9f78a81916cae829bdffc52.1920x1080.jpg?t=1798379982",
+      "firstSeen": "2026-12-18T02:46:28.662Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 5810390,
+      "name": "Kebab Time Simulator",
+      "description": "A first-person doner shop simulator set in Istanbul, playable solo or in online co-op for up to 4 players. Slice the meat off the spit, build every wrap to the ticket and serve it before patience runs out. Upgrade the kitchen, redecorate, expand the shop and feed the cat at the window.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810390/4301e0d22343b489ef99fcbd756775470eecd7f3/ss_4301e0d22343b489ef99fcbd756775470eecd7f3.1920x1080.jpg?t=1798590706",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5671180,
+      "name": "Fast Food Horizon",
+      "description": "Start with €2,000 and a rented fast food restaurant. Hire a cashier or buy a second fryer? Create your own menu, cook to order, run the drive-thru and deliver meals across town in this open-world restaurant simulator. Play solo or in online co-op with up to 6 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671180/383f2075ff6d2297c0da47af025eb2b04258a6b9/ss_383f2075ff6d2297c0da47af025eb2b04258a6b9.1920x1080.jpg?t=1798396244",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 5849600,
       "name": "Bubble Wrap Processing Facility 23",
@@ -38,15 +164,6 @@
       "score": 8
     },
     {
-      "id": 5810390,
-      "name": "Kebab Time Simulator",
-      "description": "A first-person doner shop simulator set in Istanbul, playable solo or in online co-op for up to 4 players. Slice the meat off the spit, build every wrap to the ticket and serve it before patience runs out. Upgrade the kitchen, redecorate, expand the shop and feed the cat at the window.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810390/4301e0d22343b489ef99fcbd756775470eecd7f3/ss_4301e0d22343b489ef99fcbd756775470eecd7f3.1920x1080.jpg?t=1798584431",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5809930,
       "name": "Desktop: Path of the Slacker",
       "description": "Desktop: Path of the Slacker is a pixel-art loot ARPG that sits on your taskbar while you work or study. One hotkey hides and mutes the game. Pick one of eight classes, collect gear from every monster you slay and take on ever harder maps. A laid-back mix of idle play, loot and deep buildcrafting.",
@@ -56,30 +173,12 @@
       "score": 8
     },
     {
-      "id": 5671180,
-      "name": "Fast Food Horizon",
-      "description": "Start with €2,000 and a rented fast food restaurant. Hire a cashier or buy a second fryer? Create your own menu, cook to order, run the drive-thru and deliver meals across town in this open-world restaurant simulator. Play solo or in online co-op with up to 6 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671180/383f2075ff6d2297c0da47af025eb2b04258a6b9/ss_383f2075ff6d2297c0da47af025eb2b04258a6b9.1920x1080.jpg?t=1798396244",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5412790,
       "name": "DATA",
       "description": "The Ministry of Propaganda and Information hires you. Your job is to sort old cassettes so that they correspond to the state's propaganda, but these cassettes are old and the data is in poor condition. You will have to repair them.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412790/e6418631ecd1b91790e3b4f8a94ffc1c2e62018d/ss_e6418631ecd1b91790e3b4f8a94ffc1c2e62018d.1920x1080.jpg?t=1798393092",
       "firstSeen": "2026-12-17T23:47:59.245Z",
       "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 3993150,
-      "name": "Local Music",
-      "description": "Create musicians, shape rehearsal spaces, and watch a local scene grow its own relationships, songs, influences, arguments, and memories in a handcrafted stop-motion zineworld.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3993150/e4e4bead173274c76007170f5d17ce84fe0db2b4/ss_e4e4bead173274c76007170f5d17ce84fe0db2b4.1920x1080.jpg?t=1798408816",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -191,21 +290,21 @@
       "score": 8
     },
     {
+      "id": 5825210,
+      "name": "PØLES",
+      "description": "Grab a floppy pole and vault over the prison wall. Or into it. Bonk. The wall gets taller, the crocodile gets hungrier, your friends laugh louder. Goofy pole vaulting for 1 to 8 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825210/f722626f39268699f14cee921c6667d419f76e0b/ss_f722626f39268699f14cee921c6667d419f76e0b.1920x1080.jpg?t=1797523425",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
       "id": 5823980,
       "name": "Seven Twelve: Tidy Up! Thai Store",
       "description": "A cozy tidying game where you turn chaos into order in a Thai convenience store. Sort thousands of products, fill the shelves, and put everything in its place. Relax, soak up the tropical atmosphere, and enjoy the satisfaction of a perfectly organized store. Made by Tidy-UP fans for Tidy-UP fans &lt;3",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823980/a23ebf4372a0e0dd950895048b27c5e4f4c30eae/ss_a23ebf4372a0e0dd950895048b27c5e4f4c30eae.1920x1080.jpg?t=1798390534",
       "firstSeen": "2026-12-17T20:27:20.302Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5785870,
-      "name": "Saturn Sucker",
-      "description": "Space pirates hired you to steal Saturn. Mine asteroids, vacuum up resources, upgrade your gear, and automate your operation with drones in this first-person incremental mining game. Start with a single rock. End with an entire planet.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785870/2b86b8a62b1716bc9816341b25b025db8b5a9ed2/ss_2b86b8a62b1716bc9816341b25b025db8b5a9ed2.1920x1080.jpg?t=1798033772",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "incremental",
       "score": 8
     },
     {
@@ -257,7 +356,7 @@
       "id": 5408530,
       "name": "Lithos: Sand to Silicon",
       "description": "Turn sand into processors in this first-person chip fab simulator. Grow crystals, saw wafers, draw masks and run a real cleanroom, then dice, bond and test your chips. Every step follows real semiconductor physics. Hire staff, win contracts, play solo or in co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408530/a997e0cbfb784397a9c9ee5fa58d97eb7fc49487/ss_a997e0cbfb784397a9c9ee5fa58d97eb7fc49487.1920x1080.jpg?t=1797539810",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408530/a997e0cbfb784397a9c9ee5fa58d97eb7fc49487/ss_a997e0cbfb784397a9c9ee5fa58d97eb7fc49487.1920x1080.jpg?t=1798596341",
       "firstSeen": "2026-12-17T20:27:20.302Z",
       "mechanic": "physics",
       "score": 8
@@ -281,12 +380,12 @@
       "score": 8
     },
     {
-      "id": 5825210,
-      "name": "PØLES",
-      "description": "Grab a floppy pole and vault over the prison wall. Or into it. Bonk. The wall gets taller, the crocodile gets hungrier, your friends laugh louder. Goofy pole vaulting for 1 to 8 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825210/f722626f39268699f14cee921c6667d419f76e0b/ss_f722626f39268699f14cee921c6667d419f76e0b.1920x1080.jpg?t=1797523425",
+      "id": 5785870,
+      "name": "Saturn Sucker",
+      "description": "Space pirates hired you to steal Saturn. Mine asteroids, vacuum up resources, upgrade your gear, and automate your operation with drones in this first-person incremental mining game. Start with a single rock. End with an entire planet.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785870/2b86b8a62b1716bc9816341b25b025db8b5a9ed2/ss_2b86b8a62b1716bc9816341b25b025db8b5a9ed2.1920x1080.jpg?t=1798033772",
       "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "party",
+      "mechanic": "incremental",
       "score": 7
     },
     {
@@ -425,24 +524,6 @@
       "score": 8
     },
     {
-      "id": 5801360,
-      "name": "Nightlife Inc.: Roppongi Area",
-      "description": "A nightlife business sim set in Japan. Grow a tiny Roppongi snack bar into an empire, hire and train star hosts, balance the books and outplay rival companies. Start in 1980 or a later decade, solo or with friends online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5801360/1447977194782d6d79a66ffcd25d1387c20c448b/ss_1447977194782d6d79a66ffcd25d1387c20c448b.1920x1080.jpg?t=1798247875",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5791330,
-      "name": "Run the Range",
-      "description": "Run the Range lets you and your friends take over a New Zealand driving range. Work, expand, and evolve the range, raking in profit whilst keeping the golfers happy. Pick up balls and dodge incoming hits from your customers. Delegate the jobs you don't want to do, or buy tools to make them easier!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791330/d2f96c3e77b9a2f685c7ccacd5af2be1ed4f59aa/ss_d2f96c3e77b9a2f685c7ccacd5af2be1ed4f59aa.1920x1080.jpg?t=1798221244",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
       "id": 5773220,
       "name": "Sort Them Otters",
       "description": "Pick a favorite otter from a jumble of toys, hunt for its matches and line them up on the shelf in this cozy first-person sorting game. With 240 designs and no countdown, will you start with the red pandas, the strawberries or the tiny train drivers?",
@@ -459,87 +540,6 @@
       "firstSeen": "2026-12-17T16:00:24.509Z",
       "mechanic": "party",
       "score": 8
-    },
-    {
-      "id": 5562850,
-      "name": "There Be Treasure",
-      "description": "YARRR!!! Find your fortune on Treasure Isle in this loot-smashing incremental adventure! Locate, dig up and break open buried chests to plunder the PIRATE BOOTY within! Gather GUNS and RUM and CRABS to hoard even more TREASURE! Become the RICHEST. PIRATE. EVER! THERE BE TREASURE!!!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562850/c1e548d08309b9897ba97c3fc22fc9b347f63081/ss_c1e548d08309b9897ba97c3fc22fc9b347f63081.1920x1080.jpg?t=1798195318",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5391040,
-      "name": "RIHTIM: Istanbul Kiosk Simulator",
-      "description": "Run a tiny kiosk on Istanbul’s Kadıköy waterfront in 2008. Stock the shelves and set your prices before the ferry docks. Sell papers, top up transit cards, press tost and count out change. Will you hire help or open a second window before the next rush?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391040/5d0e5d87064d922f76b68f672def7255e9465f2a/ss_5d0e5d87064d922f76b68f672def7255e9465f2a.1920x1080.jpg?t=1798290744",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5038950,
-      "name": "PICKRIFT",
-      "description": "Steer your pickaxe through 50 planets, unleash pulses, rift storms and starfall, and defeat the guardians of the deep. Collect 100 pickaxes, hatch companions, expand your star harbor and factory – and prestige to come back stronger every time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5038950/a41233fa83ee3f407f699de091b4b5187352920f/ss_a41233fa83ee3f407f699de091b4b5187352920f.1920x1080.jpg?t=1797508654",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 2321750,
-      "name": "FESTIVAL CLEANUP SIMULATOR",
-      "description": "The festival is over, two million pieces of trash are left behind. Grab, rake, shovel and vacuum your way across a huge festival ground, cash in deposit cups, buy better tools and vehicles, unlock new areas and watch the grass grow back. A cozy first-person cleanup incremental.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321750/8b9490a7c1fa714b62200244f13c4864509058e2/ss_8b9490a7c1fa714b62200244f13c4864509058e2.1920x1080.jpg?t=1798064315",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4559690,
-      "name": "Uprising: Toys for Oppressors",
-      "description": "As an awakened &quot;toy&quot; with no memory and a newfound purpose, manage an autonomous nightclub to recruit allies, dodge corporate suspicion, and orchestrate a city-wide revolution against the very people who built you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4559690/25c4d7f758c3bc4230f692b9694c88af31e346ca/ss_25c4d7f758c3bc4230f692b9694c88af31e346ca.1920x1080.jpg?t=1797509414",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5837510,
-      "name": "Mud to Gold",
-      "description": "Blast away mud with a pressure washer and uncover 229 treasures in this cozy incremental game. Crack open geodes, pop the clasps on antique lockets and spend your earnings on better nozzles. Fill your museum one tray at a time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837510/ca23b86b5d8f3df0f71f33daff4490b926b139d5/ss_ca23b86b5d8f3df0f71f33daff4490b926b139d5.1920x1080.jpg?t=1798377869",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5794350,
-      "name": "The Street Remembers",
-      "description": "An online party game made of street games. Roll the dice on the board and play a minigame after every round. 1–8 players, solo or in teams.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794350/afcc69ad960584bfb275c43a9dc6896d1835ee3f/ss_afcc69ad960584bfb275c43a9dc6896d1835ee3f.1920x1080.jpg?t=1798411128",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5779960,
-      "name": "Beneath the Surface",
-      "description": "Start with a clownfish and build an underwater garden of your own. Discover 120 marine species, name and feed your favorites, and capture them in photos. In Windows desktop mode, watch them swim behind your desktop icons.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5779960/183090fa2be36932d74837dc495afaabe240eab3/ss_183090fa2be36932d74837dc495afaabe240eab3.1920x1080.jpg?t=1797513772",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5745460,
-      "name": "Doodle Ahead",
-      "description": "The line you draw is the road. A pencil-and-paper runner where the ground ahead doesn't exist until you sketch it: four shapes, about a second to choose, no undo. Run solo, share one keyboard, or take the page online with up to three friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5745460/017b72363d23e5aa5ed3036d7f5c7611ddee66c6/ss_017b72363d23e5aa5ed3036d7f5c7611ddee66c6.1920x1080.jpg?t=1798374210",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "party",
-      "score": 6
     }
   ]
 }
