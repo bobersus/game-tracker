@@ -1,6 +1,78 @@
 {
-  "checkedAt": "2026-12-29T18:54:41.650Z",
+  "checkedAt": "2026-12-30T00:20:55.891Z",
   "games": [
+    {
+      "id": 5849600,
+      "name": "Bubble Wrap Processing Facility 23",
+      "description": "Pop 5 kilometers of bubble wrap. Start with your finger, upgrade to hammers and rollers, drink a lot of coffee, then drive giant popping machines. Play solo or with up to 3 coworkers in online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849600/abdbfc5c2d519f2580be1e5a27a0b7f58d7add41/ss_abdbfc5c2d519f2580be1e5a27a0b7f58d7add41.1920x1080.jpg?t=1797910275",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5848360,
+      "name": "Build Rome In A Day",
+      "description": "Build an 88,640-brick Colosseum in this first-person construction game. Scoop clay and lay your first bricks by hand, then put waterwheels, ox carts, and catapults to work. Play solo or in online co-op for up to 8 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5848360/0ae6c6b458f28e9829c7ea46eef269c5f2607411/ss_0ae6c6b458f28e9829c7ea46eef269c5f2607411.1920x1080.jpg?t=1797541593",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5847590,
+      "name": "The Other Window",
+      "description": "A little life beside yours: a pixel-art home that sits in a corner of your screen or along its edge while you work. Eight homes on your own clock under a real sky, each with weather of its own. A cat to name, rare moments to catch, little things to find, and music that is never the same twice.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5847590/ad408f0643271452b7db5109d4f1e1d273088f90/ss_ad408f0643271452b7db5109d4f1e1d273088f90.1920x1080.jpg?t=1797977708",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5828310,
+      "name": "Tiny Aquarium",
+      "description": "A borderless 3D transparent aquarium on your desktop. Click anywhere inside to feed, collect and breed 51 marine &amp; freshwater fish, unlock 6 habitats, and decorate custom-shaped mixed tanks with lights, pumps, and swaying plants—earning coins online &amp; offline.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5828310/451ef472ea5afd3765f05a2001ac0d282e09b059/ss_451ef472ea5afd3765f05a2001ac0d282e09b059.1920x1080.jpg?t=1797550333",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5810390,
+      "name": "Kebab Time Simulator",
+      "description": "A first-person doner shop simulator set in Istanbul, playable solo or in online co-op for up to 4 players. Slice the meat off the spit, build every wrap to the ticket and serve it before patience runs out. Upgrade the kitchen, redecorate, expand the shop and feed the cat at the window.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810390/4301e0d22343b489ef99fcbd756775470eecd7f3/ss_4301e0d22343b489ef99fcbd756775470eecd7f3.1920x1080.jpg?t=1798584431",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5809930,
+      "name": "Desktop: Path of the Slacker",
+      "description": "Desktop: Path of the Slacker is a pixel-art loot ARPG that sits on your taskbar while you work or study. One hotkey hides and mutes the game. Pick one of eight classes, collect gear from every monster you slay and take on ever harder maps. A laid-back mix of idle play, loot and deep buildcrafting.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5809930/d20d56f8854f2efabda2ed88d6886ed59191dac8/ss_d20d56f8854f2efabda2ed88d6886ed59191dac8.1920x1080.jpg?t=1798566299",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5671180,
+      "name": "Fast Food Horizon",
+      "description": "Start with €2,000 and a rented fast food restaurant. Hire a cashier or buy a second fryer? Create your own menu, cook to order, run the drive-thru and deliver meals across town in this open-world restaurant simulator. Play solo or in online co-op with up to 6 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671180/383f2075ff6d2297c0da47af025eb2b04258a6b9/ss_383f2075ff6d2297c0da47af025eb2b04258a6b9.1920x1080.jpg?t=1798396244",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5412790,
+      "name": "DATA",
+      "description": "The Ministry of Propaganda and Information hires you. Your job is to sort old cassettes so that they correspond to the state's propaganda, but these cassettes are old and the data is in poor condition. You will have to repair them.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412790/e6418631ecd1b91790e3b4f8a94ffc1c2e62018d/ss_e6418631ecd1b91790e3b4f8a94ffc1c2e62018d.1920x1080.jpg?t=1798393092",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "physics",
+      "score": 8
+    },
     {
       "id": 3993150,
       "name": "Local Music",
@@ -11,12 +83,30 @@
       "score": 8
     },
     {
-      "id": 4855610,
-      "name": "Bee Team",
-      "description": "Welcome to the Bee Team! Cooperate with friends on this chaotic, zany &quot;Bee Farm&quot; to gather as much honey as possible. Defend your hives from animals, floods, and other mysterious occult forces. Develop your farm with new equipment, specialized queen bees, and power ups. Gather your team, good luck!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4855610/7852861d0ac5edd393897901f9d7e6a86f7b64a9/ss_7852861d0ac5edd393897901f9d7e6a86f7b64a9.1920x1080.jpg?t=1797513841",
+      "id": 5821140,
+      "name": "Fee to Flee",
+      "description": "Aliens have destroyed every motorway exit but one : your toll. 69 million people need to get through, and every one of them pays. A black and white clicker : lift the barriers, open lanes and clear the biggest traffic jam in history.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5821140/695ebdfc1b178d4a6e55192310c7457a0c2f1366/ss_695ebdfc1b178d4a6e55192310c7457a0c2f1366.1920x1080.jpg?t=1798562341",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5814720,
+      "name": "PEEKSHOT",
+      "description": "PEEKSHOT is a fast-paced online party FPS for 2-4 players. Everyone is invisible, but you can see what your opponents see. Figure out where they are, line up your shot, and take them out before they find you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814720/ade4cde223c90c42276b52fc85256b33e96e029d/ss_ade4cde223c90c42276b52fc85256b33e96e029d.1920x1080.jpg?t=1797552315",
       "firstSeen": "2026-12-17T23:47:59.245Z",
       "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5797620,
+      "name": "GearBash",
+      "description": "Grab a hammer, jump on a trampoline and bash your friends off the arena! GearBash is a chaotic physics party brawler for up to 4 players. Play online or against bots, free-for-all or 2v2, across wild mini-games full of lava, water and flying robots.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797620/a0ae3af1ab8591bb0ac68b796ba703a8d25833d1/ss_a0ae3af1ab8591bb0ac68b796ba703a8d25833d1.1920x1080.jpg?t=1797794979",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "physics",
       "score": 6
     },
     {
@@ -101,28 +191,10 @@
       "score": 8
     },
     {
-      "id": 5825210,
-      "name": "PØLES",
-      "description": "Grab a floppy pole and vault over the prison wall. Or into it. Bonk. The wall gets taller, the crocodile gets hungrier, your friends laugh louder. Goofy pole vaulting for 1 to 8 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825210/f722626f39268699f14cee921c6667d419f76e0b/ss_f722626f39268699f14cee921c6667d419f76e0b.1920x1080.jpg?t=1797523425",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
       "id": 5823980,
       "name": "Seven Twelve: Tidy Up! Thai Store",
       "description": "A cozy tidying game where you turn chaos into order in a Thai convenience store. Sort thousands of products, fill the shelves, and put everything in its place. Relax, soak up the tropical atmosphere, and enjoy the satisfaction of a perfectly organized store. Made by Tidy-UP fans for Tidy-UP fans &lt;3",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823980/a23ebf4372a0e0dd950895048b27c5e4f4c30eae/ss_a23ebf4372a0e0dd950895048b27c5e4f4c30eae.1920x1080.jpg?t=1798390534",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5815750,
-      "name": "SNOW DAYS OFF",
-      "description": "Grandpa left you a pickup and a little red shovel. Dig out driveways, send snow flying with a blower and earn three stars for tidy edges. In this cozy first-person snow clearing game, even a lost mitten can help you pack more gear.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5815750/fa1b5be27109f28f451f7d3a0a2a0e1d083c6e34/ss_fa1b5be27109f28f451f7d3a0a2a0e1d083c6e34.1920x1080.jpg?t=1797621950",
       "firstSeen": "2026-12-17T20:27:20.302Z",
       "mechanic": "simulator",
       "score": 8
@@ -203,10 +275,19 @@
       "id": 2987210,
       "name": "Byte Beasts",
       "description": "Byte Beasts is an idle creature collecting adventure designed to sit at the bottom of your screen, allowing you to work and play while raising your beasts. Every keystroke and mouse click fuels your adventure!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987210/de220ef39cffe9ed2265d0829002c03053e9f327/ss_de220ef39cffe9ed2265d0829002c03053e9f327.1920x1080.jpg?t=1798441499",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987210/de220ef39cffe9ed2265d0829002c03053e9f327/ss_de220ef39cffe9ed2265d0829002c03053e9f327.1920x1080.jpg?t=1798585082",
       "firstSeen": "2026-12-17T20:27:20.302Z",
       "mechanic": "physics",
       "score": 8
+    },
+    {
+      "id": 5825210,
+      "name": "PØLES",
+      "description": "Grab a floppy pole and vault over the prison wall. Or into it. Bonk. The wall gets taller, the crocodile gets hungrier, your friends laugh louder. Goofy pole vaulting for 1 to 8 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825210/f722626f39268699f14cee921c6667d419f76e0b/ss_f722626f39268699f14cee921c6667d419f76e0b.1920x1080.jpg?t=1797523425",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "party",
+      "score": 7
     },
     {
       "id": 5839540,
@@ -459,87 +540,6 @@
       "firstSeen": "2026-12-17T16:00:24.509Z",
       "mechanic": "party",
       "score": 6
-    },
-    {
-      "id": 5686490,
-      "name": "profiteer simulator",
-      "description": "A business simulation game. Complete resource collection, management, and trading through mouse clicks and keyboard shortcuts. Hone your skills and optimize your strategies to improve resource acquisition efficiency, and take on the challenge of earning the most money within a time limit.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686490/9c63a72588e36b8e7bcbfb88f286bc16347e1090/ss_9c63a72588e36b8e7bcbfb88f286bc16347e1090.1920x1080.jpg?t=1797731718",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5662150,
-      "name": "Increblade",
-      "description": "An idle arena brawler with spinning tops. Build tops from 81 parts, fuse elements and knock rivals out of the bowl. Beat 22 team captains to win their crests and their signature moves, duel other clubs and fight your way to the World Cup Final. Your tops keep earning while you're away.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662150/a2a6d5b91ee569e75524de76d7d4714e8984d34b/ss_a2a6d5b91ee569e75524de76d7d4714e8984d34b.1920x1080.jpg?t=1798451022",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5555980,
-      "name": "Ham On Air",
-      "description": "See that swirl of blue beneath the hamster's paws? Find it on the painting! Ham on Air is a hide-and-seek party game on a masterpiece. Go live as a hamster and play minigames for sunflower seeds, or be the seeker and spot your friends by matching brushstrokes in their streams.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555980/f8728696ed8b91fae04a7aff6eff1bb26c17323f/ss_f8728696ed8b91fae04a7aff6eff1bb26c17323f.1920x1080.jpg?t=1797899123",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5283640,
-      "name": "Maverick Combat",
-      "description": "Flightless birds have found their way to rule the skies through airplanes. Pilot armed aircraft in intense aerial battles, face off against enemies, and engage in local PvP or cooperative matches.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283640/5bb5e64b0945f2c2825d4c2c3b023885e84b126d/ss_5bb5e64b0945f2c2825d4c2c3b023885e84b126d.1920x1080.jpg?t=1797511542",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 4907490,
-      "name": "Maya's Desk: Study Companion",
-      "description": "An anime-theme companion game that shares your desk with Maya, a classmate who helps your day-to-day feel less empty with cozy music, small chitchats, and minigames. Stay on focused with Pomodoro timer, To-Do list, as well as customizable reminders as you spend your time together.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4907490/666ceebef6831b4b75c1bb2a265e5f90078e9fd0/ss_666ceebef6831b4b75c1bb2a265e5f90078e9fd0.1920x1080.jpg?t=1798239237",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 3509520,
-      "name": "Island at Work",
-      "description": "A cozy idle island that lives in a corner of your desktop. Villagers fish, chop and build on their own while you work; you choose what to build, where, and who moves in. Seven islands, 130 fish, 100 achievements and hundreds of hours of growth, with no resets.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509520/36fe7ed97c30d0debf0a2e8b6bd9087324b522c6/ss_36fe7ed97c30d0debf0a2e8b6bd9087324b522c6.1920x1080.jpg?t=1798056970",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 3847930,
-      "name": "\"Did You Submit a Ticket?\" Simulator",
-      "description": "Welcome to your new job. HelpDesk OS is a corporate IT support simulator where you battle frustrated coworkers using logic, dialogue, and weaponized company policy. Drain their willpower, manage their rage, and survive your 9-to-5 shift without HR firing you. Have you tried turning it off and on?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3847930/a9142390b80c23f6e23887f611ea06a056fbe2cf/ss_a9142390b80c23f6e23887f611ea06a056fbe2cf.1920x1080.jpg?t=1797875944",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5831270,
-      "name": "Sort Slimes Together",
-      "description": "Catch, bottle and ship jiggly slimes as chubby CRT-headed robots in a candy-colored co-op factory for 1–4 players. Mix new colors by hand, toss bottles into the delivery hole before the whistle, and teach cute helper bots to keep the orders flowing while the slimes merge, multiply and escape.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831270/b3eac27bcbad696abc5d2b3e6dd5cc8856267bff/ss_b3eac27bcbad696abc5d2b3e6dd5cc8856267bff.1920x1080.jpg?t=1797500743",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "incremental",
-      "score": 10
-    },
-    {
-      "id": 5830590,
-      "name": "Pogo Parkour Together",
-      "description": "Four friends, four pogo sticks, one ridiculous tower to the Moon. Bounce through 9 eras of history in online co-op, launch off each other's heads, dodge swinging axes, wrecking balls and lightning, and try not to scream when one bad jump drops you three centuries.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830590/cb4166153ec52f52c5fb86c4c3e6189bd967d1a3/ss_cb4166153ec52f52c5fb86c4c3e6189bd967d1a3.1920x1080.jpg?t=1797500731",
-      "firstSeen": "2026-12-17T09:35:12.635Z",
-      "mechanic": "party",
-      "score": 10
     }
   ]
 }
