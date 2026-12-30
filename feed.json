@@ -1,6 +1,114 @@
 {
-  "checkedAt": "2026-12-30T06:51:27.121Z",
+  "checkedAt": "2026-12-30T14:45:17.944Z",
   "games": [
+    {
+      "id": 5847010,
+      "name": "Go Ups!",
+      "description": "A 1930s cartoon climbing race for 1–4 players on one screen. Bonk rivals with your hammer, outrun the rising ink and grab the summit flag first – or team up for a co-op campaign across 20 sneezing mountains, each crowned by a grumpy boss. Bots fill the empty seats.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5847010/f48be2c26426b0c6f25700637b5a459941831799/ss_f48be2c26426b0c6f25700637b5a459941831799.1920x1080.jpg?t=1797571468",
+      "firstSeen": "2026-12-18T08:52:24.439Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5712100,
+      "name": "The Mitten Heist",
+      "description": "Dig, trap and sneak as Shkriabka, the little scratching mouse from the Ukrainian folk tale The Mitten. Burrow through 15 hand-designed underground levels wrapped round four-sided floors, outwit wolves, foxes and boars, and win back the museum's stolen pysanky from Pan Kotsky's vault.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5712100/569a96303b293e967e9e835f11c73e2f69d75ce0/ss_569a96303b293e967e9e835f11c73e2f69d75ce0.1920x1080.jpg?t=1797916198",
+      "firstSeen": "2026-12-18T08:52:24.439Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5684810,
+      "name": "Flex Life Simulator",
+      "description": "You just got laid off, and rent is due on the 15th. Haul bricks, carry soup up 18 floors, grill at the night market, spot fakes with a magnifying glass, or shoot trashy CEO dramas in a pop-up paper city. When the boss who fired you texts at midnight, send him a quote.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684810/3457df3720cbeecdf5794b33e6b7c232b96c2bf8/ss_3457df3720cbeecdf5794b33e6b7c232b96c2bf8.1920x1080.jpg?t=1798365693",
+      "firstSeen": "2026-12-18T08:52:24.439Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5616100,
+      "name": "如厕模拟器：纸有一卷",
+      "description": "A multiplayer first-person restroom party game! You gotta poop. Like, NOW. Find an empty stall, take a dump, and wipe your butt. Easy, right? Until someone chucks poop at you or kicks down your stall door and yanks you off the toilet. Or... why not be that guy?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616100/6af306bc917545fd9993c12bb9a67bcc750ea14a/ss_6af306bc917545fd9993c12bb9a67bcc750ea14a.1920x1080.jpg?t=1798623623",
+      "firstSeen": "2026-12-18T08:52:24.439Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5278130,
+      "name": "Simmer Deck",
+      "description": "Brew up your own perfect stew! Simmer Deck is a pixel-art roguelike deckbuilder — collect ingredients, equip powerful cooking relics, and use items wisely to face ever-tougher culinary challenges.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278130/525163a7aacad1e6016d2f9153d3b15de2908ac5/ss_525163a7aacad1e6016d2f9153d3b15de2908ac5.1920x1080.jpg?t=1797951644",
+      "firstSeen": "2026-12-18T08:52:24.439Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 3475350,
+      "name": "Pixelchad Adventures",
+      "description": "A torch-lit retro dungeon crawler. Explore 16 mazes across three acts, roll a D20 on every chest, swear an oath and grow your hero through a 45-skill tree, and face three bosses: from top-down pixel-art dungeons to a first-person descent into the Lava Layer.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3475350/cac9f74f74f22eece43774b2b38a32bce81dc440/ss_cac9f74f74f22eece43774b2b38a32bce81dc440.1920x1080.jpg?t=1797579781",
+      "firstSeen": "2026-12-18T08:52:24.439Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 3418700,
+      "name": "极光树屋",
+      "description": "Extreme weather threatens their home. Storms, cold snaps, and droughts drain resources. Small but stubborn, they gather resources, build shelters, and upgrade skills to survive and save their home. Small Animals × Extreme Weather × Home Defense One land. One storm. One home that won't yield.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3418700/1d0f3d40df6d7bb5dda8fe33b46188fd2369e4aa/ss_1d0f3d40df6d7bb5dda8fe33b46188fd2369e4aa.1920x1080.jpg?t=1797578998",
+      "firstSeen": "2026-12-18T08:52:24.439Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5852330,
+      "name": "Keep Smiling",
+      "description": "Join a deadly 80s TV game show for up to 8 players. Push, grab and trick your way through short mini games and keep smiling for the cameras. Losers sometimes die on air, but the cameras keep rolling. In the commercial break the lights go out and the show goes on backstage in the dark.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5852330/8c1ad37f73a86360cc80e92f0a300ec3b287e5be/ss_8c1ad37f73a86360cc80e92f0a300ec3b287e5be.1920x1080.jpg?t=1797581152",
+      "firstSeen": "2026-12-18T08:52:24.439Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5490140,
+      "name": "RichBash",
+      "description": "RichBash is a multiplayer 3D party board game that combines classic dice-and-property gameplay with strategic abilities and unexpected twists. Roll the dice, build your fortune, outsmart your friends, and make every match a new story.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5490140/4a72361897b90c608fe994071a5e7cd78a587c28/ss_4a72361897b90c608fe994071a5e7cd78a587c28.1920x1080.jpg?t=1797583213",
+      "firstSeen": "2026-12-18T08:52:24.439Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5851650,
+      "name": "Freehand Golf",
+      "description": "Golf with your friends, swung with your own hand. Draw the club back with your mouse and sweep it through: real ball physics, no power bars. Play online with up to six across 27 courses, sabotage each other with ridiculous perks, build your own holes, or chase the Championship in Story Mode.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5851650/7c3148b66e2993931906e9a9774a8b6afc2960a6/ss_7c3148b66e2993931906e9a9774a8b6afc2960a6.1920x1080.jpg?t=1797576928",
+      "firstSeen": "2026-12-18T08:52:24.439Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5694810,
+      "name": "Idle Ignition",
+      "description": "An idle engine-revving game in chunky pixel art. Hold the throttle, let go at the redline for perfect revs and shifts, bolt on upgrades and weigh down the pedal so it runs without you. Then blow it apart and evolve it: 17 engines, from a rusty steam engine to an impossible cosmic one.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5694810/8d5f630f0dc72665f9f36156167e1175468b1e74/ss_8d5f630f0dc72665f9f36156167e1175468b1e74.1920x1080.jpg?t=1797583287",
+      "firstSeen": "2026-12-18T08:52:24.439Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5692580,
+      "name": "Guilty, Your Honor?",
+      "description": "You're a new judge at the Nuri District Court with ten cases a day. Compare indictments, CCTV stills, forensic reports and warrants, find what doesn't add up, and decide guilty or not guilty with your gavel. Rent is due, your family gets sick, and sometimes there's an envelope on your desk.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692580/6775e2d610e633600295d970b41dea108038cce3/ss_6775e2d610e633600295d970b41dea108038cce3.1920x1080.jpg?t=1797798614",
+      "firstSeen": "2026-12-18T08:52:24.439Z",
+      "mechanic": "physics",
+      "score": 6
+    },
     {
       "id": 5824800,
       "name": "Fleece Lightning",
@@ -113,7 +221,7 @@
       "id": 5810390,
       "name": "Kebab Time Simulator",
       "description": "A first-person doner shop simulator set in Istanbul, playable solo or in online co-op for up to 4 players. Slice the meat off the spit, build every wrap to the ticket and serve it before patience runs out. Upgrade the kitchen, redecorate, expand the shop and feed the cat at the window.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810390/4301e0d22343b489ef99fcbd756775470eecd7f3/ss_4301e0d22343b489ef99fcbd756775470eecd7f3.1920x1080.jpg?t=1798590706",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810390/4301e0d22343b489ef99fcbd756775470eecd7f3/ss_4301e0d22343b489ef99fcbd756775470eecd7f3.1920x1080.jpg?t=1798640501",
       "firstSeen": "2026-12-17T23:47:59.245Z",
       "mechanic": "party",
       "score": 10
@@ -290,15 +398,6 @@
       "score": 8
     },
     {
-      "id": 5825210,
-      "name": "PØLES",
-      "description": "Grab a floppy pole and vault over the prison wall. Or into it. Bonk. The wall gets taller, the crocodile gets hungrier, your friends laugh louder. Goofy pole vaulting for 1 to 8 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825210/f722626f39268699f14cee921c6667d419f76e0b/ss_f722626f39268699f14cee921c6667d419f76e0b.1920x1080.jpg?t=1797523425",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
       "id": 5823980,
       "name": "Seven Twelve: Tidy Up! Thai Store",
       "description": "A cozy tidying game where you turn chaos into order in a Thai convenience store. Sort thousands of products, fill the shelves, and put everything in its place. Relax, soak up the tropical atmosphere, and enjoy the satisfaction of a perfectly organized store. Made by Tidy-UP fans for Tidy-UP fans &lt;3",
@@ -380,6 +479,15 @@
       "score": 8
     },
     {
+      "id": 5825210,
+      "name": "PØLES",
+      "description": "Grab a floppy pole and vault over the prison wall. Or into it. Bonk. The wall gets taller, the crocodile gets hungrier, your friends laugh louder. Goofy pole vaulting for 1 to 8 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825210/f722626f39268699f14cee921c6667d419f76e0b/ss_f722626f39268699f14cee921c6667d419f76e0b.1920x1080.jpg?t=1797523425",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
       "id": 5785870,
       "name": "Saturn Sucker",
       "description": "Space pirates hired you to steal Saturn. Mine asteroids, vacuum up resources, upgrade your gear, and automate your operation with drones in this first-person incremental mining game. Start with a single rock. End with an entire planet.",
@@ -404,15 +512,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831020/26ebc19cf0a0e50c269c7c1680458be7ff8aac02/ss_26ebc19cf0a0e50c269c7c1680458be7ff8aac02.1920x1080.jpg?t=1798471451",
       "firstSeen": "2026-12-17T20:27:20.302Z",
       "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5820230,
-      "name": "DRIFTKIN",
-      "description": "A tiny civilization lives in a corner of your screen. Guide one human lineage from the stone age to a posthuman future: evolve its body, choose its technologies, survive disasters and decide who your people become. A retro PC-98 idle game that lives only while it is open.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5820230/4cc091912ab7e341928f17eda1ee2559e5348afb/ss_4cc091912ab7e341928f17eda1ee2559e5348afb.1920x1080.jpg?t=1797537172",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "physics",
       "score": 6
     },
     {
@@ -441,105 +540,6 @@
       "firstSeen": "2026-12-17T20:27:20.302Z",
       "mechanic": "incremental",
       "score": 5
-    },
-    {
-      "id": 5597660,
-      "name": "Me is What?",
-      "description": "Everyone can see your picture except you. Spin the bottle, follow the clues and race the clock in this multiplayer guessing party game. Play Classic with 4–10 players or go endless with 2–3, guess 300 pictures, and unlock new looks as you play.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597660/7f9de5a20169c9ee466dd8f57d4f40ca2ab5080e/ss_7f9de5a20169c9ee466dd8f57d4f40ca2ab5080e.1920x1080.jpg?t=1797517690",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5843300,
-      "name": "Spellbuddies",
-      "description": "Hatch a buddy, build a deck of spells that cast themselves, and dodge the horde in this fantasy survival game for 1–4 players. Train your buddy to fetch treasure while you rally your squad for the boss waiting at the eight-minute mark.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843300/d4a6926ffdfc0859185dc33caf7d3e128f29456b/ss_d4a6926ffdfc0859185dc33caf7d3e128f29456b.1920x1080.jpg?t=1797702648",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5840880,
-      "name": "Derby Day",
-      "description": "Ride the race, run the yard. A pixel-art horse racing and stable game: save ground on the bends, sit in behind, keep your sprint for the straight and come past them late. Then go home to train, trade and breed your way from a county fair to the Derby.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840880/8087316ba90d96866d5b7521f7acac4cacb81197/ss_8087316ba90d96866d5b7521f7acac4cacb81197.1920x1080.jpg?t=1797719760",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5838030,
-      "name": "Scrap to Scale: Recycling Factory Simulator",
-      "description": "Run a recycling factory in this first-person simulator. Sort waste, build conveyor lines and automate tasks with drones. Load your van and drive across the city to deliver orders and salvage parts for new machine blueprints.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838030/f395dfb6cfa984fb5b483bbfbed89a6015d9caaa/ss_f395dfb6cfa984fb5b483bbfbed89a6015d9caaa.1920x1080.jpg?t=1798539810",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5837130,
-      "name": "Pick & Loot",
-      "description": "A loot-driven fantasy incremental game where you pick locks, steal valuables, pack a limited backpack and extract before you get caught. Sell, equip, upgrade, recruit thieves and unlock richer locations as your guild reputation grows",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837130/ca0e297890bedd48834ecc1298c5257bf4760438/ss_ca0e297890bedd48834ecc1298c5257bf4760438.1920x1080.jpg?t=1798025661",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5836100,
-      "name": "Kaiju Eats the Planet",
-      "description": "Take a bite out of a skyscraper. Absorb the rubble and grow from 100 meters to 10 kilometers on a tiny voxel planet. Evolve stronger jaws, blast through city blocks, and raise a brood of hungry hatchlings. Your last meal? The planet itself.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836100/84f05bb11cba7c997c0fb4b5c18460de5a479a01/ss_84f05bb11cba7c997c0fb4b5c18460de5a479a01.1920x1080.jpg?t=1798520330",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5834310,
-      "name": "Fly Fishing Adventure",
-      "description": "Fly Fishing Adventure is a calm, true-to-life fly fishing game. Read the water, tie your own flies and cast to rising trout and grayling on seven waters, from a stocked beginner's river to a still lake and the mountain river where the huchen hunts. Then drive home to the cabin and go again.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5834310/e426739238e66589cb5b0333de962bfdc88af140/ss_e426739238e66589cb5b0333de962bfdc88af140.1920x1080.jpg?t=1798534010",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5830090,
-      "name": "Candy Factory",
-      "description": "Build a cozy candy factory, one tap at a time. Collect candies with unique bonuses, pair them with recipes, and put Candybot to work. Chase rare hits during a Sugar Rush or let the machines hum along while you’re away.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830090/b42fdd034e8ab272846138f3272fbb9cabf3d2c6/ss_b42fdd034e8ab272846138f3272fbb9cabf3d2c6.1920x1080.jpg?t=1798335935",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5819680,
-      "name": "Wayfellow",
-      "description": "A quiet isometric puzzle journey. Push crates and crystals through rooms of earth, water, fire and air, and find four animal friends who each change the rules: a cat, an otter, a beetle and a crane. Every move can be undone; every room has one idea to find.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5819680/597a70fcfef5262dfb01be8823fa437037c1483c/ss_597a70fcfef5262dfb01be8823fa437037c1483c.1920x1080.jpg?t=1797979899",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5773220,
-      "name": "Sort Them Otters",
-      "description": "Pick a favorite otter from a jumble of toys, hunt for its matches and line them up on the shelf in this cozy first-person sorting game. With 240 designs and no countdown, will you start with the red pandas, the strawberries or the tiny train drivers?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773220/5028f27973ee18ebbd5ea0d1048dd14b945d6403/ss_5028f27973ee18ebbd5ea0d1048dd14b945d6403.1920x1080.jpg?t=1797521548",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5614610,
-      "name": "The Bell Guy",
-      "description": "The Bell Guy is a 2-6 player game of hide-and-seek but the Hunter wears a bell on his leg! As a Runner, coordinate with teammates to find clues, grab skills, and unlock escape doors. Survive together, or betray them to save yourself! Or play as the Hunter and catch them all!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614610/63c63678337a6900298435838888d0fdf08c8d0e/ss_63c63678337a6900298435838888d0fdf08c8d0e.1920x1080.jpg?t=1797646822",
-      "firstSeen": "2026-12-17T16:00:24.509Z",
-      "mechanic": "party",
-      "score": 8
     }
   ]
 }
