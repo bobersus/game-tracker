@@ -1,6 +1,105 @@
 {
-  "checkedAt": "2026-12-30T14:45:17.944Z",
+  "checkedAt": "2026-12-30T20:55:29.683Z",
   "games": [
+    {
+      "id": 5771980,
+      "name": "Stoneway",
+      "description": "Pick up your pickaxe and dig a 400-metre tunnel to the village on the far side of the mountain. Start with a bucket and a crusher. Sell the gravel to buy better tools and let conveyor belts do the hauling. Play solo or team up online with friends (1–4 players).",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771980/7503d3a998a3942ce671ccb01509dabe3ecdb90d/ss_7503d3a998a3942ce671ccb01509dabe3ecdb90d.1920x1080.jpg?t=1798624677",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5650020,
+      "name": "Bad Deal",
+      "description": "A 4-8 player online party game of bluffing and betrayal. You're drowning in debt, and the only way out is the rich folks' game night. Haggle, lie, pass the bomb, wall off your rival's path. After 20+ table and skill games, only one player walks away debt-free.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650020/f2ec74853e7bcc7bdf434cb2c6678c474f707ad2/ss_f2ec74853e7bcc7bdf434cb2c6678c474f707ad2.1920x1080.jpg?t=1797952602",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5617480,
+      "name": "Snuggle Meats Co.",
+      "description": "A cute, very dark first-person incremental shooter. Shoot fluffy lab-grown animals, vacuum them up, feed the grinders and automate your slaughterhouse in orbit with conveyor belts, packers and turrets to feed eight billion starving Earthlings. Then Mama Bear drops out of the vents.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617480/fff51f77de95319cbf38f9656e4ee8c4feefdff4/ss_fff51f77de95319cbf38f9656e4ee8c4feefdff4.1920x1080.jpg?t=1798457671",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5568060,
+      "name": "Mystery Box Tycoon",
+      "description": "Crack open mystery parcels and aim for weak spots on tougher crates. Hunt for rare finds, repair worn toys, fill your album, and complete collector sets. Haggle with collectors and trade stamps for special deliveries as you restore a cozy shop for opening night. The duck can stay.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568060/806aed6ae4e3bfab3022f211330ab28b0347b050/ss_806aed6ae4e3bfab3022f211330ab28b0347b050.1920x1080.jpg?t=1798467900",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5445350,
+      "name": "Diver Cleaning Simulator",
+      "description": "Dive beneath the ships of a working harbour and scrape away years of barnacles, mussels and weed. Run your own small support boat, take jobs on your phone, sell what you collect and upgrade your kit - by day, by lamplight at night, and through whatever weather rolls in.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445350/7fe8c674fa71edc28536aa20e621b514c2fd45ce/ss_7fe8c674fa71edc28536aa20e621b514c2fd45ce.1920x1080.jpg?t=1797600495",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4263080,
+      "name": "Power Idle",
+      "description": "Big numbers. Bigger power. An incremental clicker where every click matters and every upgrade pushes your power to absurd levels.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4263080/3ac3e12c18c966903abbe2a4ffc92de254654afb/ss_3ac3e12c18c966903abbe2a4ffc92de254654afb.1920x1080.jpg?t=1797591586",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 3955200,
+      "name": "ATTAQ Arcade Collection",
+      "description": "A collection of complete, punchy games packed inside a tactile desktop launcher. You start at an old computer, with floppy disks scattered across the table. Pick one up, drag it into the drive, and boot the game. A tiny ritual before jumping into another world.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3955200/a5a1ac66f829d328febc3269a105375900055160/ss_a5a1ac66f829d328febc3269a105375900055160.1920x1080.jpg?t=1797601848",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5419950,
+      "name": "Apartment Chaos",
+      "description": "A social deduction game for 4–16 players in a creaky apartment block. Hear muffled voices behind doors, follow clues in the morning, and vote a neighbour out at the 5 p.m. meeting. Lock your door. By morning, someone’s missing. Play online or practise offline with bots.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419950/8e039b704297a89d2aa5700827e109a2b69f7cc3/ss_8e039b704297a89d2aa5700827e109a2b69f7cc3.1920x1080.jpg?t=1797591502",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5782300,
+      "name": "Beeing Hive Companion",
+      "description": "A tiny bee colony lives on your desktop: a floating meadow island with its own beehive that grows while you work. Guide foragers to flowers, fend off wasps, bring your colony through winter and pick up real beekeeping knowledge along the way.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5782300/d333a27b29808915198cc984b02e24c09cb3c1b7/ss_d333a27b29808915198cc984b02e24c09cb3c1b7.1920x1080.jpg?t=1797590878",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5716010,
+      "name": "Good Times with Guns",
+      "description": "Good Times with Guns is a top-down arena shooter for up to four players on one screen. Grab a pad or use the keyboard. Pick human or CPU for each of up to four players. Then fight over ten unique arenas, scrap for power-ups and try not to let your ammo run dry.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5716010/6cda09091315a20457bf903513268dc9a6cb452c/ss_6cda09091315a20457bf903513268dc9a6cb452c.1920x1080.jpg?t=1797592854",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5224000,
+      "name": "Typing...",
+      "description": "Type real words, finish little paper articles and watch the coins roll in. A cozy typing game about a tiny desk: chase trending words, unlock new tiers, brew coffee for a boost and pet the kitten on the window sill between deadlines.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224000/2df933391ab77b8c473dc6f1f6037a7ca70c3f08/ss_2df933391ab77b8c473dc6f1f6037a7ca70c3f08.1920x1080.jpg?t=1798535243",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "physics",
+      "score": 6
+    },
     {
       "id": 5847010,
       "name": "Go Ups!",
@@ -8,7 +107,7 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5847010/f48be2c26426b0c6f25700637b5a459941831799/ss_f48be2c26426b0c6f25700637b5a459941831799.1920x1080.jpg?t=1797571468",
       "firstSeen": "2026-12-18T08:52:24.439Z",
       "mechanic": "party",
-      "score": 8
+      "score": 10
     },
     {
       "id": 5712100,
@@ -56,28 +155,10 @@
       "score": 8
     },
     {
-      "id": 3418700,
-      "name": "极光树屋",
-      "description": "Extreme weather threatens their home. Storms, cold snaps, and droughts drain resources. Small but stubborn, they gather resources, build shelters, and upgrade skills to survive and save their home. Small Animals × Extreme Weather × Home Defense One land. One storm. One home that won't yield.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3418700/1d0f3d40df6d7bb5dda8fe33b46188fd2369e4aa/ss_1d0f3d40df6d7bb5dda8fe33b46188fd2369e4aa.1920x1080.jpg?t=1797578998",
-      "firstSeen": "2026-12-18T08:52:24.439Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5852330,
       "name": "Keep Smiling",
       "description": "Join a deadly 80s TV game show for up to 8 players. Push, grab and trick your way through short mini games and keep smiling for the cameras. Losers sometimes die on air, but the cameras keep rolling. In the commercial break the lights go out and the show goes on backstage in the dark.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5852330/8c1ad37f73a86360cc80e92f0a300ec3b287e5be/ss_8c1ad37f73a86360cc80e92f0a300ec3b287e5be.1920x1080.jpg?t=1797581152",
-      "firstSeen": "2026-12-18T08:52:24.439Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5490140,
-      "name": "RichBash",
-      "description": "RichBash is a multiplayer 3D party board game that combines classic dice-and-property gameplay with strategic abilities and unexpected twists. Roll the dice, build your fortune, outsmart your friends, and make every match a new story.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5490140/4a72361897b90c608fe994071a5e7cd78a587c28/ss_4a72361897b90c608fe994071a5e7cd78a587c28.1920x1080.jpg?t=1797583213",
       "firstSeen": "2026-12-18T08:52:24.439Z",
       "mechanic": "party",
       "score": 7
@@ -164,15 +245,6 @@
       "score": 8
     },
     {
-      "id": 4297460,
-      "name": "Floating Tavern",
-      "description": "Set sail in your very own floating tavern in this swashbuckling FPS with chaotic tavern management. Explore tropical islands, find precious booty, craft booze and cook meals for rowdy pirates. Increase your reputation and upgrade your ship to be the most notorious floating tavern on the high seas!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4297460/fa974807d4793232f5c02c9477ff113feb829995/ss_fa974807d4793232f5c02c9477ff113feb829995.1920x1080.jpg?t=1797990703",
-      "firstSeen": "2026-12-18T02:46:28.662Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5735430,
       "name": "SLASHER SALE 1000% OFF",
       "description": "Be a Slasher or a Survivor in a PvP duel to the death! Scramble for power in a frantic real-time chase and then outsmart your enemy in strategic turn-based combat! Face your friends locally, outwit the unstoppable killer CPU, or challenge anyone in Online Lobbies! SMASH - GRAB - SLASH - SURVIVE!",
@@ -221,16 +293,7 @@
       "id": 5810390,
       "name": "Kebab Time Simulator",
       "description": "A first-person doner shop simulator set in Istanbul, playable solo or in online co-op for up to 4 players. Slice the meat off the spit, build every wrap to the ticket and serve it before patience runs out. Upgrade the kitchen, redecorate, expand the shop and feed the cat at the window.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810390/4301e0d22343b489ef99fcbd756775470eecd7f3/ss_4301e0d22343b489ef99fcbd756775470eecd7f3.1920x1080.jpg?t=1798640501",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5671180,
-      "name": "Fast Food Horizon",
-      "description": "Start with €2,000 and a rented fast food restaurant. Hire a cashier or buy a second fryer? Create your own menu, cook to order, run the drive-thru and deliver meals across town in this open-world restaurant simulator. Play solo or in online co-op with up to 6 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671180/383f2075ff6d2297c0da47af025eb2b04258a6b9/ss_383f2075ff6d2297c0da47af025eb2b04258a6b9.1920x1080.jpg?t=1798396244",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810390/4301e0d22343b489ef99fcbd756775470eecd7f3/ss_4301e0d22343b489ef99fcbd756775470eecd7f3.1920x1080.jpg?t=1798642146",
       "firstSeen": "2026-12-17T23:47:59.245Z",
       "mechanic": "party",
       "score": 10
@@ -278,6 +341,15 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5809930/d20d56f8854f2efabda2ed88d6886ed59191dac8/ss_d20d56f8854f2efabda2ed88d6886ed59191dac8.1920x1080.jpg?t=1798566299",
       "firstSeen": "2026-12-17T23:47:59.245Z",
       "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5671180,
+      "name": "Fast Food Horizon",
+      "description": "Start with €2,000 and a rented fast food restaurant. Hire a cashier or buy a second fryer? Create your own menu, cook to order, run the drive-thru and deliver meals across town in this open-world restaurant simulator. Play solo or in online co-op with up to 6 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671180/383f2075ff6d2297c0da47af025eb2b04258a6b9/ss_383f2075ff6d2297c0da47af025eb2b04258a6b9.1920x1080.jpg?t=1798396244",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -389,12 +461,12 @@
       "score": 8
     },
     {
-      "id": 5830600,
-      "name": "Deep Idle Miner",
-      "description": "Dig, click, and unwind in a cozy pixel-art idle mining game. Explore six underground layers, hire a quirky crew, forge special pickaxes, fish in hidden cave pools, restore your Homestead, and play solo or in 4-player online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830600/10682f216402d4649034dd829b109c840de103b0/ss_10682f216402d4649034dd829b109c840de103b0.1920x1080.jpg?t=1797529302",
+      "id": 5825210,
+      "name": "PØLES",
+      "description": "Grab a floppy pole and vault over the prison wall. Or into it. Bonk. The wall gets taller, the crocodile gets hungrier, your friends laugh louder. Goofy pole vaulting for 1 to 8 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825210/f722626f39268699f14cee921c6667d419f76e0b/ss_f722626f39268699f14cee921c6667d419f76e0b.1920x1080.jpg?t=1797523425",
       "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "physics",
+      "mechanic": "party",
       "score": 8
     },
     {
@@ -407,19 +479,19 @@
       "score": 8
     },
     {
+      "id": 5785870,
+      "name": "Saturn Sucker",
+      "description": "Space pirates hired you to steal Saturn. Mine asteroids, vacuum up resources, upgrade your gear, and automate your operation with drones in this first-person incremental mining game. Start with a single rock. End with an entire planet.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785870/2b86b8a62b1716bc9816341b25b025db8b5a9ed2/ss_2b86b8a62b1716bc9816341b25b025db8b5a9ed2.1920x1080.jpg?t=1798033772",
+      "firstSeen": "2026-12-17T20:27:20.302Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
       "id": 5780470,
       "name": "One More Rune",
       "description": "A Lich demands tribute. All you have is a twig and a hammer. Carve runes until your staff awakens or shatters, and collect 100+ sigils. Every 7 days a door opens: take your best staff inside and win the fight in this first-person roguelite.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5780470/7c75a1f0c314bebcb9639a51ffe7daf40ad63272/ss_7c75a1f0c314bebcb9639a51ffe7daf40ad63272.1920x1080.jpg?t=1798055031",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5671290,
-      "name": "Sort the Ball Hall",
-      "description": "A well-aimed throw can set several balls rolling. Run through a pile and watch them scatter. Sort 5,000 balls into 40 baskets. Earn points to unlock abilities that make the job easier. Try sorting in zero gravity or play basketball, soccer, or bowling.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671290/bcdef99a3eb2ae1015833569b648974af4055bbb/ss_bcdef99a3eb2ae1015833569b648974af4055bbb.1920x1080.jpg?t=1797934524",
       "firstSeen": "2026-12-17T20:27:20.302Z",
       "mechanic": "simulator",
       "score": 8
@@ -468,78 +540,6 @@
       "firstSeen": "2026-12-17T20:27:20.302Z",
       "mechanic": "physics",
       "score": 8
-    },
-    {
-      "id": 2987210,
-      "name": "Byte Beasts",
-      "description": "Byte Beasts is an idle creature collecting adventure designed to sit at the bottom of your screen, allowing you to work and play while raising your beasts. Every keystroke and mouse click fuels your adventure!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987210/de220ef39cffe9ed2265d0829002c03053e9f327/ss_de220ef39cffe9ed2265d0829002c03053e9f327.1920x1080.jpg?t=1798585082",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5825210,
-      "name": "PØLES",
-      "description": "Grab a floppy pole and vault over the prison wall. Or into it. Bonk. The wall gets taller, the crocodile gets hungrier, your friends laugh louder. Goofy pole vaulting for 1 to 8 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825210/f722626f39268699f14cee921c6667d419f76e0b/ss_f722626f39268699f14cee921c6667d419f76e0b.1920x1080.jpg?t=1797523425",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5785870,
-      "name": "Saturn Sucker",
-      "description": "Space pirates hired you to steal Saturn. Mine asteroids, vacuum up resources, upgrade your gear, and automate your operation with drones in this first-person incremental mining game. Start with a single rock. End with an entire planet.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785870/2b86b8a62b1716bc9816341b25b025db8b5a9ed2/ss_2b86b8a62b1716bc9816341b25b025db8b5a9ed2.1920x1080.jpg?t=1798033772",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5839540,
-      "name": "Disc Golf Buddies",
-      "description": "Play disc golf with your friends! Experience realistic flight physics, accurate disc stats combined with playful levels designed to challenge your skills. Whether you're a seasoned disc golfer or completely new to the sport, there's something here for everyone. See you at the course!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5839540/16b1e3196465ee23e0180e4210322128fdd5dca9/ss_16b1e3196465ee23e0180e4210322128fdd5dca9.1920x1080.jpg?t=1798282532",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5831020,
-      "name": "Gold Laundering",
-      "description": "Stolen gold bars can be traced. Gold beads can't. Gather your crew, empty a vault of a million gold bars and melt them into beads: by hand at first, then with drones, robots and a giant suction hose. Then follow the beads to the coast and smuggle a billion of them out. Co-op for 1-4 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831020/26ebc19cf0a0e50c269c7c1680458be7ff8aac02/ss_26ebc19cf0a0e50c269c7c1680458be7ff8aac02.1920x1080.jpg?t=1798471451",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5807110,
-      "name": "Mini Golf: Sky Links",
-      "description": "Putt across sixteen floating worlds in a bright mini golf game built for mouse and trackpad. Bend shots with spin, chip over walls, build your own holes and play online rooms of up to eight golfers with friends, chat and voice.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807110/8189ffb646450a2441c922f63b1eb6d6d6afb356/ss_8189ffb646450a2441c922f63b1eb6d6d6afb356.1920x1080.jpg?t=1797529380",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5432200,
-      "name": "Stair to the Moon",
-      "description": "Stair to the Moon is a cozy desktop incremental game where you toss everything on your floating island into a Compactor to build a spiral staircase to the Moon. Play fullscreen or shrink it onto your Windows desktop while you work or browse.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5432200/9b79f2edf3ebcbecfb1a54e129a311724b154c90/ss_9b79f2edf3ebcbecfb1a54e129a311724b154c90.1920x1080.jpg?t=1797602366",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5829250,
-      "name": "Batalha de Sangue",
-      "description": "Build a freestyle rap battle from an empty town square to a national arena. Rhymes are generated live, bar by bar, and the crowd — or the judges — decide who got robbed. Or step into the cypher yourself and rhyme your way up from nobody to champion.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5829250/8ad08aefc5e05aed264cb9e90b233efc02ef7ad2/ss_8ad08aefc5e05aed264cb9e90b233efc02ef7ad2.1920x1080.jpg?t=1798478224",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "incremental",
-      "score": 5
     }
   ]
 }
