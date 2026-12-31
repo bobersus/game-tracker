@@ -1,6 +1,96 @@
 {
-  "checkedAt": "2026-12-31T01:36:34.009Z",
+  "checkedAt": "2026-12-31T08:32:55.188Z",
   "games": [
+    {
+      "id": 4953560,
+      "name": "Winky!: Feed The World",
+      "description": "Open an empty burger joint and cook every order by hand: grill, stack, wrap and serve. Hire a crew, then build machine lines, giant hoppers and export docks until your burgers feed all eight billion people on Earth. Solo or online co-op for up to four.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953560/7a52a80aff8a1c3008ca82875ae2b672a30715e0/ss_7a52a80aff8a1c3008ca82875ae2b672a30715e0.1920x1080.jpg?t=1798053556",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5849110,
+      "name": "Rodentonomics",
+      "description": "Draft a medieval cheese town, arrange your bounce engine, and launch your mice to trigger absurd pinball-economic combos before the Cat Baron's tax collectors shut you down. Upgrade 30+ buildings, install Rim Rails, stack Purr-mits &amp; Boons, and outscore 12 rounds of feline extortion.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849110/d314152e5de6299ca18f2c15fa0f661813687c76/ss_d314152e5de6299ca18f2c15fa0f661813687c76.1920x1080.jpg?t=1797968156",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5836730,
+      "name": "Everything Fits!",
+      "description": "Shrink the world and keep it in a jar. Point your Shrink Ray at daisies, sheds, windmills and whole harbours, pop them into your jar, and grow with every jar you fill, until the garden that towered over you fits in your pocket. Then keep going.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836730/803c8bedee3971d3b3856f6aad5038fd618cf2ab/ss_803c8bedee3971d3b3856f6aad5038fd618cf2ab.1920x1080.jpg?t=1798641369",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5835230,
+      "name": "Boop Squad",
+      "description": "A free desktop companion: a little French Bulldog sits on your screen and boops it with its nose every time you type or click. Its nose prints fade away, it never reads your keys, and it never gets in your way.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835230/2cc3ad9bc6960515b0897008f9206278ab6e474a/ss_2cc3ad9bc6960515b0897008f9206278ab6e474a.1920x1080.jpg?t=1797618848",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5807260,
+      "name": "Robo Depot: Cozy Desktop Warehouse Idle",
+      "description": "Run a rural depot crewed by tiny squishy robots! Robo Depot is a cozy idle game that sits at the bottom of your screen while you work. Earn coins, hire more robos, grow your warehouse, and send cute trucks rattling off to deliver joy, and you can step in only when you feel like it!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807260/ec5655bd8e40cd2722881532c11817b6bf45e1b8/ss_ec5655bd8e40cd2722881532c11817b6bf45e1b8.1920x1080.jpg?t=1797935104",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5805870,
+      "name": "Tidy Up: The Office",
+      "description": "A relaxing tidying simulator with a dash of flirting and humor. In Tidy Up: The Office, you bring order where chaos reigns. Sort, organize, develop your skills and use your charm to motivate your manager to work.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805870/17c721ce244e79c4a97eadf78106ea513c1e7769/ss_17c721ce244e79c4a97eadf78106ea513c1e7769.1920x1080.jpg?t=1797610273",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5803260,
+      "name": "Neighbor Problem",
+      "description": "Grab land, march troops and outwit your neighbors in a fast tactical conquest game for 2-4 players. Plant spies, stack cards and bluff your way to the last castle. Play solo against AI, privately with friends, or online. Every match is a freshly generated island.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803260/819ef5de796920ade0564f8b38fdb7b795a4c841/ss_819ef5de796920ade0564f8b38fdb7b795a4c841.1920x1080.jpg?t=1797568713",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5770400,
+      "name": "Oathstray: Desktop Idle ARPG",
+      "description": "First-person dark-fantasy desktop idle ARPG that battles in the corner of your screen while you work or browse. Craft gear with orbs, link skill gems with support sigils, chart a 280+ node passive tree, and push juiced Waystones or Hardcore mode.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770400/fb9934981c46d31b9eb0edf8d97e5b4bac8280e1/ss_fb9934981c46d31b9eb0edf8d97e5b4bac8280e1.1920x1080.jpg?t=1797968389",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5696490,
+      "name": "Wrap It Up",
+      "description": "Run your own vehicle wrapping shop! Master the satisfying art of vinyl wrapping, from everyday cars and delivery vans to race cars and unexpected special projects. Follow customer requests or unleash your creativity with colors, finishes and decals.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5696490/ff5d1f6b688859bc068aa44a16eda62875716840/ss_ff5d1f6b688859bc068aa44a16eda62875716840.1920x1080.jpg?t=1797858696",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5660740,
+      "name": "Timberfall",
+      "description": "It would be a perfectly normal lumber job if the trees didn't have eyes. Clear a forest that watches you and fights back: fell trees like dominoes, haul the logs out, and beat the boss that defends every wood. Co-op for 1-4 players. Somebody always ends up under the tree.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660740/ca813a5f08a63da6c35519653ff28d02eac64672/ss_ca813a5f08a63da6c35519653ff28d02eac64672.1920x1080.jpg?t=1798413825",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "party",
+      "score": 8
+    },
     {
       "id": 4595200,
       "name": "Shento",
@@ -20,13 +110,31 @@
       "score": 8
     },
     {
-      "id": 4685410,
-      "name": "Emogoth: The Relic Games",
-      "description": "Four absurd fantasy champions. One sacred relic. Outjump, outsteal and outshoot your rival in a fast-paced 2D arena sport. Bank ridiculous ricochet goals, unleash unique relic arts, conquer the solo Chronicle, or challenge a friend on the same screen.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4685410/25fc6043dd608afcf1eba4e67a0cc01745c20278/ss_25fc6043dd608afcf1eba4e67a0cc01745c20278.1920x1080.jpg?t=1797613017",
+      "id": 5840550,
+      "name": "FAIR GAME: Open Season",
+      "description": "Hunt or be hunted. Up to 4 goblins team up in this chaotic co-op survival horror game: track prey, drag it home before dark and fill your Ogre boss's daily quota. Survive deadly predators, mythical beasts, supernatural creatures and each other.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840550/2fc8981c27cf47a10b4d7e52c1411c2a43d0d7a0/ss_2fc8981c27cf47a10b4d7e52c1411c2a43d0d7a0.1920x1080.jpg?t=1798239509",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "incremental",
+      "score": 6
+    },
+    {
+      "id": 5829040,
+      "name": "NoENT! Network Card Game",
+      "description": "The card game that deletes your friends. Chain hits, wreck their plans with seven wild cards, and play online with friends on any device, on your local network, or against the bots.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5829040/8439e87ae156781ded8ab56e57d3ee976a9bb843/ss_8439e87ae156781ded8ab56e57d3ee976a9bb843.1920x1080.jpg?t=1798108966",
       "firstSeen": "2026-12-18T20:07:54.492Z",
       "mechanic": "party",
-      "score": 5
+      "score": 6
+    },
+    {
+      "id": 5672740,
+      "name": "Yokai Koi-Koi",
+      "description": "Five ribbons score a point. One more Bright could add five. Do you stop or call Koi-Koi? Match hanafuda cards against yokai in two journeys. Put your 2,250 ryo on the line or turn the powers of fallen rivals into talismans.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672740/d90bdb005a794d56420daa5fc6d9f6f51bc3478e/ss_d90bdb005a794d56420daa5fc6d9f6f51bc3478e.1920x1080.jpg?t=1798480722",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "physics",
+      "score": 6
     },
     {
       "id": 5851200,
@@ -77,16 +185,7 @@
       "id": 5858100,
       "name": "Toy Nostalgia: A Restoration Game",
       "description": "Fix up your own old toys at a desk at home. Wash off the grime, scrub the rust, solder a loose wire, glue a crack, and put it all back together until it works again. A calm two-hour game about the toys you grew up with, and the kids who want them now.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858100/8a0e5ccff80520d3208751178afd74e7305bcaa4/ss_8a0e5ccff80520d3208751178afd74e7305bcaa4.1920x1080.jpg?t=1797600123",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5843960,
-      "name": "arcnet",
-      "description": "Power the future of AI with arcnet! Share part of your internet connection, collect rank points, climb your country's rankings, and help build a secure, distributed network for AI with this simple collective connectivity app.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843960/98216dc54ef51e96a49a083750cfddffab909f96/ss_98216dc54ef51e96a49a083750cfddffab909f96.1920x1080.jpg?t=1797596121",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858100/814b74307a2f6ee6f69afcd12b66fbcc99c1929f/ss_814b74307a2f6ee6f69afcd12b66fbcc99c1929f.1920x1080.jpg?t=1798693585",
       "firstSeen": "2026-12-18T15:41:42.948Z",
       "mechanic": "simulator",
       "score": 8
@@ -194,7 +293,7 @@
       "id": 5855120,
       "name": "Turtle Soup Detective",
       "description": "Ask yes-or-no questions, crack the twist. 1,500 lateral-thinking mysteries judged by an offline AI host that understands your own words, typed or spoken. Solve alone or with friends, unmask the Secret Mole and share your own cases on the Workshop.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5855120/d47eecb39b5038b58352c329fb928085c587c1cf/ss_d47eecb39b5038b58352c329fb928085c587c1cf.1920x1080.jpg?t=1798679501",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5855120/d47eecb39b5038b58352c329fb928085c587c1cf/ss_d47eecb39b5038b58352c329fb928085c587c1cf.1920x1080.jpg?t=1798705406",
       "firstSeen": "2026-12-18T15:41:42.948Z",
       "mechanic": "party",
       "score": 6
@@ -203,7 +302,7 @@
       "id": 5817760,
       "name": "The Cleaner",
       "description": "This is a strategy card game that simulates the work of money laundering. You play as a professional white glove, handling the dirty money of a criminal syndicate. Purchase cards from the shop and combine them to build your pipeline.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817760/fa43ab8fdd73e80df869a9b9fcede5f224899179/ss_fa43ab8fdd73e80df869a9b9fcede5f224899179.1920x1080.jpg?t=1797600473",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817760/fa43ab8fdd73e80df869a9b9fcede5f224899179/ss_fa43ab8fdd73e80df869a9b9fcede5f224899179.1920x1080.jpg?t=1798688065",
       "firstSeen": "2026-12-18T15:41:42.948Z",
       "mechanic": "physics",
       "score": 6
@@ -285,15 +384,6 @@
       "name": "Simmer Deck",
       "description": "Brew up your own perfect stew! Simmer Deck is a pixel-art roguelike deckbuilder — collect ingredients, equip powerful cooking relics, and use items wisely to face ever-tougher culinary challenges.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278130/525163a7aacad1e6016d2f9153d3b15de2908ac5/ss_525163a7aacad1e6016d2f9153d3b15de2908ac5.1920x1080.jpg?t=1797951644",
-      "firstSeen": "2026-12-18T08:52:24.439Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 3475350,
-      "name": "Pixelchad Adventures",
-      "description": "A torch-lit retro dungeon crawler. Explore 16 mazes across three acts, roll a D20 on every chest, swear an oath and grow your hero through a 45-skill tree, and face three bosses: from top-down pixel-art dungeons to a first-person descent into the Lava Layer.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3475350/cac9f74f74f22eece43774b2b38a32bce81dc440/ss_cac9f74f74f22eece43774b2b38a32bce81dc440.1920x1080.jpg?t=1797579781",
       "firstSeen": "2026-12-18T08:52:24.439Z",
       "mechanic": "physics",
       "score": 8
@@ -437,7 +527,7 @@
       "id": 5810390,
       "name": "Kebab Time Simulator",
       "description": "A first-person doner shop simulator set in Istanbul, playable solo or in online co-op for up to 4 players. Slice the meat off the spit, build every wrap to the ticket and serve it before patience runs out. Upgrade the kitchen, redecorate, expand the shop and feed the cat at the window.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810390/4301e0d22343b489ef99fcbd756775470eecd7f3/ss_4301e0d22343b489ef99fcbd756775470eecd7f3.1920x1080.jpg?t=1798642146",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810390/4301e0d22343b489ef99fcbd756775470eecd7f3/ss_4301e0d22343b489ef99fcbd756775470eecd7f3.1920x1080.jpg?t=1798683542",
       "firstSeen": "2026-12-17T23:47:59.245Z",
       "mechanic": "party",
       "score": 10
@@ -450,96 +540,6 @@
       "firstSeen": "2026-12-17T23:47:59.245Z",
       "mechanic": "party",
       "score": 10
-    },
-    {
-      "id": 5849600,
-      "name": "Bubble Wrap Processing Facility 23",
-      "description": "Pop 5 kilometers of bubble wrap. Start with your finger, upgrade to hammers and rollers, drink a lot of coffee, then drive giant popping machines. Play solo or with up to 3 coworkers in online co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849600/abdbfc5c2d519f2580be1e5a27a0b7f58d7add41/ss_abdbfc5c2d519f2580be1e5a27a0b7f58d7add41.1920x1080.jpg?t=1797910275",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5848360,
-      "name": "Build Rome In A Day",
-      "description": "Build an 88,640-brick Colosseum in this first-person construction game. Scoop clay and lay your first bricks by hand, then put waterwheels, ox carts, and catapults to work. Play solo or in online co-op for up to 8 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5848360/0ae6c6b458f28e9829c7ea46eef269c5f2607411/ss_0ae6c6b458f28e9829c7ea46eef269c5f2607411.1920x1080.jpg?t=1797541593",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5847590,
-      "name": "The Other Window",
-      "description": "A little life beside yours: a pixel-art home that sits in a corner of your screen or along its edge while you work. Eight homes on your own clock under a real sky, each with weather of its own. A cat to name, rare moments to catch, little things to find, and music that is never the same twice.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5847590/ad408f0643271452b7db5109d4f1e1d273088f90/ss_ad408f0643271452b7db5109d4f1e1d273088f90.1920x1080.jpg?t=1797977708",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5828310,
-      "name": "Tiny Aquarium",
-      "description": "A borderless 3D transparent aquarium on your desktop. Click anywhere inside to feed, collect and breed 51 marine &amp; freshwater fish, unlock 6 habitats, and decorate custom-shaped mixed tanks with lights, pumps, and swaying plants—earning coins online &amp; offline.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5828310/451ef472ea5afd3765f05a2001ac0d282e09b059/ss_451ef472ea5afd3765f05a2001ac0d282e09b059.1920x1080.jpg?t=1797550333",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5809930,
-      "name": "Desktop: Path of the Slacker",
-      "description": "Desktop: Path of the Slacker is a pixel-art loot ARPG that sits on your taskbar while you work or study. One hotkey hides and mutes the game. Pick one of eight classes, collect gear from every monster you slay and take on ever harder maps. A laid-back mix of idle play, loot and deep buildcrafting.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5809930/d20d56f8854f2efabda2ed88d6886ed59191dac8/ss_d20d56f8854f2efabda2ed88d6886ed59191dac8.1920x1080.jpg?t=1798566299",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5412790,
-      "name": "DATA",
-      "description": "The Ministry of Propaganda and Information hires you. Your job is to sort old cassettes so that they correspond to the state's propaganda, but these cassettes are old and the data is in poor condition. You will have to repair them.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412790/e6418631ecd1b91790e3b4f8a94ffc1c2e62018d/ss_e6418631ecd1b91790e3b4f8a94ffc1c2e62018d.1920x1080.jpg?t=1798393092",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5821140,
-      "name": "Fee to Flee",
-      "description": "Aliens have destroyed every motorway exit but one : your toll. 69 million people need to get through, and every one of them pays. A black and white clicker : lift the barriers, open lanes and clear the biggest traffic jam in history.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5821140/695ebdfc1b178d4a6e55192310c7457a0c2f1366/ss_695ebdfc1b178d4a6e55192310c7457a0c2f1366.1920x1080.jpg?t=1798562341",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5797620,
-      "name": "GearBash",
-      "description": "Grab a hammer, jump on a trampoline and bash your friends off the arena! GearBash is a chaotic physics party brawler for up to 4 players. Play online or against bots, free-for-all or 2v2, across wild mini-games full of lava, water and flying robots.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797620/a0ae3af1ab8591bb0ac68b796ba703a8d25833d1/ss_a0ae3af1ab8591bb0ac68b796ba703a8d25833d1.1920x1080.jpg?t=1797794979",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4475860,
-      "name": "Era of Dinosaurs: Extinction Canceled",
-      "description": "A dinosaur game that lives on your desktop. Hatch three Triceratops eggs in a burnt, dried-out world, hold the rain in the pond with clay, plant the first green and keep your little herd alive and comfortable. They mostly look after themselves while you work. But they've got no one else but you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4475860/9392a612916899ffdd6fae3adc1511f7d1c561aa/ss_9392a612916899ffdd6fae3adc1511f7d1c561aa.1920x1080.jpg?t=1797540106",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 4481030,
-      "name": "End of Quarter",
-      "description": "An incremental dead-end job simulator about the meaning of life.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4481030/6b5d14f3d72c805b2f3d00ce22a413135da2c2d9/ss_6b5d14f3d72c805b2f3d00ce22a413135da2c2d9.1920x1080.jpg?t=1797538576",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "incremental",
-      "score": 5
     }
   ]
 }
