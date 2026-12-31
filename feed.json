@@ -1,6 +1,114 @@
 {
-  "checkedAt": "2026-12-30T20:55:29.683Z",
+  "checkedAt": "2026-12-31T01:36:34.009Z",
   "games": [
+    {
+      "id": 4595200,
+      "name": "Shento",
+      "description": "Inherit a run-down bathhouse and welcome Japanese yokai after dark. Build baths and stands, grow flavors in your garden, and give every spirit an unforgettable night in this cozy, hand-animated management game. No combat, no game over.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4595200/aedc47cf10004a3fa61373c9e0b3f904e51c3099/ss_aedc47cf10004a3fa61373c9e0b3f904e51c3099.1920x1080.jpg?t=1798394840",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4180010,
+      "name": "The Last Feather",
+      "description": "Welcome to a nightmare filled with traps that aren't as innocent as they look. Jump, dodge, and turn everything upside down across more than 200 impossible levels—and remember that every step holds a deadly surprise.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180010/7120ce89e1517f9f69f001d50feb063faa26533d/ss_7120ce89e1517f9f69f001d50feb063faa26533d.1920x1080.jpg?t=1798382114",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4685410,
+      "name": "Emogoth: The Relic Games",
+      "description": "Four absurd fantasy champions. One sacred relic. Outjump, outsteal and outshoot your rival in a fast-paced 2D arena sport. Bank ridiculous ricochet goals, unleash unique relic arts, conquer the solo Chronicle, or challenge a friend on the same screen.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4685410/25fc6043dd608afcf1eba4e67a0cc01745c20278/ss_25fc6043dd608afcf1eba4e67a0cc01745c20278.1920x1080.jpg?t=1797613017",
+      "firstSeen": "2026-12-18T20:07:54.492Z",
+      "mechanic": "party",
+      "score": 5
+    },
+    {
+      "id": 5851200,
+      "name": "Piecemeal: A Very Messy Puzzle",
+      "description": "A giant puzzle poured into one huge messy mountain. Climb it, dig into it and carry every piece back to build a puzzle rug big enough to walk on. Use your own pictures, alone or with up to 8 friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5851200/e335e61ae3c2eff1772e93c2f9f8c3691223d081/ss_e335e61ae3c2eff1772e93c2f9f8c3691223d081.1920x1080.jpg?t=1797591633",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "physics",
+      "score": 10
+    },
+    {
+      "id": 5839100,
+      "name": "Burnout Shift",
+      "description": "Run a power station solo or in online co-op for up to 3 players. Haul ridiculous fuel, feed the furnace, and upgrade your equipment in a first-person incremental simulator. Try stupid combinations to uncover hidden recipes and trigger unexpected events.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5839100/44c9a0b703af72cbe03730f657f4123446d5123a/ss_44c9a0b703af72cbe03730f657f4123446d5123a.1920x1080.jpg?t=1797952544",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "incremental",
+      "score": 10
+    },
+    {
+      "id": 5845860,
+      "name": "Tidy Up the Little Boat",
+      "description": "Tidy up your little boat in a cozy cleaning and organizing game, alone or in co-op with friends (up to 4 players). Dive into the underwater reef, dig up lost treasures, clean and repair them, and find a shelf for every plushie. A relaxing game: no rush, no way to fail.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5845860/55a2ddcc3502474fce6e39eab084648ceec2eb7b/ss_55a2ddcc3502474fce6e39eab084648ceec2eb7b.1920x1080.jpg?t=1797608233",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 5810920,
+      "name": "Drink The Ocean Together",
+      "description": "Start with a straw and drink the ocean dry! In this co-op incremental game for 1-8 players, sell sea salt, recruit animals, build automated factories, and unleash giant jellyfish and UFOs! Watch the oceans recede, uncover ancient ruins, and hunt for hidden treasures.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810920/7b1b68651fdf089cfac3b45696724244b0c546d3/ss_7b1b68651fdf089cfac3b45696724244b0c546d3.1920x1080.jpg?t=1797665256",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5877630,
+      "name": "Sunwash",
+      "description": "Sweep one side of a glass aisle and a koi cleans the other. Restore a forgotten library in this first-person cleaning game. Upgrade your brush, conjure a whirlwind of pages and step through a picture book to wash the gardens beyond.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877630/d61c3bc40dfba99bb92051c6da4900740ecef11a/ss_d61c3bc40dfba99bb92051c6da4900740ecef11a.1920x1080.jpg?t=1797825263",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5858100,
+      "name": "Toy Nostalgia: A Restoration Game",
+      "description": "Fix up your own old toys at a desk at home. Wash off the grime, scrub the rust, solder a loose wire, glue a crack, and put it all back together until it works again. A calm two-hour game about the toys you grew up with, and the kids who want them now.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858100/8a0e5ccff80520d3208751178afd74e7305bcaa4/ss_8a0e5ccff80520d3208751178afd74e7305bcaa4.1920x1080.jpg?t=1797600123",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5843960,
+      "name": "arcnet",
+      "description": "Power the future of AI with arcnet! Share part of your internet connection, collect rank points, climb your country's rankings, and help build a secure, distributed network for AI with this simple collective connectivity app.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843960/98216dc54ef51e96a49a083750cfddffab909f96/ss_98216dc54ef51e96a49a083750cfddffab909f96.1920x1080.jpg?t=1797596121",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5838000,
+      "name": "Grave Shift",
+      "description": "Dig graves, raise skeletons and keep the lantern lit until dawn. Open graves in quick succession to grow the chain; every link makes the next skeleton stronger. Spend your souls at dawn, take the seal from each region's boss, and push on through five cursed graveyards.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838000/7f6f35b444b756e0b5b34673582f8361260d47db/ss_7f6f35b444b756e0b5b34673582f8361260d47db.1920x1080.jpg?t=1798134750",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5814500,
+      "name": "ClicKing Kingdom",
+      "description": "Rebuild a ruined kingdom as King Clic. Your crews chop, mine, fish and craft while you're away, the King fights through 70+ dungeons, and a quest book full of choices waits on the shelf. Click the Royal Clic for a real boost, or let it all run idle. One price, no ads.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814500/30a594e6c59d4229320b3539ece8111956c14acf/ss_30a594e6c59d4229320b3539ece8111956c14acf.1920x1080.jpg?t=1797598563",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "physics",
+      "score": 8
+    },
     {
       "id": 5771980,
       "name": "Stoneway",
@@ -74,6 +182,33 @@
       "score": 7
     },
     {
+      "id": 5857950,
+      "name": "Remory",
+      "description": "Remory is a rhythm adventure through the dreams of a man who can’t wake up. Face a dragon drawn in crayon, a spinning top in a cowboy hat, and an MP3 player that skips tracks on a whim. Each boss sings its story as it attacks. Parry to the beat and recover a lost memory with every song you finish.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857950/70565788a7b617e3b1874916c34b60fb186c1040/ss_70565788a7b617e3b1874916c34b60fb186c1040.1920x1080.jpg?t=1797675735",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5855120,
+      "name": "Turtle Soup Detective",
+      "description": "Ask yes-or-no questions, crack the twist. 1,500 lateral-thinking mysteries judged by an offline AI host that understands your own words, typed or spoken. Solve alone or with friends, unmask the Secret Mole and share your own cases on the Workshop.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5855120/d47eecb39b5038b58352c329fb928085c587c1cf/ss_d47eecb39b5038b58352c329fb928085c587c1cf.1920x1080.jpg?t=1798679501",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5817760,
+      "name": "The Cleaner",
+      "description": "This is a strategy card game that simulates the work of money laundering. You play as a professional white glove, handling the dirty money of a criminal syndicate. Purchase cards from the shop and combine them to build your pipeline.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817760/fa43ab8fdd73e80df869a9b9fcede5f224899179/ss_fa43ab8fdd73e80df869a9b9fcede5f224899179.1920x1080.jpg?t=1797600473",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
       "id": 5782300,
       "name": "Beeing Hive Companion",
       "description": "A tiny bee colony lives on your desktop: a floating meadow island with its own beehive that grows while you work. Guide foragers to flowers, fend off wasps, bring your colony through winter and pick up real beekeeping knowledge along the way.",
@@ -99,6 +234,15 @@
       "firstSeen": "2026-12-18T15:41:42.948Z",
       "mechanic": "physics",
       "score": 6
+    },
+    {
+      "id": 5855080,
+      "name": "Eclipse Works",
+      "description": "Build a factory on an asteroid that slips into a planet's shadow every six minutes. Run the line on the Core's reactor, add solar power while the light lasts, plan what keeps running in the dark, and have the cargo ready before the ship docks.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5855080/a32a91db32ed8388bc30eb3efb47c9fdde03c081/ss_a32a91db32ed8388bc30eb3efb47c9fdde03c081.1920x1080.jpg?t=1797589868",
+      "firstSeen": "2026-12-18T15:41:42.948Z",
+      "mechanic": "incremental",
+      "score": 5
     },
     {
       "id": 5847010,
@@ -129,7 +273,7 @@
     },
     {
       "id": 5616100,
-      "name": "如厕模拟器：纸有一卷",
+      "name": "Toilet Party: Just One Roll",
       "description": "A multiplayer first-person restroom party game! You gotta poop. Like, NOW. Find an empty stall, take a dump, and wipe your butt. Easy, right? Until someone chucks poop at you or kicks down your stall door and yanks you off the toilet. Or... why not be that guy?",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616100/6af306bc917545fd9993c12bb9a67bcc750ea14a/ss_6af306bc917545fd9993c12bb9a67bcc750ea14a.1920x1080.jpg?t=1798623623",
       "firstSeen": "2026-12-18T08:52:24.439Z",
@@ -299,6 +443,15 @@
       "score": 10
     },
     {
+      "id": 5671180,
+      "name": "Fast Food Horizon",
+      "description": "Start with €2,000 and a rented fast food restaurant. Hire a cashier or buy a second fryer? Create your own menu, cook to order, run the drive-thru and deliver meals across town in this open-world restaurant simulator. Play solo or in online co-op with up to 6 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671180/383f2075ff6d2297c0da47af025eb2b04258a6b9/ss_383f2075ff6d2297c0da47af025eb2b04258a6b9.1920x1080.jpg?t=1798396244",
+      "firstSeen": "2026-12-17T23:47:59.245Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
       "id": 5849600,
       "name": "Bubble Wrap Processing Facility 23",
       "description": "Pop 5 kilometers of bubble wrap. Start with your finger, upgrade to hammers and rollers, drink a lot of coffee, then drive giant popping machines. Play solo or with up to 3 coworkers in online co-op.",
@@ -344,15 +497,6 @@
       "score": 8
     },
     {
-      "id": 5671180,
-      "name": "Fast Food Horizon",
-      "description": "Start with €2,000 and a rented fast food restaurant. Hire a cashier or buy a second fryer? Create your own menu, cook to order, run the drive-thru and deliver meals across town in this open-world restaurant simulator. Play solo or in online co-op with up to 6 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671180/383f2075ff6d2297c0da47af025eb2b04258a6b9/ss_383f2075ff6d2297c0da47af025eb2b04258a6b9.1920x1080.jpg?t=1798396244",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5412790,
       "name": "DATA",
       "description": "The Ministry of Propaganda and Information hires you. Your job is to sort old cassettes so that they correspond to the state's propaganda, but these cassettes are old and the data is in poor condition. You will have to repair them.",
@@ -368,15 +512,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5821140/695ebdfc1b178d4a6e55192310c7457a0c2f1366/ss_695ebdfc1b178d4a6e55192310c7457a0c2f1366.1920x1080.jpg?t=1798562341",
       "firstSeen": "2026-12-17T23:47:59.245Z",
       "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5814720,
-      "name": "PEEKSHOT",
-      "description": "PEEKSHOT is a fast-paced online party FPS for 2-4 players. Everyone is invisible, but you can see what your opponents see. Figure out where they are, line up your shot, and take them out before they find you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814720/ade4cde223c90c42276b52fc85256b33e96e029d/ss_ade4cde223c90c42276b52fc85256b33e96e029d.1920x1080.jpg?t=1797552315",
-      "firstSeen": "2026-12-17T23:47:59.245Z",
-      "mechanic": "party",
       "score": 6
     },
     {
@@ -405,141 +540,6 @@
       "firstSeen": "2026-12-17T23:47:59.245Z",
       "mechanic": "incremental",
       "score": 5
-    },
-    {
-      "id": 5844500,
-      "name": "Clean Your Sh*t",
-      "description": "Humanity's filth ends up in the sewers, and you're the hard-hatted rat who has to clean it. Grab up to 3 friends, sell the trash to a grumpy pig, build robots to do the work, and shove your pals into the muck whenever you like. Have fun!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5844500/dde719b0a9ef6b3928e7a483a7f7a1a3c0534605/ss_dde719b0a9ef6b3928e7a483a7f7a1a3c0534605.1920x1080.jpg?t=1797663154",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5504120,
-      "name": "UNDERGROUND CASINO",
-      "description": "The &quot;underground casino&quot; really is underground! A dig-and-gamble game for solo play or up to 8 players. Dig up chips, unearth gambling machines, and bet them to grow your stack. 35+ ways to gamble, with co-op, versus, and a laid-back Free Play mode.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5504120/275234c4df1204b3e0f24ebec8665a4888cf3ec6/ss_275234c4df1204b3e0f24ebec8665a4888cf3ec6.1920x1080.jpg?t=1797784066",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5540740,
-      "name": "Noise Complaint",
-      "description": "Your neighbor won't stop. Fight noise with noise: pack your house with drills, subwoofers, dogs and toddlers, aim it all at the shared wall, and keep your own bedroom quiet. Whoever cracks first moves out.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540740/13d0ab2991ebc074286791aaa246f54399956cdb/ss_13d0ab2991ebc074286791aaa246f54399956cdb.1920x1080.jpg?t=1797535474",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
-      "id": 5845170,
-      "name": "Slime Nursery",
-      "description": "Sort the eggs of 4,096 slimes into the nests of a torch-lit dungeon. When a species is complete, every egg hatches at once: the babies pop out, frolic, then join their park in the cloister garden. A cozy sorting game with no timer and no penalty.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5845170/050cba23fb656db01f6585d3d6a4756ef47df5b8/ss_050cba23fb656db01f6585d3d6a4756ef47df5b8.1920x1080.jpg?t=1797697797",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5841210,
-      "name": "Mushrooms After Rain",
-      "description": "The rain has stopped, and mushrooms are poking through the moss. Pick them by hand, sell your haul, and gear up to gather whole clusters at a time. A cozy incremental foraging game for anyone who spots one more mushroom on the way home.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5841210/a04007169c1d81f38b7c3665fe668bf8ae0fd103/ss_a04007169c1d81f38b7c3665fe668bf8ae0fd103.1920x1080.jpg?t=1797527097",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5839310,
-      "name": "After Dark Street Food",
-      "description": "Push a food cart through a rainy, neon-lit city and cook every burger by hand. Grill, flip, chop, fry and stack orders for a growing line, stock up at the Midnight Mart, meet the regulars and keep Tom Katz's late-night cart running until the bars let out.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5839310/270c6c27006fe70fee56ed0935272c3cee04d777/ss_270c6c27006fe70fee56ed0935272c3cee04d777.1920x1080.jpg?t=1797533993",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5825210,
-      "name": "PØLES",
-      "description": "Grab a floppy pole and vault over the prison wall. Or into it. Bonk. The wall gets taller, the crocodile gets hungrier, your friends laugh louder. Goofy pole vaulting for 1 to 8 players.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825210/f722626f39268699f14cee921c6667d419f76e0b/ss_f722626f39268699f14cee921c6667d419f76e0b.1920x1080.jpg?t=1797523425",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5823980,
-      "name": "Seven Twelve: Tidy Up! Thai Store",
-      "description": "A cozy tidying game where you turn chaos into order in a Thai convenience store. Sort thousands of products, fill the shelves, and put everything in its place. Relax, soak up the tropical atmosphere, and enjoy the satisfaction of a perfectly organized store. Made by Tidy-UP fans for Tidy-UP fans &lt;3",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823980/a23ebf4372a0e0dd950895048b27c5e4f4c30eae/ss_a23ebf4372a0e0dd950895048b27c5e4f4c30eae.1920x1080.jpg?t=1798390534",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5785870,
-      "name": "Saturn Sucker",
-      "description": "Space pirates hired you to steal Saturn. Mine asteroids, vacuum up resources, upgrade your gear, and automate your operation with drones in this first-person incremental mining game. Start with a single rock. End with an entire planet.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785870/2b86b8a62b1716bc9816341b25b025db8b5a9ed2/ss_2b86b8a62b1716bc9816341b25b025db8b5a9ed2.1920x1080.jpg?t=1798033772",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5780470,
-      "name": "One More Rune",
-      "description": "A Lich demands tribute. All you have is a twig and a hammer. Carve runes until your staff awakens or shatters, and collect 100+ sigils. Every 7 days a door opens: take your best staff inside and win the fight in this first-person roguelite.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5780470/7c75a1f0c314bebcb9639a51ffe7daf40ad63272/ss_7c75a1f0c314bebcb9639a51ffe7daf40ad63272.1920x1080.jpg?t=1798055031",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5625430,
-      "name": "Paddle Me This",
-      "description": "Paddle me this: What has two paddles, one ball and zero room for error? A fast arcade duel where every power-up goes to whoever touched the ball last. Freeze your rival, flip their controls, open a black hole, then miss anyway. Battle the Paddlebot, or a friend beside you or online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625430/d21eb32f78b6fa983eda634ce4e5b47ba5027123/ss_d21eb32f78b6fa983eda634ce4e5b47ba5027123.1920x1080.jpg?t=1798398692",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5610510,
-      "name": "Aquarium Alchemist",
-      "description": "A calm, single-player aquarium sim. Breed fish from hidden genes, raise their young and sell them to buyers who want that very fish. Read your fish, keep the water right, grow from one tank to six and win Best in Show.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5610510/0152c46353250cace6280a68f4a0c8f129d7c825/ss_0152c46353250cace6280a68f4a0c8f129d7c825.1920x1080.jpg?t=1798201431",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5428530,
-      "name": "Let's Duck!",
-      "description": "Your clothes are your weapons. A pirate hat lobs cannonballs, a shower cap sprays a jet. Dress your rubber duck, quack the swarm back and beat bosses that go ULTRA FURIOUS! A co-op roguelike for 1-4 players, online or on one screen.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428530/907bff99ba0157970d678e5ec2f602f20f84c972/ss_907bff99ba0157970d678e5ec2f602f20f84c972.1920x1080.jpg?t=1797648077",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5408530,
-      "name": "Lithos: Sand to Silicon",
-      "description": "Turn sand into processors in this first-person chip fab simulator. Grow crystals, saw wafers, draw masks and run a real cleanroom, then dice, bond and test your chips. Every step follows real semiconductor physics. Hire staff, win contracts, play solo or in co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408530/a997e0cbfb784397a9c9ee5fa58d97eb7fc49487/ss_a997e0cbfb784397a9c9ee5fa58d97eb7fc49487.1920x1080.jpg?t=1798596341",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5017300,
-      "name": "Planet Doctor",
-      "description": "Meet a tiny planet at the corner of your desktop. Every keystroke and click while you work restores blue oceans, lush forests, and warm days and nights to barren stars. Collect uniquely shaped worlds and decorate your mini-monitor with cute plushies and frames!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017300/554417d6945cf9958e2f1ca92f0270fe0ea5aaf7/ss_554417d6945cf9958e2f1ca92f0270fe0ea5aaf7.1920x1080.jpg?t=1797943427",
-      "firstSeen": "2026-12-17T20:27:20.302Z",
-      "mechanic": "physics",
-      "score": 8
     }
   ]
 }
