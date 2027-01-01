@@ -1,6 +1,24 @@
 {
-  "checkedAt": "2027-01-01T02:49:46.750Z",
+  "checkedAt": "2027-01-01T10:19:40.826Z",
   "games": [
+    {
+      "id": 4379990,
+      "name": "TonTon Galaxy",
+      "description": "You’re hired, Tonlet! Rescue locals, recover lost gear, repair machinery, and take down monsters across a galaxy of playful worlds. Go solo or squad up online, bring your favorite Tonkies, and make it back to the ship before your oxygen runs out.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4379990/f73e9dec520161bad85283cf8ef2c2b52823070a/ss_f73e9dec520161bad85283cf8ef2c2b52823070a.1920x1080.jpg?t=1798462069",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5870920,
+      "name": "Konnichi Unko",
+      "description": "A cozy Japanese-street clicker where you collect adorable poops, pop open surprise capsules, team up in Unko Adventures and play festival games with up to 4 players, on one PC or online with Steam friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870920/3c566034413b8d5e74601c2a6457611694f8c030/ss_3c566034413b8d5e74601c2a6457611694f8c030.1920x1080.jpg?t=1798705850",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "incremental",
+      "score": 10
+    },
     {
       "id": 5767280,
       "name": "ReCraie",
@@ -29,6 +47,15 @@
       "score": 10
     },
     {
+      "id": 5861110,
+      "name": "Wrong Bones",
+      "description": "Rat stuck in a tunnel? Swap its spine and hind legs to send it through upside down. Rebuild five creatures in this physics puzzler. In Bone Ball, take on one of ten rivals or a Steam friend in three-minute matches. Win weekly and monthly single-player cups to collect six trophies.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5861110/9c15e0a7bb84ebd5a813effac08cf608e88d7601/ss_9c15e0a7bb84ebd5a813effac08cf608e88d7601.1920x1080.jpg?t=1798527998",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "physics",
+      "score": 9
+    },
+    {
       "id": 4939040,
       "name": "Inheriweed",
       "description": "Grandpa left you a weed shop in a town where regulars remember the last time you ran out. Grow your own strains, pack orders by hand, and haggle over the last few bucks. Get to know the neighbors, from the ones who dance in the aisles to the ones who won’t get off your couch.",
@@ -45,6 +72,132 @@
       "firstSeen": "2026-12-19T08:40:21.060Z",
       "mechanic": "party",
       "score": 9
+    },
+    {
+      "id": 5872970,
+      "name": "Hook, Line & Whiskers",
+      "description": "Drop the hook deep, dodge fish on the way down, hook them on the way up, then fling your catch into the sky and blast it for cash. A pixel-art fishing game with a very determined cat, 68 fish, 3 seas and increasingly silly weapons.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5872970/5730b96d12e42f74275e9aa830c094c95487f6c2/ss_5730b96d12e42f74275e9aa830c094c95487f6c2.1920x1080.jpg?t=1798636775",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5871390,
+      "name": "EMP: Welcome to Ed's Spa",
+      "description": "Can you free up a bed before the next guest walks in? Run Ed’s pixel art spa, drag guests from the queue to a bed and hold the ring to finish each massage. Decorate the shop and upgrade your equipment to keep up with the rush.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5871390/4ddda88f023b3eb95aac2c1327cd8ab3ea559682/ss_4ddda88f023b3eb95aac2c1327cd8ab3ea559682.1920x1080.jpg?t=1797651197",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5869390,
+      "name": "Slot Bounce Squad",
+      "description": "Summon heroes on a 5×3 slot, shoot them onto the table to bump, merge and power up, then hold back waves of monsters. Combine patterns, 76 traits, hacks and charms to cross 4 regions and reach the wave-150 final boss.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5869390/c512bb352ec335fb3670d2141bea1bbfece6220f/ss_c512bb352ec335fb3670d2141bea1bbfece6220f.1920x1080.jpg?t=1797669157",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5866890,
+      "name": "Got Wood?",
+      "description": "Chop down 100,000 trees with up to 8 friends. Fell them with axe and chainsaw, carve real dirt roads with a backhoe, haul the logs by truck and put a crew and machines to work, across a forest, a canyon, a volcano and an archipelago, until the last tree falls.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5866890/dc02c182571fd0e62e8bb5dfd653998d8d2cff63/ss_dc02c182571fd0e62e8bb5dfd653998d8d2cff63.1920x1080.jpg?t=1798227060",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5866130,
+      "name": "Tiny Hell",
+      "description": "A relaxing incremental defence game about building an unstoppable army. Defeat endless waves, unlock new stages, upgrade your troops, and turn the battlefield into a conveyor belt of destruction.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5866130/97e6c086ae5dc37db8a54fc2c20d5027c33b3e41/ss_97e6c086ae5dc37db8a54fc2c20d5027c33b3e41.1920x1080.jpg?t=1798644741",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5865360,
+      "name": "Just 100 Million More",
+      "description": "Smoke your way through a mountain of 100 million cigarettes in this first-person incremental game. Recycle cigarette butts, upgrade your equipment, and automate your supply chain. Go from smoking one at a time to hundreds of thousands at once, and uncover what lies beneath the mountain.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5865360/1fad74548800ae4eb46ef4b9a2b8c2572febba88/ss_1fad74548800ae4eb46ef4b9a2b8c2572febba88.1920x1080.jpg?t=1798192628",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5864410,
+      "name": "All the Lights Below",
+      "description": "Seventeen years after the avalanche that took her husband, Nell returns to Mt Mercy. Brave the cold, befriend a stray dog and rediscover a forgotten mountain community in a story-rich winter survival adventure inspired by the point-and-click classics of the ’80s and ’90s. SteamDeck compatible.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864410/54f10e921e67f0efa9900e12fa01165b283dc5ac/ss_54f10e921e67f0efa9900e12fa01165b283dc5ac.1920x1080.jpg?t=1798423944",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5864020,
+      "name": "You Are the Piggy Bank",
+      "description": "You are a ceramic piggy bank on a child's desk at night. Waddle across the cutting mat to catch falling coins, read the hammer's shadow and get out from under it before it lands. The fuller your belly, the slower you move.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864020/28046372aea870e0c858a4c46c624f3b491b9c3f/ss_28046372aea870e0c858a4c46c624f3b491b9c3f.1920x1080.jpg?t=1797655557",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5855870,
+      "name": "Tinyport: Idle Airport",
+      "description": "Tinyport is an idle airport management game that sits at the bottom of your screen. Watch passengers flow through your terminal, solve bottlenecks, upgrade your facilities and grow your airport while you work, study or relax!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5855870/0bf949c85c28098709773dea00636b6b70ecf0cf/ss_0bf949c85c28098709773dea00636b6b70ecf0cf.1920x1080.jpg?t=1798663096",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5849230,
+      "name": "Incremental Tobacco INC",
+      "description": "You're the new CEO of a tobacco company. Sell one pack, buy 194 parliaments, then sell the company and do it again, faster. An incremental business sim with roguelite runs, played from a Windows 98 desktop where dead customers are filed under “lifecycle completions”.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849230/14a3becbb4b50719c22a134b3110a4bcffcee897/ss_14a3becbb4b50719c22a134b3110a4bcffcee897.1920x1080.jpg?t=1797932961",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5844730,
+      "name": "Percymochi",
+      "description": "Percy is your desktop companion: a little pig who lives on your taskbar, climbs up on your windows and turns human to chat with you. Look after him, dress him up, grow him a garden and ask him to do things: he really does them! Offline, no microtransactions, super lightweight.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5844730/f24176673b45736ab3b5b2ff8ea70feb3a4e9f1c/ss_f24176673b45736ab3b5b2ff8ea70feb3a4e9f1c.1920x1080.jpg?t=1798598281",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5843340,
+      "name": "HAKORO: 3D Desktop Maker",
+      "description": "Turn your cluttered desktop into a tiny 3D room. Put apps, folders and URLs on shelves and desks, then launch them with one click. Float the room over your desktop, or pin it behind your windows like a living wallpaper. 180+ pieces of furniture, cats and dogs, weather and day-night cycles.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843340/415d479742ef8fb581f274fe3405125beca3f67f/ss_415d479742ef8fb581f274fe3405125beca3f67f.1920x1080.jpg?t=1798784758",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5831240,
+      "name": "Hotel Sunrise: Hotel Simulator",
+      "description": "Take over a small hotel with a big loan and turn it into the busiest hotel in town. Check in guests, clean rooms, serve breakfast, fix what breaks and hire staff, all in first person. Keep up with rent, bills and taxes, one month at a time.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831240/6e01e7bfbcd12bcf44274f683768a497a6c849a5/ss_6e01e7bfbcd12bcf44274f683768a497a6c849a5.1920x1080.jpg?t=1798107261",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5824120,
+      "name": "Gem Collector",
+      "description": "Mine and appraise rough stones, then cut, polish, and set your favorite gems in jewelry. Inspect facets and sparkle in real time. Keep rare specimens or sell them for coins to fund your next discovery in this single-player collecting game.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824120/b5e09baece9eaf2664696e31d392c71afc578700/ss_b5e09baece9eaf2664696e31d392c71afc578700.1920x1080.jpg?t=1797668879",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "simulator",
+      "score": 8
     },
     {
       "id": 5823580,
@@ -99,6 +252,15 @@
       "firstSeen": "2026-12-19T08:40:21.060Z",
       "mechanic": "party",
       "score": 7
+    },
+    {
+      "id": 5870710,
+      "name": "100 Million Roaches in My Room",
+      "description": "this is a casual, stress-relieving game that blends a first-person perspective with incremental gameplay mechanics.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870710/0cac7bf80901ee1f4b25a67ffda883da4b1605ff/ss_0cac7bf80901ee1f4b25a67ffda883da4b1605ff.1920x1080.jpg?t=1798192670",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "incremental",
+      "score": 6
     },
     {
       "id": 2627590,
@@ -200,15 +362,6 @@
       "score": 8
     },
     {
-      "id": 5833810,
-      "name": "Not an Island Yet",
-      "description": "Stranded on a tiny islet in a flat sea, all you have is a leaky bucket. Dive, bring up sand, pour it out: one square metre rises from the water, then a beach, then grass. Grow your island… and find out what sleeps beneath the sea.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5833810/4ec23859ab7f2e1564ff8f51862df90fe7251942/ss_4ec23859ab7f2e1564ff8f51862df90fe7251942.1920x1080.jpg?t=1798571191",
-      "firstSeen": "2026-12-18T23:44:23.655Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
       "id": 5826650,
       "name": "Take My Money",
       "description": "A physical trivia party game set in a TV quiz show, where every answer is a platform. Carry your gold bars to the one you trust, sabotage the other teams, punch whoever gets in your way... and watch the wrong answers drop into the pit. Online for up to 8 players, split screen for 2, or solo.",
@@ -257,19 +410,10 @@
       "id": 5577350,
       "name": "Factory Operators",
       "description": "Factory Operators is a first-person warehouse sim. Unload trucks, fulfil orders and grow your warehouse solo or in co-op. Keep an eye on the stock or sneak goods out to the black market. Train your robot for the boxing ring and challenge your friends at the arcade cabinets.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577350/7cdf668113f07bd136c8b89c09817939520f5459/ss_7cdf668113f07bd136c8b89c09817939520f5459.1920x1080.jpg?t=1797999755",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577350/7cdf668113f07bd136c8b89c09817939520f5459/ss_7cdf668113f07bd136c8b89c09817939520f5459.1920x1080.jpg?t=1798777592",
       "firstSeen": "2026-12-18T23:44:23.655Z",
       "mechanic": "incremental",
       "score": 7
-    },
-    {
-      "id": 5848970,
-      "name": "Sorted Out",
-      "description": "Turn a floor full of letters into a perfectly sorted post office in this cozy first-person game. Read the ZIP codes, check the stamps, and make each shift a little smoother with helpful upgrades and gentle radio music.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5848970/18a773e21d4b382290cfc01e9c7b3a86caf4ad13/ss_18a773e21d4b382290cfc01e9c7b3a86caf4ad13.1920x1080.jpg?t=1798712723",
-      "firstSeen": "2026-12-18T23:44:23.655Z",
-      "mechanic": "incremental",
-      "score": 6
     },
     {
       "id": 5731980,
@@ -296,15 +440,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5048190/4b52fae8c6fcf8269632dcd81ad2cf0956469bb1/ss_4b52fae8c6fcf8269632dcd81ad2cf0956469bb1.1920x1080.jpg?t=1798101568",
       "firstSeen": "2026-12-18T23:44:23.655Z",
       "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 1349160,
-      "name": "Seal Arcade",
-      "description": "Play with up to 12 friends in the worlds that you make. Make movies and games inside those worlds that everyone can play! 100s of movies and games can be played all in the same world. ",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1349160/a394dbeec4c94c3af3b7d24bd76c25847d7c812f/ss_a394dbeec4c94c3af3b7d24bd76c25847d7c812f.1920x1080.jpg?t=1798383202",
-      "firstSeen": "2026-12-18T23:44:23.655Z",
-      "mechanic": "party",
       "score": 6
     },
     {
@@ -405,141 +540,6 @@
       "firstSeen": "2026-12-18T20:07:54.492Z",
       "mechanic": "simulator",
       "score": 8
-    },
-    {
-      "id": 5803260,
-      "name": "Neighbor Problem",
-      "description": "Grab land, march troops and outwit your neighbors in a fast tactical conquest game for 2-4 players. Plant spies, stack cards and bluff your way to the last castle. Play solo against AI, privately with friends, or online. Every match is a freshly generated island.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5803260/819ef5de796920ade0564f8b38fdb7b795a4c841/ss_819ef5de796920ade0564f8b38fdb7b795a4c841.1920x1080.jpg?t=1797568713",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5770400,
-      "name": "Oathstray: Desktop Idle ARPG",
-      "description": "First-person dark-fantasy desktop idle ARPG that battles in the corner of your screen while you work or browse. Craft gear with orbs, link skill gems with support sigils, chart a 280+ node passive tree, and push juiced Waystones or Hardcore mode.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5770400/fb9934981c46d31b9eb0edf8d97e5b4bac8280e1/ss_fb9934981c46d31b9eb0edf8d97e5b4bac8280e1.1920x1080.jpg?t=1797968389",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5696490,
-      "name": "Wrap It Up",
-      "description": "Run your own vehicle wrapping shop! Master the satisfying art of vinyl wrapping, from everyday cars and delivery vans to race cars and unexpected special projects. Follow customer requests or unleash your creativity with colors, finishes and decals.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5696490/ff5d1f6b688859bc068aa44a16eda62875716840/ss_ff5d1f6b688859bc068aa44a16eda62875716840.1920x1080.jpg?t=1797858696",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5660740,
-      "name": "Timberfall",
-      "description": "It would be a perfectly normal lumber job if the trees didn't have eyes. Clear a forest that watches you and fights back: fell trees like dominoes, haul the logs out, and beat the boss that defends every wood. Co-op for 1-4 players. Somebody always ends up under the tree.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660740/ca813a5f08a63da6c35519653ff28d02eac64672/ss_ca813a5f08a63da6c35519653ff28d02eac64672.1920x1080.jpg?t=1798413825",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 4595200,
-      "name": "Shento",
-      "description": "Inherit a run-down bathhouse and welcome Japanese yokai after dark. Build baths and stands, grow flavors in your garden, and give every spirit an unforgettable night in this cozy, hand-animated management game. No combat, no game over.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4595200/aedc47cf10004a3fa61373c9e0b3f904e51c3099/ss_aedc47cf10004a3fa61373c9e0b3f904e51c3099.1920x1080.jpg?t=1798394840",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 4180010,
-      "name": "The Last Feather",
-      "description": "Welcome to a nightmare filled with traps that aren't as innocent as they look. Jump, dodge, and turn everything upside down across more than 200 impossible levels—and remember that every step holds a deadly surprise.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4180010/7120ce89e1517f9f69f001d50feb063faa26533d/ss_7120ce89e1517f9f69f001d50feb063faa26533d.1920x1080.jpg?t=1798382114",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5850680,
-      "name": "Cam On!",
-      "description": "You and your friends take photos in secret, then swap them. Figure out where your friend stood, climb up there and recreate the shot. The closer the match, the more points you score! Cam On! is a party game for 1–6 players with 8 modes and 14 toy worlds.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5850680/8c36cfab1d47edc686a3c9ffc8e5927ab1778764/ss_8c36cfab1d47edc686a3c9ffc8e5927ab1778764.1920x1080.jpg?t=1797616018",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5855740,
-      "name": "SKYCORPS: Lumen Cup",
-      "description": "Play five arcade sports in orbit with nine superheroes. Time a dunk, save a slap shot or thread a pass through the defense. Take on the CPU, play together or head-to-head locally, or challenge a Steam friend to online football. A match takes about four minutes.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5855740/ef9bcd6b0f88b0d6e183f9cbb3dce55bee7e5795/ss_ef9bcd6b0f88b0d6e183f9cbb3dce55bee7e5795.1920x1080.jpg?t=1798406125",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5840550,
-      "name": "FAIR GAME: Open Season",
-      "description": "Hunt or be hunted. Up to 4 goblins team up in this chaotic co-op survival horror game: track prey, drag it home before dark and fill your Ogre boss's daily quota. Survive deadly predators, mythical beasts, supernatural creatures and each other.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5840550/2fc8981c27cf47a10b4d7e52c1411c2a43d0d7a0/ss_2fc8981c27cf47a10b4d7e52c1411c2a43d0d7a0.1920x1080.jpg?t=1798239509",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "incremental",
-      "score": 6
-    },
-    {
-      "id": 5829040,
-      "name": "NoENT! Network Card Game",
-      "description": "The card game that deletes your friends. Chain hits, wreck their plans with seven wild cards, and play online with friends on any device, on your local network, or against the bots.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5829040/8439e87ae156781ded8ab56e57d3ee976a9bb843/ss_8439e87ae156781ded8ab56e57d3ee976a9bb843.1920x1080.jpg?t=1798108966",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
-      "id": 5672740,
-      "name": "Yokai Koi-Koi",
-      "description": "Five ribbons score a point. One more Bright could add five. Do you stop or call Koi-Koi? Match hanafuda cards against yokai in two journeys. Put your 2,250 ryo on the line or turn the powers of fallen rivals into talismans.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672740/d90bdb005a794d56420daa5fc6d9f6f51bc3478e/ss_d90bdb005a794d56420daa5fc6d9f6f51bc3478e.1920x1080.jpg?t=1798480722",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5851200,
-      "name": "Piecemeal: A Very Messy Puzzle",
-      "description": "A giant puzzle poured into one huge messy mountain. Climb it, dig into it and carry every piece back to build a puzzle rug big enough to walk on. Use your own pictures, alone or with up to 8 friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5851200/e335e61ae3c2eff1772e93c2f9f8c3691223d081/ss_e335e61ae3c2eff1772e93c2f9f8c3691223d081.1920x1080.jpg?t=1797591633",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
-      "id": 5839100,
-      "name": "Burnout Shift",
-      "description": "Run a power station solo or in online co-op for up to 3 players. Haul ridiculous fuel, feed the furnace, and upgrade your equipment in a first-person incremental simulator. Try stupid combinations to uncover hidden recipes and trigger unexpected events.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5839100/44c9a0b703af72cbe03730f657f4123446d5123a/ss_44c9a0b703af72cbe03730f657f4123446d5123a.1920x1080.jpg?t=1797952544",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "incremental",
-      "score": 10
-    },
-    {
-      "id": 5845860,
-      "name": "Tidy Up the Little Boat",
-      "description": "Tidy up your little boat in a cozy cleaning and organizing game, alone or in co-op with friends (up to 4 players). Dive into the underwater reef, dig up lost treasures, clean and repair them, and find a shelf for every plushie. A relaxing game: no rush, no way to fail.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5845860/55a2ddcc3502474fce6e39eab084648ceec2eb7b/ss_55a2ddcc3502474fce6e39eab084648ceec2eb7b.1920x1080.jpg?t=1797608233",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
-      "id": 5810920,
-      "name": "Drink The Ocean Together",
-      "description": "Start with a straw and drink the ocean dry! In this co-op incremental game for 1-8 players, sell sea salt, recruit animals, build automated factories, and unleash giant jellyfish and UFOs! Watch the oceans recede, uncover ancient ruins, and hunt for hidden treasures.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810920/ef5bb592bbf86f0e3815fd7b26c858ef4559ffd9/ss_ef5bb592bbf86f0e3815fd7b26c858ef4559ffd9.1920x1080.jpg?t=1798726446",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "incremental",
-      "score": 9
     }
   ]
 }
