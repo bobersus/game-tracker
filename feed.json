@@ -1,6 +1,123 @@
 {
-  "checkedAt": "2026-12-31T22:18:03.134Z",
+  "checkedAt": "2027-01-01T02:49:46.750Z",
   "games": [
+    {
+      "id": 5767280,
+      "name": "ReCraie",
+      "description": "Your goal is to clean 100,000 old school blackboards, alone or with up to three friends. Start by cleaning boards by hand, earn money, unlock upgrades, and gradually automate your factory. Discover new areas, experiment with machinery, and uncover the secrets hidden within the factory.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767280/a3ada6eb33b16fc348cd16ba620b7887efb4774d/ss_a3ada6eb33b16fc348cd16ba620b7887efb4774d.1920x1080.jpg?t=1798726136",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5654980,
+      "name": "Snow Dealer",
+      "description": "From a single snowball to a factory. Start with a snowball in your hands and end up with a whole plant: race a snowmobile, fly a vacuum drone, automate the gathering and turn snow into blocks, ice and ice figures at your own factory. Co-op for up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5654980/c4f0004a15acf1c78a2a6aed14193db75a1ef191/ss_c4f0004a15acf1c78a2a6aed14193db75a1ef191.1920x1080.jpg?t=1797962039",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 4143890,
+      "name": "Manhattan Breakdown",
+      "description": "Quick-Action Arena Shooter! Playing on several Mini-Arenas™, deliver lightning fast gore and kill any and all opponents before they kill you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4143890/e3de5a2ae64dfa19e4f1465d4ea15c1debbe4f10/ss_e3de5a2ae64dfa19e4f1465d4ea15c1debbe4f10.1920x1080.jpg?t=1798345280",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "physics",
+      "score": 10
+    },
+    {
+      "id": 4939040,
+      "name": "Inheriweed",
+      "description": "Grandpa left you a weed shop in a town where regulars remember the last time you ran out. Grow your own strains, pack orders by hand, and haggle over the last few bucks. Get to know the neighbors, from the ones who dance in the aisles to the ones who won’t get off your couch.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4939040/376db4e79a8cc73051f4c797f66d33916a96ef54/ss_376db4e79a8cc73051f4c797f66d33916a96ef54.1920x1080.jpg?t=1798728357",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "simulator",
+      "score": 9
+    },
+    {
+      "id": 2936900,
+      "name": "Dixie Drive",
+      "description": "Four hillbilly cousins have a wedding to crash. A road-trip comedy for 1–4 players on a procedurally generated map. Mod your ride with junkyard parts, make moonshine, and stop for one song at the bar. If headlights flash from an empty field after dark, step on it.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2936900/2671fc7bc81ac61a4abc90c84b7ec64af01f0514/ss_2671fc7bc81ac61a4abc90c84b7ec64af01f0514.1920x1080.jpg?t=1797607847",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5823580,
+      "name": "Edgie Cats",
+      "description": "Cats that live on your desktop. They walk along the taskbar and the tops of your windows, jump, climb and nap, and you can pick them up anytime. Typing, clicking and their company earn coins for more cats with different personalities, slots, toys and cat tree styles. Mini-games earn bonus coins.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823580/0d8956bdb226a3764f7e0c5da45218f2f77cca66/ss_0d8956bdb226a3764f7e0c5da45218f2f77cca66.1920x1080.jpg?t=1797992378",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5767230,
+      "name": "DirtyPuzzle",
+      "description": "Cleaning × Puzzle Simulation! Clean up a filthy mansion and complete the jigsaw puzzle, and you'll be able to create your very own puzzle and give it as a gift to friends and others!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767230/44a6953cd3501f3a45a6a13413704cd2fbc408e8/ss_44a6953cd3501f3a45a6a13413704cd2fbc408e8.1920x1080.jpg?t=1798079424",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5687080,
+      "name": "Kings of Casino",
+      "description": "Penthouse or bust. Wake up in a crappy motel with your crew and gamble your way to the top of the casino. Miss the day's targets and get dumped on the sidewalk. Tell the dealer &quot;hit me&quot;, &quot;stand&quot;, &quot;spin&quot; or &quot;call&quot;. Laser tag, arcade, pool and secrets everywhere. Built for friends, playable solo.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5687080/786ae387b4d60a80ce833fa70276712705953235/ss_786ae387b4d60a80ce833fa70276712705953235.1920x1080.jpg?t=1798756316",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5600290,
+      "name": "Suitoru City",
+      "description": "One vacuum. One filthy city. Up to two million pieces of trash. Play as Suitoru, a little cleaning robot, and vacuum the streets clean. Upgrade your vacuum to swallow everything from soda cans to cars, and watch the city come back to life as residents return.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600290/b9f1dedc2582528e45640197a40e254d834e1f26/ss_b9f1dedc2582528e45640197a40e254d834e1f26.1920x1080.jpg?t=1797702011",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4902160,
+      "name": "Kart Shop Simulator",
+      "description": "Unpack hand-made karts, fit their wheels, steering and axles, wash off the mud and roll them out to a growing kart park. 223 one-of-a-kind karts, 20 themed garages, a crowd of tiny visitors who want a ride. A cozy first-person kart workshop.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902160/8e71ef5e01dad515af90159aee955f2ddc5e9bfb/ss_8e71ef5e01dad515af90159aee955f2ddc5e9bfb.1920x1080.jpg?t=1797651015",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4379350,
+      "name": "Life Origins",
+      "description": "A 1–4 player co-op dinosaur extraction game. Head in with friends, steal dinosaur DNA, find loot and get everyone out alive. Some dinosaurs hunt by sight, some by sound, and they can hear your voice chat.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4379350/4a932a135d67f2f4239826a566e945bdc5e6a5fd/ss_4a932a135d67f2f4239826a566e945bdc5e6a5fd.1920x1080.jpg?t=1797849740",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 2627590,
+      "name": "Endless Monday: In Progress",
+      "description": "The 2nd short story from the Endless Monday. Working with her friends at her dream game studio job, Penny was flying high and loving life. But after the sudden collapse of all they had built, Penny must reckon with the fact that achieving a dream is only the first step to keeping the dream alive.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627590/56eee54e84c9cf63b23f3f9dcd23b46db751427e/ss_56eee54e84c9cf63b23f3f9dcd23b46db751427e.1920x1080.jpg?t=1798736628",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5858720,
+      "name": "Perish of Peons",
+      "description": "A luck-driven roguelike about testing your fate. Lead a crew of peons through a deadly labyrinth of pyramids, where each door opens only to the right sequence of heads and tails. Grow your crew, stack magical relics to turn the tide, and push your luck before the floor gives way beneath you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858720/e2bfe884cd110941d6f449ec598ceeba1e503697/ss_e2bfe884cd110941d6f449ec598ceeba1e503697.1920x1080.jpg?t=1797644709",
+      "firstSeen": "2026-12-19T02:43:04.102Z",
+      "mechanic": "physics",
+      "score": 8
+    },
     {
       "id": 5821810,
       "name": "The Bookbinder's Cottage",
@@ -8,15 +125,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5821810/f7717b903481f98e2ee817a92207c6941e4bdde5/ss_f7717b903481f98e2ee817a92207c6941e4bdde5.1920x1080.jpg?t=1798419316",
       "firstSeen": "2026-12-19T02:43:04.102Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5800110,
-      "name": "Blindside: Bad Beat",
-      "description": "Run a crooked poker table: stack the House Rules, slip cheats from your sleeve, and drain the high rollers before the Heat catches up.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5800110/5d69f81a4b964fb0cdb1fa3412ab7d6d28dc4e8d/ss_5d69f81a4b964fb0cdb1fa3412ab7d6d28dc4e8d.1920x1080.jpg?t=1797794849",
-      "firstSeen": "2026-12-19T02:43:04.102Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -70,7 +178,7 @@
       "description": "Crush objects in a hydraulic press with real physics, film it, cut it into a reel, and post it on Crushgram. Upgrade your press, phone, and lights, read what your audience says, and turn your small garage into a viral channel.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5863890/c760060e6bad330bf2519176dd01b6f065e7cf1c/ss_c760060e6bad330bf2519176dd01b6f065e7cf1c.1920x1080.jpg?t=1798684829",
       "firstSeen": "2026-12-18T23:44:23.655Z",
-      "mechanic": "incremental",
+      "mechanic": "physics",
       "score": 8
     },
     {
@@ -78,6 +186,15 @@
       "name": "Bunnysill",
       "description": "A cozy idle farming game that lives at the bottom of your desktop. Watch your little bunny grow crops, welcome animal helpers, craft delicious goods, and build a thriving farm while you work, study, or relax.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5862110/69ee601f06bf15becb705ac24f7c20506059809f/ss_69ee601f06bf15becb705ac24f7c20506059809f.1920x1080.jpg?t=1798621574",
+      "firstSeen": "2026-12-18T23:44:23.655Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5852600,
+      "name": "Desktop Wonders",
+      "description": "Build 24 wonders in a corner of your desktop as you work. Every keystroke and click helps your tiny crew in this idle building game. Upgrade your tools, hire workers and watch the Colosseum take shape while you type.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5852600/c0b10dba16781b5e66c81ea0849153b9dc731ad5/ss_c0b10dba16781b5e66c81ea0849153b9dc731ad5.1920x1080.jpg?t=1798763484",
       "firstSeen": "2026-12-18T23:44:23.655Z",
       "mechanic": "physics",
       "score": 8
@@ -144,15 +261,6 @@
       "firstSeen": "2026-12-18T23:44:23.655Z",
       "mechanic": "incremental",
       "score": 7
-    },
-    {
-      "id": 5852600,
-      "name": "Desktop Wonders",
-      "description": "An idle builder that sits in a corner of your screen and grows with every key you press. Work as usual and watch 24 wonders of the world rise stone by stone. It only counts your keystrokes: it never reads them.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5852600/c0b10dba16781b5e66c81ea0849153b9dc731ad5/ss_c0b10dba16781b5e66c81ea0849153b9dc731ad5.1920x1080.jpg?t=1797985804",
-      "firstSeen": "2026-12-18T23:44:23.655Z",
-      "mechanic": "physics",
-      "score": 6
     },
     {
       "id": 5848970,
@@ -432,114 +540,6 @@
       "firstSeen": "2026-12-18T15:41:42.948Z",
       "mechanic": "incremental",
       "score": 9
-    },
-    {
-      "id": 5877630,
-      "name": "Sunwash",
-      "description": "Sweep one side of a glass aisle and a koi cleans the other. Restore a forgotten library in this first-person cleaning game. Upgrade your brush, conjure a whirlwind of pages and step through a picture book to wash the gardens beyond.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5877630/d61c3bc40dfba99bb92051c6da4900740ecef11a/ss_d61c3bc40dfba99bb92051c6da4900740ecef11a.1920x1080.jpg?t=1797825263",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5858100,
-      "name": "Toy Nostalgia: A Restoration Game",
-      "description": "Fix up your own old toys at a desk at home. Wash off the grime, scrub the rust, solder a loose wire, glue a crack, and put it all back together until it works again. A calm two-hour game about the toys you grew up with, and the kids who want them now.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858100/814b74307a2f6ee6f69afcd12b66fbcc99c1929f/ss_814b74307a2f6ee6f69afcd12b66fbcc99c1929f.1920x1080.jpg?t=1798693585",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5838000,
-      "name": "Grave Shift",
-      "description": "Dig graves, raise skeletons and keep the lantern lit until dawn. Open graves in quick succession to grow the chain; every link makes the next skeleton stronger. Spend your souls at dawn, take the seal from each region's boss, and push on through five cursed graveyards.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838000/7f6f35b444b756e0b5b34673582f8361260d47db/ss_7f6f35b444b756e0b5b34673582f8361260d47db.1920x1080.jpg?t=1798134750",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5814500,
-      "name": "ClicKing Kingdom",
-      "description": "Rebuild a ruined kingdom as King Clic. Your crews chop, mine, fish and craft while you're away, the King fights through 70+ dungeons, and a quest book full of choices waits on the shelf. Click the Royal Clic for a real boost, or let it all run idle. One price, no ads.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814500/30a594e6c59d4229320b3539ece8111956c14acf/ss_30a594e6c59d4229320b3539ece8111956c14acf.1920x1080.jpg?t=1797598563",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5771980,
-      "name": "Stoneway",
-      "description": "Pick up your pickaxe and dig a 400-metre tunnel to the village on the far side of the mountain. Start with a bucket and a crusher. Sell the gravel to buy better tools and let conveyor belts do the hauling. Play solo or team up online with friends (1–4 players).",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771980/7503d3a998a3942ce671ccb01509dabe3ecdb90d/ss_7503d3a998a3942ce671ccb01509dabe3ecdb90d.1920x1080.jpg?t=1798624677",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5650020,
-      "name": "Bad Deal",
-      "description": "A 4-8 player online party game of bluffing and betrayal. You're drowning in debt, and the only way out is the rich folks' game night. Haggle, lie, pass the bomb, wall off your rival's path. After 20+ table and skill games, only one player walks away debt-free.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650020/f2ec74853e7bcc7bdf434cb2c6678c474f707ad2/ss_f2ec74853e7bcc7bdf434cb2c6678c474f707ad2.1920x1080.jpg?t=1797952602",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
-      "id": 5617480,
-      "name": "Snuggle Meats Co.",
-      "description": "A cute, very dark first-person incremental shooter. Shoot fluffy lab-grown animals, vacuum them up, feed the grinders and automate your slaughterhouse in orbit with conveyor belts, packers and turrets to feed eight billion starving Earthlings. Then Mama Bear drops out of the vents.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617480/fff51f77de95319cbf38f9656e4ee8c4feefdff4/ss_fff51f77de95319cbf38f9656e4ee8c4feefdff4.1920x1080.jpg?t=1798457671",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5568060,
-      "name": "Mystery Box Tycoon",
-      "description": "Crack open mystery parcels and aim for weak spots on tougher crates. Hunt for rare finds, repair worn toys, fill your album, and complete collector sets. Haggle with collectors and trade stamps for special deliveries as you restore a cozy shop for opening night. The duck can stay.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568060/806aed6ae4e3bfab3022f211330ab28b0347b050/ss_806aed6ae4e3bfab3022f211330ab28b0347b050.1920x1080.jpg?t=1798467900",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5445350,
-      "name": "Diver Cleaning Simulator",
-      "description": "Dive beneath the ships of a working harbour and scrape away years of barnacles, mussels and weed. Run your own small support boat, take jobs on your phone, sell what you collect and upgrade your kit - by day, by lamplight at night, and through whatever weather rolls in.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445350/7fe8c674fa71edc28536aa20e621b514c2fd45ce/ss_7fe8c674fa71edc28536aa20e621b514c2fd45ce.1920x1080.jpg?t=1797600495",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 4263080,
-      "name": "Power Idle",
-      "description": "Big numbers. Bigger power. An incremental clicker where every click matters and every upgrade pushes your power to absurd levels.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4263080/3ac3e12c18c966903abbe2a4ffc92de254654afb/ss_3ac3e12c18c966903abbe2a4ffc92de254654afb.1920x1080.jpg?t=1797591586",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 3955200,
-      "name": "ATTAQ Arcade Collection",
-      "description": "A collection of complete, punchy games packed inside a tactile desktop launcher. You start at an old computer, with floppy disks scattered across the table. Pick one up, drag it into the drive, and boot the game. A tiny ritual before jumping into another world.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3955200/a5a1ac66f829d328febc3269a105375900055160/ss_a5a1ac66f829d328febc3269a105375900055160.1920x1080.jpg?t=1797601848",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5857950,
-      "name": "Remory",
-      "description": "Remory is a rhythm adventure through the dreams of a man who can’t wake up. Face a dragon drawn in crayon, a spinning top in a cowboy hat, and an MP3 player that skips tracks on a whim. Each boss sings its story as it attacks. Parry to the beat and recover a lost memory with every song you finish.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857950/70565788a7b617e3b1874916c34b60fb186c1040/ss_70565788a7b617e3b1874916c34b60fb186c1040.1920x1080.jpg?t=1797675735",
-      "firstSeen": "2026-12-18T15:41:42.948Z",
-      "mechanic": "physics",
-      "score": 6
     }
   ]
 }
