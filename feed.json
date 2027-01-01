@@ -1,6 +1,15 @@
 {
-  "checkedAt": "2027-01-01T10:19:40.826Z",
+  "checkedAt": "2027-01-01T18:19:19.716Z",
   "games": [
+    {
+      "id": 5844580,
+      "name": "Rakugaki Composer",
+      "description": "Lines you draw freehand turn straight into music! A whole new kind of online composing party game for 2–8 players! Draw songs for everyone to guess, pass the baton in a relay to play one big ensemble, or race to buzz in on the quiz! No musical knowledge needed at all!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5844580/7df4f2fca95d714111f65025d5f58f7288b898f6/ss_7df4f2fca95d714111f65025d5f58f7288b898f6.1920x1080.jpg?t=1797957643",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "party",
+      "score": 10
+    },
     {
       "id": 4379990,
       "name": "TonTon Galaxy",
@@ -9,6 +18,132 @@
       "firstSeen": "2026-12-19T14:43:46.114Z",
       "mechanic": "party",
       "score": 10
+    },
+    {
+      "id": 5831880,
+      "name": "Rockremental",
+      "description": "Kick rocks until they're perfectly round! Feel every chip and clack, and sell the round ones to hire kickers. Let your backyard roll on without you, and kick everything from pebbles to planets! An incremental game about kicking rocks round.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831880/af0b127b466694ec6497f52769e7f86331277ed5/ss_af0b127b466694ec6497f52769e7f86331277ed5.1920x1080.jpg?t=1798803491",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "incremental",
+      "score": 9
+    },
+    {
+      "id": 5836720,
+      "name": "Sorry About Your Window",
+      "description": "Your family's window repair shop is about to close. Time to make some customers! In this first-person incremental game, start with one stone, upgrade your ammo, chain combos, hire a flock and shatter over 12,000 windows across the city.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836720/cd9f7302f526bccf4011cad46ed903e8fa105f31/ss_cd9f7302f526bccf4011cad46ed903e8fa105f31.1920x1080.jpg?t=1798572157",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5836710,
+      "name": "Way Too Much Popcorn",
+      "description": "A 1-4 player online co-op job in a popcorn factory where the machine never stops. Vacuum up the flood, box it by flavour and load the truck before the hall fills to the ceiling. Turn the greed dial up for more pay and a machine that bursts more often.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836710/911a22554c94b8a6ad038ba3e0f1b3ae1cdf8941/ss_911a22554c94b8a6ad038ba3e0f1b3ae1cdf8941.1920x1080.jpg?t=1798655787",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5648200,
+      "name": "House Special",
+      "description": "You are the night cook of a roadside diner. You signed a contract and you cannot leave. Take orders, cut, mix, serve, wash the dishes. The guests are not quite people: count what they have too many of. At six in the morning the Boss comes to eat.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5648200/5f5ef92bacab496254837c0f49d74d9ca486b3c3/ss_5f5ef92bacab496254837c0f49d74d9ca486b3c3.1920x1080.jpg?t=1797675904",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5500590,
+      "name": "Task Bar Gambler",
+      "description": "An idle slot machine that lives above your taskbar. It spins by itself while you work or play. Throw your winnings at the House, climb five casinos, spin the prize wheel, unlock skills and silly outfits, and come back later to a pile of coins.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500590/d2333cbda9b830c11fb0d1d99f963abd1e195e70/ss_d2333cbda9b830c11fb0d1d99f963abd1e195e70.1920x1080.jpg?t=1797766696",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 4686370,
+      "name": "SealWatch",
+      "description": "Guard the Seventh Seal. Summon saints to the last church in a dark forest, seal back waves of demons, and grow stronger every run with holy relics, legendary items and sets. A gothic pixel-art roguelite tower defense.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4686370/a9d969904bfd00b1822777cf600b285aeacdbcfa/ss_a9d969904bfd00b1822777cf600b285aeacdbcfa.1920x1080.jpg?t=1797953575",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5543130,
+      "name": "Hangar Hustle",
+      "description": "Start as a cargo handler, end up running the airport depot. Draw conveyor belts, hire a crew, automate it all and get every crate onto its plane before the door closes. Keep medicine cold, cage the dangerous goods, catch the escaped chickens.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5543130/ee48dfdd794770246cf84ff25626fe3a042aecc3/ss_ee48dfdd794770246cf84ff25626fe3a042aecc3.1920x1080.jpg?t=1797683079",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5255620,
+      "name": "Dudevivor: Island of Traitors",
+      "description": "Challenge your friends in this physics based, Survivor inspired Party game filled with challenges, puzzles, cooperation and sabotage. 1-8 players compete and gain favor of the host in order to win the show! Use powerups, customize your character and cause chaos in this cartoony gore filled island.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5255620/0a50a742ac597b3eb3c73802adaa3ee297370018/ss_0a50a742ac597b3eb3c73802adaa3ee297370018.1920x1080.jpg?t=1797863230",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5787870,
+      "name": "Toop's Little Hours",
+      "description": "A tiny clockmaker's workshop lives at the bottom of your screen, on your time: every clock shows your real time. Papy repairs watches, Toop the tortoise delivers them, Rourou naps… and when you need it, Papy invites you to take a little breathing break.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787870/9accd446fa8049c409e4680108625d895efeaff0/ss_9accd446fa8049c409e4680108625d895efeaff0.1920x1080.jpg?t=1797860038",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5147950,
+      "name": "Bandit: Tape it!",
+      "description": "Tape your opponents, team up, and fight your way to victory in chaotic online party battles! Fast, fun, and competitive mini-shooter action where every move counts.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147950/b7b94b89a991d11ffa58c6f77a111aac497014d1/ss_b7b94b89a991d11ffa58c6f77a111aac497014d1.1920x1080.jpg?t=1798307327",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5837300,
+      "name": "Intergalactic Wrestling League",
+      "description": "Run your own alien wrestling federation. Sign oddballs from 22 alien races, train them in shady gyms, book fights across the galaxy and bark orders from ringside while they slam and powerbomb their way to the title. Short on Credits? Send your stars to flatten a city.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5837300/da681a6e676941d476a8d32c43e1a776ae869ba3/ss_da681a6e676941d476a8d32c43e1a776ae869ba3.1920x1080.jpg?t=1798707135",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "party",
+      "score": 5
+    },
+    {
+      "id": 5823950,
+      "name": "One More Alien?",
+      "description": "A UFO keeps dropping aliens on the Moon. Bonk them, haul their floppy bodies to the grinder and turn them into rocket fuel. A cozy, gory first-person incremental game with no health bar and no way to lose. Play solo or in online co-op with up to 4 players.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823950/eda6f9deafee3f9ab90ca2b878de652afcaba45f/ss_eda6f9deafee3f9ab90ca2b878de652afcaba45f.1920x1080.jpg?t=1798475997",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "incremental",
+      "score": 5
+    },
+    {
+      "id": 5615760,
+      "name": "BUZKASHI: Helmet recommended",
+      "description": "A chaotic team sports game on horseback. Buzkashi, Central Asia's wildest sport, now with grenades and a rocket launcher: snatch the heavy gourd, fight through the scrum and slam it into the enemy circle, alone or with friends, on one screen or online. Helmet recommended.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615760/a16653ec4aef853e1e289681fdaa03b8c17e2f53/ss_a16653ec4aef853e1e289681fdaa03b8c17e2f53.1920x1080.jpg?t=1798826974",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "party",
+      "score": 5
+    },
+    {
+      "id": 4970520,
+      "name": "Trust Issues",
+      "description": "Trust Issues is a first-person social deduction game for up to 12 players. As your crew races to escape a deadly cloud of gas, saboteurs hidden among you are trying to stop the rocket launch and turn you against each other.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4970520/f5d253950d2b4ac333e6ac9c3d8716ae484751ae/ss_f5d253950d2b4ac333e6ac9c3d8716ae484751ae.1920x1080.jpg?t=1797672651",
+      "firstSeen": "2026-12-19T14:43:46.114Z",
+      "mechanic": "party",
+      "score": 5
     },
     {
       "id": 5870920,
@@ -38,15 +173,6 @@
       "score": 10
     },
     {
-      "id": 4143890,
-      "name": "Manhattan Breakdown",
-      "description": "Quick-Action Arena Shooter! Playing on several Mini-Arenas™, deliver lightning fast gore and kill any and all opponents before they kill you.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4143890/e3de5a2ae64dfa19e4f1465d4ea15c1debbe4f10/ss_e3de5a2ae64dfa19e4f1465d4ea15c1debbe4f10.1920x1080.jpg?t=1798345280",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "physics",
-      "score": 10
-    },
-    {
       "id": 5861110,
       "name": "Wrong Bones",
       "description": "Rat stuck in a tunnel? Swap its spine and hind legs to send it through upside down. Rebuild five creatures in this physics puzzler. In Bone Ball, take on one of ten rivals or a Steam friend in three-minute matches. Win weekly and monthly single-player cups to collect six trophies.",
@@ -65,6 +191,15 @@
       "score": 9
     },
     {
+      "id": 4143890,
+      "name": "Manhattan Breakdown",
+      "description": "Quick-Action Arena Shooter! Playing on several Mini-Arenas™, deliver lightning fast gore and kill any and all opponents before they kill you.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4143890/e3de5a2ae64dfa19e4f1465d4ea15c1debbe4f10/ss_e3de5a2ae64dfa19e4f1465d4ea15c1debbe4f10.1920x1080.jpg?t=1798345280",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
       "id": 2936900,
       "name": "Dixie Drive",
       "description": "Four hillbilly cousins have a wedding to crash. A road-trip comedy for 1–4 players on a procedurally generated map. Mod your ride with junkyard parts, make moonshine, and stop for one song at the bar. If headlights flash from an empty field after dark, step on it.",
@@ -80,15 +215,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5872970/5730b96d12e42f74275e9aa830c094c95487f6c2/ss_5730b96d12e42f74275e9aa830c094c95487f6c2.1920x1080.jpg?t=1798636775",
       "firstSeen": "2026-12-19T08:40:21.060Z",
       "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5871390,
-      "name": "EMP: Welcome to Ed's Spa",
-      "description": "Can you free up a bed before the next guest walks in? Run Ed’s pixel art spa, drag guests from the queue to a bed and hold the ring to finish each massage. Decorate the shop and upgrade your equipment to keep up with the rush.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5871390/4ddda88f023b3eb95aac2c1327cd8ab3ea559682/ss_4ddda88f023b3eb95aac2c1327cd8ab3ea559682.1920x1080.jpg?t=1797651197",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "incremental",
       "score": 8
     },
     {
@@ -221,7 +347,7 @@
       "id": 5687080,
       "name": "Kings of Casino",
       "description": "Penthouse or bust. Wake up in a crappy motel with your crew and gamble your way to the top of the casino. Miss the day's targets and get dumped on the sidewalk. Tell the dealer &quot;hit me&quot;, &quot;stand&quot;, &quot;spin&quot; or &quot;call&quot;. Laser tag, arcade, pool and secrets everywhere. Built for friends, playable solo.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5687080/786ae387b4d60a80ce833fa70276712705953235/ss_786ae387b4d60a80ce833fa70276712705953235.1920x1080.jpg?t=1798756316",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5687080/786ae387b4d60a80ce833fa70276712705953235/ss_786ae387b4d60a80ce833fa70276712705953235.1920x1080.jpg?t=1798827179",
       "firstSeen": "2026-12-19T08:40:21.060Z",
       "mechanic": "party",
       "score": 8
@@ -230,7 +356,7 @@
       "id": 5600290,
       "name": "Suitoru City",
       "description": "One vacuum. One filthy city. Up to two million pieces of trash. Play as Suitoru, a little cleaning robot, and vacuum the streets clean. Upgrade your vacuum to swallow everything from soda cans to cars, and watch the city come back to life as residents return.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600290/b9f1dedc2582528e45640197a40e254d834e1f26/ss_b9f1dedc2582528e45640197a40e254d834e1f26.1920x1080.jpg?t=1797702011",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600290/fdf287109fa854e28a44a323ae661912a7f10f82/ss_fdf287109fa854e28a44a323ae661912a7f10f82.1920x1080.jpg?t=1798825650",
       "firstSeen": "2026-12-19T08:40:21.060Z",
       "mechanic": "simulator",
       "score": 8
@@ -317,15 +443,6 @@
       "score": 10
     },
     {
-      "id": 5732710,
-      "name": "Bluewater",
-      "description": "Start with a shack, a skiff and almost no money. Fish real waters with up to six friends, sell every catch on the scale, chase legends and giant tuna, and work your way from the flats to blue water and an 80 ft sportfisher.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732710/e6c93c6ba21c911bffcccd89e280202ebf7f8e15/ss_e6c93c6ba21c911bffcccd89e280202ebf7f8e15.1920x1080.jpg?t=1797626165",
-      "firstSeen": "2026-12-18T23:44:23.655Z",
-      "mechanic": "simulator",
-      "score": 9
-    },
-    {
       "id": 5865670,
       "name": "Renzukai Survivor",
       "description": "Survive relentless hordes across five acts in this pixel-art ninja action game. Combine weapons and jutsus, choose upgrades as you level up, and spend coins on permanent improvements. Defeat powerful bosses and push your limits through increasingly difficult cycles in Endless Mode.",
@@ -398,33 +515,6 @@
       "score": 8
     },
     {
-      "id": 5588040,
-      "name": "Totally Normal Pharmacy Simulator",
-      "description": "A narrative-driven simulation game about being forced to run a pharmacy that has your family hostage. Manage inventory, read doctor's handwriting, and serve all sorts of crazy customers – all while repairing the broken relationship with your family and trying to save them.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588040/010357c80b4f03a104a282b559e61771a6d44c0c/ss_010357c80b4f03a104a282b559e61771a6d44c0c.1920x1080.jpg?t=1798570731",
-      "firstSeen": "2026-12-18T23:44:23.655Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5577350,
-      "name": "Factory Operators",
-      "description": "Factory Operators is a first-person warehouse sim. Unload trucks, fulfil orders and grow your warehouse solo or in co-op. Keep an eye on the stock or sneak goods out to the black market. Train your robot for the boxing ring and challenge your friends at the arcade cabinets.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577350/7cdf668113f07bd136c8b89c09817939520f5459/ss_7cdf668113f07bd136c8b89c09817939520f5459.1920x1080.jpg?t=1798777592",
-      "firstSeen": "2026-12-18T23:44:23.655Z",
-      "mechanic": "incremental",
-      "score": 7
-    },
-    {
-      "id": 5731980,
-      "name": "Ruckus Wars",
-      "description": "A chaotic party brawler for 2–6 players. Step into the arena against your friends and knock each other out. Pick a brawler, build them with different items, and fight across different game modes and arenas. Play on the couch or online.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5731980/ad5b8b4f91b35e941b8da028c01ff171885d5b06/ss_ad5b8b4f91b35e941b8da028c01ff171885d5b06.1920x1080.jpg?t=1797629916",
-      "firstSeen": "2026-12-18T23:44:23.655Z",
-      "mechanic": "party",
-      "score": 6
-    },
-    {
       "id": 5446590,
       "name": "Kabombers",
       "description": "Kabombers is a chaotic cartoon party game for up to 6 players. Pick a scrappy animal, drop bombs, fire rockets and blast your friends across farms, beaches, pyramids, factories, markets and forests, in local or online battles, team modes and a single-player campaign.",
@@ -450,96 +540,6 @@
       "firstSeen": "2026-12-18T23:44:23.655Z",
       "mechanic": "incremental",
       "score": 5
-    },
-    {
-      "id": 5868280,
-      "name": "Suck Up the Sea",
-      "description": "An alien Visitor wants to drink the ocean. Grab a straw and up to 11 friends, suck up the sea for cash, upgrade your kit, build ridiculous automations, and explore the Earth until every last drop is gone.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5868280/46623c8d5366eba79ad9463f56b5bba797e501b5/ss_46623c8d5366eba79ad9463f56b5bba797e501b5.1920x1080.jpg?t=1797613429",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 4953560,
-      "name": "Winky!: Feed The World",
-      "description": "Open an empty burger joint and cook every order by hand: grill, stack, wrap and serve. Hire a crew, then build machine lines, giant hoppers and export docks until your burgers feed all eight billion people on Earth. Solo or online co-op for up to four.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953560/7a52a80aff8a1c3008ca82875ae2b672a30715e0/ss_7a52a80aff8a1c3008ca82875ae2b672a30715e0.1920x1080.jpg?t=1798053556",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5863490,
-      "name": "Diorama Theme Park",
-      "description": "Build a miniature theme park one piece at a time: rides, snack bars, shops and more. Finish an attraction and watch it come to life, full of guests. No money to manage, no timers, no way to fail. Play solo or with a friend in split-screen co-op.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5863490/0b90ddae9fe78c2a133f848c1046a3f9a7e47c01/ss_0b90ddae9fe78c2a133f848c1046a3f9a7e47c01.1920x1080.jpg?t=1797626168",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5861760,
-      "name": "Ship Cleaner",
-      "description": "Dive beneath large ships and clean their hulls. Scrape off barnacles, polish worn surfaces and earn money to upgrade your equipment. In Adventure Mode, sharks arrive as the hull gets cleaner. In Safe Mode, you can clean without any threats.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5861760/438f87411fffe83014502398a6d49c72a23c0c62/ss_438f87411fffe83014502398a6d49c72a23c0c62.1920x1080.jpg?t=1798140673",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5858870,
-      "name": "Press, Please!",
-      "description": "The sign says 20 items left. Then the shutter rolls up on 100,000 more. Wash, crush and weigh your way through a scrapyard in the Nevada wasteland in this laid-back first-person cleanup game. Start with a soda can. Work your way up to a taxi.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858870/19ba409320c8445c7874432f59eef18ff7781e9e/ss_19ba409320c8445c7874432f59eef18ff7781e9e.1920x1080.jpg?t=1797753805",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5849110,
-      "name": "Rodentonomics",
-      "description": "Draft a medieval cheese town, arrange your bounce engine, and launch your mice to trigger absurd pinball-economic combos before the Cat Baron's tax collectors shut you down. Upgrade 30+ buildings, install Rim Rails, stack Purr-mits &amp; Boons, and outscore 12 rounds of feline extortion.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849110/d314152e5de6299ca18f2c15fa0f661813687c76/ss_d314152e5de6299ca18f2c15fa0f661813687c76.1920x1080.jpg?t=1797968156",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5836730,
-      "name": "Everything Fits!",
-      "description": "Shrink the world and keep it in a jar. Point your Shrink Ray at daisies, sheds, windmills and whole harbours, pop them into your jar, and grow with every jar you fill, until the garden that towered over you fits in your pocket. Then keep going.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836730/803c8bedee3971d3b3856f6aad5038fd618cf2ab/ss_803c8bedee3971d3b3856f6aad5038fd618cf2ab.1920x1080.jpg?t=1798641369",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5835230,
-      "name": "Boop Squad",
-      "description": "A free desktop companion: a little French Bulldog sits on your screen and boops it with its nose every time you type or click. Its nose prints fade away, it never reads your keys, and it never gets in your way.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835230/2cc3ad9bc6960515b0897008f9206278ab6e474a/ss_2cc3ad9bc6960515b0897008f9206278ab6e474a.1920x1080.jpg?t=1797618848",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5807260,
-      "name": "Robo Depot: Cozy Desktop Warehouse Idle",
-      "description": "Run a rural depot crewed by tiny squishy robots! Robo Depot is a cozy idle game that sits at the bottom of your screen while you work. Earn coins, hire more robos, grow your warehouse, and send cute trucks rattling off to deliver joy, and you can step in only when you feel like it!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807260/ec5655bd8e40cd2722881532c11817b6bf45e1b8/ss_ec5655bd8e40cd2722881532c11817b6bf45e1b8.1920x1080.jpg?t=1797935104",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5805870,
-      "name": "Tidy Up: The Office",
-      "description": "A relaxing tidying simulator with a dash of flirting and humor. In Tidy Up: The Office, you bring order where chaos reigns. Sort, organize, develop your skills and use your charm to motivate your manager to work.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805870/17c721ce244e79c4a97eadf78106ea513c1e7769/ss_17c721ce244e79c4a97eadf78106ea513c1e7769.1920x1080.jpg?t=1797610273",
-      "firstSeen": "2026-12-18T20:07:54.492Z",
-      "mechanic": "simulator",
-      "score": 8
     }
   ]
 }
