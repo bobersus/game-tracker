@@ -1,6 +1,132 @@
 {
-  "checkedAt": "2027-01-02T10:53:40.950Z",
+  "checkedAt": "2027-01-02T17:20:48.132Z",
   "games": [
+    {
+      "id": 4085740,
+      "name": "Craft & Deliver",
+      "description": "Run your own cozy garage workshop—craft handmade products, prepare customer orders, and deliver them to your neighbors while growing your small business.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4085740/b4c9adf84aa03af98dd6d359b58616517e3c0bca/ss_b4c9adf84aa03af98dd6d359b58616517e3c0bca.1920x1080.jpg?t=1798234440",
+      "firstSeen": "2026-12-20T23:39:19.953Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5661490,
+      "name": "SomethinOff",
+      "description": "Keep the ship flying to Krethion or hijack it before touchdown. SomethinOff is a multiplayer social deduction game where Crew repair systems to push forward while Hijackers disrupt them to open the cockpit. Hide in spots, stash Dead-Boxes, survive lockdowns, and race the timer.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5661490/5b2c5339bd2e12600698f092384bc5038601a001/ss_5b2c5339bd2e12600698f092384bc5038601a001.1920x1080.jpg?t=1798853000",
+      "firstSeen": "2026-12-20T20:08:31.791Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5623480,
+      "name": "Finish the Kabsa",
+      "description": "Your mom made a tray of kabsa the size of the living room, and she wants you to finish all 5,000,000,000 grains of rice. Eat by hand, burn the calories on the treadmill and upgrade to a spoon, a ladle and a giant vacuum. Play solo or online with up to 8 players. Leave one grain and Mom gets mad.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623480/3e6bd9ecc0170ca1e1e6398ac9e0d6dbae4a977c/ss_3e6bd9ecc0170ca1e1e6398ac9e0d6dbae4a977c.1920x1080.jpg?t=1798739060",
+      "firstSeen": "2026-12-20T20:08:31.791Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 4990770,
+      "name": "Bite Me!",
+      "description": "An underwater party game for 2 to 4 players. Share a group of goofy fish, bite to grow, get bitten to shrink, and coordinate to clear challenges. Survive together or fall apart together.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990770/5c225ae061aa83a8b561c87a3507fc94b3a35b20/ss_5c225ae061aa83a8b561c87a3507fc94b3a35b20.1920x1080.jpg?t=1797783547",
+      "firstSeen": "2026-12-20T20:08:31.791Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5870620,
+      "name": "Finance Life: Stock Market & Investing Simulator",
+      "description": "Start with a paycheck, a student loan and a tiny apartment. Invest for the long run, or quit your job to trade full-time on a living fictional stock market, and race rent, inflation and rate hikes to financial freedom.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870620/22ca35a0327dc56c018cc94b8c319712b199939d/ss_22ca35a0327dc56c018cc94b8c319712b199939d.1920x1080.jpg?t=1797998998",
+      "firstSeen": "2026-12-20T20:08:31.791Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5826430,
+      "name": "Isloria",
+      "description": "Isloria is a relaxing, minimalist city builder where every building finds its place. Turn untouched islands into thriving coastal towns, grow your population and unlock new islands through clever placement.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5826430/5f207e63444734a3d504e95b0a6afb7410bfde21/ss_5f207e63444734a3d504e95b0a6afb7410bfde21.1920x1080.jpg?t=1798479709",
+      "firstSeen": "2026-12-20T20:08:31.791Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5772500,
+      "name": "Mage vs Many",
+      "description": "An incremental tower defense with roguelite elements: one mage, one tower, hundreds of monsters. Pick your spells, steer your spell circle and chain fire, frost and lightning into explosive reactions. Grow stronger after every siege and win back seven lands.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772500/e9594ffe20bcbd2e951d9f2475367f4db4fa4ee0/ss_e9594ffe20bcbd2e951d9f2475367f4db4fa4ee0.1920x1080.jpg?t=1798043506",
+      "firstSeen": "2026-12-20T20:08:31.791Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 5684680,
+      "name": "Don't Get Picked!",
+      "description": "Get caught and you become the claw. Now, where’s that friend who just grabbed you? Pick a plushie, roll the dice and earn coins in 53 minigames to buy trophies. Play this party board game online with 2–8 players or solo with bots, even offline.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684680/6dbb72a8ce73fc1e89a5956da8d6d051170663a5/ss_6dbb72a8ce73fc1e89a5956da8d6d051170663a5.1920x1080.jpg?t=1798904886",
+      "firstSeen": "2026-12-20T20:08:31.791Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5628880,
+      "name": "UNPLANNED",
+      "description": "Build furniture and gadgets in a workshop where nothing goes to plan. Screw, hammer, paint and ship it on time while ghosts and leaks wreak havoc. Play solo or in 2-player couch or online co-op, with mouse and keyboard or controller.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628880/960d5dbb1b7eb7bc0a51a4f60176249bbe1c8815/ss_960d5dbb1b7eb7bc0a51a4f60176249bbe1c8815.1920x1080.jpg?t=1797787537",
+      "firstSeen": "2026-12-20T20:08:31.791Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
+    {
+      "id": 4328260,
+      "name": "Idle Hippodrome",
+      "description": "An idle desktop management game where you grow crops, craft feed, and raise horses at your own pace. Care for your farm, breed and train horses, and join asynchronous races against other players. Customize your stables, place bets on races, and earn gold while you work or relax.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4328260/cfaff64fb9c015c1b3ac9bf0bd1c42adff72aec2/ss_cfaff64fb9c015c1b3ac9bf0bd1c42adff72aec2.1920x1080.jpg?t=1797785492",
+      "firstSeen": "2026-12-20T20:08:31.791Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 4153850,
+      "name": "TiefenWolf",
+      "description": "Command a meticulously recreated World War II Type VIIC submarine together with your friends. Hunt enemy convoys, maintain and repair your boat, and fight for survival. Success depends on coordination and teamwork only a well-organized crew will be able to complete combat missions.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4153850/2ac90bd6e250c3f48170874ed637a15efbe15133/ss_2ac90bd6e250c3f48170874ed637a15efbe15133.1920x1080.jpg?t=1797788532",
+      "firstSeen": "2026-12-20T20:08:31.791Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5865770,
+      "name": "KASKADE",
+      "description": "KASKADE is a first-person surf and parkour game set in a parallel universe where scientists like you spend eternity chasing the perfect run.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5865770/95ee24bba0738d57d7d160517dd8cf2f84accf91/ss_95ee24bba0738d57d7d160517dd8cf2f84accf91.1920x1080.jpg?t=1797852498",
+      "firstSeen": "2026-12-20T20:08:31.791Z",
+      "mechanic": "physics",
+      "score": 6
+    },
+    {
+      "id": 5836580,
+      "name": "Slotato Zombies",
+      "description": "The house always wins. This time it's a greenhouse. Pull the lever, grow an army of plants, breed hybrids that shouldn't exist and hold off the vegetables you left to rot. A roguelite auto-battler with no real money and one very smug carrot.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836580/0cf33180872095619989dd63bd556ecf1d9e910d/ss_0cf33180872095619989dd63bd556ecf1d9e910d.1920x1080.jpg?t=1798048909",
+      "firstSeen": "2026-12-20T16:11:43.703Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5787420,
+      "name": "WOOL TYCOON",
+      "description": "Inherit your grandfather's farm, his shears — and one last sheep. Shear, sell, buy and breed your way from a single sheep to a flock of 10,000. 20 breeds, processing chains and automation in a cozy incremental game of wool and work.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5787420/4c34bffa27b30ad2f94a28b96c7cf4328f42a3bb/ss_4c34bffa27b30ad2f94a28b96c7cf4328f42a3bb.1920x1080.jpg?t=1797779172",
+      "firstSeen": "2026-12-20T16:11:43.703Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
     {
       "id": 5543600,
       "name": "A Cat Stole My Luck",
@@ -27,6 +153,42 @@
       "firstSeen": "2026-12-20T16:11:43.703Z",
       "mechanic": "physics",
       "score": 8
+    },
+    {
+      "id": 5887370,
+      "name": "BaitAndRun",
+      "description": "A player can't see you, but hears every footstep, every object thrown, and every betrayal. In BaitAndRun (2–6 players), survive in silence or cause total chaos by throwing objects to distract the seeker and doom your friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5887370/348bfaa5db65913d025cf47427b4ee29d6608fbb/ss_348bfaa5db65913d025cf47427b4ee29d6608fbb.1920x1080.jpg?t=1798751176",
+      "firstSeen": "2026-12-20T16:11:43.703Z",
+      "mechanic": "party",
+      "score": 7
+    },
+    {
+      "id": 5616500,
+      "name": "Northern Snow",
+      "description": "Run your own snow-clearing company on the Norwegian coast, where dynamic weather turns powder to slush and meltwater to ice. Drive a 540 hp plow truck through a blizzard, haul tonnes of snow and build a fleet to keep the mountain roads open.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5616500/ad03077d64664f97575821512b5948cf1a4acc8c/ss_ad03077d64664f97575821512b5948cf1a4acc8c.1920x1080.jpg?t=1798724068",
+      "firstSeen": "2026-12-20T16:11:43.703Z",
+      "mechanic": "incremental",
+      "score": 7
+    },
+    {
+      "id": 5821320,
+      "name": "Super Cheat Sports",
+      "description": "A chaotic online sports game for 1–6 players. Memorise cheat codes, spawn weapons and sabotage your friends across different sports. Get a cheat wrong and watch it backfire!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5821320/95147ddd4d0169e4a4e7271c6b7d2f26a7e8c09e/ss_95147ddd4d0169e4a4e7271c6b7d2f26a7e8c09e.1920x1080.jpg?t=1798641802",
+      "firstSeen": "2026-12-20T16:11:43.703Z",
+      "mechanic": "party",
+      "score": 6
+    },
+    {
+      "id": 5801510,
+      "name": "RAMburglar: Steal All the RAM in the Data Center",
+      "description": "RAMburglar is a fast paced incremental game about stealing all the RAM from a data center. Use just your hands first, then get progressively stronger and crazier tools and skills!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5801510/8e379b6eb077faa0c40f3b2db202bda404c4a9d4/ss_8e379b6eb077faa0c40f3b2db202bda404c4a9d4.1920x1080.jpg?t=1797775742",
+      "firstSeen": "2026-12-20T16:11:43.703Z",
+      "mechanic": "incremental",
+      "score": 6
     },
     {
       "id": 5175020,
@@ -86,7 +248,7 @@
       "id": 3810050,
       "name": "Stepball",
       "description": "Stepball is an online multiplayer ragdoll soccer game with physics-based gameplay. Take total ball control with precise touches. Join the real football action with your friends. Feel the game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810050/a191b7f593cfce81c08f5964b3aa31ffdbe1b7a0/ss_a191b7f593cfce81c08f5964b3aa31ffdbe1b7a0.1920x1080.jpg?t=1798739585",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810050/a191b7f593cfce81c08f5964b3aa31ffdbe1b7a0/ss_a191b7f593cfce81c08f5964b3aa31ffdbe1b7a0.1920x1080.jpg?t=1798905033",
       "firstSeen": "2026-12-20T11:14:08.924Z",
       "mechanic": "physics",
       "score": 8
@@ -227,6 +389,15 @@
       "score": 10
     },
     {
+      "id": 5623130,
+      "name": "Rumble Run",
+      "description": "『Rumble Run』is a multiplayer party brawler where you race back and forth on a narrow track to rack up points. Take the lead, make the turn, and suddenly the whole pack is charging straight at you. Use whatever wild power luck gives you to send your rivals flying off the track and win the race!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623130/5c4cfe44708765c438e855102db2bce7b90a2b9d/ss_5c4cfe44708765c438e855102db2bce7b90a2b9d.1920x1080.jpg?t=1798850313",
+      "firstSeen": "2026-12-20T00:42:06.325Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
       "id": 2515900,
       "name": "Crop & Crime",
       "description": "Pa is dead, his farm is yours, and six neighbours made his last years hell. Grow crops by day. By night, steal, poison, burn, burgle and frame your way down the Revenge List. Just keep suspicion low, or the sheriff comes knocking. Play solo or in online co-op.",
@@ -245,15 +416,6 @@
       "score": 8
     },
     {
-      "id": 5623130,
-      "name": "Rumble Run",
-      "description": "『Rumble Run』is a multiplayer party brawler where you race back and forth on a narrow track to rack up points. Take the lead, make the turn, and suddenly the whole pack is charging straight at you. Use whatever wild power luck gives you to send your rivals flying off the track and win the race!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623130/5c4cfe44708765c438e855102db2bce7b90a2b9d/ss_5c4cfe44708765c438e855102db2bce7b90a2b9d.1920x1080.jpg?t=1798850313",
-      "firstSeen": "2026-12-20T00:42:06.325Z",
-      "mechanic": "party",
-      "score": 8
-    },
-    {
       "id": 5855440,
       "name": "Off Court",
       "description": "An arcade padel-inspired game, with a sprinkle of various engaging gamemodes. Time your swings for perfect hits, bounce shots off the walls, and drop, lob and smash your way through chaotic rallies. Play 1v1 or 2v2 against the CPU, or with up to 3 friends online or on the couch.",
@@ -269,15 +431,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5863210/48ca93362657cc10cfca922005fac06eb82062ab/ss_48ca93362657cc10cfca922005fac06eb82062ab.1920x1080.jpg?t=1798847594",
       "firstSeen": "2026-12-19T21:58:37.287Z",
       "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5838620,
-      "name": "Clawstorm: Cat Horde Survival",
-      "description": "A pixel-art cat roguelite. Survive endless hordes, stack wild charms and evolve your weapons into absurd builds. 50 stages, 94 cats, 2,000 weapons and an Endless mode. No ads, no microtransactions: everything is unlocked by playing.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838620/2bdb1b34e395575064b41f9891170e53c81cac3a/ss_2bdb1b34e395575064b41f9891170e53c81cac3a.1920x1080.jpg?t=1797714047",
-      "firstSeen": "2026-12-19T21:58:37.287Z",
-      "mechanic": "physics",
       "score": 8
     },
     {
@@ -385,159 +538,6 @@
       "description": "Give a topsy-turvy museum a hand, solo or with up to three friends online. Sort umbrellas, hats and curious little keepsakes into matching showcases. Put a hall back in order and even the staircase remembers where it belongs.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817870/9e6fd3a8f3a5b83a231c50ad4a54efbb9c316989/ss_9e6fd3a8f3a5b83a231c50ad4a54efbb9c316989.1920x1080.jpg?t=1797712758",
       "firstSeen": "2026-12-19T18:53:37.476Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5814470,
-      "name": "Cloudline",
-      "description": "Fly every flight yourself in a side-view pixel-art airline game. Take off, dodge storms, balloons and towers, and grease the landing. Then spend the fares: 22 aircraft, 18 cities, hired pilots, hubs, rivals, and an accountant who worries. An airline, one landing at a time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5814470/49ada6df4e1babd98f4645c47ac77883acca5d48/ss_49ada6df4e1babd98f4645c47ac77883acca5d48.1920x1080.jpg?t=1798740160",
-      "firstSeen": "2026-12-19T18:53:37.476Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5788300,
-      "name": "Tidy Up The Space Station",
-      "description": "Tidy a space station solo or with up to three friends in online co-op. Catch wayward moonflowers, sort lab instruments and get the workshop tools back to the robot arm. Missing something? Switch off gravity and have a look overhead.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788300/200cbe92997100e912d3eb7a461e8065d084e8c0/ss_200cbe92997100e912d3eb7a461e8065d084e8c0.1920x1080.jpg?t=1797712651",
-      "firstSeen": "2026-12-19T18:53:37.476Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5687190,
-      "name": "Pillowpuff Paradise",
-      "description": "Pillowpuff Paradise is a virtual pet/desktop companion game where you take care of these cute creatures called &quot;Pillowpuffs&quot; Currently there are 20 variants to discover of Pillowpuffs you collect! You can find a new Pillowpuff every 30 - 45 minutes, with new ways to discover more in the future!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5687190/716144c8ad31dc64e0fbc9329b562583cb01bc57/ss_716144c8ad31dc64e0fbc9329b562583cb01bc57.1920x1080.jpg?t=1798112879",
-      "firstSeen": "2026-12-19T18:53:37.476Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5605020,
-      "name": "Gnomeageddon",
-      "description": "A band of gnomes finds a magic oak and knocks loose its first acorn. Tap, hire, build and grow a bustling gnome grove diorama. Try not to be too greedy though, as every acorn you take, the grove remembers. A cozy pixel-art incremental game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605020/33d223e52d9cd515a03a3b4d8f6f86faacaa26ff/ss_33d223e52d9cd515a03a3b4d8f6f86faacaa26ff.1920x1080.jpg?t=1798074952",
-      "firstSeen": "2026-12-19T18:53:37.476Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5762200,
-      "name": "Shinobrawl",
-      "description": "Your friendship lasts exactly one hit. In this one-hit-kill party brawler you can catch the katana flying at you and send it right back, and even your straw hat is a weapon. Fight friends on one screen, or go solo through a 40-scene story and the roguelite Journey. Honor is optional. The hat is not.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762200/63c92852bb9bd3d6e4b16992f667af55b747aec5/ss_63c92852bb9bd3d6e4b16992f667af55b747aec5.1920x1080.jpg?t=1798310393",
-      "firstSeen": "2026-12-19T18:53:37.476Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5667630,
-      "name": "Sleight Night",
-      "description": "Three cards each. So what’s that in your right hand? In this online card party game for 2–4, your friend cheats you out of every last chip. Now he’s begging you to take his money. If he’s the only one to pay his tax in time, the ghost ship eats you all. Best with 3–4 on voice chat.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5667630/2af738600deb693b79231b8b0f01e430e6471339/ss_2af738600deb693b79231b8b0f01e430e6471339.1920x1080.jpg?t=1798691488",
-      "firstSeen": "2026-12-19T18:53:37.476Z",
-      "mechanic": "party",
-      "score": 7
-    },
-    {
-      "id": 5830250,
-      "name": "Do Come Back Alive",
-      "description": "A wondrous shop, facing a debt from the gods. From slimes to dragons, all are your wares (raw materials).",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830250/e5d2e3dbd2355e8e325367ff997a8bb2ebc6785c/ss_e5d2e3dbd2355e8e325367ff997a8bb2ebc6785c.1920x1080.jpg?t=1798645256",
-      "firstSeen": "2026-12-19T18:53:37.476Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5591270,
-      "name": "ToutouFish",
-      "description": "A pixel-art fishing game for your desktop. Fish solo or in groups of up to 8, discover 108 resident species across 12 waters, and fill your aquariums. Join a free friendly or host your own fishing tournament.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591270/ee3b41e5b58a67b3b0f64b2b47f588898d291f2f/ss_ee3b41e5b58a67b3b0f64b2b47f588898d291f2f.1920x1080.jpg?t=1798681310",
-      "firstSeen": "2026-12-19T18:53:37.476Z",
-      "mechanic": "physics",
-      "score": 6
-    },
-    {
-      "id": 5846870,
-      "name": "Floating City",
-      "description": "Build a city at sea in Floating City, a 3D city builder and resource management game. Connect floating platforms, run farms and workshops, and trade through your harbor. Keep residents supplied with food, fresh water, and public services as your small settlement grows.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5846870/d97418aa966da69f9f7bb2c6d4b0759219f71ae1/ss_d97418aa966da69f9f7bb2c6d4b0759219f71ae1.1920x1080.jpg?t=1797692900",
-      "firstSeen": "2026-12-19T18:53:37.476Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
-      "id": 5804280,
-      "name": "Subverted",
-      "description": "A first-person social deduction horror game for 4–10 players. In a locked-down asylum, every player is one of Reed's fractured personalities. Do your tasks, expose the traitors before they silence you one by one.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5804280/bd82ee0a19b6c648d422b86206fdfcaaadf0e6ab/ss_bd82ee0a19b6c648d422b86206fdfcaaadf0e6ab.1920x1080.jpg?t=1797698109",
-      "firstSeen": "2026-12-19T18:53:37.476Z",
-      "mechanic": "party",
-      "score": 5
-    },
-    {
-      "id": 5844580,
-      "name": "Rakugaki Composer",
-      "description": "Lines you draw freehand turn straight into music! A whole new kind of online composing party game for 2–8 players! Draw songs for everyone to guess, pass the baton in a relay to play one big ensemble, or race to buzz in on the quiz! No musical knowledge needed at all!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5844580/7df4f2fca95d714111f65025d5f58f7288b898f6/ss_7df4f2fca95d714111f65025d5f58f7288b898f6.1920x1080.jpg?t=1797957643",
-      "firstSeen": "2026-12-19T14:43:46.114Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 4379990,
-      "name": "TonTon Galaxy",
-      "description": "You’re hired, Tonlet! Rescue locals, recover lost gear, repair machinery, and take down monsters across a galaxy of playful worlds. Go solo or squad up online, bring your favorite Tonkies, and make it back to the ship before your oxygen runs out.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4379990/f73e9dec520161bad85283cf8ef2c2b52823070a/ss_f73e9dec520161bad85283cf8ef2c2b52823070a.1920x1080.jpg?t=1798462069",
-      "firstSeen": "2026-12-19T14:43:46.114Z",
-      "mechanic": "party",
-      "score": 10
-    },
-    {
-      "id": 5831880,
-      "name": "Rockremental",
-      "description": "Kick rocks until they're perfectly round! Feel every chip and clack, and sell the round ones to hire kickers. Let your backyard roll on without you, and kick everything from pebbles to planets! An incremental game about kicking rocks round.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831880/af0b127b466694ec6497f52769e7f86331277ed5/ss_af0b127b466694ec6497f52769e7f86331277ed5.1920x1080.jpg?t=1798803491",
-      "firstSeen": "2026-12-19T14:43:46.114Z",
-      "mechanic": "incremental",
-      "score": 9
-    },
-    {
-      "id": 5872000,
-      "name": "Oh My Geode!",
-      "description": "A cozy incremental about smashing rocks. Crack the stone, brush off the dirt and see which gem was hiding inside. Throw it off the table to sell it, buy upgrades and dig deeper, while a grumpy pebble called Pip judges every find.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5872000/d1ccf7005758081ca6b7789e30ffc45f7f834641/ss_d1ccf7005758081ca6b7789e30ffc45f7f834641.1920x1080.jpg?t=1798841100",
-      "firstSeen": "2026-12-19T14:43:46.114Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5868130,
-      "name": "1 Billion Cows",
-      "description": "Exactly 1,000,000,000 cows live on this planet, and every single one is really there. Beam them up with your flying saucer, turn them into upgrades and ridiculous machines, and keep going until the planet is empty. An incremental game with an actual ending.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5868130/6b8cc34e0743c4853bc45f57feef4d61e2edb6c2/ss_6b8cc34e0743c4853bc45f57feef4d61e2edb6c2.1920x1080.jpg?t=1798278176",
-      "firstSeen": "2026-12-19T14:43:46.114Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5867720,
-      "name": "Memory Leak",
-      "description": "A one-bit arcade adventure. Repair a failing computer through fast minigames and boss battles, manage your battery and discover recovery tools in a different campaign every time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5867720/b6d299db7043d1a5b904b588397696d44bae1da7/ss_b6d299db7043d1a5b904b588397696d44bae1da7.1920x1080.jpg?t=1797673931",
-      "firstSeen": "2026-12-19T14:43:46.114Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5859470,
-      "name": "Desktop Xuniverse",
-      "description": "A cozy little world with little lives, and friends on your taskbar. Watch your Xunis grow up, start families and build a village, or let them stroll along your taskbar while you work. In real time, offline, no account, no ads.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5859470/bc7f475442aae350a3b8d38661e6a716aef45af3/ss_bc7f475442aae350a3b8d38661e6a716aef45af3.1920x1080.jpg?t=1798204635",
-      "firstSeen": "2026-12-19T14:43:46.114Z",
       "mechanic": "simulator",
       "score": 8
     }
