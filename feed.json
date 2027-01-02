@@ -1,13 +1,130 @@
 {
-  "checkedAt": "2027-01-01T23:51:10.204Z",
+  "checkedAt": "2027-01-02T03:44:45.109Z",
   "games": [
+    {
+      "id": 3157950,
+      "name": "Hidalgo",
+      "description": "Live the most iconic adventures of Don Quixote in a handcrafted puppet world made from recycled materials. Play solo or in co-op as Don Quijote and Sancho: charge at windmills, get knighted in an inn that is really a castle and solve puzzles from inside Don Quijote's imagination.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3157950/ac61c1457a69575090e9b0636a76beed79e221c4/ss_ac61c1457a69575090e9b0636a76beed79e221c4.1920x1080.jpg?t=1797842056",
+      "firstSeen": "2026-12-20T05:42:34.407Z",
+      "mechanic": "party",
+      "score": 8
+    },
+    {
+      "id": 5857330,
+      "name": "POP THE PLANET",
+      "description": "Pop the planet! 1 million balloons. 1 needle. Clear a balloon-covered planet solo or with friends! Collect and sell rubber, upgrade your gear, and go from popping one at a time to clearing entire fields with powerful tools, vehicles and automated helpers.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857330/3e2055138c76768df096969e52f146d28769afb9/ss_3e2055138c76768df096969e52f146d28769afb9.1920x1080.jpg?t=1798252865",
+      "firstSeen": "2026-12-20T00:42:06.325Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5845950,
+      "name": "SWEEP A BILLION",
+      "description": "Start with one tiny robot vacuum and a billion pieces of trash. Suck it up, shred it into coins and grow your cleaner. Pick Drill, Flame, Lightning or Flight, clean four zones and fight six bosses. Play solo or with up to three friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5845950/25147ec979010168a2e938d980e983ef1ba1ba5b/ss_25147ec979010168a2e938d980e983ef1ba1ba5b.1920x1080.jpg?t=1798522526",
+      "firstSeen": "2026-12-20T00:42:06.325Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 4268450,
+      "name": "Catchen Sushi",
+      "description": "Catchen Sushi is a cozy cooking game. Cook sushi, serve customers, and build your dream café in this 1-4 player local co-op cooking and restaurant management game. Play solo with Bungee the helper cat bot or team up with friends, unlock recipes and decorations, and climb 25 ranks from Zen to Chef!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4268450/c52518b039dd718565b21671e182230def805891/ss_c52518b039dd718565b21671e182230def805891.1920x1080.jpg?t=1797963443",
+      "firstSeen": "2026-12-20T00:42:06.325Z",
+      "mechanic": "incremental",
+      "score": 10
+    },
+    {
+      "id": 5623130,
+      "name": "Rumble Run",
+      "description": "『Rumble Run』is a multiplayer party brawler where you race back and forth on a narrow track to rack up points. Take the lead, make the turn, and suddenly the whole pack is charging straight at you. Use whatever wild power luck gives you to send your rivals flying off the track and win the race!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623130/5c4cfe44708765c438e855102db2bce7b90a2b9d/ss_5c4cfe44708765c438e855102db2bce7b90a2b9d.1920x1080.jpg?t=1798850313",
+      "firstSeen": "2026-12-20T00:42:06.325Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 2515900,
+      "name": "Crop & Crime",
+      "description": "Pa is dead, his farm is yours, and six neighbours made his last years hell. Grow crops by day. By night, steal, poison, burn, burgle and frame your way down the Revenge List. Just keep suspicion low, or the sheriff comes knocking. Play solo or in online co-op.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2515900/eb60fbf432d830714c8d0d45bd5960dc137d73fa/ss_eb60fbf432d830714c8d0d45bd5960dc137d73fa.1920x1080.jpg?t=1797760246",
+      "firstSeen": "2026-12-20T00:42:06.325Z",
+      "mechanic": "party",
+      "score": 9
+    },
+    {
+      "id": 5858520,
+      "name": "Rotmart",
+      "description": "Shop keep your way through a loot heavy, zombie infested wasteland. Kill zombies for stock, sell to survivors, expand your shop, and automate everything from stocking shelves to defending them.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858520/9002a22744b0424cbfbd138344292b95a017fd18/ss_9002a22744b0424cbfbd138344292b95a017fd18.1920x1080.jpg?t=1797980618",
+      "firstSeen": "2026-12-20T00:42:06.325Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5855440,
+      "name": "Off Court",
+      "description": "An arcade padel-inspired game, with a sprinkle of various engaging gamemodes. Time your swings for perfect hits, bounce shots off the walls, and drop, lob and smash your way through chaotic rallies. Play 1v1 or 2v2 against the CPU, or with up to 3 friends online or on the couch.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5855440/7f9a3a856bc670e1d1dec8b81331c284a5bf9f54/ss_7f9a3a856bc670e1d1dec8b81331c284a5bf9f54.1920x1080.jpg?t=1798560132",
+      "firstSeen": "2026-12-19T21:58:37.287Z",
+      "mechanic": "party",
+      "score": 10
+    },
+    {
+      "id": 5863210,
+      "name": "Tobin's Cave",
+      "description": "Grab a pick, pardner. Tobin's Cave is a cozy digging game where you whack rocks, haul home ore, and spend your hard-earned gold on bigger, louder, and frankly, unreasonable mining tools. This mountain aint gonna dig itself. We asked.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5863210/48ca93362657cc10cfca922005fac06eb82062ab/ss_48ca93362657cc10cfca922005fac06eb82062ab.1920x1080.jpg?t=1798847594",
+      "firstSeen": "2026-12-19T21:58:37.287Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5838620,
+      "name": "Clawstorm: Cat Horde Survival",
+      "description": "A pixel-art cat roguelite. Survive endless hordes, stack wild charms and evolve your weapons into absurd builds. 50 stages, 94 cats, 2,000 weapons and an Endless mode. No ads, no microtransactions: everything is unlocked by playing.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838620/2bdb1b34e395575064b41f9891170e53c81cac3a/ss_2bdb1b34e395575064b41f9891170e53c81cac3a.1920x1080.jpg?t=1797714047",
+      "firstSeen": "2026-12-19T21:58:37.287Z",
+      "mechanic": "physics",
+      "score": 8
+    },
+    {
+      "id": 5823620,
+      "name": "Mushroom Sort",
+      "description": "A cozy winter sorting game. Lenhollow, 1911: 2,400 mushrooms lie heaped on the floor of Agnes's shop. Sort each one into its labelled cabinet by lamplight, buy back her old tools, let the village children help, and keep an eye on the pale mushroom nobody picked.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823620/288d71334fffcbf8600c0f5f8dc92f1a108bcd0d/ss_288d71334fffcbf8600c0f5f8dc92f1a108bcd0d.1920x1080.jpg?t=1798163342",
+      "firstSeen": "2026-12-19T21:58:37.287Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5818300,
+      "name": "Planet Kitty",
+      "description": "Did you know? The Earth spins because a cat licks it! Want a cat on your desktop that keeps a whole planet turning? The faster you type or click, the faster it licks. Let the universe spin.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818300/004f2e88159c77d7e1af9288cf50fb7eac695f29/ss_004f2e88159c77d7e1af9288cf50fb7eac695f29.1920x1080.jpg?t=1798722009",
+      "firstSeen": "2026-12-19T21:58:37.287Z",
+      "mechanic": "simulator",
+      "score": 8
+    },
+    {
+      "id": 5681360,
+      "name": "Grandpa's Questionable Burgers",
+      "description": "A juicy first-person incremental game about turning zombies into delicious burgers! Hunt zombies, collect their bodies, toss them into the grinder, and turn them into tasty patties. Sell burgers, make money, upgrade your weapons and machines, and build the biggest burger business in town!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681360/1cfff7d458eb158ebe3d13bd8d208a911191cd7b/ss_1cfff7d458eb158ebe3d13bd8d208a911191cd7b.1920x1080.jpg?t=1797861569",
+      "firstSeen": "2026-12-19T21:58:37.287Z",
+      "mechanic": "incremental",
+      "score": 8
+    },
     {
       "id": 5606930,
       "name": "HorseShitShovel",
       "description": "A first-person cleaning sim about shoveling horse shit for a living. Shovel, wheel your barrow to the muck heap, get paid, and come back tomorrow with a bigger shovel. Earn stars to unlock bigger ranches, and turn a run-down plot of land into your own ranch.",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606930/e7a8d31da0c23719ba9e93b278eec6a4ef0cadc3/ss_e7a8d31da0c23719ba9e93b278eec6a4ef0cadc3.1920x1080.jpg?t=1798822418",
       "firstSeen": "2026-12-19T21:58:37.287Z",
-      "mechanic": "incremental",
+      "mechanic": "simulator",
       "score": 8
     },
     {
@@ -182,15 +299,6 @@
       "score": 5
     },
     {
-      "id": 5233380,
-      "name": "BEAR CAGE",
-      "description": "A co-op, storm chasing, titan hunter where you navigate through zero visibility weather in the heart of a storm that concentrates around the mysterious giants that roam inside.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5233380/c074b47221bbd7549f0638d97e67322bb6511fe0/ss_c074b47221bbd7549f0638d97e67322bb6511fe0.1920x1080.jpg?t=1797701664",
-      "firstSeen": "2026-12-19T18:53:37.476Z",
-      "mechanic": "incremental",
-      "score": 5
-    },
-    {
       "id": 5844580,
       "name": "Rakugaki Composer",
       "description": "Lines you draw freehand turn straight into music! A whole new kind of online composing party game for 2–8 players! Draw songs for everyone to guess, pass the baton in a relay to play one big ensemble, or race to buzz in on the quiz! No musical knowledge needed at all!",
@@ -353,13 +461,13 @@
       "score": 5
     },
     {
-      "id": 4970520,
-      "name": "Trust Issues",
-      "description": "Trust Issues is a first-person social deduction game for up to 12 players. As your crew races to escape a deadly cloud of gas, saboteurs hidden among you are trying to stop the rocket launch and turn you against each other.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4970520/f5d253950d2b4ac333e6ac9c3d8716ae484751ae/ss_f5d253950d2b4ac333e6ac9c3d8716ae484751ae.1920x1080.jpg?t=1797672651",
-      "firstSeen": "2026-12-19T14:43:46.114Z",
-      "mechanic": "party",
-      "score": 5
+      "id": 5870920,
+      "name": "Konnichi Unko",
+      "description": "A cozy Japanese-street clicker where you collect adorable poops, pop open surprise capsules, team up in Unko Adventures and play festival games with up to 4 players, on one PC or online with Steam friends.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870920/3c566034413b8d5e74601c2a6457611694f8c030/ss_3c566034413b8d5e74601c2a6457611694f8c030.1920x1080.jpg?t=1798705850",
+      "firstSeen": "2026-12-19T08:40:21.060Z",
+      "mechanic": "incremental",
+      "score": 10
     },
     {
       "id": 5767280,
@@ -378,15 +486,6 @@
       "firstSeen": "2026-12-19T08:40:21.060Z",
       "mechanic": "party",
       "score": 10
-    },
-    {
-      "id": 5870920,
-      "name": "Konnichi Unko",
-      "description": "A cozy Japanese-street clicker where you collect adorable poops, pop open surprise capsules, team up in Unko Adventures and play festival games with up to 4 players, on one PC or online with Steam friends.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5870920/3c566034413b8d5e74601c2a6457611694f8c030/ss_3c566034413b8d5e74601c2a6457611694f8c030.1920x1080.jpg?t=1798705850",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "incremental",
-      "score": 9
     },
     {
       "id": 5861110,
@@ -440,105 +539,6 @@
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5866130/97e6c086ae5dc37db8a54fc2c20d5027c33b3e41/ss_97e6c086ae5dc37db8a54fc2c20d5027c33b3e41.1920x1080.jpg?t=1798644741",
       "firstSeen": "2026-12-19T08:40:21.060Z",
       "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5865360,
-      "name": "Just 100 Million More",
-      "description": "Smoke your way through a mountain of 100 million cigarettes in this first-person incremental game. Recycle cigarette butts, upgrade your equipment, and automate your supply chain. Go from smoking one at a time to hundreds of thousands at once, and uncover what lies beneath the mountain.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5865360/1fad74548800ae4eb46ef4b9a2b8c2572febba88/ss_1fad74548800ae4eb46ef4b9a2b8c2572febba88.1920x1080.jpg?t=1798192628",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5864410,
-      "name": "All the Lights Below",
-      "description": "Seventeen years after the avalanche that took her husband, Nell returns to Mt Mercy. Brave the cold, befriend a stray dog and rediscover a forgotten mountain community in a story-rich winter survival adventure inspired by the point-and-click classics of the ’80s and ’90s. SteamDeck compatible.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864410/54f10e921e67f0efa9900e12fa01165b283dc5ac/ss_54f10e921e67f0efa9900e12fa01165b283dc5ac.1920x1080.jpg?t=1798423944",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5864020,
-      "name": "You Are the Piggy Bank",
-      "description": "You are a ceramic piggy bank on a child's desk at night. Waddle across the cutting mat to catch falling coins, read the hammer's shadow and get out from under it before it lands. The fuller your belly, the slower you move.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5864020/28046372aea870e0c858a4c46c624f3b491b9c3f/ss_28046372aea870e0c858a4c46c624f3b491b9c3f.1920x1080.jpg?t=1797655557",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5855870,
-      "name": "Tinyport: Idle Airport",
-      "description": "Tinyport is an idle airport management game that sits at the bottom of your screen. Watch passengers flow through your terminal, solve bottlenecks, upgrade your facilities and grow your airport while you work, study or relax!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5855870/0bf949c85c28098709773dea00636b6b70ecf0cf/ss_0bf949c85c28098709773dea00636b6b70ecf0cf.1920x1080.jpg?t=1798663096",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5849230,
-      "name": "Incremental Tobacco INC",
-      "description": "You're the new CEO of a tobacco company. Sell one pack, then buy 60 parliaments, or sell the company before you're arrested. Then do it again, faster. An incremental business sim with roguelite runs, played from a Windows 98 desktop where dead customers are filed under “lifecycle completions”.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5849230/bd374aa1c4ccac4643b89d25a12edcea56a8c0ea/ss_bd374aa1c4ccac4643b89d25a12edcea56a8c0ea.1920x1080.jpg?t=1798844797",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5844730,
-      "name": "Percymochi",
-      "description": "Percy is your desktop companion: a little pig who lives on your taskbar, climbs up on your windows and turns human to chat with you. Look after him, dress him up, grow him a garden and ask him to do things: he really does them! Offline, no microtransactions, super lightweight.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5844730/f24176673b45736ab3b5b2ff8ea70feb3a4e9f1c/ss_f24176673b45736ab3b5b2ff8ea70feb3a4e9f1c.1920x1080.jpg?t=1798598281",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5843340,
-      "name": "HAKORO: 3D Desktop Maker",
-      "description": "Turn your cluttered desktop into a tiny 3D room. Put apps, folders and URLs on shelves and desks, then launch them with one click. Float the room over your desktop, or pin it behind your windows like a living wallpaper. 180+ pieces of furniture, cats and dogs, weather and day-night cycles.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843340/415d479742ef8fb581f274fe3405125beca3f67f/ss_415d479742ef8fb581f274fe3405125beca3f67f.1920x1080.jpg?t=1798784758",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5831240,
-      "name": "Hotel Sunrise: Hotel Simulator",
-      "description": "Take over a small hotel with a big loan and turn it into the busiest hotel in town. Check in guests, clean rooms, serve breakfast, fix what breaks and hire staff, all in first person. Keep up with rent, bills and taxes, one month at a time.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5831240/6e01e7bfbcd12bcf44274f683768a497a6c849a5/ss_6e01e7bfbcd12bcf44274f683768a497a6c849a5.1920x1080.jpg?t=1798107261",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "incremental",
-      "score": 8
-    },
-    {
-      "id": 5824120,
-      "name": "Gem Collector",
-      "description": "Mine and appraise rough stones, then cut, polish, and set your favorite gems in jewelry. Inspect facets and sparkle in real time. Keep rare specimens or sell them for coins to fund your next discovery in this single-player collecting game.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824120/b5e09baece9eaf2664696e31d392c71afc578700/ss_b5e09baece9eaf2664696e31d392c71afc578700.1920x1080.jpg?t=1797668879",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "simulator",
-      "score": 8
-    },
-    {
-      "id": 5823580,
-      "name": "Edgie Cats",
-      "description": "Cats that live on your desktop. They walk along the taskbar and the tops of your windows, jump, climb and nap, and you can pick them up anytime. Typing, clicking and their company earn coins for more cats with different personalities, slots, toys and cat tree styles. Mini-games earn bonus coins.",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823580/0d8956bdb226a3764f7e0c5da45218f2f77cca66/ss_0d8956bdb226a3764f7e0c5da45218f2f77cca66.1920x1080.jpg?t=1797992378",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "physics",
-      "score": 8
-    },
-    {
-      "id": 5767230,
-      "name": "DirtyPuzzle",
-      "description": "Cleaning × Puzzle Simulation! Clean up a filthy mansion and complete the jigsaw puzzle, and you'll be able to create your very own puzzle and give it as a gift to friends and others!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767230/44a6953cd3501f3a45a6a13413704cd2fbc408e8/ss_44a6953cd3501f3a45a6a13413704cd2fbc408e8.1920x1080.jpg?t=1798079424",
-      "firstSeen": "2026-12-19T08:40:21.060Z",
-      "mechanic": "physics",
       "score": 8
     }
   ]
